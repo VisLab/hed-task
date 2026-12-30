@@ -7,40 +7,25 @@
 
 The participant makes a simple instructed action while perceiving another person's action that is irrelevant to the task and that either matches the instructed action, differs from it, or is absent. Responses are faster and more accurate when the observed action matches, because perceiving an action activates the same movement; the cost of a mismatch shows how much that tendency has to be suppressed. The task is used to probe automatic imitation and the distinction between self and other.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: The participant makes an instructed action in response to a cue. At the same time the participant perceives another agent's action, which is irrelevant to the task and matches the instructed action, differs from it, or is absent.
-- Compares: Trials on which the observed action differs from the instructed action against trials on which it matches it or is absent.
-- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
-- Cue: Depends on the variation
-- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
-- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
-- Rule stability: Depends on the variation
-- Temporal structure: Depends on the variation
-- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+**Does:** The participant makes an instructed action in response to a cue. At the same time the participant perceives another agent's action, which is irrelevant to the task and matches the instructed action, differs from it, or is absent.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Trials on which the observed action differs from the instructed action against trials on which it matches it or is absent.
 
-- Varies:
-  - Congruency (observed action matches vs. mismatches instructed action)
-  - Agent type (human hand, robotic hand, non-biological stimulus)
-  - Social context (in-group vs. out-group model)
-  - Action type (finger lift, hand open/close, whole-arm movement)
-  - Spatial compatibility control (orthogonal spatial arrangement to dissociate imitative from spatial compatibility)
-  - Goal of the observed action (movement vs. goal dissociated)
-  - Task instruction (imitate vs. move regardless, cued per trial)
-- Measures:
-  - Congruency effect (RT and error rate difference: incongruent minus congruent)
-  - Interference effect (incongruent minus neutral)
-  - Facilitation effect (neutral minus congruent)
-  - Congruency effect magnitude as individual-difference measure
-  - EEG mu-suppression as neural index of motor simulation
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-ignoring-distractor">identify_ignoring_distractor</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Varies:** Congruency (observed action matches vs. mismatches instructed action); Agent type (human hand, robotic hand, non-biological stimulus); Social context (in-group vs. out-group model); Action type (finger lift, hand open/close, whole-arm movement); Spatial compatibility control (orthogonal spatial arrangement to dissociate imitative from spatial compatibility); Goal of the observed action (movement vs. goal dissociated); Task instruction (imitate vs. move regardless, cued per trial)
+
+**Measures:** Congruency effect (RT and error rate difference: incongruent minus congruent); Interference effect (incongruent minus neutral); Facilitation effect (neutral minus congruent); Congruency effect magnitude as individual-difference measure; EEG mu-suppression as neural index of motor simulation
 
 ## Cognitive processes
 
@@ -54,62 +39,53 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 4 variations follow, each written in full, in the stored order and all on the same level.
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+<div id="variation-finger-lift-imitation-inhibition" class="variation-anchor"></div>
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-controlled-imitation-reverse"></span>Controlled Imitation (Reverse)
-  - On each trial the participant is told either to imitate the movement they see or to make the instructed movement regardless, while a video shows a hand lifting the same finger or a different finger.
-  - - Compares: Trials on which the observed movement conflicts with the response against trials on which it agrees, under each of the two instructions.
-    - Cue: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule cue</a>
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches on cue</a>
-    - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
-* - <span id="variation-finger-lift-imitation-inhibition"></span>Finger-Lift Imitation-Inhibition
-  - A digit tells the participant which finger to lift while a video shows another person's hand lifting the same finger, lifting a different finger, or staying still. The participant ignores the video.
-  - - Compares: A hand lifting a different finger than the instructed one against a hand lifting the same finger or staying still.
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-    - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-kinematic-paradigm-kilner"></span>Kinematic Paradigm (Kilner)
-  - The participant repeatedly moves an arm back and forth while watching a person or a robot move an arm in the same direction or at right angles. The steadiness of the participant's own movement is measured.
-  - - Compares: Variability of the participant's movement while watching movement in the same direction against watching movement at right angles.
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-    - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-continuous">continuous</a>
-    - No answer is asked.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-motion-capture">motion capture</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-produce-movement">produce movement</a> (Continuous self-paced arm movements replace the cued finger lifts)
-* - <span id="variation-vocal-stimulus-response-compatibility"></span>Vocal Stimulus-Response Compatibility
-  - The participant hears a syllable while preparing to say a syllable aloud that is either the same or different. The heard syllable takes the place of the observed action.
-  - - Compares: A heard syllable that differs from the instructed one against a heard syllable that matches it.
-    - Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-    - Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-syllables">syllables</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
-```
+### Finger-Lift Imitation-Inhibition
+
+A digit tells the participant which finger to lift while a video shows another person's hand lifting the same finger, lifting a different finger, or staying still. The participant ignores the video.
+
+**Compares:** A hand lifting a different finger than the instructed one against a hand lifting the same finger or staying still.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv phase-same"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-ignoring-distractor">identify_ignoring_distractor</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: which finger the digit names, by lifting that finger</div><div class="kv"><a href="vocabulary.html#working-ignored">ignored</a>: the video of another person&#x27;s hand, which lifts the same finger, lifts a different finger or stays still</div></div></td><td><div><b>Presented:</b> a digit cue (such as 1) naming the finger to lift, shown over a video of a hand lifting the same or a different finger or staying still.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+<div id="variation-kinematic-paradigm-kilner" class="variation-anchor"></div>
+
+### Kinematic Paradigm (Kilner)
+
+The participant repeatedly moves an arm back and forth while watching a person or a robot move an arm in the same direction or at right angles. The steadiness of the participant's own movement is measured.
+
+**Compares:** Variability of the participant's movement while watching movement in the same direction against watching movement at right angles.
+
+<div class="phase-gaps"><b>Not written yet.</b> This is one of the eight variations whose game differs from the game of their task (hed-task <code>MODEL.md:36</code>): the player moves an arm and gives no answer. It is written under the game of the task, as stored. No named rule is written for this form: no class of rule chosen so far fits what the player is told to do. The stored rules are shown as they are.</div>
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-continuous">continuous</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></td><td><div><b>Presented:</b> videos or live movements of a person&#x27;s or a robot&#x27;s arm moving in the same direction as the participant&#x27;s or at right angles to it.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-motion-capture">motion_capture</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div><div class="kv"><a href="vocabulary.html#ways-of-combining-games">combined_with</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a>, <a href="vocabulary.html#ways-of-combining-games">how</a>: <a href="vocabulary.html#how-throughout">throughout</a></div><div class="phase-sub">Continuous self-paced arm movements replace the cued finger lifts.</div></td></tr></table>
+
+<div id="variation-vocal-stimulus-response-compatibility" class="variation-anchor"></div>
+
+### Vocal Stimulus-Response Compatibility
+
+The participant hears a syllable while preparing to say a syllable aloud that is either the same or different. The heard syllable takes the place of the observed action.
+
+**Compares:** A heard syllable that differs from the instructed one against a heard syllable that matches it.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv phase-same"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-ignoring-distractor">identify_ignoring_distractor</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: the syllable the player was told to say, said aloud</div><div class="kv"><a href="vocabulary.html#working-ignored">ignored</a>: the syllable heard at the same time, which is the same or different</div></div></td><td><div><b>Presented:</b> spoken syllables, heard while a syllable to say is shown on the screen.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-syllables">syllables</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+**Also engages:** [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+
+<div id="variation-controlled-imitation-reverse" class="variation-anchor"></div>
+
+### Controlled Imitation (Reverse)
+
+On each trial the participant is told either to imitate the movement they see or to make the instructed movement regardless, while a video shows a hand lifting the same finger or a different finger.
+
+**Compares:** Trials on which the observed movement conflicts with the response against trials on which it agrees, under each of the two instructions.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv phase-same"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-ignoring-distractor">identify_ignoring_distractor</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: which finger to lift: the finger the instruction names, or on other trials the finger that the hand in the video lifts</div><div class="kv"><a href="vocabulary.html#working-ignored">ignored</a>: on the trials with an instructed movement, the hand in the video</div><div class="kv"><a href="vocabulary.html#working-cued">cued</a>: whether to imitate the movement seen or to make the instructed movement</div></div></td><td><div><b>Presented:</b> a digit cue naming the finger to lift, an instruction to imitate or not, and a video of a hand lifting the same or a different finger.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-rule-cue">rule_cue</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-switches-on-cue">switches_on_cue</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+**Also engages:** [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
 
 ## Key references
 

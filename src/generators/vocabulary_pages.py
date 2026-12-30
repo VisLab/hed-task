@@ -6,15 +6,19 @@ Files written, all under docs/source/tasks/ (a generated path):
                     of the five parts of the model: the game types, the rules of each
                     game type with their defaults and values, the motivator questions,
                     the phases, and the eleven facets with their values, definitions and
-                    HED tags; then the settings, the list of answers and the ways of
-                    combining games
+                    HED tags; then the settings, the list of answers, the ways of
+                    combining games and the working names of the phase form
 - by_facet.md       one section per facet, one line per value: the tasks whose base
                     form carries the value, then the variants that state it
 
 The vocabulary comes from data/task_game_defs.json and data/task_facet_defs.json. Every
 value on vocabulary.md has one stable anchor, from `vocab_anchor` in utils.py; the task
-pages link to it. The task index's toctree (task_pages.py) lists both pages. The
-listing of tasks by game type is by_base_task.md, written by task_pages.py.
+pages link to it. The task index's toctree (task_pages.py) lists both pages.
+
+The working names of the phase form (provisional, 2026-12-30) come from
+data/task_phase_defs.json; each stands beside the stored name it stands for. When the
+rendered phase form is given, every table has a column "In use": the number of tasks
+and variations whose page shows the term, and one of them (see phase_form_pages.py).
 """
 
 from __future__ import annotations
@@ -22,6 +26,7 @@ from __future__ import annotations
 import html
 from pathlib import Path
 
+from generators.phase_form_pages import WORKING_SECTION, PhasePages
 from generators.utils import (
     cell,
     count_phrase,
@@ -36,13 +41,15 @@ from generators.utils import (
 from paper_models import PAPER_ONLY_FACETS
 
 
-def generate(docs_dir: Path, data_dir: Path, tasks: list[dict]) -> int:
+def generate(docs_dir: Path, data_dir: Path, tasks: list[dict], phase: PhasePages | None = None) -> int:
     """Write vocabulary.md and by_facet.md under docs/source/tasks/.
 
     Parameters:
         docs_dir: The docs/source/ root.
         data_dir: The data/ directory, for the two vocabulary files.
         tasks: Task records from data/task_details.json.
+        phase: The rendered phase form of the catalog, for the working names and the
+            column "In use"; without it the page has neither.
 
     Returns:
         The number of files written.
@@ -51,7 +58,7 @@ def generate(docs_dir: Path, data_dir: Path, tasks: list[dict]) -> int:
     facets = load_json(data_dir / "task_facet_defs.json")["facets"]
     tasks_dir = docs_dir / "tasks"
     by_name = sorted(tasks, key=lambda t: t["canonical_name"])
-    write_page(tasks_dir / "vocabulary.md", _vocabulary(games, facets))
+    write_page(tasks_dir / "vocabulary.md", _vocabulary(games, facets, phase))
     write_page(tasks_dir / "by_facet.md", _by_facet(facets, by_name))
     return 2
 
@@ -61,8 +68,29 @@ def _target(anchor: str, value: str) -> str:
     return f'<span id="{anchor}"></span>`{value}`'
 
 
-def _vocabulary(games: dict, facets: list[dict]) -> str:
-    """Return the Markdown of vocabulary.md."""
+def _use_table(headers: list[str], rows: list[list], anchors: list[str], phase: PhasePages | None) -> str:
+    """Return a table of vocabulary entries, with the column "In use" when the phase form is given.
+
+    Parameters:
+        headers: The column headers.
+        rows: The rows.
+        anchors: The anchor of each row, by which its use is counted.
+        phase: The rendered phase form of the catalog, or None.
+    """
+    if phase is None:
+        return table(headers, rows)
+    used = [[*row, phase.terms.in_use(anchor)] for row, anchor in zip(rows, anchors, strict=True)]
+    return table([*headers, "In use"], used)
+
+
+def _vocabulary(games: dict, facets: list[dict], phase: PhasePages | None = None) -> str:
+    """Return the Markdown of vocabulary.md.
+
+    Parameters:
+        games: The loaded data/task_game_defs.json.
+        facets: The facets of data/task_facet_defs.json.
+        phase: The rendered phase form of the catalog, or None for the stored vocabulary alone.
+    """
     parts = [
         "# Game vocabulary\n\n",
         "The terms in which a task is modeled as a game; [the task model](../task_model.md)\n"
@@ -74,8 +102,16 @@ def _vocabulary(games: dict, facets: list[dict]) -> str:
         "**combined** with. A variant states only what it changes. Each value below has its\n"
         "own anchor, which the task pages link to. The source files are\n"
         "`data/task_game_defs.json` and `data/task_facet_defs.json`.\n\n",
-        "## Game types\n\n",
     ]
+    if phase is not None:
+        parts.append(
+            "The task pages show the base form and the variations in the phase form, which is\n"
+            "provisional (2026-12-30) and uses some working names; they are listed at the end, in\n"
+            f"[working names of the phase form](#{WORKING_SECTION}). The column **In use** of every\n"
+            "table gives the number of tasks and of variations whose page shows the term, and one of\n"
+            'them as an example; "one task only" marks a term that the page of a single task shows.\n\n'
+        )
+    parts.append("## Game types\n\n")
     rows = [
         [
             _target(vocab_anchor("game", g["game_type"]), g["game_type"]),
@@ -85,7 +121,8 @@ def _vocabulary(games: dict, facets: list[dict]) -> str:
         ]
         for g in games["game_types"]
     ]
-    parts.append(table(["Game type", "Name", "What the player does", "Boundary"], rows) + "\n\n")
+    anchors = [vocab_anchor("game", g["game_type"]) for g in games["game_types"]]
+    parts.append(_use_table(["Game type", "Name", "What the player does", "Boundary"], rows, anchors, phase) + "\n\n")
 
     parts.append("## Game rules\n\n")
     no_rules = [g["name"] for g in games["game_types"] if not g.get("rules")]
@@ -104,11 +141,11 @@ def _vocabulary(games: dict, facets: list[dict]) -> str:
                 f'<span id="{vocab_anchor("rule", g["game_type"], r["rule"])}"></span>'
                 f"**{r['question']}** Rule `{r['rule']}`, default `{r['default']}`.\n\n"
             )
+            anchors = [vocab_anchor("rule", g["game_type"], r["rule"], v["value"]) for v in r["values"]]
             rows = [
-                [_target(vocab_anchor("rule", g["game_type"], r["rule"], v["value"]), v["value"]), cell(v["definition"])]
-                for v in r["values"]
+                [_target(anchor, v["value"]), cell(v["definition"])] for anchor, v in zip(anchors, r["values"], strict=True)
             ]
-            parts.append(table(["Value", "Definition"], rows) + "\n\n")
+            parts.append(_use_table(["Value", "Definition"], rows, anchors, phase) + "\n\n")
 
     parts.append("## Game motivators\n\n")
     parts.append("Why the player tries. Every task answers the first question; the others are answered where they apply.\n\n")
@@ -117,10 +154,9 @@ def _vocabulary(games: dict, facets: list[dict]) -> str:
         parts.append(
             f'<span id="{vocab_anchor("motivator", m["key"])}"></span>**{m["question"]}** Key `{m["key"]}`.{required}\n\n'
         )
-        rows = [
-            [_target(vocab_anchor("motivator", m["key"], v["value"]), v["value"]), cell(v["definition"])] for v in m["values"]
-        ]
-        parts.append(table(["Value", "Definition"], rows) + "\n\n")
+        anchors = [vocab_anchor("motivator", m["key"], v["value"]) for v in m["values"]]
+        rows = [[_target(anchor, v["value"]), cell(v["definition"])] for anchor, v in zip(anchors, m["values"], strict=True)]
+        parts.append(_use_table(["Value", "Definition"], rows, anchors, phase) + "\n\n")
 
     parts.append(
         _simple_section(
@@ -130,6 +166,7 @@ def _vocabulary(games: dict, facets: list[dict]) -> str:
             games["phases"],
             "phase",
             "Phase",
+            phase,
         )
     )
 
@@ -154,7 +191,8 @@ def _vocabulary(games: dict, facets: list[dict]) -> str:
                     cell(f"{tags} {note}".strip()),
                 ]
             )
-        parts.append(table(["Value", "Definition", "HED tags"], rows) + "\n\n")
+        anchors = [vocab_anchor("facet", f["facet"], v["value"]) for v in f["values"]]
+        parts.append(_use_table(["Value", "Definition", "HED tags"], rows, anchors, phase) + "\n\n")
 
     parts.append(
         _simple_section(
@@ -164,9 +202,10 @@ def _vocabulary(games: dict, facets: list[dict]) -> str:
             games["settings"],
             "setting",
             "Setting",
+            phase,
         )
     )
-    parts.append(_answers_section(games))
+    parts.append(_answers_section(games, phase))
     parts.append(
         _simple_section(
             "Ways of combining games",
@@ -174,12 +213,92 @@ def _vocabulary(games: dict, facets: list[dict]) -> str:
             games["combinations"],
             "how",
             "Way",
+            phase,
         )
     )
+    if phase is not None:
+        parts.append(_working_section(phase))
     return "".join(parts).rstrip("\n") + "\n"
 
 
-def _simple_section(heading: str, intro: str, items: list[dict], key: str, column: str) -> str:
+# The kinds of working term of data/task_phase_defs.json, in page order, with their headings.
+_WORKING_KINDS = (
+    ("phase", "Phases"),
+    ("phase_rule", "Rules of a phase"),
+    ("named_rule", "Named rules"),
+    ("phrase", "Phrases of a named rule"),
+    ("rule", "Rules under a working name"),
+    ("facet", "Facets under a working name"),
+)
+
+
+def _working_section(phase: PhasePages) -> str:
+    """Return the section of the working names of the phase form, each beside the stored name it stands for.
+
+    A term with answers of its own has a table of them; the terms without (a phrase, or a
+    stored rule or facet shown under another name with its stored answers) share one table
+    for each kind. The definitions are those of data/task_phase_defs.json; none is written here.
+
+    Parameters:
+        phase: The rendered phase form of the catalog.
+    """
+    terms = phase.terms
+
+    def here(anchor: str | None, text: str) -> str:
+        return f'<a href="#{anchor}">`{text}`</a>' if anchor else f"`{text}`"
+
+    parts = [
+        "## Working names of the phase form\n\n",
+        "Provisional (2026-12-30): every name and every definition here may change. The task pages\n"
+        "write a form as a list of phases. They name some things that are not stored, and show some\n"
+        "stored terms under a working name; each is listed here beside the stored name it stands\n"
+        "for. The source file is `data/task_phase_defs.json`.\n\n",
+    ]
+    for kind, heading in _WORKING_KINDS:
+        mine = [t for t in phase.phase_defs["terms"] if t["kind"] == kind]
+        if not mine:
+            continue
+        parts.append(f"### {heading}\n\n")
+        plain = []
+        for term in mine:
+            key = term["key"]
+            anchor = vocab_anchor("working", key)
+            stored_key = here(terms.stored_key_anchor(term), term["stored_as"]) if term.get("stored_as") else "-"
+            if not term.get("values"):
+                asks = terms.question(term)
+                if term.get("value_suffix"):
+                    asks += f" Each answer is the stored value with `{term['value_suffix']}` added."
+                plain.append(([_target(anchor, key), stored_key, cell(asks)], anchor))
+                continue
+            where = ""
+            if term.get("of_phase"):
+                where = f", of the phase {here(vocab_anchor('working', 'phase', term['of_phase']), term['of_phase'])}"
+            elif term.get("game"):
+                where = f", of the game type {here(vocab_anchor('game', term['game']), term['game'])}"
+            stands = f" It stands for the stored `{term['stored_as']}` ({stored_key})." if term.get("stored_as") else ""
+            parts.append(f'<span id="{anchor}"></span>**{terms.question(term)}** Key `{key}`{where}.{stands}\n\n')
+            rows, anchors = [], []
+            for value in term["values"]:
+                value_anchor = vocab_anchor("working", key, value["value"])
+                stored = ", ".join(here(terms.stored_anchor(term, name), name) for name in value.get("stored_as") or [])
+                rows.append(
+                    [
+                        _target(value_anchor, value["value"]),
+                        stored or "-",
+                        cell(terms.definition(term, value), "no written definition"),
+                    ]
+                )
+                anchors.append(value_anchor)
+            parts.append(_use_table(["Working name", "Stands for", "Definition"], rows, anchors, phase) + "\n\n")
+        if plain:
+            rows, anchors = [row for row, _ in plain], [anchor for _, anchor in plain]
+            parts.append(_use_table(["Working name", "Stands for", "What it asks"], rows, anchors, phase) + "\n\n")
+    return "".join(parts)
+
+
+def _simple_section(
+    heading: str, intro: str, items: list[dict], key: str, column: str, phase: PhasePages | None = None
+) -> str:
     """Return one section of vocabulary.md that is a single table of name and definition.
 
     Parameters:
@@ -188,22 +307,19 @@ def _simple_section(heading: str, intro: str, items: list[dict], key: str, colum
         items: The vocabulary entries.
         key: The key of an entry that holds its name; also the anchor kind.
         column: The header of the name column.
+        phase: The rendered phase form of the catalog, or None.
     """
-    rows = [
-        [
-            _target(vocab_anchor(key, i[key]), i[key]),
-            cell(i["definition"]),
-        ]
-        for i in items
-    ]
-    return f"## {heading}\n\n{intro}\n\n" + table([column, "Definition"], rows) + "\n\n"
+    anchors = [vocab_anchor(key, i[key]) for i in items]
+    rows = [[_target(anchor, i[key]), cell(i["definition"])] for anchor, i in zip(anchors, items, strict=True)]
+    return f"## {heading}\n\n{intro}\n\n" + _use_table([column, "Definition"], rows, anchors, phase) + "\n\n"
 
 
-def _answers_section(games: dict) -> str:
+def _answers_section(games: dict, phase: PhasePages | None = None) -> str:
     """Return the section on the list of answers: its parts with their values, then who has a game answer.
 
     Parameters:
         games: The loaded data/task_game_defs.json.
+        phase: The rendered phase form of the catalog, or None.
     """
     answers = games["answers"]
     parts = [f"## Answers\n\n{answers['definition']}\n\n"]
@@ -215,11 +331,11 @@ def _answers_section(games: dict) -> str:
             f'<span id="{vocab_anchor("answer", p["part"])}"></span>**{p["question"]}**{key}{" " + text if text else ""}\n\n'
         )
         if p.get("values"):
+            anchors = [vocab_anchor("answer", p["part"], v["value"]) for v in p["values"]]
             rows = [
-                [_target(vocab_anchor("answer", p["part"], v["value"]), v["value"]), cell(v["definition"])]
-                for v in p["values"]
+                [_target(anchor, v["value"]), cell(v["definition"])] for anchor, v in zip(anchors, p["values"], strict=True)
             ]
-            parts.append(table(["Value", "Definition"], rows) + "\n\n")
+            parts.append(_use_table(["Value", "Definition"], rows, anchors, phase) + "\n\n")
     names = {g["game_type"]: g["name"] for g in games["game_types"]}
 
     def link(game_type: str) -> str:

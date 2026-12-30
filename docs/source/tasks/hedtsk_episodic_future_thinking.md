@@ -7,29 +7,25 @@
 
 The participant is given a cue, usually a word, and imagines one particular event that could plausibly happen in their own future, at a set place and time. The participant then describes the event aloud or rates how vivid and detailed the event was. The descriptions are scored for specificity and detail in the same way as recalled memories. The task is most often run beside the Autobiographical Memory Task, so that imagined future events can be compared with remembered past ones.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: The participant is given a cue, usually a word. The participant imagines one specific event that could happen in their own future. The participant describes the event, or rates the event for detail and vividness.
-- Compares: Imagined future events against remembered past events, or near against far future events, in specificity and detail.
-- Game type: <a href="vocabulary.html#game-imagine-action">Imagine performing an action</a>
-- Imagined action: <a href="vocabulary.html#rule-imagine-action-imagined-action-thinking">thinking</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+**Does:** The participant is given a cue, usually a word. The participant imagines one specific event that could happen in their own future. The participant describes the event, or rates the event for detail and vividness.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Imagined future events against remembered past events, or near against far future events, in specificity and detail.
 
-- Varies:
-  - Time of the imagined event (near against far future)
-  - Cue type (word, sentence, picture)
-  - Cue valence (positive, negative, neutral)
-  - Whether a past event is recalled on other trials
-- Measures:
-  - Specificity and amount of detail of the described event
-  - Ratings of vividness, detail and emotional intensity
-  - Time taken to bring the event to mind
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-imagine-action">imagine_action</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Varies:** Time of the imagined event (near against far future); Cue type (word, sentence, picture); Cue valence (positive, negative, neutral); Whether a past event is recalled on other trials
+
+**Measures:** Specificity and amount of detail of the described event; Ratings of vividness, detail and emotional intensity; Time taken to bring the event to mind
 
 ## Cognitive processes
 
@@ -40,26 +36,17 @@ Every variation of the task is designed to engage:
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The one variation follows, written in full.
 
-The variation also has, beyond the base form:
+<div id="variation-cue-word-future-event" class="variation-anchor"></div>
 
-- Imagined action: <a href="vocabulary.html#rule-imagine-action-imagined-action-thinking">thinking</a>
-- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The participant describes the imagined event aloud.
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+### Cue-Word Future Event
 
-```{list-table}
-:widths: 25 75
-:header-rows: 1
+A cue word is presented, and the participant imagines and describes a specific, plausible event in their own future.
 
-* - Variation
-  - Description
-* - <span id="variation-cue-word-future-event"></span>Cue-Word Future Event
-  - A cue word is presented, and the participant imagines and describes a specific, plausible event in their own future.
-```
+**Compares:** Imagined future events against remembered past events, in specificity and detail.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-imagine-action">imagine_action</a></div><div class="kv"><a href="vocabulary.html#rule-imagine-action-imagined-action">imagined_action</a>: <a href="vocabulary.html#rule-imagine-action-imagined-action-thinking">thinking</a></div></td><td><div><b>Presented:</b> cue words, each used to recall a past event or to imagine a future one.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>The participant describes the imagined event aloud.</div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
 
 ## Further references
 

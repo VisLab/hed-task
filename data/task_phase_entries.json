@@ -1,0 +1,3577 @@
+{
+  "about": "The hand entries of the phase form (provisional, 2026-12-30). The phase form of a task is computed from its stored record in task_details.json and from these entries; nothing here changes a stored record. An entry holds what was read from a description: the named rule of a form and the phrases under it, phases that are not stored, the sentence of what is presented in a phase, the phase an answer line belongs to, and what is not written (gaps). Every entry is a best guess. See data/README.md for the keys.",
+  "tasks": {
+    "hedtsk_artificial_grammar_learning": {
+      "base_phases": [
+        {
+          "phase": "learn_something",
+          "rules": {
+            "what_is_learned": "relationship"
+          }
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {}
+        },
+        {
+          "phase": "take_test",
+          "rules": {}
+        }
+      ]
+    },
+    "hedtsk_directed_forgetting": {
+      "base_phases": [
+        {
+          "phase": "learn_something",
+          "rules": {
+            "what_is_learned": "material"
+          }
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {}
+        },
+        {
+          "phase": "take_test",
+          "rules": {}
+        }
+      ]
+    },
+    "hedtsk_free_recall": {
+      "base_phases": [
+        {
+          "phase": "learn_something",
+          "rules": {
+            "what_is_learned": "material"
+          }
+        },
+        {
+          "phase": "take_test",
+          "rules": {}
+        }
+      ]
+    },
+    "hedtsk_recognition_memory": {
+      "base_phases": [
+        {
+          "phase": "learn_something",
+          "rules": {
+            "what_is_learned": "material"
+          }
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {}
+        },
+        {
+          "phase": "take_test",
+          "rules": {}
+        }
+      ]
+    },
+    "hedtsk_paired_associates_learning": {
+      "base_phases": [
+        {
+          "phase": "learn_something",
+          "rules": {
+            "what_is_learned": "material"
+          }
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {}
+        },
+        {
+          "phase": "take_test",
+          "rules": {}
+        }
+      ]
+    },
+    "hedtsk_remember_know": {
+      "base_phases": [
+        {
+          "phase": "learn_something",
+          "rules": {
+            "what_is_learned": "material"
+          }
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {}
+        },
+        {
+          "phase": "take_test",
+          "rules": {}
+        }
+      ]
+    },
+    "hedtsk_think_no_think": {
+      "base_phases": [
+        {
+          "phase": "learn_something",
+          "rules": {
+            "what_is_learned": "material"
+          }
+        },
+        {
+          "phase": null,
+          "label": "recall or suppress on cue",
+          "rules": {}
+        },
+        {
+          "phase": "take_test",
+          "rules": {}
+        }
+      ]
+    },
+    "hedtsk_prospective_memory": {
+      "base_phases": [
+        {
+          "phase": "learn_something",
+          "rules": {
+            "what_is_learned": "material"
+          }
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {}
+        },
+        {
+          "phase": "take_test",
+          "rules": {}
+        }
+      ]
+    },
+    "hedtsk_source_memory": {
+      "base_phases": [
+        {
+          "phase": "learn_something",
+          "rules": {
+            "what_is_learned": "material"
+          }
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {}
+        },
+        {
+          "phase": "take_test",
+          "rules": {}
+        }
+      ]
+    },
+    "hedtsk_metamemory_judgment": {
+      "base_phases": [
+        {
+          "phase": "learn_something",
+          "rules": {
+            "what_is_learned": "material"
+          }
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {}
+        },
+        {
+          "phase": "take_test",
+          "rules": {}
+        }
+      ]
+    },
+    "hedtsk_self_referential_encoding": {
+      "base_phases": [
+        {
+          "phase": "learn_something",
+          "rules": {
+            "what_is_learned": "material"
+          }
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {}
+        },
+        {
+          "phase": "take_test",
+          "rules": {}
+        }
+      ]
+    }
+  },
+  "variations": {
+    "hedvar_affective_stimulus_rating__original_form": {
+      "rule": "identify_each_item",
+      "identified": "how unpleasant or pleasant and how calm or excited the player felt while viewing the photograph"
+    },
+    "hedvar_affective_stimulus_rating__picture_pleasantness": {
+      "rule": "identify_each_item",
+      "identified": "how pleasant the picture is"
+    },
+    "hedvar_affective_stimulus_rating__film_clips": {
+      "rule": "identify_each_item",
+      "identified": "how strongly the player felt each of a list of emotions during the clip, or the valence and arousal felt"
+    },
+    "hedvar_affective_stimulus_rating__music_or_sounds": {
+      "rule": "identify_each_item",
+      "identified": "how the player felt while listening to the excerpt or sound"
+    },
+    "hedvar_affective_stimulus_rating__after_self_control_prime": {
+      "rule": "identify_each_item",
+      "identified": "how the player feels while looking at the picture",
+      "phases": [
+        {
+          "phase": null,
+          "label": "task meant to prime self-control",
+          "answers": "not_written",
+          "run": false
+        },
+        {
+          "phase": "perform_game",
+          "material": "Emotionally evocative pictures; in some versions a recovery period follows each picture."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_without_a_name",
+          "text": "The task done before the pictures is not a stored phase and has no phase name. The description does not say which task it is, what is presented in it or how the player responds. It may be a second game that is not stored as one."
+        },
+        {
+          "kind": "format_cannot_say",
+          "text": "The description gives the task before the pictures and a recovery period after each picture as alternatives ('or'). Only the first is a stretch of its own; the phase is written although some versions do not have it."
+        }
+      ]
+    },
+    "hedvar_anti_saccade__original_form": {
+      "rule": "identify_each_item",
+      "identified": "the side on which the dot appeared, by looking to the mirror place on the other side"
+    },
+    "hedvar_anti_saccade__prosaccade_control_condition": {
+      "rule": "identify_each_item",
+      "identified": "the side on which the dot appeared, by looking toward the dot"
+    },
+    "hedvar_anti_saccade__interleaved_pro_anti_saccade": {
+      "rule": "identify_each_item",
+      "identified": "the side on which the dot appeared, by looking toward the dot or to the mirror place on the other side",
+      "cued": "whether to look toward the dot or away from it on the trial, often by the color of the fixation point"
+    },
+    "hedvar_anti_saccade__blocked_pro_anti_saccade": {
+      "rule": "identify_each_item",
+      "identified": "the side on which the dot appeared, by looking to the mirror place on the other side, or in other blocks toward the dot"
+    },
+    "hedvar_anti_saccade__emotional_anti_saccade": {
+      "rule": "identify_each_item",
+      "identified": "the side on which the emotional face or picture appeared, by looking to the mirror place on the other side"
+    },
+    "hedvar_anti_saccade__memory_guided_anti_saccade": {
+      "rule": "identify_each_item",
+      "identified": "the side on which the stimulus appeared, by looking after a delay and a signal to the remembered mirror place"
+    },
+    "hedvar_anti_saccade__double_step_anti_saccade": {
+      "rule": "identify_each_item",
+      "identified": "where the target is, by looking to the mirror place, and again when the target jumps or a second stimulus appears"
+    },
+    "hedvar_artificial_grammar_learning__original_form": {
+      "what_is_learned": "relationship",
+      "study_material": "Letter strings (such as MXRVXT) generated by a finite-state grammar.",
+      "test_material": "New letter strings that do or do not follow the grammar."
+    },
+    "hedvar_artificial_grammar_learning__production": {
+      "what_is_learned": "relationship",
+      "study_material": "Letter strings generated by a grammar.",
+      "test_material": "A way to write or type new strings; no strings are shown."
+    },
+    "hedvar_artificial_grammar_learning__sequential_agl": {
+      "phases": [
+        {
+          "phase": "perform_game"
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "This form is one stretch: the participant responds to each letter as the letter arrives, and no separate test is described. The form is written as one phase, although the stored rules (`retention_interval: minutes`) would give a study, a hold and a test. The stored rules of studying and of the test do not describe what the participant does here."
+        }
+      ]
+    },
+    "hedvar_artificial_grammar_learning__cross_modal_agl": {
+      "what_is_learned": "relationship",
+      "study_material": "Strings generated by a grammar and presented as sequences of tones, syllables or touches.",
+      "test_material": "Test strings that do or do not follow the grammar, in the sense of the training or in another sense."
+    },
+    "hedvar_attention_network__original_form": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the direction of the central arrow",
+      "ignored": "the arrows beside it, which point the same way or the opposite way",
+      "cued": "that the arrows are about to appear, or where they will appear; on some trials there is no cue"
+    },
+    "hedvar_attention_network__ant_i_callejas_et_al": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the direction of the central arrow",
+      "ignored": "the arrows beside it",
+      "cued": "by a tone that the arrows are about to appear, and by a visual cue where they will appear; each is present or absent"
+    },
+    "hedvar_attention_network__child_ant": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the direction the central fish faces",
+      "ignored": "the fish beside it, which face the same way or the other way",
+      "cued": "that the fish are about to appear, or where they will appear"
+    },
+    "hedvar_attention_network__ant_with_emotional_stimuli": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the direction of the central arrow",
+      "ignored": "the arrows beside it, or the emotional pictures or faces that replace them",
+      "cued": "where the arrows will appear; the cue may be an emotional picture or face"
+    },
+    "hedvar_biological_motion_perception__original_form": {
+      "rule": "identify_each_item",
+      "identified": "what the figure of moving points is, such as which way it faces or whether it is a walker at all"
+    },
+    "hedvar_biological_motion_perception__action_recognition": {
+      "rule": "identify_each_item",
+      "identified": "which action the figure of moving points performs"
+    },
+    "hedvar_biological_motion_perception__detection_in_noise": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether a walker is present, or where it is",
+      "ignored": "the extra moving dots that hide the dots of the walker"
+    },
+    "hedvar_biological_motion_perception__gender_identity_discrimination": {
+      "rule": "identify_each_item",
+      "identified": "the gender of the walker, or which known person the walker is"
+    },
+    "hedvar_biological_motion_perception__emotion_from_body_motion": {
+      "rule": "identify_each_item",
+      "identified": "the emotion that the movement of the figure shows"
+    },
+    "hedvar_biological_motion_perception__partial_occluded_displays": {
+      "rule": "identify_each_item",
+      "identified": "what the figure is, from a display that shows only part of it"
+    },
+    "hedvar_change_detection__single_probe_change_detection": {
+      "material_batch": "several_items"
+    },
+    "hedvar_change_detection__continuous_report_precision": {
+      "material_batch": "several_items"
+    },
+    "hedvar_contextual_cueing__original_form": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the tilt of the T, left or right",
+      "ignored": "the L shapes around the T"
+    },
+    "hedvar_contextual_cueing__configuration_based_vs_association_based_cc": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "a feature of the target letter",
+      "ignored": "the other letters of the array"
+    },
+    "hedvar_contextual_cueing__semantic_contextual_cueing": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "a feature of the small target object placed in the scene",
+      "ignored": "the rest of the scene"
+    },
+    "hedvar_contextual_cueing__cross_modal_contextual_cueing": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "a feature of the target letter",
+      "ignored": "the other letters of the array",
+      "cued": "where the target is: the same sound or touch pattern always goes with the same place, and the player is not told this"
+    },
+    "hedvar_contextual_cueing__dynamic_contextual_cueing": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "a feature of the target",
+      "ignored": "the other items, which move about the display"
+    },
+    "hedvar_contextual_cueing__transfer_of_contextual_cueing": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "a feature of the target",
+      "ignored": "the other items of the display",
+      "phases": [
+        {
+          "phase": "perform_game",
+          "material": "A T-shaped target among L-shaped distractors, in displays of which some come back across blocks."
+        },
+        {
+          "phase": "transfer",
+          "rules": "game",
+          "facets": "stored",
+          "material": "The displays that came back, changed in the identities of the distractors, in their number or in the place of the target.",
+          "answers": "stored"
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "stored_name_kept",
+          "text": "`transfer` is the stored name of the last phase; its working name is deferred."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One answer line and one set of rules are stored for the form. That they hold in both phases is read from the description ('searches them as before')."
+        }
+      ]
+    },
+    "hedvar_ax_continuous_performance__original_form": {
+      "rule": "identify_each_item",
+      "identified": "whether the second letter of the pair is an X that follows an A"
+    },
+    "hedvar_dictator_game__earned_vs_windfall_endowment": {
+      "phases": [
+        {
+          "phase": null,
+          "label": "earning of the sum in a prior task",
+          "answers": "not_written",
+          "run": false
+        },
+        {
+          "phase": "perform_game",
+          "material": "A sum of money, earned in the prior task or handed over as a windfall, to divide with an anonymous recipient."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_without_a_name",
+          "text": "The earning of the sum is not a stored phase and has no phase name. The description does not say what the prior task is."
+        },
+        {
+          "kind": "format_cannot_say",
+          "text": "The sum is earned in one of the two conditions only; in the other it is handed over. The task file has no way to say that a phase belongs to one condition."
+        }
+      ]
+    },
+    "hedvar_memory_span__supra_span_lists": {
+      "phases": [
+        {
+          "phase": "learn_something"
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the list is said back in order.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "order": [
+        {
+          "repeat": [
+            "learn_something_1",
+            "take_test_1"
+          ],
+          "cycles": true
+        }
+      ],
+      "said": [
+        "retention_interval",
+        "interval_filler"
+      ],
+      "gaps": [
+        {
+          "kind": "one_trial_not_settled",
+          "text": "What one trial is here is not settled. The form is written as a reading and a recall that repeat until the list is recalled perfectly. Read as one trial, the form is the one phase `perform_game` of its task with `cycles: learn_to_criterion`."
+        },
+        {
+          "kind": "stored_answer_not_shown",
+          "text": "The recall follows the reading at once, so no hold phase is written; the stored `retention_interval: seconds` and `interval_filler: nothing` are said by that."
+        }
+      ]
+    },
+    "hedvar_memory_span__supra_span_corsi": {
+      "phases": [
+        {
+          "phase": "learn_something"
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing new is presented: the blocks are tapped in the order shown.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "order": [
+        {
+          "repeat": [
+            "learn_something_1",
+            "take_test_1"
+          ],
+          "cycles": true
+        }
+      ],
+      "said": [
+        "retention_interval",
+        "interval_filler"
+      ],
+      "gaps": [
+        {
+          "kind": "one_trial_not_settled",
+          "text": "What one trial is here is not settled. The form is written as a showing of the sequence and a reproduction that repeat until the sequence is reproduced correctly. Read as one trial, the form is the one phase `perform_game` of its task with `cycles: learn_to_criterion`."
+        },
+        {
+          "kind": "stored_answer_not_shown",
+          "text": "The reproduction follows the showing at once, so no hold phase is written; the stored `retention_interval: seconds` and `interval_filler: nothing` are said by that."
+        }
+      ]
+    },
+    "hedvar_memory_span__sequential_vs_simultaneous_presentation": {
+      "material_batch": "several_items"
+    },
+    "hedvar_symbol_substitution__original_form": {
+      "rule": "identify_each_item",
+      "identified": "the symbol that the key pairs with the digit, written under the digit"
+    },
+    "hedvar_symbol_substitution__sdmt_symbol_to_digit_smith": {
+      "rule": "identify_each_item",
+      "identified": "the digit that the key pairs with the symbol, written under the symbol"
+    },
+    "hedvar_symbol_substitution__oral_sdmt": {
+      "rule": "identify_each_item",
+      "identified": "the digit that the key pairs with the symbol, said aloud"
+    },
+    "hedvar_symbol_substitution__computerized_dsst_sdmt": {
+      "rule": "identify_each_item",
+      "identified": "the partner that the key gives for the item, by a key press or a tap"
+    },
+    "hedvar_symbol_substitution__paired_associate_variant": {
+      "rule": "identify_each_item",
+      "identified": "the symbol that the key pairs with the digit",
+      "phases": [
+        {
+          "phase": "perform_game",
+          "material": "A key that pairs digits with symbols, and rows of digits for the timed substitution."
+        },
+        {
+          "phase": "take_test",
+          "rules": {
+            "test_form": "cued_recall"
+          },
+          "facets": {
+            "sensory_presentation": [
+              "visual_presentation"
+            ],
+            "presented_material": [
+              "numbers"
+            ]
+          },
+          "material": "A sheet of the digits, with the key taken away.",
+          "answers": [
+            {
+              "game_answer": "categories",
+              "options": 9,
+              "when": "answer_each_item",
+              "told": "not_told_in_advance"
+            }
+          ],
+          "run": false
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The test after the substitution is not a stored phase; it is read from the description and from the stored second game (`combined_with`, `chained`). `test_form: cued_recall` is a rule of the game Study, then be tested, taken from the note of the stored second game."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One answer line is stored for the form. The answer at the test is written from the description: one of the nine symbols for each digit, not told in advance. How the test is run (device, trial structure) is not written."
+        },
+        {
+          "kind": "term_stretched",
+          "text": "No phase `learn_something` comes before the test: the pairs are picked up while the game is played."
+        }
+      ]
+    },
+    "hedvar_directed_forgetting__original_form": {
+      "test_material": "Nothing is presented: the words are recalled without a cue."
+    },
+    "hedvar_directed_forgetting__list_method_directed_forgetting": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "A first list of words, followed by a cue to forget the list or to keep remembering the list."
+        },
+        {
+          "phase": "learn_something",
+          "material": "A second list of words.",
+          "rules_change": {
+            "study_instruction": "remember_all"
+          }
+        },
+        {
+          "phase": "hold_in_memory"
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the words of both lists are recalled without a cue.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One `study_instruction` is stored for the form. That the second list is to be remembered (`remember_all`) is read from the description."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "The stored record has one interval. That the interval lies between the second list and the test is read from the description."
+        }
+      ]
+    },
+    "hedvar_directed_forgetting__recognition_vs_recall": {
+      "study_material": "A list of words, each followed by a cue to remember or to forget it.",
+      "test_material": "The studied words mixed with new words."
+    },
+    "hedvar_directed_forgetting__directed_forgetting_with_source_memory": {
+      "study_material": "Words, each with a cue to remember or to forget it, or two lists of words.",
+      "test_material": "The studied words mixed with new words."
+    },
+    "hedvar_directed_forgetting__emotional_directed_forgetting": {
+      "test_material": "Nothing is presented: the words or pictures are recalled without a cue."
+    },
+    "hedvar_directed_forgetting__directed_forgetting_of_actions_spt": {
+      "study_strategy": "carry_out_item",
+      "test_material": "Nothing is presented: the action phrases are recalled without a cue."
+    },
+    "hedvar_directed_forgetting__cumulative_directed_forgetting": {
+      "test_material": "Nothing is presented: the words of every list are recalled without a cue."
+    },
+    "hedvar_dot_probe__original_form": {
+      "rule": "identify_each_item",
+      "identified": "the side on which the dot appeared",
+      "cued": "nothing the player is told: a threatening or other emotional face and a neutral face are shown side by side, and the dot comes where one of them was"
+    },
+    "hedvar_dot_probe__word_dot_probe": {
+      "rule": "identify_each_item",
+      "identified": "the side on which the probe appeared",
+      "cued": "nothing the player is told: a threat word and a neutral word are shown together, and the probe comes where one of them was"
+    },
+    "hedvar_dot_probe__pictorial_dot_probe": {
+      "rule": "identify_each_item",
+      "identified": "the side on which the probe appeared",
+      "cued": "nothing the player is told: an emotional and a neutral photograph are shown together, and the probe comes where one of them was"
+    },
+    "hedvar_dot_probe__detection_vs_classification_probe": {
+      "rule": "identify_each_item",
+      "identified": "that the probe has appeared, or which of two forms the probe has",
+      "cued": "nothing the player is told: an emotional and a neutral face are shown, and the probe comes where one of them was"
+    },
+    "hedvar_eriksen_flanker__original_form": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the direction of the central arrow",
+      "ignored": "the arrows on each side, which point the same way or the other way, or the neutral marks in their place"
+    },
+    "hedvar_eriksen_flanker__letter_flanker": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "which of two sets the central letter belongs to",
+      "ignored": "the letters on each side, which belong to the same set, to the other set or to neither"
+    },
+    "hedvar_eriksen_flanker__color_flanker": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the color of the central patch",
+      "ignored": "the patches on each side, which have the same color or the color of the other response"
+    },
+    "hedvar_eriksen_flanker__emotional_flanker": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the emotion of the central face or picture",
+      "ignored": "the faces or pictures on each side, which show the same emotion or a different one"
+    },
+    "hedvar_eriksen_flanker__numerical_flanker": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the central digit is larger or smaller than 5",
+      "ignored": "the digits on each side, which fall on the same side of 5 or on the other"
+    },
+    "hedvar_eriksen_flanker__combined_flanker_go_no_go": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the direction of the central arrow",
+      "ignored": "the arrows on each side",
+      "withheld": "on the minority of trials on which a feature of the display says that no response is to be made"
+    },
+    "hedvar_eriksen_flanker__hybrid_simon_flanker": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the color of the central shape",
+      "ignored": "the side of the screen the shape is on, and the shapes around it"
+    },
+    "hedvar_eriksen_flanker__emotion_in_context": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the emotion of the face",
+      "ignored": "the body posture or scene shown with the face, which shows the same emotion or a different one"
+    },
+    "hedvar_face_processing__original_form": {
+      "rule": "respond_or_withhold",
+      "identified": "that the image is a repeat of the one before",
+      "withheld": "on every image that is not a repeat"
+    },
+    "hedvar_face_processing__dynamic_face_localizer": {
+      "rule": "respond_or_withhold",
+      "identified": "that the clip is a repeat of the one before",
+      "withheld": "on every clip that is not a repeat"
+    },
+    "hedvar_face_processing__identity_adaptation": {
+      "rule": "respond_or_withhold",
+      "identified": "that a face repeats",
+      "withheld": "on every face that is not a repeat"
+    },
+    "hedvar_face_processing__familiar_vs_unfamiliar_faces": {
+      "rule": "respond_or_withhold",
+      "identified": "that a face repeats",
+      "withheld": "on every face that is not a repeat"
+    },
+    "hedvar_face_processing__emotion_labeling": {
+      "rule": "identify_each_item",
+      "identified": "which emotion of a fixed list the face shows"
+    },
+    "hedvar_face_processing__dynamic_expressions": {
+      "rule": "identify_each_item",
+      "identified": "the emotion that the face in the video comes to show"
+    },
+    "hedvar_face_processing__expression_matching": {
+      "rule": "identify_each_item",
+      "identified": "whether two faces show the same expression, or which face matches a target face"
+    },
+    "hedvar_face_processing__dimensional_ratings": {
+      "rule": "identify_each_item",
+      "identified": "how pleasant the face looks and how aroused, each on a continuous scale"
+    },
+    "hedvar_face_processing__eye_region_photographs": {
+      "rule": "identify_each_item",
+      "identified": "which of four mental-state words best describes what the person is thinking or feeling"
+    },
+    "hedvar_face_processing__eye_region_photographs_for_children": {
+      "rule": "identify_each_item",
+      "identified": "which of four simple words best describes what the person is thinking or feeling"
+    },
+    "hedvar_face_processing__dynamic_eyes": {
+      "rule": "identify_each_item",
+      "identified": "which of four mental-state words best describes what the person is thinking or feeling"
+    },
+    "hedvar_face_processing__full_face_vs_eyes_only": {
+      "rule": "identify_each_item",
+      "identified": "which of four mental-state words best describes the person, for a whole face in one condition and for the eye region alone in another"
+    },
+    "hedvar_face_processing__emotional_expressions": {
+      "rule": "identify_each_item",
+      "identified": "a feature of the face that is not its emotion, such as whether the face is male or female"
+    },
+    "hedvar_animated_shapes__animated_triangles_heider_simmel": {
+      "rule": "identify_each_item",
+      "identified": "what happened among the moving shapes, told in the player's own words"
+    },
+    "hedvar_rhythmic_movement__continuation_paradigm": {
+      "phases": [
+        {
+          "phase": "perform_game",
+          "rules_change": {
+            "pacing": "externally_paced"
+          },
+          "material": "A metronome to tap in time with."
+        },
+        {
+          "phase": "perform_game",
+          "facets": "none",
+          "material": "Nothing is presented: the metronome has stopped and the player keeps tapping at the same rate."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One set of rules is stored for the form, with `pacing: self_paced`. That the first stretch is paced by the metronome (`externally_paced`) is read from the description; the second stretch is written as stored."
+        },
+        {
+          "kind": "phase_read_from_description",
+          "text": "The stretch after the metronome stops is not a stored phase. Both stretches are the game of the task and are written as two phases of `perform_game`."
+        }
+      ]
+    },
+    "hedvar_free_recall__final_free_recall": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "A list of words, a new list in each round."
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the words of the list just shown are recalled without a cue.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: every word of every list is recalled without a cue.",
+          "answers": [
+            1
+          ]
+        }
+      ],
+      "order": [
+        {
+          "repeat": [
+            "learn_something_1",
+            "take_test_1"
+          ],
+          "cycles": true
+        },
+        "take_test_2"
+      ],
+      "said": [
+        "interval_filler"
+      ],
+      "kept": [
+        "retention_interval"
+      ],
+      "gaps": [
+        {
+          "kind": "one_trial_not_settled",
+          "text": "What one trial is here is not settled. The form is written as a list and a recall that repeat, each round with a new list, so the repeat group carries the stored answer `cycles: one`."
+        },
+        {
+          "kind": "stored_answer_not_shown",
+          "text": "The stored interval (`retention_interval: minutes`, `interval_filler: interference_list`) is the stretch from a list to the final recall, which the rounds of the other lists fill. No hold phase is written for that stretch; the stored length is kept and not shown as a rule."
+        }
+      ]
+    },
+    "hedvar_free_recall__ravlt": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "The first list: 15 unrelated words read aloud."
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the words of the first list are said in any order.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "learn_something",
+          "material": "The second list, read aloud once."
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the words of the second list are said in any order.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the words of the first list are recalled again, straight after the second list.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules_exact": [
+            "retention_interval"
+          ]
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the words of the first list are recalled after the wait.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "take_test",
+          "test_form": "old_new",
+          "material": "A recognition list that mixes the words of the first list with others, read aloud.",
+          "answers": [
+            1
+          ]
+        }
+      ],
+      "order": [
+        {
+          "repeat": [
+            "learn_something_1",
+            "take_test_1"
+          ],
+          "cycles": true
+        },
+        "learn_something_2",
+        "take_test_2",
+        "take_test_3",
+        "hold_in_memory_1",
+        "take_test_4",
+        "take_test_5"
+      ],
+      "said": [
+        "interval_filler"
+      ],
+      "gaps": [
+        {
+          "kind": "one_trial_not_settled",
+          "text": "What one trial is here is not settled: one reading of the list with its recall, or the reading alone. The form is written as a reading and a recall that repeat."
+        },
+        {
+          "kind": "phase_read_from_description",
+          "text": "The last phase, the recognition list, and its form `old_new` are read from the note of the second stored answer; one `test_form`, `free_recall`, is stored."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "The stored `interval_filler: interference_list` is said by the third and fourth phases, the second list. The wait of 20 to 30 minutes has no stored filler."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One answer line is stored for the four recalls."
+        }
+      ]
+    },
+    "hedvar_free_recall__recognition_trial": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "The first list: 15 words read aloud."
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the words of the first list are said in any order.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "learn_something",
+          "material": "The interfering list, read aloud."
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules_exact": [
+            "retention_interval"
+          ]
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the words of the first list are recalled after the wait.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "take_test",
+          "test_form": "old_new",
+          "material": "A recognition list that mixes words of the first list, words of the interfering list and new words, read aloud.",
+          "answers": [
+            1
+          ]
+        }
+      ],
+      "order": [
+        {
+          "repeat": [
+            "learn_something_1",
+            "take_test_1"
+          ],
+          "cycles": true
+        },
+        "learn_something_2",
+        "hold_in_memory_1",
+        "take_test_2",
+        "take_test_3"
+      ],
+      "said": [
+        "interval_filler"
+      ],
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The description starts at the last step and names the steps before it only as 'the learning rounds and the delayed recall'. The phases before the recognition list are written from those words and from the stored rules; whether the interfering list is recalled is not said."
+        },
+        {
+          "kind": "one_trial_not_settled",
+          "text": "What one trial is here is not settled. The form is written as a reading and a recall that repeat."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "The form `old_new` of the last phase is read from the description; one `test_form`, `free_recall`, is stored."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One answer line is stored for the recalls."
+        }
+      ]
+    },
+    "hedvar_free_recall__shortened_ravlt": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "A shorter list of words read aloud, or the list read fewer times."
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the words of the list are said in any order.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "learn_something",
+          "material": "An interfering list, read aloud."
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules_exact": [
+            "retention_interval"
+          ]
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the words of the first list are recalled after the wait.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "order": [
+        {
+          "repeat": [
+            "learn_something_1",
+            "take_test_1"
+          ],
+          "cycles": true
+        },
+        "learn_something_2",
+        "hold_in_memory_1",
+        "take_test_2"
+      ],
+      "said": [
+        "interval_filler"
+      ],
+      "gaps": [
+        {
+          "kind": "one_trial_not_settled",
+          "text": "What one trial is here is not settled. The form is written as a reading and a recall that repeat."
+        },
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The description does not say whether the interfering list is recalled, so no test is written for that list."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One answer line is stored for the recalls."
+        }
+      ]
+    },
+    "hedvar_free_recall__proactive_interference_paradigm": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "An interfering list, read aloud first."
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the words of the interfering list are said in any order.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "learn_something",
+          "material": "The main word list, read aloud."
+        },
+        {
+          "phase": "take_test",
+          "material": "Nothing is presented: the words of the main list are said in any order.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "order": [
+        "learn_something_1",
+        "take_test_1",
+        {
+          "repeat": [
+            "learn_something_2",
+            "take_test_2"
+          ],
+          "cycles": true
+        }
+      ],
+      "kept": [
+        "retention_interval",
+        "interval_filler"
+      ],
+      "gaps": [
+        {
+          "kind": "one_trial_not_settled",
+          "text": "What one trial is here is not settled. The form is written as a reading and a recall for each list."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "The stored rule `cycles: repeated_lists` is written on the main list. The description says a recall follows each reading; whether the interfering list is read more than once is not said."
+        },
+        {
+          "kind": "stored_answer_not_shown",
+          "text": "The stored `retention_interval: minutes` has no stretch in the description, which names no wait. The stored interval is kept and not shown as a rule."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One answer line is stored for the recalls of both lists."
+        }
+      ]
+    },
+    "hedvar_go_no_go__original_form": {
+      "rule": "respond_or_withhold",
+      "identified": "that the letter is a go letter, by a quick key press",
+      "withheld": "on the one rarer letter, the no-go item"
+    },
+    "hedvar_go_no_go__cued_go_no_go": {
+      "rule": "respond_or_withhold",
+      "identified": "that the letter is a go item",
+      "withheld": "on the no-go items",
+      "cued": "whether a go item or a no-go item is likely"
+    },
+    "hedvar_go_no_go__emotional_go_no_go": {
+      "rule": "respond_or_withhold",
+      "identified": "that the face or word has the emotion to press for, which is the other emotion in other blocks",
+      "withheld": "on the items of the other emotion"
+    },
+    "hedvar_go_no_go__flanked_go_no_go": {
+      "rule": "respond_or_withhold",
+      "identified": "that the central letter is a go letter",
+      "ignored": "the letters around the central letter, which agree or disagree with it",
+      "withheld": "when the central letter is the no-go letter"
+    },
+    "hedvar_go_no_go__probabilistic_go_no_go": {
+      "rule": "respond_or_withhold",
+      "identified": "that the letter is a go item",
+      "withheld": "on the no-go items"
+    },
+    "hedvar_go_no_go__reversal_go_no_go": {
+      "rule": "respond_or_withhold",
+      "identified": "that the item is a go item",
+      "withheld": "on the no-go items; partway through, the go and the no-go items swap roles, with or without a warning"
+    },
+    "hedvar_go_no_go__reward_punishment_go_no_go": {
+      "rule": "respond_or_withhold",
+      "identified": "that the image is one to press for",
+      "withheld": "on the images that call for holding back",
+      "cued": "what is at stake: each image signals a win or the avoiding of a loss"
+    },
+    "hedvar_go_no_go__saccadic_go_no_go": {
+      "rule": "respond_or_withhold",
+      "identified": "where the target is, by looking to it, on go trials",
+      "withheld": "on no-go trials, on which the player keeps looking at the fixation point"
+    },
+    "hedvar_go_no_go__digit_sart": {
+      "rule": "respond_or_withhold",
+      "identified": "that the digit is not 3",
+      "withheld": "on the digit 3"
+    },
+    "hedvar_go_no_go__sart_with_thought_probes": {
+      "rule": "respond_or_withhold",
+      "identified": "that the digit is not 3",
+      "withheld": "on the digit 3"
+    },
+    "hedvar_go_no_go__perceptual_sart": {
+      "rule": "respond_or_withhold",
+      "identified": "that the shape, color or line is not the one to hold back for",
+      "withheld": "on the one shape, color or line"
+    },
+    "hedvar_go_no_go__sustained_attention_task_with_response_switching": {
+      "rule": "respond_or_withhold",
+      "identified": "what the rule in force asks about the item; the rule for the key press changes from time to time",
+      "withheld": "on the rare item"
+    },
+    "hedvar_go_no_go__child_adapted_sart": {
+      "rule": "respond_or_withhold",
+      "identified": "that the picture is not the one to hold back for",
+      "withheld": "on the one picture"
+    },
+    "hedvar_go_no_go__gradual_onset_cpt_gradcpt": {
+      "rule": "respond_or_withhold",
+      "identified": "that the scene is a city",
+      "withheld": "on each mountain scene"
+    },
+    "hedvar_go_no_go__conners_cpt_3": {
+      "rule": "respond_or_withhold",
+      "identified": "that the letter is not X",
+      "withheld": "on the letter X"
+    },
+    "hedvar_go_no_go__lexical_go_no_go": {
+      "rule": "respond_or_withhold",
+      "identified": "that the string is a word",
+      "withheld": "on nonwords"
+    },
+    "hedvar_implicit_association__original_form": {
+      "rule": "identify_each_item",
+      "identified": "which of four classes the item is in - Black face, White face, pleasant word or unpleasant word - with two keys, so that two classes share each key; which classes share a key is reversed in other blocks"
+    },
+    "hedvar_implicit_association__gender_science_iat": {
+      "rule": "identify_each_item",
+      "identified": "which of four classes the item is in - male, female, science or liberal arts - with two keys; which classes share a key differs between blocks"
+    },
+    "hedvar_implicit_association__self_esteem_iat": {
+      "rule": "identify_each_item",
+      "identified": "which of four classes the word is in - self, others, pleasant or unpleasant - with two keys; self shares a key with pleasant words in some blocks and with unpleasant words in others"
+    },
+    "hedvar_implicit_association__go_no_go_association_task_gnat": {
+      "rule": "respond_or_withhold",
+      "identified": "that the item belongs to the target pairing of the block, such as a category together with pleasant words",
+      "withheld": "on all other items"
+    },
+    "hedvar_implicit_association__recoding_free_iat_iat_rf": {
+      "rule": "identify_each_item",
+      "identified": "which of four classes the item is in, with the keys that apply on the trial",
+      "cued": "which keys apply on the trial"
+    },
+    "hedvar_implicit_association__developmental_child_iat": {
+      "rule": "identify_each_item",
+      "identified": "which class the picture is in, with two buttons; which classes share a button is reversed between blocks"
+    },
+    "hedvar_instrumental_conditioning__devaluation_paradigm": {
+      "presented": {
+        "perform_game_1": "Response options whose responses are followed by a reward.",
+        "update_expectation_1": "A way to make the reward less desirable.",
+        "take_test_1": "The response options, with no reward given."
+      },
+      "answers": {
+        "perform_game_1": [
+          0
+        ],
+        "update_expectation_1": "not_written",
+        "take_test_1": [
+          0
+        ]
+      },
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The description does not say what the player does while the reward is made less desirable, so no response is written for the second phase."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One answer line is stored for the form. That it holds in the first and the third phase is read from the description."
+        }
+      ]
+    },
+    "hedvar_instrumental_conditioning__contingency_degradation": {
+      "phases": [
+        {
+          "phase": "perform_game",
+          "material": "Response options whose responses are followed by a reward.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "update_expectation",
+          "what": "outcome_given_freely",
+          "material": "The response options, with the reward also delivered when the participant does not respond.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The second phase is read from the description; the stored phases are `acquisition` alone."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One answer line is stored for the form. That it holds in both phases is read from the description."
+        }
+      ]
+    },
+    "hedvar_instrumental_conditioning__outcome_specific_pavlovian_instrumental_transfer_pit": {
+      "phases": [
+        {
+          "phase": "perform_game",
+          "material": "Response options, each followed by its own outcome.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "learn_something",
+          "what": "relationship",
+          "material": "Cues paired with the outcomes; the participant does not respond."
+        },
+        {
+          "phase": "transfer",
+          "material": "The cues that were paired with the outcomes, while the participant responds freely.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The phase in which cues are paired with the outcomes is read from the description; it is not a stored phase. The description does not say whether that phase comes before or after the training of the responses; it is written second."
+        },
+        {
+          "kind": "term_stretched",
+          "text": "In that phase the participant undergoes conditioning: a second game, played as a phase of its own. It is written as `learn_something` with `what_is_learned: relationship`, because the last phase uses what was learned in it."
+        },
+        {
+          "kind": "stored_name_kept",
+          "text": "`transfer` is the stored name of the last phase; its working name is deferred."
+        }
+      ]
+    },
+    "hedvar_lexical_decision__original_form": {
+      "rule": "identify_each_item",
+      "identified": "whether the letter string is a real word"
+    },
+    "hedvar_lexical_decision__auditory_ldt": {
+      "rule": "identify_each_item",
+      "identified": "whether the spoken item is a real word"
+    },
+    "hedvar_lexical_decision__ldt_with_different_nonword_types": {
+      "rule": "identify_each_item",
+      "identified": "whether the string is a real word, when the nonwords are more or less like words"
+    },
+    "hedvar_lexical_decision__bilingual_ldt": {
+      "rule": "identify_each_item",
+      "identified": "whether the string is a word in either of two languages, or in the named language"
+    },
+    "hedvar_mental_rotation__original_form": {
+      "rule": "identify_each_item",
+      "identified": "whether the two figures are the same figure turned or mirror images of each other"
+    },
+    "hedvar_mental_rotation__2d_shape_rotation": {
+      "rule": "identify_each_item",
+      "identified": "whether the turned letter, digit or polygon is normal or mirror-reversed"
+    },
+    "hedvar_mental_rotation__body_part_rotation_hand_laterality": {
+      "rule": "identify_each_item",
+      "identified": "whether the pictured hand is a left or a right hand"
+    },
+    "hedvar_mental_rotation__mirror_vs_identical_discrimination": {
+      "rule": "identify_each_item",
+      "identified": "whether the turned figure is the standard figure or its mirror image"
+    },
+    "hedvar_mental_rotation__embodied_motor_assisted_rotation": {
+      "rule": "identify_each_item",
+      "identified": "whether the two figures are the same or mirror images, while the player turns a handle or a hand"
+    },
+    "hedvar_mental_rotation__virtual_reality_mental_rotation": {
+      "rule": "identify_each_item",
+      "identified": "whether the two objects are the same or mirror images"
+    },
+    "hedvar_mental_rotation__egocentric_vs_allocentric_rotation": {
+      "rule": "identify_each_item",
+      "identified": "what would be seen after an imagined turn, of the player in one condition and of the object in the other"
+    },
+    "hedvar_incentive_delay__original_form": {
+      "rule": "identify_each_item",
+      "identified": "that the target has appeared, by a key press fast enough",
+      "cued": "whether money can be won, a loss of money avoided, or neither"
+    },
+    "hedvar_incentive_delay__mid_with_drug_cues": {
+      "rule": "identify_each_item",
+      "identified": "that the target has appeared, by a key press fast enough",
+      "cued": "what can be won or lost; the cues or rewards are pictures of a substance"
+    },
+    "hedvar_incentive_delay__mid_with_effort_component": {
+      "rule": "identify_each_item",
+      "identified": "that the target has appeared, by squeezing a hand grip hard enough or pressing a key many times",
+      "cued": "the reward that can be earned"
+    },
+    "hedvar_incentive_delay__social_incentive_delay": {
+      "rule": "identify_each_item",
+      "identified": "that the target has appeared, by a key press fast enough",
+      "cued": "whether a social reward, a social loss or nothing is at stake"
+    },
+    "hedvar_incentive_delay__sid_with_personalized_social_stimuli": {
+      "rule": "identify_each_item",
+      "identified": "that the target has appeared, by a key press fast enough",
+      "cued": "that social feedback is at stake, given by faces of people the player knows"
+    },
+    "hedvar_incentive_delay__sid_vs_mid_within_subjects": {
+      "rule": "identify_each_item",
+      "identified": "that the target has appeared, by a key press fast enough",
+      "cued": "whether a face or money is at stake"
+    },
+    "hedvar_incentive_delay__sid_with_real_social_interaction": {
+      "rule": "identify_each_item",
+      "identified": "that the target has appeared, by a key press fast enough",
+      "cued": "that social feedback is at stake, given live by a person over a video link"
+    },
+    "hedvar_motor_sequence_learning__transfer_tests": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "rules": "game",
+          "rules_first": {
+            "what_is_learned": "skill"
+          },
+          "facets": "stored",
+          "material": "A key sequence to press over and over, in blocks of practice."
+        },
+        {
+          "phase": "transfer",
+          "rules": "game",
+          "facets": "stored",
+          "material": "The trained sequence, to perform with the other hand, with other fingers or mirror-reversed."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The stored phases are `transfer` alone; the practice before it is read from the description. The practice is written `learn_something` with `what_is_learned: skill` because a later phase uses what was learned (provisional, 2026-12-29; hed-task `.status/decisions.md:3532`), so the form has no phase `perform_game`, which the base form states."
+        },
+        {
+          "kind": "stored_name_kept",
+          "text": "`transfer` is the stored name of the last phase; its working name is deferred."
+        }
+      ]
+    },
+    "hedvar_multiple_object_tracking__original_form": {
+      "material_batch": "several_items"
+    },
+    "hedvar_multiple_object_tracking__identity_mot_mit": {
+      "material_batch": "several_items"
+    },
+    "hedvar_multiple_object_tracking__3d_mot_neurotracker": {
+      "material_batch": "several_items"
+    },
+    "hedvar_multiple_object_tracking__probe_based_mot": {
+      "material_batch": "several_items"
+    },
+    "hedvar_multiple_object_tracking__auditory_mot_analogs": {
+      "material_batch": "several_items"
+    },
+    "hedvar_n_back__original_form": {
+      "rule": "respond_or_withhold",
+      "identified": "that the letter is the same as the one shown n letters earlier",
+      "withheld": "on every other letter"
+    },
+    "hedvar_n_back__spatial_n_back": {
+      "rule": "respond_or_withhold",
+      "identified": "that the square is at the same position as n steps earlier",
+      "withheld": "on every other position"
+    },
+    "hedvar_n_back__emotional_n_back": {
+      "rule": "respond_or_withhold",
+      "identified": "that the face or word matches the one n steps back, in who it is or in the expression it shows",
+      "withheld": "on every other item"
+    },
+    "hedvar_n_back__fractal_object_n_back": {
+      "rule": "respond_or_withhold",
+      "identified": "that the pattern matches the one n steps back",
+      "withheld": "on every other pattern"
+    },
+    "hedvar_n_back__adaptive_n_back": {
+      "rule": "respond_or_withhold",
+      "identified": "that the letter matches the one n back, where n goes up or down between blocks",
+      "withheld": "on every other letter"
+    },
+    "hedvar_n_back__auditory_n_back": {
+      "rule": "respond_or_withhold",
+      "identified": "that the tone or spoken letter is the same as the one n steps back",
+      "withheld": "on every other sound"
+    },
+    "hedvar_n_back__dual_n_back": {
+      "rule": "respond_or_withhold",
+      "identified": "that the position is the one shown n trials back and, separately, that the letter is the one spoken n trials back",
+      "withheld": "on a position or a letter that does not match"
+    },
+    "hedvar_n_back__identical_pairs_cpt": {
+      "rule": "respond_or_withhold",
+      "identified": "that the item is identical to the one just before it",
+      "withheld": "on every other item"
+    },
+    "hedvar_navon__original_form": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the large letter, or in other blocks the small letters",
+      "ignored": "the letter at the other level, which is the same or a different one"
+    },
+    "hedvar_navon__divided_attention_navon": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the target letter, which may be at the large or at the small level, or the letters at both levels",
+      "ignored": "the letter at the level that does not hold the target"
+    },
+    "hedvar_navon__sparse_vs_dense_local_elements": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the large letter, or in other blocks the small letters",
+      "ignored": "the letter at the other level"
+    },
+    "hedvar_navon__emotional_navon": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the emotion of the large face, or in other blocks of the small faces",
+      "ignored": "the emotion shown at the other level"
+    },
+    "hedvar_navon__auditory_navon_analogs": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the overall contour of the melody, or in other blocks the pattern of the short groups of notes",
+      "ignored": "the other of the two levels of the melody"
+    },
+    "hedvar_navon__navon_figures_with_shapes": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the large shape, or in other blocks the small shapes",
+      "ignored": "the shape at the other level"
+    },
+    "hedvar_oddball__original_form": {
+      "rule": "respond_or_withhold",
+      "identified": "that the item is of the rare kind",
+      "withheld": "on the common items"
+    },
+    "hedvar_oddball__three_stimulus_novelty_oddball": {
+      "rule": "respond_or_withhold",
+      "identified": "that the tone is the rare target tone",
+      "ignored": "the rare and varied novel sounds",
+      "withheld": "on the common tone and on the novel sounds"
+    },
+    "hedvar_oddball__visual_oddball": {
+      "rule": "respond_or_withhold",
+      "identified": "that the shape or letter is of the rare kind",
+      "withheld": "on the common kind"
+    },
+    "hedvar_oddball__active_counting_vs_button_press_response": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "how many rare tones there were, counted silently and reported once at the end",
+      "ignored": "the common tones"
+    },
+    "hedvar_oddball__duration_deviance_oddball": {
+      "rule": "respond_or_withhold",
+      "identified": "that the tone is the rare one, which differs in how long it lasts",
+      "withheld": "on the common tone"
+    },
+    "hedvar_oddball__cross_modal_oddball": {
+      "rule": "respond_or_withhold",
+      "identified": "that the event is a rare one, in either sense",
+      "withheld": "on the common events"
+    },
+    "hedvar_oddball__emotional_oddball": {
+      "rule": "respond_or_withhold",
+      "identified": "that the picture or face is one of the rare emotional ones",
+      "withheld": "on the neutral ones"
+    },
+    "hedvar_oddball__roving_paradigm": {
+      "rule": "respond_or_withhold",
+      "identified": "that the tone has changed from the tone before",
+      "withheld": "on each repeat of a tone"
+    },
+    "hedvar_oddball__letter_cpt": {
+      "rule": "respond_or_withhold",
+      "identified": "that the letter is the target letter, usually X",
+      "withheld": "on the other letters"
+    },
+    "hedvar_oddball__auditory_cpt": {
+      "rule": "respond_or_withhold",
+      "identified": "that the sound is the rare target",
+      "withheld": "on the other sounds"
+    },
+    "hedvar_oddball__tova_test_of_variables_of_attention": {
+      "rule": "respond_or_withhold",
+      "identified": "that the square is at the target position",
+      "withheld": "on a square at the other position"
+    },
+    "hedvar_oddball__cpt_with_emotional_distractors": {
+      "rule": "respond_or_withhold",
+      "identified": "that the letter is the rare target letter",
+      "ignored": "the emotional pictures or faces shown in the background or between the letters",
+      "withheld": "on the other letters"
+    },
+    "hedvar_oddball__mackworth_clock": {
+      "rule": "respond_or_withhold",
+      "identified": "that the clock hand took a double step",
+      "withheld": "on every single step"
+    },
+    "hedvar_recognition_memory__original_form": {
+      "study_material": "A list of words.",
+      "test_material": "The studied words mixed with new words."
+    },
+    "hedvar_recognition_memory__associative_recognition": {
+      "study_material": "Pairs of items.",
+      "test_material": "The studied pairs mixed with rearranged pairs of studied items."
+    },
+    "hedvar_recognition_memory__forced_choice_recognition": {
+      "study_material": "Items shown for study.",
+      "test_material": "Each studied item beside one or more new items."
+    },
+    "hedvar_recognition_memory__drm_deese_roediger_mcdermott_false_memory_variant": {
+      "study_material": "Lists of words that are all associates of one word that is not shown.",
+      "test_material": "Studied words, new words and the word that was not shown."
+    },
+    "hedvar_recognition_memory__cfmt_faces": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "Six target faces, each in three views."
+        },
+        {
+          "phase": "hold_in_memory"
+        },
+        {
+          "phase": "take_test",
+          "material": "A target face among two other faces, in the studied views.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "take_test",
+          "material": "A target face among two other faces, in new views and lighting.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "take_test",
+          "material": "A target face among two other faces, with noise added to the images.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The description has three tests one after the other; one test is stored. The second and the third are read from the description."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One answer line is stored for the three tests."
+        }
+      ]
+    },
+    "hedvar_recognition_memory__cfmt_cars": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "Target cars."
+        },
+        {
+          "phase": "hold_in_memory"
+        },
+        {
+          "phase": "take_test",
+          "material": "A target car among distractor cars: the first of the three tests of the face version.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "take_test",
+          "material": "A target car among distractor cars: the second of the three tests of the face version.",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "take_test",
+          "material": "A target car among distractor cars: the third of the three tests of the face version.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The description has three tests one after the other; one test is stored. The second and the third are read from the description, which does not say what differs between the three tests for cars."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One answer line is stored for the three tests."
+        }
+      ]
+    },
+    "hedvar_recognition_memory__object_mst": {
+      "study_material": "Pictures of everyday objects.",
+      "test_material": "Repeated objects, new objects and objects similar to an earlier object.",
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The participant makes a quick judgment about each picture (`study_strategy: judge_item`). What is judged is not said, so `judged_property` is not written."
+        }
+      ]
+    },
+    "hedvar_recognition_memory__scene_mst": {
+      "study_material": "Pictures of indoor and outdoor scenes.",
+      "test_material": "Studied scenes, new scenes and slightly altered versions of studied scenes.",
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "`study_strategy: judge_item` is written from the stored rule. What is judged is not said, so `judged_property` is not written."
+        }
+      ]
+    },
+    "hedvar_recognition_memory__continuous_mst": {
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "`study_strategy: judge_item` is written from the stored rule. What is judged is not said, so `judged_property` is not written."
+        }
+      ]
+    },
+    "hedvar_recognition_memory__mst_for_faces": {
+      "study_material": "Faces.",
+      "test_material": "Studied faces, new faces and similar faces: a different person, or the same face with one feature changed.",
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "`study_strategy: judge_item` is written from the stored rule. What is judged is not said, so `judged_property` is not written."
+        }
+      ]
+    },
+    "hedvar_recognition_memory__spatial_mst": {
+      "study_material": "Objects shown at positions on the screen.",
+      "test_material": "Each object at the same position, at a slightly shifted position or at a new position.",
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "`study_strategy: judge_item` is written from the stored rule. What is judged is not said, so `judged_property` is not written."
+        }
+      ]
+    },
+    "hedvar_recognition_memory__short_delay_vs_long_delay_mst": {
+      "study_material": "Pictures of objects.",
+      "test_material": "Repeated objects, new objects and objects similar to an earlier object.",
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "`study_strategy: judge_item` is written from the stored rule. What is judged is not said, so `judged_property` is not written."
+        },
+        {
+          "kind": "format_cannot_say",
+          "text": "The form compares a test straight away with a test hours to a day later. One answer, `retention_interval: hours_or_days`, is stored and written."
+        }
+      ]
+    },
+    "hedvar_operation_span__counting_span": {
+      "study_strategy": "generate_item"
+    },
+    "hedvar_paired_associates_learning__original_form": {
+      "test_material": "One word of each pair."
+    },
+    "hedvar_paired_associates_learning__face_name_paired_associates": {
+      "test_material": "The face of each pair."
+    },
+    "hedvar_paired_associates_learning__object_location_pairs": {
+      "test_material": "The object of each pair, or its position."
+    },
+    "hedvar_paired_associates_learning__cantab_pal": {
+      "test_material": "Each pattern, shown in the middle of the screen.",
+      "gaps": [
+        {
+          "kind": "format_cannot_say",
+          "text": "The number of patterns rises across stages, from one or two to six or eight. The stages are not written: nothing chosen so far says how a run of rounds with growing material is written."
+        }
+      ]
+    },
+    "hedvar_paired_associates_learning__cross_modal_paired_associates": {
+      "test_material": "One member of each pair."
+    },
+    "hedvar_paired_associates_learning__multi_trial_learning_curves": {
+      "test_material": "One word of each pair."
+    },
+    "hedvar_paired_associates_learning__retroactive_proactive_interference_variants": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "A first list of word pairs."
+        },
+        {
+          "phase": "learn_something",
+          "material": "A second list that pairs the same cue words with new responses."
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules_exact": [
+            "retention_interval"
+          ]
+        },
+        {
+          "phase": "take_test",
+          "material": "The cue word of each pair of one of the two lists.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "said": [
+        "interval_filler"
+      ],
+      "kept": [
+        "cycles"
+      ],
+      "gaps": [
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "The stored rule `cycles: repeated_lists` is not written. The description says two lists are learned one after the other; it does not say that a list is studied over several rounds."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "The stored record has one interval. That it lies between the second list and the test is read from the description, not stored."
+        }
+      ]
+    },
+    "hedvar_paired_associates_learning__incidental_vs_intentional_encoding": {
+      "judged_property": [
+        "relation_between_items"
+      ],
+      "test_material": "One word of each pair."
+    },
+    "hedvar_pavlovian_conditioning__original_form": {
+      "presented": {
+        "update_expectation_1": "The CS+ with no shock or noise."
+      }
+    },
+    "hedvar_pavlovian_conditioning__contextual_conditioning": {
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The stored phases are `acquisition` and `extinction`. The description says nothing about the second, so what is presented in it is not written."
+        }
+      ]
+    },
+    "hedvar_pavlovian_conditioning__extinction_recall": {
+      "phases": [
+        {
+          "phase": "perform_game",
+          "material": "A cue (CS+) followed by a shock, and a second cue (CS-) never followed by it."
+        },
+        {
+          "phase": "update_expectation",
+          "what": "outcome_withheld",
+          "material": "The cue with no shock."
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {
+            "retention_interval": "hours_or_days"
+          }
+        },
+        {
+          "phase": "take_test",
+          "material": "The extinguished cue with no shock."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "term_stretched",
+          "text": "The day or more between the second phase and the test is read from the description and written as `hold_in_memory`, a phase chosen for the game Study, then be tested and used here in another game. The game has no rule for an interval; `retention_interval: hours_or_days` is borrowed from that game, and no filler is written."
+        }
+      ]
+    },
+    "hedvar_pavlovian_conditioning__renewal_context_change": {
+      "phases": [
+        {
+          "phase": "perform_game",
+          "material": "A cue followed by a shock, in one setting."
+        },
+        {
+          "phase": "update_expectation",
+          "what": "outcome_withheld",
+          "material": "The cue with no shock, in another setting."
+        },
+        {
+          "phase": "take_test",
+          "material": "The cue with no shock, back in the first setting or in a new one."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The test is read from the description; the stored phases are `acquisition` and `extinction`."
+        },
+        {
+          "kind": "format_cannot_say",
+          "text": "That the setting changes from one phase to the next is said only in the sentences."
+        }
+      ]
+    },
+    "hedvar_pavlovian_conditioning__reinstatement": {
+      "phases": [
+        {
+          "phase": "perform_game",
+          "material": "A cue (CS+) followed by a shock, and a second cue (CS-) never followed by it."
+        },
+        {
+          "phase": "update_expectation",
+          "what": "outcome_withheld",
+          "material": "The cue with no shock."
+        },
+        {
+          "phase": "update_expectation",
+          "what": "outcome_given_freely",
+          "material": "A few shocks with no cue."
+        },
+        {
+          "phase": "take_test",
+          "material": "The cue with no shock."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The third and the fourth phase are read from the description; the stored phases are `acquisition` and `extinction`."
+        },
+        {
+          "kind": "one_trial_not_settled",
+          "text": "The third phase is a few shocks, not a stretch of many trials. It is written as `update_expectation` with `what_is_changed: outcome_given_freely`."
+        }
+      ]
+    },
+    "hedvar_pavlovian_conditioning__reconsolidation_paradigm": {
+      "phases": [
+        {
+          "phase": "perform_game",
+          "material": "A cue (CS+) followed by a shock, and a second cue (CS-) never followed by it."
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {
+            "retention_interval": "hours_or_days"
+          }
+        },
+        {
+          "phase": "update_expectation",
+          "what": "outcome_withheld",
+          "material": "A single brief showing of the cue with no shock, as a reminder."
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {}
+        },
+        {
+          "phase": "update_expectation",
+          "what": "outcome_withheld",
+          "material": "The cue with no shock."
+        },
+        {
+          "phase": "take_test",
+          "material": "The cue with no shock, at a later time."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The reminder, a single showing of the cue with no shock, is read from the description. It is one trial, not a stretch of trials; it is written as `update_expectation` with `what_is_changed: outcome_withheld`, the same as the phase that follows it."
+        },
+        {
+          "kind": "term_stretched",
+          "text": "The day before the reminder and the wait after it are written as `hold_in_memory`, a phase chosen for the game Study, then be tested and used here in another game. The second wait is what the form varies, from minutes to hours; no answer of `retention_interval` covers both, so none is written for it."
+        }
+      ]
+    },
+    "hedvar_pavlovian_conditioning__generalization_gradient": {
+      "presented": {
+        "perform_game_1": "A cue (CS+) followed by a shock, and a second cue (CS-) never followed by it.",
+        "take_test_1": "Cues that differ from the paired cue by graded amounts, such as circles of different sizes, with no shock."
+      }
+    },
+    "hedvar_pavlovian_conditioning__instructed_vs_uninstructed": {
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The stored phases are `acquisition` and `extinction`. The description says nothing about the second, so what is presented in it is not written."
+        },
+        {
+          "kind": "format_cannot_say",
+          "text": "The form compares participants who are told the link with participants who are not. One answer, `link_told: told`, is stored."
+        }
+      ]
+    },
+    "hedvar_pavlovian_conditioning__compound_cs_conditioning": {
+      "presented": {
+        "update_expectation_1": "Each cue alone, and the two together."
+      },
+      "gaps": [
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "The description says the cues are later tested alone and together. The stored second phase is `extinction`, not `test`; it is written as stored."
+        }
+      ]
+    },
+    "hedvar_pavlovian_conditioning__appetitive_conditioning": {
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The stored phases are `acquisition` and `extinction`. The description says nothing about the second, so what is presented in it is not written."
+        }
+      ]
+    },
+    "hedvar_phonological_awareness__original_form": {
+      "rule": "identify_each_item",
+      "identified": "whether the two spoken words rhyme"
+    },
+    "hedvar_phonological_awareness__rhyme_oddity": {
+      "rule": "identify_each_item",
+      "identified": "which of three or four spoken words does not rhyme with the others"
+    },
+    "hedvar_phonological_awareness__rhyme_production": {
+      "rule": "identify_each_item",
+      "identified": "words that rhyme with the spoken word"
+    },
+    "hedvar_phonological_awareness__onset_detection": {
+      "rule": "identify_each_item",
+      "identified": "the first sound of the spoken word, or whether two spoken words start with the same sound"
+    },
+    "hedvar_phonological_awareness__phoneme_deletion": {
+      "rule": "identify_each_item",
+      "identified": "the word that is left when a named sound is removed from the spoken word"
+    },
+    "hedvar_phonological_awareness__phoneme_substitution": {
+      "rule": "identify_each_item",
+      "identified": "the new word made when one sound of the spoken word is replaced with another"
+    },
+    "hedvar_phonological_awareness__phoneme_segmentation": {
+      "rule": "identify_each_item",
+      "identified": "each sound of the spoken word, said separately and in order, or in some versions how many there are"
+    },
+    "hedvar_phonological_awareness__blending": {
+      "rule": "identify_each_item",
+      "identified": "the word that the sounds, played one at a time, make"
+    },
+    "hedvar_phonological_awareness__spoonerisms": {
+      "rule": "identify_each_item",
+      "identified": "the two new words made when the first sounds of the two spoken words are swapped"
+    },
+    "hedvar_phonological_awareness__syllable_awareness_tasks": {
+      "rule": "identify_each_item",
+      "identified": "how many syllables the spoken word has, by counting or tapping them"
+    },
+    "hedvar_picture_naming__original_form": {
+      "rule": "identify_each_item",
+      "identified": "the name of the pictured object, said aloud"
+    },
+    "hedvar_picture_naming__blocked_cyclic_naming": {
+      "rule": "identify_each_item",
+      "identified": "the name of the pictured object, for a small set of pictures named over and over"
+    },
+    "hedvar_picture_naming__object_action_naming": {
+      "rule": "identify_each_item",
+      "identified": "a verb for a picture of an action and a noun for a picture of an object"
+    },
+    "hedvar_picture_naming__tip_of_the_tongue_tot_paradigm": {
+      "rule": "identify_each_item",
+      "identified": "the name of the item or face; when the name does not come, whether it is known, on the tip of the tongue or not known, with any partial information"
+    },
+    "hedvar_picture_naming__naming_with_phonological_semantic_cues": {
+      "rule": "identify_each_item",
+      "identified": "the name of the picture, tried again after a hint",
+      "cued": "the first sound of the name or a description of its meaning, given when naming fails"
+    },
+    "hedvar_posner_spatial_cueing__original_form": {
+      "rule": "identify_each_item",
+      "identified": "that the target has appeared, by a key press as soon as it appears",
+      "cued": "where the target may appear: one of two boxes flashes, and the target comes in that box or in the other"
+    },
+    "hedvar_posner_spatial_cueing__double_cue_paradigm": {
+      "rule": "identify_each_item",
+      "identified": "that the target has appeared, by a key press as soon as it appears",
+      "cued": "that a target is coming, and not where: both boxes flash at once"
+    },
+    "hedvar_posner_spatial_cueing__feature_based_cueing": {
+      "rule": "identify_each_item",
+      "identified": "that the target has appeared, by a key press as soon as it appears",
+      "cued": "which color or orientation the target will have"
+    },
+    "hedvar_posner_spatial_cueing__object_based_cueing": {
+      "rule": "identify_each_item",
+      "identified": "that the target has appeared, by a key press as soon as it appears",
+      "cued": "where the target may appear: a cue flashes at one end of one of two bars"
+    },
+    "hedvar_posner_spatial_cueing__cross_modal_cueing": {
+      "rule": "identify_each_item",
+      "identified": "that the visual target has appeared, by a key press as soon as it appears",
+      "cued": "the side the target may appear on, by a sound from that side or a touch on that hand"
+    },
+    "hedvar_posner_spatial_cueing__detection_vs_discrimination_targets": {
+      "rule": "identify_each_item",
+      "identified": "that a target has appeared, or which of two target forms appeared",
+      "cued": "where the target may appear: a cue flashes at one place, and the target comes there or at another place"
+    },
+    "hedvar_category_learning__feedback_vs_observation_learning": {
+      "phases": [
+        {
+          "phase": "perform_game",
+          "answers": [
+            0
+          ]
+        },
+        {
+          "phase": "take_test",
+          "material": "The card sets, with no feedback.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The test without feedback is read from the description; no phases are stored."
+        },
+        {
+          "kind": "format_cannot_say",
+          "text": "In the version learned by watching, the participant makes no choice in the first phase: that version reads as `learn_something` with `what_is_learned: relationship`. One first phase, `perform_game`, is written for both versions."
+        }
+      ]
+    },
+    "hedvar_category_learning__transfer_test_variants": {
+      "presented": {
+        "perform_game_1": "Cue cards linked to rain or sunshine.",
+        "transfer_1": "Card combinations never seen in training, or the trained cards with their outcome links reversed."
+      },
+      "answers": {
+        "perform_game_1": [
+          0
+        ],
+        "transfer_1": [
+          0
+        ]
+      },
+      "gaps": [
+        {
+          "kind": "stored_name_kept",
+          "text": "`transfer` is the stored name of the last phase; its working name is deferred."
+        }
+      ]
+    },
+    "hedvar_category_learning__cause_outcome_prediction": {
+      "gaps": [
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "After the predictions the participant rates how strongly the cause produces the outcome. That stretch is stored as a combined game (`study_then_test`, `inserted`) and is copied as stored; the stretch is not written as a phase, and the rating has no line in the stored list of answers."
+        }
+      ]
+    },
+    "hedvar_probabilistic_reward_learning__original_form": {
+      "presented": {
+        "transfer_1": "New pairings of the symbols, with no feedback."
+      },
+      "answers": {
+        "perform_game_1": [
+          0
+        ],
+        "transfer_1": [
+          0
+        ]
+      },
+      "gaps": [
+        {
+          "kind": "stored_name_kept",
+          "text": "`transfer` is the stored name of the last phase; its working name is deferred."
+        }
+      ]
+    },
+    "hedvar_probabilistic_reward_learning__gain_only_and_loss_only_variants": {
+      "presented": {
+        "transfer_1": "New pairings of the symbols."
+      },
+      "answers": {
+        "perform_game_1": [
+          0
+        ],
+        "transfer_1": [
+          0
+        ]
+      },
+      "gaps": [
+        {
+          "kind": "stored_name_kept",
+          "text": "`transfer` is the stored name of the last phase; its working name is deferred."
+        },
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The description does not say whether feedback is given in the test of new pairings."
+        }
+      ]
+    },
+    "hedvar_psychological_refractory_period__original_form": {
+      "rule": "identify_each_item",
+      "identified": "the class of each of two stimuli, such as a tone and then a digit or letter, each with its own response, as fast as possible"
+    },
+    "hedvar_psychological_refractory_period__visual_visual_prp": {
+      "rule": "identify_each_item",
+      "identified": "the class of each of two visual stimuli at different positions, each with its own speeded key press"
+    },
+    "hedvar_psychological_refractory_period__prp_with_ideomotor_compatible_tasks": {
+      "rule": "identify_each_item",
+      "identified": "each of two stimuli, by the response that naturally matches the stimulus, such as saying 'A' on hearing 'A'"
+    },
+    "hedvar_psychological_refractory_period__triple_task_prp": {
+      "rule": "identify_each_item",
+      "identified": "the class of each of three stimuli that come in quick succession, each with its own response"
+    },
+    "hedvar_psychomotor_vigilance__original_form": {
+      "rule": "identify_each_item",
+      "identified": "that the counter has appeared, by a key press as soon as it is seen"
+    },
+    "hedvar_psychomotor_vigilance__palm_pvt_mobile_pvt": {
+      "rule": "identify_each_item",
+      "identified": "that the counter has appeared, by a tap on the screen as soon as it is seen"
+    },
+    "hedvar_psychomotor_vigilance__auditory_pvt": {
+      "rule": "identify_each_item",
+      "identified": "that the tone has sounded, by a key press as soon as it is heard"
+    },
+    "hedvar_random_dot_kinematogram__original_form": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the direction, one of two, of the dots that move together",
+      "ignored": "the dots that move at random"
+    },
+    "hedvar_random_dot_kinematogram__pulse_paradigm": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the direction of a brief burst of shared motion",
+      "ignored": "the dots that move at random"
+    },
+    "hedvar_random_dot_kinematogram__multi_alternative_motion_discrimination": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "which of four or more directions the shared motion has, often by looking toward it",
+      "ignored": "the dots that move at random"
+    },
+    "hedvar_remember_know__original_form": {
+      "study_material": "A list of words.",
+      "test_material": "The studied words mixed with new words."
+    },
+    "hedvar_remember_know__remember_know_with_source_memory": {
+      "study_material": "Items studied in two sources, such as two lists or two voices.",
+      "test_material": "The studied items mixed with new items."
+    },
+    "hedvar_remember_know__associative_remember_know": {
+      "study_material": "Word pairs.",
+      "test_material": "The studied pairs mixed with rearranged pairs."
+    },
+    "hedvar_priming__original_form": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the target string is a real word",
+      "ignored": "the prime word shown before the target, which is related to it or not"
+    },
+    "hedvar_priming__cross_modal_priming": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the target is a real word",
+      "ignored": "the prime before the target, spoken when the target is printed or printed when the target is spoken"
+    },
+    "hedvar_priming__sentence_context_priming": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the string that follows the sentence frame is a real word",
+      "ignored": "the sentence frame shown before the target, which the target fits or does not fit"
+    },
+    "hedvar_priming__picture_word_priming": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the word is a real word",
+      "ignored": "the picture shown before or after the word, related to it in meaning or not"
+    },
+    "hedvar_priming__affective_priming": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the target word is good or bad",
+      "ignored": "the word, face or picture of positive or negative feeling flashed before the target"
+    },
+    "hedvar_priming__pronunciation_naming": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the target word, read aloud",
+      "ignored": "the briefly shown prime before the target, of the same or the opposite emotional value"
+    },
+    "hedvar_priming__affective_picture_word_priming": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the target word is good or bad",
+      "ignored": "the emotional photograph shown before the target"
+    },
+    "hedvar_priming__face_face_priming": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the expression of the target face, such as happy or angry",
+      "ignored": "the briefly shown emotional face before the target face"
+    },
+    "hedvar_priming__cross_modal_affective_priming": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the written target word is good or bad",
+      "ignored": "the prime heard through headphones"
+    },
+    "hedvar_priming__masked_priming_ldt": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the target is a word",
+      "ignored": "the prime word flashed between masks before the target, too briefly to be seen clearly"
+    },
+    "hedvar_priming__cross_modal_ldt": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the target is a word",
+      "ignored": "the spoken word or sentence played before or during the printed target, or the reverse"
+    },
+    "hedvar_priming__masked_priming_variant": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the class of the visible target",
+      "ignored": "the masked item shown before the target, which the player never reports"
+    },
+    "hedvar_serial_reaction_time__original_form": {
+      "rule": "identify_each_item",
+      "identified": "where the symbol is, by pressing the key for that place as fast as possible"
+    },
+    "hedvar_serial_reaction_time__alternating_serial_reaction_time_asrt": {
+      "rule": "identify_each_item",
+      "identified": "where the item is, by pressing the key for that place"
+    },
+    "hedvar_serial_reaction_time__arm_reaching_foot_stepping_srtt": {
+      "rule": "identify_each_item",
+      "identified": "which target lit up, by reaching to it or stepping onto its floor pad"
+    },
+    "hedvar_serial_reaction_time__cross_modal_srtt": {
+      "rule": "identify_each_item",
+      "identified": "which tone was played, by pressing the key for its pitch"
+    },
+    "hedvar_simon__original_form": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the color of the shape, by the left or the right key",
+      "ignored": "the side of the screen the shape is on"
+    },
+    "hedvar_simon__auditory_simon": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the pitch of the tone, by the left or the right key",
+      "ignored": "the ear the tone came to"
+    },
+    "hedvar_simon__simon_task_with_accessory_stimuli": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the color of the shape",
+      "ignored": "the side the shape is on, and the tone that sounds with it from the same side, the opposite side or the center"
+    },
+    "hedvar_simon__joint_simon": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "that the shape has the player's own color",
+      "ignored": "the side of the screen the shape is on",
+      "withheld": "when the shape has the color of the other person"
+    },
+    "hedvar_simon__emotional_simon": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the emotion of the face or word",
+      "ignored": "the side of the screen the item is on"
+    },
+    "hedvar_simon__mouse_tracking_simon": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the color of the shape, by moving the cursor to the upper left or the upper right",
+      "ignored": "the side of the screen the shape is on"
+    },
+    "hedvar_stop_signal__original_form": {
+      "rule": "respond_or_withhold",
+      "identified": "which go stimulus it is, by a quick key press",
+      "withheld": "on the minority of trials on which a tone or a visual signal follows the go stimulus"
+    },
+    "hedvar_stop_signal__fixed_ssd_procedure": {
+      "rule": "respond_or_withhold",
+      "identified": "which go stimulus it is, by a quick key press",
+      "withheld": "when a stop signal follows the go stimulus, at one of a few preset delays"
+    },
+    "hedvar_stop_signal__stop_change": {
+      "rule": "respond_or_withhold",
+      "identified": "which go stimulus it is",
+      "withheld": "when a signal comes: the planned response is cancelled and a different one is made in its place"
+    },
+    "hedvar_stop_signal__proactive_vs_reactive_inhibition_manipulation": {
+      "rule": "respond_or_withhold",
+      "identified": "which go stimulus it is",
+      "withheld": "when a stop signal follows the go stimulus",
+      "cued": "how likely a stop signal is on the coming trials, by a cue or a block instruction"
+    },
+    "hedvar_stop_signal__stop_signal_in_reaching_saccade_tasks": {
+      "rule": "respond_or_withhold",
+      "identified": "which go stimulus it is, by an arm reach or an eye movement",
+      "withheld": "when a stop signal comes"
+    },
+    "hedvar_stop_signal__context_dependent_stop_signal": {
+      "rule": "respond_or_withhold",
+      "identified": "which go stimulus it is",
+      "withheld": "when a stop signal follows the go stimulus",
+      "cued": "how likely a stop signal is: a feature of the display, such as the background color, goes with a probability that the player is not told"
+    },
+    "hedvar_stroop__color_shape_stroop": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the color the object is shown in",
+      "ignored": "the usual color of the object"
+    },
+    "hedvar_stroop__original_form": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the ink color of the word",
+      "ignored": "the color that the word names"
+    },
+    "hedvar_stroop__counting_stroop": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "how many words there are",
+      "ignored": "the number that the word names"
+    },
+    "hedvar_stroop__disorder_specific_emotional_stroop": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the ink color of the word",
+      "ignored": "what the word says, which is about the concern of the group studied"
+    },
+    "hedvar_stroop__emotional_stroop": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the ink color of the word",
+      "ignored": "what the word means, which is emotional or about threat"
+    },
+    "hedvar_stroop__face_word_stroop": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the expression of the face, or in other blocks the word",
+      "ignored": "the emotion word written across the face, or in other blocks the face"
+    },
+    "hedvar_stroop__manual_button_press_stroop": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the ink color of the word",
+      "ignored": "the color that the word names"
+    },
+    "hedvar_stroop__numerical_stroop": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "which digit is larger in value, or in other blocks larger in size",
+      "ignored": "the size of the digits, or in other blocks their value"
+    },
+    "hedvar_stroop__pictorial_emotional_stroop": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the color of the border or tint",
+      "ignored": "the picture"
+    },
+    "hedvar_stroop__priming_stroop": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the ink color of the word",
+      "ignored": "the color that the word names, and the prime before it"
+    },
+    "hedvar_stroop__spatial_stroop": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "where the word or arrow is, or in other blocks what it means",
+      "ignored": "what the word or arrow means, or in other blocks where it is"
+    },
+    "hedvar_stroop__subliminal_emotional_stroop": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the color of the mask",
+      "ignored": "the word flashed before the mask"
+    },
+    "hedvar_stroop__picture_word_interference": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the name of the pictured object",
+      "ignored": "the word shown or spoken with the picture"
+    },
+    "hedvar_task_switching__original_form": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "whether the letter of the pair is a vowel or a consonant, or on other trials whether the digit is odd or even",
+      "ignored": "the character that the trial does not ask about",
+      "cued": "which of the two to judge on the trial; the order of the cues is random"
+    },
+    "hedvar_task_switching__alternating_runs_aabb": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the letter for two trials and then the digit for two trials, and so on, in an order known in advance",
+      "ignored": "the character that the trial does not ask about"
+    },
+    "hedvar_task_switching__voluntary_task_switching": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "one of two judgments of the item, chosen by the player on each trial",
+      "ignored": "what the other judgment asks about"
+    },
+    "hedvar_task_switching__mixing_cost_paradigm": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "one of two judgments of the item, as the cue says, or in other blocks the same one judgment on every trial",
+      "ignored": "what the other judgment asks about",
+      "cued": "which of the two judgments to make on the trial"
+    },
+    "hedvar_task_switching__univalent_vs_bivalent_stimuli": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the letter or the digit, as the cue says",
+      "ignored": "on the items that show a letter and a digit together, the character that the trial does not ask about",
+      "cued": "which of the two judgments to make on the trial"
+    },
+    "hedvar_task_switching__predictable_vs_random_task_sequences": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "one of two judgments of the item, in a fixed order known in advance or, in other blocks, as a cue says",
+      "ignored": "what the other judgment asks about",
+      "cued": "in the blocks with a random order, which of the two judgments to make on the trial"
+    },
+    "hedvar_task_switching__task_switching_with_conflict": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "what the judgment of the trial asks about the item",
+      "ignored": "the part of the item that calls for the other response",
+      "cued": "which of the two judgments to make on the trial"
+    },
+    "hedvar_task_switching__language_switching_picture_naming": {
+      "rule": "identify_each_item",
+      "identified": "the name of the picture, in the language the cue names",
+      "cued": "which language to name the picture in"
+    },
+    "hedvar_task_switching__global_local_switching_navon_figures": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "the large letter or the small letters, as the cue says",
+      "ignored": "the letter at the other level",
+      "cued": "which level to report on the trial"
+    },
+    "hedvar_think_no_think__original_form": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "Cue-target word pairs (such as ordeal-roach).",
+          "cycles": true
+        },
+        {
+          "phase": null,
+          "label": "recall or suppress on cue",
+          "material": "The cue words one at a time, each marked to recall its partner or to keep its partner from coming to mind, over several repetitions."
+        },
+        {
+          "phase": "take_test",
+          "material": "The cue word of every pair, including pairs never shown in the second phase.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "kept": [
+        "retention_interval",
+        "interval_filler"
+      ],
+      "gaps": [
+        {
+          "kind": "phase_without_a_name",
+          "text": "The second phase has no phase name: on each cue the participant recalls what was learned or keeps it from coming to mind. The phase is written with no name and a label."
+        },
+        {
+          "kind": "stored_answer_not_shown",
+          "text": "The stored interval (`retention_interval: minutes`, `interval_filler: nothing`) is the stretch between the learning and the final test, which the second phase fills. No hold phase is written; the two stored answers are kept and not shown as rules."
+        },
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The description does not say how the pairs are learned to the criterion, so `cycles: learn_to_criterion` is written as a rule of the first phase, and no test is written inside that phase."
+        }
+      ]
+    },
+    "hedvar_think_no_think__tnt_with_intrusion_reporting": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "Cue-target word pairs.",
+          "cycles": true
+        },
+        {
+          "phase": null,
+          "label": "recall or suppress on cue",
+          "material": "The cues one at a time, each marked to recall the partner or to suppress the partner.",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "phase": "take_test",
+          "material": "The cue word of every pair.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "kept": [
+        "retention_interval",
+        "interval_filler"
+      ],
+      "gaps": [
+        {
+          "kind": "phase_without_a_name",
+          "text": "The second phase has no phase name: on each cue the participant recalls what was learned or keeps it from coming to mind. The phase is written with no name and a label."
+        },
+        {
+          "kind": "stored_answer_not_shown",
+          "text": "The stored interval (`retention_interval: minutes`, `interval_filler: nothing`) is the stretch between the learning and the final test, which the second phase fills. No hold phase is written; the two stored answers are kept and not shown as rules."
+        },
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The description does not name the final test; the test is taken from the stored answer and from the task. `cycles: learn_to_criterion` is written as a rule of the first phase."
+        }
+      ]
+    },
+    "hedvar_think_no_think__emotional_tnt": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "cycles": true
+        },
+        {
+          "phase": null,
+          "label": "recall or suppress on cue",
+          "material": "The cues one at a time, each marked to recall the partner or to suppress the partner."
+        },
+        {
+          "phase": "take_test",
+          "material": "The cue of every pair.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "kept": [
+        "retention_interval",
+        "interval_filler"
+      ],
+      "gaps": [
+        {
+          "kind": "phase_without_a_name",
+          "text": "The second phase has no phase name: on each cue the participant recalls what was learned or keeps it from coming to mind. The phase is written with no name and a label."
+        },
+        {
+          "kind": "stored_answer_not_shown",
+          "text": "The stored interval (`retention_interval: minutes`, `interval_filler: nothing`) is the stretch between the learning and the final test, which the second phase fills. No hold phase is written; the two stored answers are kept and not shown as rules."
+        },
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The description does not name the final test; the test is taken from the stored answer and from the task. `cycles: learn_to_criterion` is written as a rule of the first phase."
+        }
+      ]
+    },
+    "hedvar_trail_making__original_form": {
+      "rule": null,
+      "phases": [
+        {
+          "phase": "perform_game",
+          "facets": {
+            "sensory_presentation": [
+              "visual_presentation"
+            ],
+            "presented_material": [
+              "numbers"
+            ]
+          },
+          "material": "Numbered circles scattered over a page, to connect in number order (Part A)."
+        },
+        {
+          "phase": "perform_game",
+          "material": "Circles alternately numbered and lettered, to connect in the order 1-A-2-B-3-C and so on (Part B)."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "one_trial_not_settled",
+          "text": "Each part is one timed run through one page, not a stretch of many trials. What one trial is in a series of single steps was deferred on 2026-12-29; the two parts are written as two phases of `perform_game`."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One line of facets is stored for the form. That Part A shows numbers alone is read from the description."
+        },
+        {
+          "kind": "no_named_rule",
+          "text": "No named rule is written for this form: no class of rule chosen so far fits what the player is told to do. The stored rules are shown as they are."
+        }
+      ]
+    },
+    "hedvar_trail_making__oral_trail_making": {
+      "rule": null,
+      "phases": [
+        {
+          "phase": "perform_game",
+          "material": "Nothing is presented: the player counts aloud from 1."
+        },
+        {
+          "phase": "perform_game",
+          "material": "Nothing is presented: the player says numbers and letters alternately, 1-A-2-B and so on."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "one_trial_not_settled",
+          "text": "Each part is one timed run, not a stretch of many trials. What one trial is in a series of single steps was deferred on 2026-12-29; the two parts are written as two phases of `perform_game`."
+        },
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "The stored facet `stimulus_modality: auditory` is kept in both phases although the description says that nothing is presented."
+        },
+        {
+          "kind": "no_named_rule",
+          "text": "No named rule is written for this form: no class of rule chosen so far fits what the player is told to do. The stored rules are shown as they are."
+        }
+      ]
+    },
+    "hedvar_trail_making__color_trails": {
+      "rule": null,
+      "phases": [
+        {
+          "phase": "perform_game",
+          "material": "Circles that carry numbers in two colors, to connect in number order (Trail 1)."
+        },
+        {
+          "phase": "perform_game",
+          "material": "Circles that carry numbers in two colors, to connect in number order while alternating between the two colors (Trail 2)."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "one_trial_not_settled",
+          "text": "Each trail is one timed run through one page, not a stretch of many trials. What one trial is in a series of single steps was deferred on 2026-12-29; the two trails are written as two phases of `perform_game`."
+        },
+        {
+          "kind": "no_named_rule",
+          "text": "No named rule is written for this form: no class of rule chosen so far fits what the player is told to do. The stored rules are shown as they are."
+        }
+      ]
+    },
+    "hedvar_trail_making__comprehensive_trail_making_test_ctmt": {
+      "rule": null,
+      "phases": [
+        {
+          "phase": "perform_game"
+        }
+      ],
+      "order": [
+        {
+          "repeat": [
+            "perform_game_1"
+          ],
+          "cycles": 5
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "format_cannot_say",
+          "text": "The five trails are written as one phase that is run five times. The trails differ from one another - later trails add distractor circles to be passed over and switching between numerals and number words - and a repeat group cannot say that a round differs from the round before. The description does not say which trail adds what."
+        },
+        {
+          "kind": "format_cannot_say",
+          "text": "The number 5 stands where the samples have a stored answer of the rule `cycles`; no stored term says how many times a phase is run."
+        },
+        {
+          "kind": "one_trial_not_settled",
+          "text": "Each trail is one timed run through one page, not a stretch of many trials. What one trial is in a series of single steps was deferred on 2026-12-29."
+        },
+        {
+          "kind": "no_named_rule",
+          "text": "No named rule is written for this form: no class of rule chosen so far fits what the player is told to do. The stored rules are shown as they are."
+        }
+      ]
+    },
+    "hedvar_two_stage_decision__devaluation_manipulation": {
+      "presented": {
+        "perform_game_1": "A pair of first-stage options leading to second-stage pairs.",
+        "update_expectation_1": "The statement that the reward in one second-stage state is now worthless.",
+        "take_test_1": "The first-stage options again."
+      },
+      "answers": {
+        "perform_game_1": [
+          0,
+          1
+        ],
+        "take_test_1": [
+          0
+        ]
+      },
+      "gaps": [
+        {
+          "kind": "one_trial_not_settled",
+          "text": "The second phase is a statement made once, not a stretch of trials; it is written as the stored phase `devaluation`."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "Two answer lines are stored. That only the first choice is asked in the test is read from the description."
+        }
+      ]
+    },
+    "hedvar_ultimatum_game__ultimatum_with_earned_vs_windfall_endowment": {
+      "phases": [
+        {
+          "phase": null,
+          "label": "earning of the sum in a prior task",
+          "answers": "not_written",
+          "run": false
+        },
+        {
+          "phase": "perform_game",
+          "material": "A sum of money, earned in the prior task or given as a windfall, and a proposed split of it."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_without_a_name",
+          "text": "The earning of the sum is not a stored phase and has no phase name. The description does not say what the prior task is."
+        },
+        {
+          "kind": "format_cannot_say",
+          "text": "The sum is earned in one of the two conditions only; in the other it is given. The task file has no way to say that a phase belongs to one condition."
+        }
+      ]
+    },
+    "hedvar_useful_field_of_view__original_form": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "which vehicle, a car or a truck, was shown at the center",
+      "ignored": "the mask that covers the vehicle"
+    },
+    "hedvar_useful_field_of_view__subtest_2_divided_attention": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "which central vehicle was shown and where the car toward the edge was",
+      "ignored": "the mask that covers the display"
+    },
+    "hedvar_useful_field_of_view__subtest_3_selective_attention": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "which central vehicle was shown and where the car toward the edge was",
+      "ignored": "the many triangles scattered over the display"
+    },
+    "hedvar_verb_generation__original_form": {
+      "rule": "identify_each_item",
+      "identified": "a verb that goes with the noun, said aloud as quickly as possible"
+    },
+    "hedvar_verb_generation__covert_verb_generation": {
+      "rule": "identify_each_item",
+      "identified": "a verb that goes with the noun, thought of and not spoken; a key press marks when it has come to mind"
+    },
+    "hedvar_verb_generation__written_verb_generation": {
+      "rule": "identify_each_item",
+      "identified": "a verb that goes with the noun, typed or written"
+    },
+    "hedvar_sensory_masking__original_form": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the brief shape was seen",
+      "ignored": "the mask shown beside the shape just after it"
+    },
+    "hedvar_sensory_masking__phosphene_detection_at_threshold": {
+      "rule": "identify_each_item",
+      "identified": "whether a faint flash of light was seen"
+    },
+    "hedvar_sensory_masking__tms_evoked_phosphene_detection": {
+      "rule": "identify_each_item",
+      "identified": "whether a spot of light, made by a magnetic pulse, was seen"
+    },
+    "hedvar_sensory_masking__pattern_masking_at_threshold": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the brief target was seen",
+      "ignored": "the dense pattern shown at the same place just before or after the target"
+    },
+    "hedvar_sensory_masking__continuous_flash_suppression_threshold": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "when the faint image breaks through, or whether it was there",
+      "ignored": "the flashing pattern shown to the other eye"
+    },
+    "hedvar_sensory_masking__rhythmic_entrainment_detection": {
+      "rule": "identify_each_item",
+      "identified": "whether the faint target was seen",
+      "cued": "nothing about the target: a regular train of flashes comes before it"
+    },
+    "hedvar_sensory_masking__backward_masking_with_attentional_manipulation": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the masked target was seen",
+      "ignored": "the mask that follows the target"
+    },
+    "hedvar_sensory_masking__auditory_backward_masking": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the brief tone was there",
+      "ignored": "the burst of noise that follows the tone"
+    },
+    "hedvar_sensory_masking__masked_tone_detection": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the short tone or burst of noise was heard",
+      "ignored": "the masking sound"
+    },
+    "hedvar_sensory_masking__speech_in_noise": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "what was said",
+      "ignored": "the noise the speech is played in"
+    },
+    "hedvar_sensory_masking__spatial_release_from_masking": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the target sound was heard",
+      "ignored": "the masking sound played from another direction"
+    },
+    "hedvar_visual_search__original_form": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the target is among the shapes or letters of the array",
+      "ignored": "the other items of the array"
+    },
+    "hedvar_visual_search__absent_trials_and_target_present_absent_ratio": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the target is in the array",
+      "ignored": "the other items of the array"
+    },
+    "hedvar_visual_search__multiple_target_search_foraging": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "where each target is, by clicking it",
+      "ignored": "the other items of the display"
+    },
+    "hedvar_visual_search__real_world_naturalistic_search": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "that the named object has been found, by a key press",
+      "ignored": "the rest of the scene"
+    },
+    "hedvar_visual_search__guided_search_variants": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the target is in the display",
+      "ignored": "the other items of the display",
+      "cued": "what the target looks like, told or shown before the display, or a part of the display seen in advance"
+    },
+    "hedvar_visual_search__additional_singleton_paradigm": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "a feature of the target, the item that differs in shape",
+      "ignored": "the other items, among them on some trials one that stands out by its color"
+    },
+    "hedvar_visual_search__adaptive_choice_visual_search": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "one of two targets, of the color the player chooses to look for",
+      "ignored": "the other items of the display"
+    },
+    "hedvar_visual_search__hybrid_search_visual_memory": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether any of the memorized targets is in the display",
+      "ignored": "the other items of the display",
+      "phases": [
+        {
+          "phase": "learn_something",
+          "rules": {
+            "what_is_learned": "material"
+          },
+          "facets": "stored",
+          "material": "A set of possible targets, from a few to a hundred, to memorize.",
+          "run": false
+        },
+        {
+          "phase": "perform_game",
+          "material": "Arrays of items in which any of the memorized targets may appear."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The memorizing before the search is not a stored phase; it is read from the description. How the set is studied, whether it is tested before the search, and how the memorizing is run are not written."
+        }
+      ]
+    },
+    "hedvar_weapons_identification__original_form": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the picture is a weapon or a tool",
+      "ignored": "the Black or White face flashed just before the picture"
+    },
+    "hedvar_weapons_identification__first_person_shooter_task_correll_et_al_2002": {
+      "rule": "identify_ignoring_irrelevant_dimension",
+      "identified": "whether the man holds a gun or a harmless object, by a key press to shoot or not to shoot",
+      "ignored": "everything else about the man in the photograph"
+    },
+    "hedvar_weapons_identification__weapons_task_in_virtual_reality": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the person holds a weapon or a harmless object, by pulling the trigger or holding back",
+      "gaps": [
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "The stored rule `competitor: preceding_prime` says that something shown just before the target favours one response. The description names nothing of the kind, so the phrase `ignored` is not written."
+        }
+      ]
+    },
+    "hedvar_wisconsin_card_sorting__pst_with_volatility": {
+      "answers": {
+        "perform_game_1": [
+          0
+        ],
+        "transfer_1": "not_written"
+      },
+      "gaps": [
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "The stored phases are `acquisition` and `transfer`. The description says the probabilities change partway through training and names no transfer test, so what is presented and what is responded in the second phase are not written."
+        },
+        {
+          "kind": "stored_name_kept",
+          "text": "`transfer` is the stored name of the second phase; its working name is deferred."
+        }
+      ]
+    },
+    "hedvar_prospective_memory__original_form": {
+      "study_material": "The instruction: which cue calls for the different response (such as an animal word), or after how long the response is to be made.",
+      "test_material": "The items of the ongoing task (such as words to rate or to classify), among which the cue occasionally appears.",
+      "gaps": [
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "The hold and the test are one stretch here: the ongoing task, stored as a combined game, runs throughout, and the cue appears within it. They are written as two phases, from the stored rules."
+        },
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "The stored `interval_filler` is `nothing`, although the ongoing task fills the interval. The stored answer is written as stored."
+        }
+      ]
+    },
+    "hedvar_prospective_memory__naturalistic_pm": {
+      "study_material": "The instruction: what to do, and at what time or place.",
+      "test_material": "The time or the place at which the action is to be carried out, in daily life or in a virtual town.",
+      "gaps": [
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "The hold and the test are one stretch here: ordinary activity goes on, and the moment to act comes within it. They are written as two phases, from the stored rules."
+        },
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "The stored `interval_filler` is `nothing`, although ordinary activity fills the interval. The stored answer is written as stored."
+        }
+      ]
+    },
+    "hedvar_source_memory__original_form": {
+      "test_material": "The studied words and new words, shown one at a time."
+    },
+    "hedvar_source_memory__spatial_source_monitoring": {
+      "test_material": "Each studied item."
+    },
+    "hedvar_source_memory__temporal_source_monitoring": {
+      "test_material": "Each studied item."
+    },
+    "hedvar_source_memory__reality_monitoring": {
+      "study_strategy": "generate_item",
+      "test_material": "Each item of either kind.",
+      "gaps": [
+        {
+          "kind": "format_cannot_say",
+          "text": "`study_strategy: generate_item` holds for the items the participant makes up. The other items are seen or heard, which is `attend_to_item`. One answer is written."
+        }
+      ]
+    },
+    "hedvar_source_memory__internal_source_monitoring": {
+      "study_strategy": "generate_item",
+      "test_material": "Each item the participant produced."
+    },
+    "hedvar_source_memory__encoding_task_source_monitoring": {
+      "judged_property": [
+        "item_category",
+        "item_sensory_feature"
+      ],
+      "test_material": "Each studied word.",
+      "gaps": [
+        {
+          "kind": "term_stretched",
+          "text": "The two judgments, pleasantness and letter count, are written as `item_category` and `item_sensory_feature`. A rating of pleasantness on a scale fits `item_category` loosely."
+        }
+      ]
+    },
+    "hedvar_effort_based_decision_making__cognitive_effort_discounting": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "what": "relationship",
+          "material": "The levels of the n-back task, each carried out so that the participant has experienced how hard the level is.",
+          "answers": "not_written"
+        },
+        {
+          "phase": "perform_game"
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The first phase is read from the description ('which the participant has first experienced'). What the participant responds in it is the n-back task, another game, and is not written."
+        },
+        {
+          "kind": "term_stretched",
+          "text": "What is learned in the first phase is how hard each level is; it is written as `what_is_learned: relationship`."
+        },
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "The stored combined game is `produce_movement`, copied as stored; the effort chosen in this form is a level of the n-back task."
+        }
+      ]
+    },
+    "hedvar_effort_based_decision_making__demand_selection": {
+      "gaps": [
+        {
+          "kind": "record_disagrees_with_description",
+          "text": "The stored combined game is `produce_movement`, copied as stored; what follows each choice in this form is a task with switches, not a movement."
+        }
+      ]
+    },
+    "hedvar_metamemory_judgment__original_form": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "Cue-target word pairs."
+        },
+        {
+          "phase": "hold_in_memory"
+        },
+        {
+          "phase": "take_test",
+          "material": "The first word of each pair.",
+          "answers": [
+            0,
+            2
+          ]
+        },
+        {
+          "phase": "take_test",
+          "test_form": "forced_choice",
+          "material": "For each pair that was not recalled, the first word with several alternatives.",
+          "answers": [
+            1
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The second test and its form `forced_choice` are read from the description; one `test_form`, `cued_recall`, is stored."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "The rating of each pair that could not be recalled is written as an extra answer of the first test, where its stored note places it, and not as a phase of its own."
+        }
+      ]
+    },
+    "hedvar_metamemory_judgment__semantic_general_knowledge_feeling_of_knowing": {
+      "phases": [
+        {
+          "phase": "take_test",
+          "facets": "stored",
+          "material": "General-knowledge questions.",
+          "answers": [
+            0,
+            2
+          ]
+        },
+        {
+          "phase": "take_test",
+          "test_form": "forced_choice",
+          "material": "Each question that could not be answered, with several alternatives.",
+          "answers": [
+            1
+          ]
+        }
+      ],
+      "kept": [
+        "study_job",
+        "study_instruction",
+        "retention_interval",
+        "interval_filler",
+        "cycles",
+        "study_and_test"
+      ],
+      "gaps": [
+        {
+          "kind": "stored_answer_not_shown",
+          "text": "The form has no study phase: the participant answers from what was known before the session. The stored rules of studying and of the interval (`study_job`, `study_instruction`, `retention_interval`, `interval_filler`, `cycles`, `study_and_test`) describe nothing in this form; they are kept and not shown as rules."
+        },
+        {
+          "kind": "term_stretched",
+          "text": "Both phases are `take_test`, used here for answers from what the participant knew before the session."
+        },
+        {
+          "kind": "phase_read_from_description",
+          "text": "The second test and its form `forced_choice` are read from the description; one `test_form`, `cued_recall`, is stored."
+        }
+      ]
+    },
+    "hedvar_metamemory_judgment__tip_of_the_tongue_variant": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "Cue-target word pairs."
+        },
+        {
+          "phase": "hold_in_memory"
+        },
+        {
+          "phase": "take_test",
+          "material": "The first word of each pair.",
+          "answers": [
+            0,
+            1,
+            3,
+            4
+          ]
+        },
+        {
+          "phase": "take_test",
+          "test_form": "forced_choice",
+          "material": "The pairs that were not recalled, in a recognition test with several alternatives.",
+          "answers": [
+            2
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The second test and its form `forced_choice` are read from the description and the stored sentence; one `test_form`, `cued_recall`, is stored."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "The rating, the tip-of-the-tongue report and the partial report are written as answers of the first test, where their stored notes place them, and not as a phase of their own."
+        }
+      ]
+    },
+    "hedvar_metamemory_judgment__feeling_of_knowing_with_feedback": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "Cue-target word pairs."
+        },
+        {
+          "phase": "hold_in_memory"
+        },
+        {
+          "phase": "take_test",
+          "material": "The first word of each pair.",
+          "answers": [
+            0,
+            2
+          ]
+        },
+        {
+          "phase": "take_test",
+          "test_form": "forced_choice",
+          "material": "The pairs that were not recalled, in a recognition test with several alternatives, each followed by feedback.",
+          "answers": [
+            1
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The second test and its form `forced_choice` are read from the description and the stored sentence; one `test_form`, `cued_recall`, is stored."
+        },
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The description says the task goes on with more items after each recognition test. Whether the phases repeat as a group is not said, so no repeat is written."
+        }
+      ]
+    },
+    "hedvar_metamemory_judgment__paired_associate_judgment_of_learning": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "phase": "hold_in_memory"
+        },
+        {
+          "phase": "take_test",
+          "material": "The first word of each pair.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "The rating after each pair is written as an extra answer of the learning phase. In some versions the rating comes after a delay; that is said only in the sentences."
+        }
+      ]
+    },
+    "hedvar_metamemory_judgment__aggregate_vs_item_by_item_judgments": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "phase": "hold_in_memory"
+        },
+        {
+          "phase": "take_test",
+          "material": "The first word of each pair.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "The one estimate asked after the whole list is written as an extra answer of the learning phase, asked later (`when: answer_later`), and not as a phase of its own."
+        }
+      ]
+    },
+    "hedvar_metamemory_judgment__self_regulated_study_paradigm": {
+      "phases": [
+        {
+          "phase": "learn_something",
+          "material": "Cue-target word pairs, each followed by a rating.",
+          "answers": [
+            1
+          ]
+        },
+        {
+          "phase": "learn_something",
+          "material": "The pairs the participant chooses to study again, each for as long as the participant chooses."
+        },
+        {
+          "phase": "hold_in_memory"
+        },
+        {
+          "phase": "take_test",
+          "material": "The first word of each pair.",
+          "answers": [
+            0
+          ]
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_read_from_description",
+          "text": "The second learning phase is read from the description. Which pairs the participant chooses, and for how long, is a response of that phase that the stored list of answers does not have; that response is not written."
+        }
+      ]
+    },
+    "hedvar_self_referential_encoding__original_form": {
+      "judged_property": [
+        "item_applies_to_self",
+        "item_applies_to_others",
+        "item_category",
+        "item_sensory_feature"
+      ],
+      "test_material": "Nothing is presented: the words are recalled without a cue."
+    },
+    "hedvar_self_referential_encoding__positive_negative_valence_split": {
+      "test_material": "Nothing is presented: the words are recalled without a cue."
+    },
+    "hedvar_self_referential_encoding__incidental_vs_intentional_encoding": {
+      "test_material": "Nothing is presented: the words are recalled without a cue."
+    },
+    "hedvar_self_referential_encoding__source_memory_for_self_encoded_items": {
+      "judged_property": [
+        "item_applies_to_self",
+        "item_applies_to_others"
+      ],
+      "test_material": "The studied words mixed with new words.",
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The description names a question about a word property and does not say which, so no third entry of `judged_property` is written."
+        }
+      ]
+    },
+    "hedvar_body_ownership_illusion__original_form": {
+      "rule": "identify_each_item",
+      "identified": "how much the rubber hand feels like the player's own, after the two hands are stroked in time or out of time"
+    },
+    "hedvar_body_ownership_illusion__full_body_illusion_body_swap": {
+      "rule": "identify_each_item",
+      "identified": "how much the body of the mannequin feels like the player's own"
+    },
+    "hedvar_body_ownership_illusion__virtual_hand_virtual_body_illusion": {
+      "rule": "identify_each_item",
+      "identified": "how much the virtual hand or body feels like the player's own"
+    },
+    "hedvar_body_ownership_illusion__enfacement_illusion": {
+      "rule": "identify_each_item",
+      "identified": "whether each picture, morphed between the two faces, is the player's own face or the other person's",
+      "phases": [
+        {
+          "phase": null,
+          "label": "stroking of the face",
+          "facets": {
+            "sensory_presentation": [
+              "visual_presentation",
+              "tactile_presentation"
+            ],
+            "presented_material": [
+              "video",
+              "pressure"
+            ]
+          },
+          "material": "The player's face is stroked while a video shows another person's face being stroked, in time or out of time.",
+          "run": false
+        },
+        {
+          "phase": "perform_game",
+          "facets": {
+            "sensory_presentation": [
+              "visual_presentation"
+            ],
+            "presented_material": [
+              "faces"
+            ]
+          },
+          "material": "Pictures morphed between the player's face and the other person's face."
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_without_a_name",
+          "text": "The stroking before the judging is not a stored phase and no phase name chosen so far fits it; it is written as a phase with no name."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "One line of facets is stored for the form. That `tactile`, `video` and `pressure` belong to the stroking and `faces` to the judging is read from the description. How the stroking is run (device, trial structure) is not written."
+        }
+      ]
+    },
+    "hedvar_body_ownership_illusion__somatosensory_rubber_hand_illusion": {
+      "rule": "identify_each_item",
+      "identified": "how much the rubber hand feels like the player's own, with no sight of the hands"
+    },
+    "hedvar_body_ownership_illusion__kinesthetic_mirror_illusion": {
+      "rule": "identify_each_item",
+      "identified": "how much the hidden hand feels as if it moves"
+    },
+    "hedvar_body_ownership_illusion__threat_response_paradigm": {
+      "rule": "identify_each_item",
+      "identified": "how much the rubber hand feels like the player's own",
+      "phases": [
+        {
+          "phase": "perform_game",
+          "facets": {
+            "sensory_presentation": [
+              "visual_presentation",
+              "tactile_presentation"
+            ],
+            "presented_material": [
+              "pressure"
+            ]
+          },
+          "material": "A rubber hand that is stroked in time or out of time with the hidden hand."
+        },
+        {
+          "phase": null,
+          "label": "threat to the rubber hand",
+          "facets": {
+            "sensory_presentation": [
+              "visual_presentation"
+            ],
+            "presented_material": [
+              "real_objects"
+            ]
+          },
+          "material": "The experimenter threatens the rubber hand, for example with a needle or a knife.",
+          "run": false
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phase_without_a_name",
+          "text": "The threat is one event after the illusion, not a stretch with many trials, and no phase name chosen so far fits it; it is written as a phase with no name."
+        },
+        {
+          "kind": "stored_once_placed_by_reading",
+          "text": "The description names no rating. The one stored answer line is placed in the first phase, where the illusion is brought on as in the base form; what is measured in the second phase is a recording, so nothing is written as its response."
+        },
+        {
+          "kind": "game_differs_from_task",
+          "text": "This is one of the eight variations whose game differs from the game of their task (hed-task `MODEL.md:36`). It is written under the game of the task, as stored."
+        }
+      ]
+    },
+    "hedvar_imitation_inhibition__original_form": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "which finger the digit names, by lifting that finger",
+      "ignored": "the video of another person's hand, which lifts the same finger, lifts a different finger or stays still"
+    },
+    "hedvar_imitation_inhibition__kinematic_paradigm_kilner_task": {
+      "rule": null,
+      "gaps": [
+        {
+          "kind": "game_differs_from_task",
+          "text": "This is one of the eight variations whose game differs from the game of their task (hed-task `MODEL.md:36`): the player moves an arm and gives no answer. It is written under the game of the task, as stored."
+        },
+        {
+          "kind": "no_named_rule",
+          "text": "No named rule is written for this form: no class of rule chosen so far fits what the player is told to do. The stored rules are shown as they are."
+        }
+      ]
+    },
+    "hedvar_imitation_inhibition__vocal_stimulus_response_compatibility": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the syllable the player was told to say, said aloud",
+      "ignored": "the syllable heard at the same time, which is the same or different"
+    },
+    "hedvar_imitation_inhibition__controlled_imitation_task_reverse": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "which finger to lift: the finger the instruction names, or on other trials the finger that the hand in the video lifts",
+      "ignored": "on the trials with an instructed movement, the hand in the video",
+      "cued": "whether to imitate the movement seen or to make the instructed movement"
+    },
+    "hedvar_intentional_binding__original_form": {
+      "rule": "identify_each_item",
+      "identified": "where the clock hand was when the player pressed the key, or in other blocks when the tone was heard"
+    },
+    "hedvar_intentional_binding__interval_estimation_method": {
+      "rule": "identify_each_item",
+      "identified": "the time between the key press and the tone, estimated or reproduced"
+    },
+    "hedvar_intentional_binding__involuntary_action_control_tms": {
+      "rule": "identify_each_item",
+      "identified": "the time of the finger movement that the magnetic pulse made, or of the tone"
+    },
+    "hedvar_intentional_binding__social_intentional_binding": {
+      "rule": "identify_each_item",
+      "identified": "the time of another person's key press and of the tone that follows"
+    },
+    "hedvar_intentional_binding__outcome_valence_manipulation": {
+      "rule": "identify_each_item",
+      "identified": "the time of the key press and of its outcome"
+    },
+    "hedvar_rapid_serial_visual_presentation__original_form": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "which one or two letters were in the stream, typed at the end",
+      "ignored": "the digits of the stream"
+    },
+    "hedvar_rapid_serial_visual_presentation__emotion_induced_blindness": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the target picture of the stream",
+      "ignored": "the other pictures of the stream, among them an emotionally arousing one shortly before the target"
+    },
+    "hedvar_rapid_serial_visual_presentation__rapid_scene_categorization": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether a scene of the named category appeared",
+      "ignored": "the other scenes of the stream"
+    },
+    "hedvar_rapid_serial_visual_presentation__rsvp_image_triage_bci": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "that a picture is a target, noted with no press of any kind",
+      "ignored": "the other pictures of the stream"
+    },
+    "hedvar_rapid_serial_visual_presentation__whole_report_rsvp": {
+      "rule": "identify_each_item",
+      "identified": "every item of a short stream of four to eight, reported after the stream"
+    },
+    "hedvar_rapid_serial_visual_presentation__rsvp_with_task_switch": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the name of the first target and whether the second target was present",
+      "ignored": "the other items of the stream"
+    },
+    "hedvar_rapid_serial_visual_presentation__detection_vs_identification": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "whether the second target was there, or which item it was",
+      "ignored": "the other items of the stream"
+    },
+    "hedvar_rapid_serial_visual_presentation__cross_modal_attentional_blink": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the two targets, the first in one sense and the second in another",
+      "ignored": "the other items of the stream"
+    },
+    "hedvar_rapid_serial_visual_presentation__emotional_attentional_blink": {
+      "rule": "identify_ignoring_distractor",
+      "identified": "the two targets, which are emotional words or faces",
+      "ignored": "the other items of the stream"
+    },
+    "hedvar_motor_imagery__with_neurofeedback": {
+      "phases": [
+        {
+          "phase": "perform_for_calibration",
+          "rules": "game"
+        },
+        {
+          "phase": "control_by_own_signals",
+          "rules": "game",
+          "facets": "stored"
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "not_said_by_the_description",
+          "text": "The stored phases are `calibration` and `closed_loop_use`. The description says nothing about the first, so what is presented in it is not written."
+        },
+        {
+          "kind": "phases_differ_from_base_form",
+          "text": "Neither stored phase is the phase `perform_game` that the base form states. The player imagines in both, so the stored rule of the game is written in both."
+        }
+      ]
+    },
+    "hedvar_motor_imagery__cursor_control": {
+      "phases": [
+        {
+          "phase": "control_by_own_signals",
+          "rules": "game",
+          "facets": "stored"
+        }
+      ],
+      "gaps": [
+        {
+          "kind": "phases_differ_from_base_form",
+          "text": "The one stored phase is `closed_loop_use`, written `control_by_own_signals`. The form has no phase `perform_game`, which the base form states."
+        }
+      ]
+    },
+    "hedvar_acceptability_judgment__original_form": {
+      "rule": "identify_each_item",
+      "identified": "whether the sentence is acceptable: grammatical and sensible"
+    },
+    "hedvar_acceptability_judgment__speed_accuracy_tradeoff": {
+      "rule": "identify_each_item",
+      "identified": "whether the sentence is acceptable, at a signal that comes at one of several delays after the sentence ends"
+    },
+    "hedvar_acceptability_judgment__maze": {
+      "rule": "identify_each_item",
+      "identified": "which of two words continues the sentence correctly, at every position of the sentence"
+    }
+  }
+}

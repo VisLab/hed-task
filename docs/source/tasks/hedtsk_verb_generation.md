@@ -7,36 +7,25 @@
 
 The participant sees or hears a concrete noun, such as 'hammer', and produces an associated verb, such as 'hit' or 'pound', saying it, thinking it or writing it. The task needs semantic knowledge, a choice among competing answers and a language production response. It reliably activates the left inferior frontal gyrus (Broca's area) and the anterior cingulate and is one of the most used language tasks in neuroimaging. Response time, accuracy and the typicality of the verbs show how demanding the retrieval is.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: A concrete noun is presented (e.g., HAMMER). Participants generate an associated verb (e.g., 'hit' or 'pound') as quickly as possible. Optional: The same noun list is repeated across blocks until responses become automatic, then a new list is introduced.
-- Compares: Nouns with many competing verb associates against nouns with few, and new nouns against repeated ones.
-- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
-- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a>
-- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
-- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
-- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+**Does:** A concrete noun is presented (e.g., HAMMER). Participants generate an associated verb (e.g., 'hit' or 'pound') as quickly as possible. Optional: The same noun list is repeated across blocks until responses become automatic, then a new list is introduced.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Nouns with many competing verb associates against nouns with few, and new nouns against repeated ones.
 
-- Varies:
-  - Noun imageability and frequency
-  - Number of competing verb associates
-  - Repetition (novel vs. repeated nouns)
-  - Overt vs. covert generation
-  - Task direction (generate a noun for a verb vs. a verb for a noun)
-- Measures:
-  - Response latency
-  - Competition effect (slower for nouns with many associates)
-  - Repetition suppression
-  - FMRI left IFG (Broca's area) activation
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-each-item">identify_each_item</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Varies:** Noun imageability and frequency; Number of competing verb associates; Repetition (novel vs. repeated nouns); Overt vs. covert generation; Task direction (generate a noun for a verb vs. a verb for a noun)
+
+**Measures:** Response latency; Competition effect (slower for nouns with many associates); Repetition suppression; fMRI left IFG (Broca's area) activation
 
 ## Cognitive processes
 
@@ -50,37 +39,37 @@ Every variation of the task is designed to engage:
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 3 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-overt-verb-generation" class="variation-anchor"></div>
 
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+### Overt Verb Generation
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+A concrete noun is shown or heard and the participant says aloud a verb that goes with it, such as 'hit' for 'hammer', as quickly as possible.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-covert-verb-generation"></span>Covert Verb Generation
-  - The verb is thought of but not spoken, and a key press marks when it has come to mind, so that speech movements do not disturb recording in the scanner.
-  - - Compares: Time to a thought verb for nouns with many competing associates against nouns with few.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The verb is not said aloud; a key press marks when the verb has come to mind.
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-* - <span id="variation-overt-verb-generation"></span>Overt Verb Generation
-  - A concrete noun is shown or heard and the participant says aloud a verb that goes with it, such as 'hit' for 'hammer', as quickly as possible.
-  - - Compares: Verbs for nouns with many competing associates against verbs for nouns with few, in speed and choice.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-* - <span id="variation-written-verb-generation"></span>Written Verb Generation
-  - The verb is typed or written instead of spoken.
-  - - Compares: Written verbs for nouns with many competing associates against nouns with few.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-```
+**Compares:** Verbs for nouns with many competing associates against verbs for nouns with few, in speed and choice.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv phase-same"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-each-item">identify_each_item</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: a verb that goes with the noun, said aloud as quickly as possible</div></div></td><td><div><b>Presented:</b> concrete nouns (such as hammer), seen or heard, varying in imageability, frequency and number of competing verb associates.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+<div id="variation-covert-verb-generation" class="variation-anchor"></div>
+
+### Covert Verb Generation
+
+The verb is thought of but not spoken, and a key press marks when it has come to mind, so that speech movements do not disturb recording in the scanner.
+
+**Compares:** Time to a thought verb for nouns with many competing associates against nouns with few.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv phase-same"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-each-item">identify_each_item</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: a verb that goes with the noun, thought of and not spoken; a key press marks when it has come to mind</div></div></td><td><div><b>Presented:</b> concrete nouns (such as hammer), seen or heard, varying in imageability, frequency and number of competing verb associates.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>The verb is not said aloud; a key press marks when the verb has come to mind.</div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+<div id="variation-written-verb-generation" class="variation-anchor"></div>
+
+### Written Verb Generation
+
+The verb is typed or written instead of spoken.
+
+**Compares:** Written verbs for nouns with many competing associates against nouns with few.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv phase-same"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-each-item">identify_each_item</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: a verb that goes with the noun, typed or written</div></div></td><td><div><b>Presented:</b> concrete nouns (such as hammer), seen or heard, varying in imageability, frequency and number of competing verb associates.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-generate">generate</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
 
 ## Key references
 

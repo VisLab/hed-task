@@ -1,0 +1,364 @@
+{
+  "about": "The working terms of the phase form (provisional, 2026-12-30): every name a task page shows that is not a stored name of task_game_defs.json or task_facet_defs.json, with the stored name it stands for and its definition. A definition of null means that the stored definition is used, or, where nothing is stored, that none is written yet. `stored_phases` says how a stored phase is written. `gap_kinds` names the kinds of thing a task page says is not written. See data/README.md.",
+  "terms": [
+    {
+      "key": "phase",
+      "kind": "phase",
+      "question": "Which stretch of the session is this? A phase is a stretch of a session that has many trials in it or extends for some time. A short rest between trials is not a phase.",
+      "values": [
+        {
+          "value": "perform_game",
+          "stored_as": [
+            "acquisition"
+          ],
+          "definition": "The phase in which the game of the task is played; the only phase of most tasks."
+        },
+        {
+          "value": "learn_something",
+          "definition": "The phase in which the player comes to know something new or to be able to do something new."
+        },
+        {
+          "value": "update_expectation",
+          "stored_as": [
+            "extinction",
+            "devaluation"
+          ],
+          "definition": "After a relationship has been learned, something about it is made different, and the player comes to expect something else."
+        },
+        {
+          "value": "hold_in_memory",
+          "definition": "In any game: the player keeps what was learned in an earlier phase until a later phase asks for it. The stretch may be empty or filled with something else to do, and it need not have trials."
+        },
+        {
+          "value": "take_test",
+          "stored_as": [
+            "test"
+          ],
+          "definition": "The player responds from what was learned or kept in an earlier phase, or from what the player knew before the session; nothing new is to be learned."
+        },
+        {
+          "value": "perform_for_calibration",
+          "stored_as": [
+            "calibration"
+          ],
+          "definition": null
+        },
+        {
+          "value": "control_by_own_signals",
+          "stored_as": [
+            "closed_loop_use"
+          ],
+          "definition": null
+        },
+        {
+          "value": "transfer",
+          "stored_as": [
+            "transfer"
+          ],
+          "definition": null,
+          "note": "The stored name; its working name is deferred."
+        }
+      ]
+    },
+    {
+      "key": "what_is_learned",
+      "kind": "phase_rule",
+      "of_phase": "learn_something",
+      "question": "What is the player to keep, find out or get better at?",
+      "values": [
+        {
+          "value": "material",
+          "definition": "Items presented for the player to keep and to give back at a test: words, pictures, a story, pairs of words."
+        },
+        {
+          "value": "relationship",
+          "definition": "How two or more things stand to each other. The player learns it and uses it to expect, to choose, to sort or to find, and does not give it back at a test."
+        },
+        {
+          "value": "skill",
+          "definition": "A movement or another action that the player gets better at by repeating it."
+        }
+      ]
+    },
+    {
+      "key": "what_is_changed",
+      "kind": "phase_rule",
+      "of_phase": "update_expectation",
+      "question": "What about the learned relationship is made different?",
+      "values": [
+        {
+          "value": "outcome_withheld",
+          "definition": "The outcome no longer follows the cue or the response."
+        },
+        {
+          "value": "outcome_worth_less",
+          "definition": "The outcome still follows, but it has been made worth less to the player."
+        },
+        {
+          "value": "outcome_given_freely",
+          "definition": "The outcome comes when the cue or the response has not occurred, whether or not the outcome still follows the cue or the response."
+        }
+      ]
+    },
+    {
+      "key": "rule",
+      "kind": "named_rule",
+      "game": "respond_to_rule",
+      "question": "What is the one rule of the game?",
+      "values": [
+        {
+          "value": "identify_each_item",
+          "definition": "The player reports one feature of each item: what the item is, which class it is in, where it is, how much of a quality it has, or something that goes with the item. Every item is answered, and nothing presented is to be passed over."
+        },
+        {
+          "value": "identify_ignoring_irrelevant_dimension",
+          "definition": "The player reports one feature of each item. Another feature or part of the same item calls for a different response, and is to be ignored."
+        },
+        {
+          "value": "identify_ignoring_distractor",
+          "definition": "The player reports one feature of a target. Something else is presented with the target - in it, beside it, around it, or just before or after it - and the player is not to respond to that other thing. The other thing may call for a different response, may call for none and draw attention away, or may make the target hard to perceive."
+        },
+        {
+          "value": "respond_or_withhold",
+          "definition": "The player presses, speaks or moves for some items and does nothing for the others. Which items are passed over is told by their kind, or by a signal that comes with or just after an item."
+        }
+      ]
+    },
+    {
+      "key": "identified",
+      "kind": "phrase",
+      "game": "respond_to_rule",
+      "question": "What does the player report, about each item or about the target among other things? Where the report is only that an item of a stated kind has come, the phrase says which kind; where the way of reporting matters, the phrase says it."
+    },
+    {
+      "key": "ignored",
+      "kind": "phrase",
+      "game": "respond_to_rule",
+      "question": "What is presented with the item or the target that the player is not to respond to?"
+    },
+    {
+      "key": "withheld",
+      "kind": "phrase",
+      "game": "respond_to_rule",
+      "question": "When is the player to give no response?"
+    },
+    {
+      "key": "cued",
+      "kind": "phrase",
+      "game": "respond_to_rule",
+      "question": "What comes just before the item, and what does it tell the player?"
+    },
+    {
+      "key": "study_strategy",
+      "kind": "rule",
+      "game": "study_then_test",
+      "stored_as": "study_job",
+      "question": null,
+      "values": [
+        {
+          "value": "attend_to_item",
+          "stored_as": [
+            "view"
+          ],
+          "definition": "The player studies the material with no other job."
+        },
+        {
+          "value": "judge_item",
+          "stored_as": [
+            "incidental_judgment",
+            "self_reference_judgment"
+          ],
+          "definition": "The player makes a judgment about each item."
+        },
+        {
+          "value": "carry_out_item",
+          "definition": null
+        },
+        {
+          "value": "generate_item",
+          "definition": null
+        }
+      ]
+    },
+    {
+      "key": "judged_property",
+      "kind": "rule",
+      "game": "study_then_test",
+      "question": "What about the item does the player judge?",
+      "values": [
+        {
+          "value": "item_category",
+          "definition": "Which of two or more given kinds the item belongs to, by what the item means: indoor or outdoor; positive, negative or neutral."
+        },
+        {
+          "value": "item_sensory_feature",
+          "definition": "A feature of the item that the senses take in, whatever the item means: how the item looks, sounds or feels."
+        },
+        {
+          "value": "item_applies_to_self",
+          "stored_as": [
+            "self_reference_judgment"
+          ],
+          "definition": "Whether the item is true of the player."
+        },
+        {
+          "value": "item_applies_to_others",
+          "definition": "Whether the item is true of another person or of other people named in the question."
+        },
+        {
+          "value": "relation_between_items",
+          "definition": "How the items presented together relate to each other."
+        }
+      ]
+    },
+    {
+      "key": "regulation_strategy",
+      "kind": "rule",
+      "game": "regulate_own_state",
+      "stored_as": "method",
+      "question": null
+    },
+    {
+      "key": "sensory_presentation",
+      "kind": "facet",
+      "stored_as": "stimulus_modality",
+      "value_suffix": "_presentation",
+      "question": null
+    },
+    {
+      "key": "presented_material",
+      "kind": "facet",
+      "stored_as": "stimulus_type",
+      "question": null
+    },
+    {
+      "key": "material_batch",
+      "kind": "facet",
+      "stored_as": "studied_material",
+      "stored_kind": "rule",
+      "game": "study_then_test",
+      "question": "How much of the material comes to the player in one presentation?",
+      "values": [
+        {
+          "value": "single_items",
+          "stored_as": [
+            "items",
+            "sequence_order",
+            "items_with_context"
+          ],
+          "definition": "One item."
+        },
+        {
+          "value": "paired_items",
+          "stored_as": [
+            "pairs"
+          ],
+          "definition": "Two items that come together and are presented as a pair."
+        },
+        {
+          "value": "several_items",
+          "stored_as": [
+            "sample_array"
+          ],
+          "definition": "More than one item, in any layout."
+        },
+        {
+          "value": "continuous_episode",
+          "stored_as": [
+            "continuous_episode"
+          ],
+          "definition": "A whole story, talk or film."
+        }
+      ],
+      "not_a_batch": [
+        "sequence_order",
+        "items_with_context"
+      ]
+    },
+    {
+      "key": "io_device",
+      "kind": "facet",
+      "stored_as": "task_io_device",
+      "question": null
+    }
+  ],
+  "stored_phases": {
+    "acquisition": {
+      "phase": "perform_game"
+    },
+    "extinction": {
+      "phase": "update_expectation",
+      "what": "outcome_withheld"
+    },
+    "devaluation": {
+      "phase": "update_expectation",
+      "what": "outcome_worth_less"
+    },
+    "transfer": {
+      "phase": "transfer"
+    },
+    "test": {
+      "phase": "take_test"
+    },
+    "calibration": {
+      "phase": "perform_for_calibration"
+    },
+    "closed_loop_use": {
+      "phase": "control_by_own_signals"
+    }
+  },
+  "gap_kinds": [
+    {
+      "kind": "phase_read_from_description",
+      "definition": "A phase that the stored record does not have is read from the description."
+    },
+    {
+      "kind": "phase_without_a_name",
+      "definition": "A stretch that no phase name fits is written as a phase with a label and no name."
+    },
+    {
+      "kind": "stored_name_kept",
+      "definition": "A phase keeps its stored name, because its working name is deferred."
+    },
+    {
+      "kind": "not_said_by_the_description",
+      "definition": "The description does not say something that a phase needs - what is presented, what the player responds, what is judged - so that line is left out."
+    },
+    {
+      "kind": "one_trial_not_settled",
+      "definition": "What one trial is decides how the form is written, and that is not settled; or a stretch that is one event or one timed run is written as a phase."
+    },
+    {
+      "kind": "stored_once_placed_by_reading",
+      "definition": "One answer line, one line of facets or one rule answer is stored for the whole form; the phase it is written in is read from the description."
+    },
+    {
+      "kind": "record_disagrees_with_description",
+      "definition": "The stored record and the description say different things; the record is written as stored."
+    },
+    {
+      "kind": "format_cannot_say",
+      "definition": "Something true of the form has no place in the task file: two versions of one form, a phase that only one condition has, rounds that differ from one another."
+    },
+    {
+      "kind": "no_named_rule",
+      "definition": "No named rule fits what the player is told to do; the stored rules are shown as they are."
+    },
+    {
+      "kind": "game_differs_from_task",
+      "definition": "The form plays another game than its task; it is written under the game of the task, as stored."
+    },
+    {
+      "kind": "term_stretched",
+      "definition": "A term is used a little outside its definition, or is borrowed from another game."
+    },
+    {
+      "kind": "phases_differ_from_base_form",
+      "definition": "The form does not have a phase that the base form states."
+    },
+    {
+      "kind": "stored_answer_not_shown",
+      "definition": "A stored answer is said by the structure, or has no place among the phases as written; the answer is kept and not shown as a rule."
+    }
+  ]
+}

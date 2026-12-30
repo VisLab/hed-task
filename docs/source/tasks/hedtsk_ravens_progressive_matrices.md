@@ -7,34 +7,25 @@
 
 The participant sees a grid of figures with one part missing and picks, from several alternatives, the piece that completes it. The figures change from cell to cell according to hidden rules, such as shape, size, color, orientation or number, and later items require more rules to be combined. Finding the rules and applying them to the missing cell takes abstract reasoning, and the number of items solved is a standard, culture-reduced measure of fluid intelligence.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: A grid of figures is shown with one part missing, together with a set of alternatives. The participant finds the rules that govern the figures and picks the alternative that completes the grid.
-- Compares: Items that combine more or harder rules against items with fewer or easier rules (an ability test: the score is compared across people).
-- Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
-- What is produced: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one answer</a>
-- Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
-- Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
-- What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-hidden-rule">hidden rule</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-number-of-rules">number of rules</a>
+**Does:** A grid of figures is shown with one part missing, together with a set of alternatives. The participant finds the rules that govern the figures and picks the alternative that completes the grid.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Items that combine more or harder rules against items with fewer or easier rules (an ability test: the score is compared across people).
 
-- Varies:
-  - Number of relational rules to integrate
-  - Rule types (distribution of values, quantitative progression, figure addition)
-  - Number of response options
-  - Administration format (computerized adaptive vs. fixed item order)
-  - Time limit (strict overall limit vs. untimed)
-- Measures:
-  - Number correct (raw score, often converted to IQ-scale)
-  - Accuracy by item difficulty
-  - Response time
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-number-of-rules">number_of_rules</a></div></td></tr></table>
+
+**Varies:** Number of relational rules to integrate; Rule types (distribution of values, quantitative progression, figure addition); Number of response options; Administration format (computerized adaptive vs. fixed item order); Time limit (strict overall limit vs. untimed)
+
+**Measures:** Number correct (raw score, often converted to IQ-scale); Accuracy by item difficulty; Response time
 
 ## Cognitive processes
 
@@ -48,38 +39,37 @@ Every variation of the task is designed to engage:
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 3 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-standard-progressive-matrices" class="variation-anchor"></div>
 
-- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract patterns</a>
+### Standard Progressive Matrices
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+Printed items of rising difficulty each show a 3x3 pattern with one cell missing. The participant chooses the piece that completes it from a set of alternatives and marks it on paper, with or without an overall time limit.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-colored-progressive-matrices-cpm"></span>Colored Progressive Matrices (CPM)
-  - A shorter and easier set of 36 printed items with colored backgrounds, made for children, older adults and patients; the participant chooses the missing piece and marks it on paper.
-  - - Compares: Correct answers on harder items against easier items, across people.
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>, <a href="vocabulary.html#facet-designed-for-older-adults">older adults</a>, <a href="vocabulary.html#facet-designed-for-patients">patients</a>
-* - <span id="variation-computerized-adaptive-version"></span>Computerized Adaptive Version
-  - The items are shown on a computer and the next item is chosen from the answers so far, so that fewer items are needed to find the participant's level; the participant picks the answer with a key.
-  - - Compares: Correct answers on harder items against easier items, with item difficulty adapted to each person.
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-* - <span id="variation-standard-progressive-matrices"></span>Standard Progressive Matrices
-  - Printed items of rising difficulty each show a 3x3 pattern with one cell missing. The participant chooses the piece that completes it from a set of alternatives and marks it on paper, with or without an overall time limit.
-  - - Compares: Correct answers on items that combine more rules against items with fewer, across people.
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-```
+**Compares:** Correct answers on items that combine more rules against items with fewer, across people.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one_answer</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-hidden-rule">hidden_rule</a></div></td><td><div><b>Presented:</b> printed 3x3 matrices of geometric patterns with one cell missing and a set of alternatives to choose from.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract_patterns</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-writing-device">writing_device</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-colored-progressive-matrices-cpm" class="variation-anchor"></div>
+
+### Colored Progressive Matrices (CPM)
+
+A shorter and easier set of 36 printed items with colored backgrounds, made for children, older adults and patients; the participant chooses the missing piece and marks it on paper.
+
+**Compares:** Correct answers on harder items against easier items, across people.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one_answer</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-hidden-rule">hidden_rule</a></div></td><td><div><b>Presented:</b> printed 3x3 colored matrices with one cell missing and a set of alternatives to choose from.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract_patterns</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-writing-device">writing_device</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-designed-for">designed_for</a>: <a href="vocabulary.html#facet-designed-for-children">children</a>, <a href="vocabulary.html#facet-designed-for-older-adults">older_adults</a>, <a href="vocabulary.html#facet-designed-for-patients">patients</a></div></td></tr></table>
+
+<div id="variation-computerized-adaptive-version" class="variation-anchor"></div>
+
+### Computerized Adaptive Version
+
+The items are shown on a computer and the next item is chosen from the answers so far, so that fewer items are needed to find the participant's level; the participant picks the answer with a key.
+
+**Compares:** Correct answers on harder items against easier items, with item difficulty adapted to each person.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one_answer</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-hidden-rule">hidden_rule</a></div></td><td><div><b>Presented:</b> on-screen 3x3 matrices of geometric patterns with one cell missing and a set of alternatives, with the next item chosen by the answers so far.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-abstract-patterns">abstract_patterns</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
 
 ## Studies compared with this task
 

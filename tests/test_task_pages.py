@@ -1,6 +1,10 @@
-"""Tests of the task pages and the two task listings of src/generators/task_pages.py."""
+"""Tests of the task pages and the listings: src/generators/task_pages.py and phase_form_pages.py.
 
-import copy
+The sections "Base form" and "Variations" of a task page are the phase form, which is
+provisional (2026-12-30); the tests here hold what the pages show, not what a form should be.
+"""
+
+import re
 import sys
 import tempfile
 import unittest
@@ -9,13 +13,14 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
-from generators import task_pages  # noqa: E402
+import phase_form  # noqa: E402
+from generators import phase_form_pages, task_pages, vocabulary_pages  # noqa: E402
 from generators.utils import load_json, variation_anchor  # noqa: E402
-from paper_models import Vocabulary  # noqa: E402
 
 DATA_DIR = ROOT / "data"
 STROOP = "hedtsk_stroop"
 AX_CPT = "hedtsk_ax_continuous_performance"
+PAVLOVIAN = "hedtsk_pavlovian_conditioning"
 # Two NEMAR links of the Stroop task: one from a task model, one guessed.
 DATASETS = [
     {
@@ -30,90 +35,42 @@ DATASETS = [
 
 
 class TaskPagesTestCase(unittest.TestCase):
-    """The games of the catalog, and the pages written from them."""
+    """The phase form of the catalog, and the pages written from it."""
 
     @classmethod
     def setUpClass(cls):
-        cls.tasks = sorted(load_json(DATA_DIR / "task_details.json"), key=lambda t: t["canonical_name"])
+        stored = load_json(DATA_DIR / "task_details.json")
+        cls.tasks = sorted(stored, key=lambda t: t["canonical_name"])
         cls.by_id = {t["hedtsk_id"]: t for t in cls.tasks}
         cls.game_defs = load_json(DATA_DIR / "task_game_defs.json")
-        cls.names = {t["hedtsk_id"]: t["canonical_name"] for t in cls.tasks}
-        cls.games = task_pages._Games(Vocabulary(DATA_DIR), cls.game_defs, cls.names)
+        cls.facets = load_json(DATA_DIR / "task_facet_defs.json")["facets"]
+        converter = phase_form.load(DATA_DIR)
+        cls.files = phase_form.task_files(converter, stored)
+        cls.phase = phase_form_pages.PhasePages(cls.files, cls.game_defs, cls.facets, converter.defs)
         processes = {p["process_id"]: p for p in load_json(DATA_DIR / "process_details.json")["processes"]}
         families = {
             m["family_id"]: {"name": m["family_id"], "family_id": m["family_id"]} for t in cls.tasks for m in t["families"]
         }
         cls.pages = {}
         with tempfile.TemporaryDirectory() as tmp:
-            tasks_dir = Path(tmp)
+            tasks_dir = Path(tmp) / "tasks"
             task_pages._write_alphabetical(tasks_dir, cls.tasks)
-            task_pages._write_by_base_task(tasks_dir, cls.tasks, cls.game_defs, cls.games)
+            cls.n_large = phase_form_pages.generate(Path(tmp), cls.phase)
             cls.a_to_z = (tasks_dir / "tasks_alphabetically.md").read_text(encoding="utf-8")
-            cls.by_task = (tasks_dir / "by_base_task.md").read_text(encoding="utf-8")
-            for tid in (STROOP, AX_CPT):
+            cls.base_tasks = (tasks_dir / "by_base_task.md").read_text(encoding="utf-8")
+            cls.catalog = (tasks_dir / "phase_form.md").read_text(encoding="utf-8")
+            cls.not_written = (tasks_dir / "not_written.md").read_text(encoding="utf-8")
+            cls.game_pages = {p.stem: p.read_text(encoding="utf-8") for p in (tasks_dir / "games").glob("*.md")}
+            for tid in (STROOP, AX_CPT, PAVLOVIAN):
                 task = cls.by_id[tid]
                 fam = families[task["families"][0]["family_id"]]
-                task_pages._write_task_page(
-                    tasks_dir, task, fam, families, processes, {}, {}, {}, cls.game_defs, cls.names, [], cls.games, DATASETS
-                )
+                task_pages._write_task_page(tasks_dir, task, fam, families, processes, {}, {}, {}, [], DATASETS, cls.phase)
                 cls.pages[tid] = (tasks_dir / f"{tid}.md").read_text(encoding="utf-8")
 
-    def test_a_variation_shows_its_own_settings_beside_those_of_the_task(self):
-        task = copy.deepcopy(self.by_id[AX_CPT])
-        task["settings"] = ["target_probability"]
-        for variation in task["variants"]:
-            variation.pop("settings", None)
-        task["variants"][0]["settings"] = ["session_duration"]
-        page = task_pages._variations_section(task, task["variants"], {}, {}, self.names, self.games)
-        self.assertEqual(page.count("setting-session-duration"), 1)
-        self.assertNotIn("setting-target-probability", page)
-
-    def test_a_variation_shows_an_answer_that_differs_from_one_the_base_form_states(self):
-        shown = 0
-        for task in self.tasks:
-            base = task_pages._stated_parts(task)
-            page = task_pages._variations_section(task, task["variants"], {}, {}, self.names, self.games)
-            for variation in task["variants"]:
-                row = page.split(f'<span id="{variation_anchor(variation["name"])}"></span>')[1].split("\n* - ")[0]
-                for part, value in task_pages._stated_parts(variation).items():
-                    if part[0] in ("settings", "answers") or part not in base or task_pages._same(value, base[part]):
-                        continue
-                    with self.subTest(task=task["hedtsk_id"], variation=variation["name"], part=part):
-                        self.assertIn(task_pages._part_line(part, value, task["game_type"], self.names), row)
-                        shown += 1
-        self.assertGreater(shown, 0)
-
-    def test_only_the_variation_that_departs_from_the_base_form_shows_the_rule(self):
-        task = self.by_id["hedtsk_dictator_game"]
-        page = task_pages._variations_section(task, task["variants"], {}, {}, self.names, self.games)
-        self.assertEqual(page.count("- Other player move: "), 1)
-        row = page.split(f'<span id="{variation_anchor("Double Dictator")}"></span>')[1].split("\n* - ")[0]
-        self.assertIn('other-player-move-same-choice">same choice</a>', row)
-        questions = task_pages._Questions(self.game_defs)
-        base_form = task_pages._task_section(task, task["variants"], questions, self.names, self.games)
-        self.assertIn("unless its row below gives another answer", base_form)
-        self.assertNotIn("unless its row below", self.pages[STROOP])
-
-    def row(self, tid: str, name: str) -> str:
-        """Return the table row of one variation on a task page."""
-        return self.pages[tid].split(f'<span id="{variation_anchor(name)}"></span>')[1].split("* - ")[0]
-
-
-class TestGames(TaskPagesTestCase):
-    def test_a_delivery_change_plays_the_base_game(self):
-        self.assertEqual(self.games.changes("hedvar_stroop__manual_button_press_stroop", STROOP, False), [])
-
-    def test_a_rule_change_is_named_against_the_base(self):
-        changes = self.games.changes("hedvar_stroop__counting_stroop", STROOP, linked=False)
-        self.assertEqual(changes, ["rule asks: count (base: classify)"])
-
-    def test_stroop_shares_its_base_game(self):
-        # Until the base forms are compared by what they state, a task's base game is the
-        # game of its original form (Color-Word Stroop), which the Simon task also plays.
-        self.assertEqual(self.games.same_base_game(STROOP), ["hedtsk_simon"])
-
-    def test_no_variant_has_a_stored_kind(self):
-        self.assertFalse(any("kind" in v for t in self.tasks for v in t.get("variants", [])))
+    def section(self, tid: str, name: str) -> str:
+        """Return the section of one variation on a task page, from its anchor to the next one."""
+        start = f'<div id="{variation_anchor(name)}" class="variation-anchor"></div>'
+        return self.pages[tid].split(start)[1].split('<div id="variation-')[0].split("\n## ")[0]
 
 
 class TestTaskPage(TaskPagesTestCase):
@@ -123,36 +80,76 @@ class TestTaskPage(TaskPagesTestCase):
         self.assertNotIn("`hedtsk_", page)
         self.assertNotIn("HED task ID", page)
 
-    def test_the_base_form_is_bullets_of_the_variation_column_form(self):
-        section = self.pages[STROOP].split("## Base form")[1].split("## ")[0]
-        self.assertIn("- Compares: Trials on which the ignored part", section)
-        self.assertIn("- Competitor: Depends on the variation\n", section)
-        self.assertIn(
-            '- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>', section
-        )
-        self.assertNotIn("- Reference:", section)  # its value is "none" in every variation
-        self.assertIn("- Measures:\n  - Interference:", section)
+    def test_the_page_says_once_that_the_phase_form_is_provisional(self):
+        self.assertEqual(self.pages[STROOP].count(phase_form_pages.PROVISIONAL_LINE), 1)
+        self.assertLess(self.pages[STROOP].index(phase_form_pages.PROVISIONAL_LINE), self.pages[STROOP].index("## Base form"))
 
-    def test_the_original_form_is_a_row_like_the_others(self):
-        self.assertIn("Color words (RED, BLUE) are printed", self.row(STROOP, "Color-Word Stroop"))
+    def test_the_base_form_is_a_table_of_phases(self):
+        section = self.pages[STROOP].split("## Base form")[1].split("\n## ")[0]
+        self.assertIn("**Compares:** Trials on which the ignored part", section)
+        self.assertIn("<th>Phase</th><th>Game information</th><th>Additional information</th>", section)
+        self.assertIn('1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a>', section)
+        self.assertIn('<a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a>', section)
+        self.assertIn('<tr class="phase-all"><td>Whole task</td>', section)
+        self.assertIn("**Measures:** Interference", section)
+        self.assertEqual(section.count('<table class="phase-form">'), 1)
 
-    def test_what_every_variation_has_is_said_once(self):
-        intro = self.pages[STROOP].split("## Variations")[1].split("```")[0]
-        self.assertIn("Every variation listed here also has, beyond the base form:", intro)
-        self.assertIn("fixed time trials", intro)
-        self.assertNotIn("fixed time trials", self.row(STROOP, "Counting Stroop"))
+    def test_a_table_is_one_block_of_html_with_no_blank_line_in_it(self):
+        for page in self.pages.values():
+            tables = [line for line in page.splitlines() if '<table class="phase-form">' in line]
+            self.assertTrue(tables)
+            for line in tables:
+                self.assertTrue(line.startswith('<table class="phase-form">'))
+                self.assertTrue(line.endswith(("</table>", "</details>")))
 
-    def test_a_row_gives_its_own_value_of_what_differs(self):
-        row = self.row(STROOP, "Counting Stroop")
-        self.assertIn("- Compares: Number words that name another count against neutral words.", row)
-        self.assertIn('rule-respond-to-rule-rule-asks-count">count</a>', row)
-        self.assertIn("Also engages:", row)
+    def test_no_json_is_on_the_page(self):
+        for page in self.pages.values():
+            self.assertNotIn('"phases": [', page)
+            self.assertNotIn("```json", page)
 
-    def test_no_sentence_on_which_variations_play_the_same_game(self):
-        self.assertNotIn("How the variations differ as games", self.pages[STROOP])
+    def test_each_variation_is_a_section_of_its_own_in_the_stored_order(self):
+        for tid, page in self.pages.items():
+            names = [v["name"] for v in self.by_id[tid]["variants"]]
+            part = page.split("## Variations")[1].split("\n## ")[0]
+            self.assertEqual(re.findall(r"^### (.+)$", part, flags=re.M), names)
+            for name in names:
+                anchor = f'<div id="{variation_anchor(name)}" class="variation-anchor"></div>\n\n### {name}\n'
+                self.assertEqual(page.count(anchor), 1, name)
+
+    def test_the_original_form_is_a_section_like_the_others(self):
+        self.assertIn("Color words (RED, BLUE) are printed", self.section(STROOP, "Color-Word Stroop"))
+
+    def test_a_variation_is_written_in_full(self):
+        section = self.section(STROOP, "Counting Stroop")
+        self.assertIn("**Compares:** Number words that name another count against neutral words.", section)
+        self.assertIn("<b>Presented:</b>", section)
+        self.assertIn("<b>Responds:</b>", section)
+        self.assertIn("<td>Whole task</td>", section)
+        self.assertIn("**Also engages:**", section)
+
+    def test_a_line_that_is_the_same_as_in_the_base_form_is_marked(self):
+        section = self.section(PAVLOVIAN, "Differential Fear Conditioning")
+        same = '<div class="kv phase-same"><a href="vocabulary.html#rule-undergo-conditioning-link-told">link_told</a>'
+        self.assertIn(same, section)
+        self.assertIn('<td class="kv phase-same">1. ', section)
+
+    def test_a_line_that_differs_shows_the_answer_of_the_base_form(self):
+        section = self.section(PAVLOVIAN, "Contextual Conditioning")
+        self.assertIn('what-is-paired-setting">setting</a> <span class="phase-was">(base form: <a href=', section)
+        self.assertIn('what-is-paired-cue-against-control">cue_against_control</a>)</span>', section)
+
+    def test_a_phase_the_variation_adds_is_marked_in_words(self):
+        section = self.section(PAVLOVIAN, "Differential Fear Conditioning")
+        self.assertIn('working-phase-update-expectation">update_expectation</a> <span class="phase-was">added</span>', section)
+
+    def test_what_is_not_written_is_in_a_box(self):
+        section = self.section(PAVLOVIAN, "Contextual Conditioning")
+        self.assertIn('<div class="phase-gaps"><b>Not written yet.</b> The stored phases are', section)
+        self.assertNotIn("phase-gaps", self.section(PAVLOVIAN, "Differential Fear Conditioning"))
 
     def test_processes_are_listed_once(self):
         self.assertEqual(self.pages[STROOP].count("## Cognitive processes"), 1)
+        self.assertLess(self.pages[STROOP].index("## Cognitive processes"), self.pages[STROOP].index("## Variations"))
 
     def test_datasets_from_task_models_come_before_guesses(self):
         part = self.pages[STROOP].split("### Datasets")[1]
@@ -162,28 +159,85 @@ class TestTaskPage(TaskPagesTestCase):
         self.assertLess(part.index("Second [pilot]"), part.index("not yet checked"))
         self.assertLess(part.index("not yet checked"), part.index("on000001"))
 
-    def test_a_task_with_one_variation_has_a_one_row_table_without_differences(self):
+    def test_a_task_with_one_variation_has_one_section(self):
         page = self.pages[AX_CPT]
         self.assertEqual(len(self.by_id[AX_CPT]["variants"]), 1)
-        self.assertIn("* - Variation\n  - Description\n* - ", page)
-        self.assertNotIn("Variation differences", page)
+        self.assertIn("The one variation follows, written in full.", page)
+        self.assertEqual(page.count('<table class="phase-form">'), 2)
+
+    def test_no_variant_has_a_stored_kind(self):
+        self.assertFalse(any("kind" in v for t in self.tasks for v in t.get("variants", [])))
+
+
+class TestTerms(TaskPagesTestCase):
+    def test_every_term_of_a_table_links_to_the_vocabulary_or_is_listed_as_not_defined(self):
+        terms = self.phase.terms
+        vocabulary = vocabulary_pages._vocabulary(self.game_defs, self.facets, self.phase)
+        ids = set(re.findall(r'<span id="([^"]+)"></span>', vocabulary))
+        ids |= {"game-types", "settings", "ways-of-combining-games"}  # the headings a key links to
+        self.assertGreater(len(terms.uses), 300)
+        self.assertLessEqual(set(terms.uses), ids)
+        for key, value in list(terms.no_entry) + list(terms.no_definition):
+            shown = f"`{key}`" if value is None else f"`{key}`: `{value}`"
+            self.assertIn(shown, self.not_written)
+
+    def test_a_working_name_stands_beside_the_stored_name(self):
+        page = vocabulary_pages._vocabulary(self.game_defs, self.facets, self.phase)
+        section = page.split("## Working names of the phase form\n")[1]
+        row = next(line for line in section.splitlines() if 'id="working-phase-update-expectation"' in line)
+        self.assertIn('<a href="#phase-extinction">`extinction`</a>', row)
+        self.assertIn("3 tasks, 12 variations; e.g. <a href=", row)
+        row = next(line for line in section.splitlines() if 'id="working-study-strategy-carry-out-item"' in line)
+        self.assertIn("no written definition", row)
+        self.assertIn("one task only", row)
+
+    def test_a_stored_name_says_under_which_working_name_it_is_shown(self):
+        page = vocabulary_pages._vocabulary(self.game_defs, self.facets, self.phase)
+        row = next(line for line in page.splitlines() if '<span id="phase-extinction"></span>' in line)
+        self.assertIn('shown as <a href="#working-phase-update-expectation">update_expectation</a>', row)
+
+    def test_without_the_phase_form_the_vocabulary_page_has_no_count(self):
+        page = vocabulary_pages._vocabulary(self.game_defs, self.facets)
+        self.assertNotIn("In use", page)
+        self.assertNotIn("Working names of the phase form", page)
+
+    def test_a_borrowed_rule_links_to_the_game_that_defines_it(self):
+        anchor, defined = self.phase.terms.target("undergo_conditioning", "retention_interval", "hours_or_days")
+        self.assertEqual(anchor, "rule-study-then-test-retention-interval-hours-or-days")
+        self.assertTrue(defined)
+
+    def test_two_lists_of_the_same_names_are_the_same_answer_in_any_order(self):
+        tables = phase_form_pages._Tables(self.phase.terms, "respond_to_rule", {})
+        base = {"emotional_aspect": ["explicit_emotion_task", "emotional_stimuli"]}
+        line = tables.from_base("emotional_aspect", ["emotional_stimuli", "explicit_emotion_task"], base)
+        self.assertIn('class="kv phase-same"', line)
+        self.assertEqual(tables.differs, [])
+        line = tables.from_base("emotional_aspect", ["emotional_stimuli"], base)
+        self.assertIn("(base form: ", line)
+        self.assertEqual(len(tables.differs), 1)
+
+    def test_a_term_with_no_entry_is_plain_text(self):
+        self.assertEqual(self.phase.terms.link("respond_to_rule", "no_such_term"), "<code>no_such_term</code>")
 
 
 class TestListings(TaskPagesTestCase):
-    def test_a_to_z_has_one_line_per_task_and_variant(self):
+    def test_a_to_z_has_one_line_per_task_and_variation(self):
         n = len(self.tasks) + sum(len(t.get("variants", [])) for t in self.tasks)
         self.assertEqual(sum(1 for line in self.a_to_z.splitlines() if line.startswith("- ")), n)
+        self.assertTrue(self.a_to_z.startswith("# Tasks alphabetically\n"))
 
-    def test_a_to_z_links_a_variation_to_its_row_by_name(self):
+    def test_a_to_z_links_a_variation_to_its_section_by_name(self):
         self.assertIn(f'href="{STROOP}.html#variation-counting-stroop"', self.a_to_z)
 
-    def test_by_base_task_has_a_section_per_task(self):
-        self.assertEqual(sum(1 for line in self.by_task.splitlines() if line.startswith("### ")), len(self.tasks))
-
-    def test_by_base_task_describes_the_base_game(self):
-        section = self.by_task.split("### [Simon](")[1].split("### ")[0]
-        self.assertIn("Base game `respond_to_rule[competitor=irrelevant_dimension]`", section)
-        self.assertIn("*What competes with the correct response?*", section)
+    def test_the_index_of_base_tasks_has_one_row_per_task_under_its_letter(self):
+        rows = [line for line in self.base_tasks.splitlines() if line.startswith("| [")]
+        self.assertEqual(len(rows), len(self.tasks))
+        letters = re.findall(r"^## (.+)$", self.base_tasks, flags=re.M)
+        self.assertEqual(letters, sorted(set(letters)))
+        row = next(line for line in rows if line.startswith("| [Pavlovian Conditioning]("))
+        self.assertIn(f"]({PAVLOVIAN}.md) | [Undergo conditioning](games/undergo_conditioning.md) | ", row)
+        self.assertTrue(row.endswith(">perform_game</a> | 10 | 8 |"), row)
+        self.assertNotIn("Base game `", self.base_tasks)
 
     def test_first_sentence_skips_abbreviations(self):
         text = "Pictures, e.g. faces, are shown. A second sentence follows."
@@ -191,6 +245,42 @@ class TestListings(TaskPagesTestCase):
 
     def test_variation_anchor_is_made_from_the_name(self):
         self.assertEqual(variation_anchor("Manual (Button-Press) Stroop"), "variation-manual-button-press-stroop")
+
+
+class TestTheCatalogInTheLarge(TaskPagesTestCase):
+    def test_there_is_a_page_for_each_game_that_has_a_task(self):
+        used = {t["game_type"] for t in self.tasks}
+        self.assertEqual(set(self.game_pages), used)
+        self.assertEqual(self.n_large, 3 + len(used))
+        for game in self.game_defs["game_types"]:
+            link = f"[{game['name']}](games/{game['game_type']}.md)"
+            self.assertEqual(link in self.catalog, game["game_type"] in used, game["game_type"])
+
+    def test_the_catalog_counts_every_task_and_variation(self):
+        n = sum(len(t["variants"]) for t in self.tasks)
+        row = next(line for line in self.catalog.splitlines() if line.startswith("| All games |"))
+        cells = [c.strip() for c in row.strip("|").split("|")]
+        self.assertEqual(cells[1:3], [str(len(self.tasks)), str(n)])
+        self.assertEqual(int(cells[3]) + int(cells[4]), n)
+
+    def test_a_game_page_counts_how_the_variations_stand_to_the_base_form(self):
+        page = self.game_pages["undergo_conditioning"]
+        row = next(line for line in page.splitlines() if line.startswith("| [Pavlovian Conditioning]("))
+        self.assertTrue(row.endswith(" | 10 | 0 | 10 | 0 | 8 |"), row)
+        departs = page.split("## Variations that depart from their base form")[1]
+        self.assertIn("10 variations of 10", departs)
+        self.assertIn("1 phase added", departs)
+        self.assertIn("(base form: ", departs)
+
+    def test_what_is_not_written_counts_every_gap_sentence(self):
+        kinds = load_json(DATA_DIR / "task_phase_defs.json")["gap_kinds"]
+        section = self.not_written.split("## Gaps by kind")[1].split("\n## ")[0]
+        rows = [line for line in section.splitlines() if line.startswith("| `")]
+        self.assertEqual(len(rows), len(kinds))
+        sentences = sum(len(v.get("gaps", [])) for f in self.files for v in f["variations"])
+        self.assertEqual(sum(int(r.split("|")[3]) for r in rows), sentences)
+        for row in rows:
+            self.assertIn(".html#variation-", row)
 
 
 if __name__ == "__main__":

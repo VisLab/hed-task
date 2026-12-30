@@ -7,35 +7,25 @@
 
 Discs or balls stand on pegs in a start arrangement, and the participant moves them one at a time, under the puzzle's rules (such as limited room on a peg, or never placing a larger disc on a smaller one), to reach a goal arrangement in as few moves as possible. Problems that need more moves are compared with problems that need fewer. The time spent before the first move and the moves made beyond the minimum show how the solution is planned.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Discs or balls stand on pegs in a start arrangement, and a goal arrangement is shown or stated. The participant moves them one at a time, under the puzzle's rules, to reach the goal in as few moves as possible.
-- Compares: Problems that need more moves against problems that need fewer.
-- Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
-- What is produced: <a href="vocabulary.html#rule-solve-problem-what-is-produced-move-sequence">move sequence</a>
-- Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
-- Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
-- What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-plan-to-goal">plan to goal</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-set-size">set size</a>
+**Does:** Discs or balls stand on pegs in a start arrangement, and a goal arrangement is shown or stated. The participant moves them one at a time, under the puzzle's rules, to reach the goal in as few moves as possible.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Problems that need more moves against problems that need fewer.
 
-- Varies:
-  - Problem difficulty (minimum moves: 2-7)
-  - Number of discs
-  - Time constraints
-  - One-touch (planning only) vs. execution versions
-- Measures:
-  - Number of problems solved in minimum moves
-  - Excess moves
-  - Planning time (first-move latency)
-  - Total solution time
-  - Number of moves
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-move-sequence">move_sequence</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-plan-to-goal">plan_to_goal</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-set-size">set_size</a></div></td></tr></table>
+
+**Varies:** Problem difficulty (minimum moves: 2-7); Number of discs; Time constraints; One-touch (planning only) vs. execution versions
+
+**Measures:** Number of problems solved in minimum moves; Excess moves; Planning time (first-move latency); Total solution time; Number of moves
 
 ## Cognitive processes
 
@@ -49,48 +39,61 @@ Every variation of the task is designed to engage:
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 5 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-tower-of-london" class="variation-anchor"></div>
 
-- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
+### Tower of London
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+Colored beads stand on three pegs of different lengths, in a start arrangement, and a picture shows the goal arrangement. The participant moves one bead at a time, never more than a peg can hold, to reach the goal in as few moves as possible; problems need from 2 to 7 moves.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-computerized-vs-physical-versions"></span>Computerized vs. Physical Versions
-  - The beads and pegs are shown on a screen and moved with the mouse instead of being handled; the problems themselves are the same as with the physical set.
-  - - Compares: Problems that need more moves against problems that need fewer, on a screen against with physical pieces.
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-* - <span id="variation-tower-of-hanoi"></span>Tower of Hanoi
+**Compares:** Problems that need more moves against problems that need fewer.
 
-    Cognitive Atlas: [Tower of Hanoi](https://www.cognitiveatlas.org/task/id/trm_4da87e7282f92)
-  - Disks of different sizes are stacked on one of three pegs. The participant moves all of them to another peg, one at a time, without ever putting a larger disk on a smaller one, in as few moves as possible.
-  - - Compares: Puzzles with more disks, which need more moves, against puzzles with fewer disks.
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-* - <span id="variation-tower-of-london"></span>Tower of London
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-move-sequence">move_sequence</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-plan-to-goal">plan_to_goal</a></div></td><td><div><b>Presented:</b> colored beads on three pegs, in a start configuration and a goal configuration.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
 
-    Cognitive Atlas: [Tower of London](https://www.cognitiveatlas.org/task/id/trm_4da87e439c411)
-  - Colored beads stand on three pegs of different lengths, in a start arrangement, and a picture shows the goal arrangement. The participant moves one bead at a time, never more than a peg can hold, to reach the goal in as few moves as possible; problems need from 2 to 7 moves.
-  - - Compares: Problems that need more moves against problems that need fewer.
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-* - <span id="variation-tower-of-london-freiburg-tol-f"></span>Tower of London - Freiburg (TOL-F)
-  - A computerized research version of the Tower of London in which the problems are chosen so that other features that make a problem hard are kept under control; the participant moves the beads with the mouse.
-  - - Compares: Problems that need more moves against problems that need fewer, with other difficulty features controlled.
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-* - <span id="variation-tower-with-time-pressure"></span>Tower with Time Pressure
-  - A time limit for each problem, or an instruction to be fast, is added to the requirement to reach the goal in as few moves as possible.
-  - - Compares: Problems that need more moves against problems that need fewer, under time pressure.
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-```
+**Cognitive Atlas:** [Tower of London](https://www.cognitiveatlas.org/task/id/trm_4da87e439c411)
+
+<div id="variation-tower-of-london-freiburg-tol-f" class="variation-anchor"></div>
+
+### Tower of London - Freiburg (TOL-F)
+
+A computerized research version of the Tower of London in which the problems are chosen so that other features that make a problem hard are kept under control; the participant moves the beads with the mouse.
+
+**Compares:** Problems that need more moves against problems that need fewer, with other difficulty features controlled.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-move-sequence">move_sequence</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-plan-to-goal">plan_to_goal</a></div></td><td><div><b>Presented:</b> colored beads on three pegs, shown on a screen, in a start configuration and a goal configuration.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-computerized-vs-physical-versions" class="variation-anchor"></div>
+
+### Computerized vs. Physical Versions
+
+The beads and pegs are shown on a screen and moved with the mouse instead of being handled; the problems themselves are the same as with the physical set.
+
+**Compares:** Problems that need more moves against problems that need fewer, on a screen against with physical pieces.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-move-sequence">move_sequence</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-plan-to-goal">plan_to_goal</a></div></td><td><div><b>Presented:</b> colored beads on three pegs, shown on a screen, in a start configuration and a goal configuration.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-tower-with-time-pressure" class="variation-anchor"></div>
+
+### Tower with Time Pressure
+
+A time limit for each problem, or an instruction to be fast, is added to the requirement to reach the goal in as few moves as possible.
+
+**Compares:** Problems that need more moves against problems that need fewer, under time pressure.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-move-sequence">move_sequence</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-plan-to-goal">plan_to_goal</a></div></td><td><div><b>Presented:</b> colored beads on three pegs, in a start configuration and a goal configuration, with a time limit for each problem.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-tower-of-hanoi" class="variation-anchor"></div>
+
+### Tower of Hanoi
+
+Disks of different sizes are stacked on one of three pegs. The participant moves all of them to another peg, one at a time, without ever putting a larger disk on a smaller one, in as few moves as possible.
+
+**Compares:** Puzzles with more disks, which need more moves, against puzzles with fewer disks.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-move-sequence">move_sequence</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-plan-to-goal">plan_to_goal</a></div></td><td><div><b>Presented:</b> disks of graded sizes stacked on three pegs.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Cognitive Atlas:** [Tower of Hanoi](https://www.cognitiveatlas.org/task/id/trm_4da87e7282f92)
 
 ## Key references
 

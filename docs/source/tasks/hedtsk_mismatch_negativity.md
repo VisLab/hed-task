@@ -7,30 +7,25 @@
 
 The participant is given nothing to do with a stream of repeated events (usually sounds), which is now and then interrupted by a deviant event, and instead attends to something else, such as a silent video. Brain recordings show an automatic response to the deviant even though it is ignored, which shows that the brain keeps track of the repeated pattern and notices a break in it.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: A repeated standard event is occasionally replaced by a deviant that differs in some feature. The participant ignores the stream, typically reading or watching a silent video.
-- Compares: Rare deviant events against the repeated standard event.
-- Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
-- Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-stimulus-similarity">stimulus similarity</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
+**Does:** A repeated standard event is occasionally replaced by a deviant that differs in some feature. The participant ignores the stream, typically reading or watching a silent video.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Rare deviant events against the repeated standard event.
 
-- Varies:
-  - Deviant type (frequency, duration, intensity, phoneme, location; one or several per stream)
-  - Deviant probability
-  - Magnitude of deviance
-  - ISI
-  - Standard tone sequence (roving vs. fixed standard)
-- Measures:
-  - MMN amplitude and latency (deviant-minus-standard difference wave, peaking 100-250 ms)
-  - Scalp topography
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-stimulus-similarity">stimulus_similarity</a>, <a href="vocabulary.html#setting-target-probability">target_probability</a></div></td></tr></table>
+
+**Varies:** Deviant type (frequency, duration, intensity, phoneme, location; one or several per stream); Deviant probability; Magnitude of deviance; ISI; Standard tone sequence (roving vs. fixed standard)
+
+**Measures:** MMN amplitude and latency (deviant-minus-standard difference wave, peaking 100-250 ms); Scalp topography
 
 ## Cognitive processes
 
@@ -45,71 +40,71 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 6 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-tone-mmn" class="variation-anchor"></div>
 
-- No answer is asked.
+### Tone MMN
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+A tone is repeated, about 80 percent of the time, and is occasionally replaced by a deviant tone that differs in pitch, duration or loudness. The participant hears the tones through headphones while reading or watching a silent video, and does not respond. This form is also called the passive oddball.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-complex-pattern-mmn"></span>Complex Pattern MMN
-  - The repeated regularity is a pattern of several tones, such as an alternation or a rising pair, and the deviant breaks the pattern although every single tone is familiar. The participant ignores the sounds while reading or watching a silent video.
-  - - Compares: Patterns that break the regularity against patterns that keep it.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
-* - <span id="variation-location-spatial-mmn"></span>Location/Spatial MMN
-  - A tone is repeated and is occasionally replaced by the same tone coming from a different direction. The participant ignores the sounds while reading or watching a silent video.
-  - - Compares: Tones from a deviant direction against tones from the standard direction.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
-* - <span id="variation-multi-feature-mmn-optimum"></span>Multi-Feature MMN (Optimum)
-  - Several kinds of deviant tone, such as a change of pitch, duration, loudness or direction, alternate with the standard tone in one sequence, so that all of them are collected in one short run. The participant ignores the sounds while reading or watching a silent video.
-  - - Compares: Each kind of deviant tone against the standard tone.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
-    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
-* - <span id="variation-phoneme-speech-mmn"></span>Phoneme/Speech MMN
-  - A speech syllable is repeated and is occasionally replaced by a different syllable. The participant ignores the sounds while reading or watching a silent video.
-  - - Compares: Deviant syllables against the repeated standard syllable.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-syllables">syllables</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
-    - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
-* - <span id="variation-tone-mmn"></span>Tone MMN
-  - A tone is repeated, about 80 percent of the time, and is occasionally replaced by a deviant tone that differs in pitch, duration or loudness. The participant hears the tones through headphones while reading or watching a silent video, and does not respond. This form is also called the passive oddball.
-  - - Compares: Deviant tones against the repeated standard tone.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-experience-passively">experience passively</a> (The participant reads or watches a silent video while the sounds are ignored)
-* - <span id="variation-visual-mmn-vmmn"></span>Visual MMN (vMMN)
-  - A stream of shapes or faces is shown at the edge of the screen, with one standard that is occasionally replaced by a deviant. The participant does an unrelated task at the center of the screen and ignores the stream.
-  - - Compares: Deviant visual items against the repeated standard, while attention is on the central task.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Combined with: <a href="vocabulary.html#how-throughout">throughout</a>, <a href="vocabulary.html#game-respond-to-rule">respond to rule</a> (An unrelated central task occupies the participant while the visual stream is ignored)
-    - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-```
+**Compares:** Deviant tones against the repeated standard tone.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a></div></td><td><div><b>Presented:</b> a repeated standard tone occasionally replaced by a deviant tone differing in pitch, duration or intensity.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#ways-of-combining-games">combined_with</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a>, <a href="vocabulary.html#ways-of-combining-games">how</a>: <a href="vocabulary.html#how-throughout">throughout</a></div><div class="phase-sub">The participant reads or watches a silent video while the sounds are ignored.</div></td></tr></table>
+
+<div id="variation-location-spatial-mmn" class="variation-anchor"></div>
+
+### Location/Spatial MMN
+
+A tone is repeated and is occasionally replaced by the same tone coming from a different direction. The participant ignores the sounds while reading or watching a silent video.
+
+**Compares:** Tones from a deviant direction against tones from the standard direction.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a></div></td><td><div><b>Presented:</b> a repeated tone that occasionally comes from another direction.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-loudspeaker">loudspeaker</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#ways-of-combining-games">combined_with</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a>, <a href="vocabulary.html#ways-of-combining-games">how</a>: <a href="vocabulary.html#how-throughout">throughout</a></div><div class="phase-sub">The participant reads or watches a silent video while the sounds are ignored.</div></td></tr></table>
+
+<div id="variation-complex-pattern-mmn" class="variation-anchor"></div>
+
+### Complex Pattern MMN
+
+The repeated regularity is a pattern of several tones, such as an alternation or a rising pair, and the deviant breaks the pattern although every single tone is familiar. The participant ignores the sounds while reading or watching a silent video.
+
+**Compares:** Patterns that break the regularity against patterns that keep it.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a></div></td><td><div><b>Presented:</b> a repeated multi-tone pattern, occasionally broken by a tone that does not fit.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#ways-of-combining-games">combined_with</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a>, <a href="vocabulary.html#ways-of-combining-games">how</a>: <a href="vocabulary.html#how-throughout">throughout</a></div><div class="phase-sub">The participant reads or watches a silent video while the sounds are ignored.</div></td></tr></table>
+
+<div id="variation-multi-feature-mmn-optimum" class="variation-anchor"></div>
+
+### Multi-Feature MMN (Optimum)
+
+Several kinds of deviant tone, such as a change of pitch, duration, loudness or direction, alternate with the standard tone in one sequence, so that all of them are collected in one short run. The participant ignores the sounds while reading or watching a silent video.
+
+**Compares:** Each kind of deviant tone against the standard tone.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a></div></td><td><div><b>Presented:</b> a sequence in which a standard tone alternates with deviants of several kinds.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#ways-of-combining-games">combined_with</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a>, <a href="vocabulary.html#ways-of-combining-games">how</a>: <a href="vocabulary.html#how-throughout">throughout</a></div><div class="phase-sub">The participant reads or watches a silent video while the sounds are ignored.</div></td></tr></table>
+
+<div id="variation-phoneme-speech-mmn" class="variation-anchor"></div>
+
+### Phoneme/Speech MMN
+
+A speech syllable is repeated and is occasionally replaced by a different syllable. The participant ignores the sounds while reading or watching a silent video.
+
+**Compares:** Deviant syllables against the repeated standard syllable.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a></div></td><td><div><b>Presented:</b> a repeated standard speech syllable occasionally replaced by a deviant syllable.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-syllables">syllables</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#ways-of-combining-games">combined_with</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a>, <a href="vocabulary.html#ways-of-combining-games">how</a>: <a href="vocabulary.html#how-throughout">throughout</a></div><div class="phase-sub">The participant reads or watches a silent video while the sounds are ignored.</div></td></tr></table>
+
+**Also engages:** [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+
+<div id="variation-visual-mmn-vmmn" class="variation-anchor"></div>
+
+### Visual MMN (vMMN)
+
+A stream of shapes or faces is shown at the edge of the screen, with one standard that is occasionally replaced by a deviant. The participant does an unrelated task at the center of the screen and ignores the stream.
+
+**Compares:** Deviant visual items against the repeated standard, while attention is on the central task.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a></div></td><td><div><b>Presented:</b> a repeated standard shape or face at the edge of the screen, occasionally replaced by a deviant, with an unrelated central task.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div><div class="kv"><a href="vocabulary.html#ways-of-combining-games">combined_with</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a>, <a href="vocabulary.html#ways-of-combining-games">how</a>: <a href="vocabulary.html#how-throughout">throughout</a></div><div class="phase-sub">An unrelated central task occupies the participant while the visual stream is ignored.</div></td></tr></table>
+
+**Also engages:** [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 
 ## Studies compared with this task
 

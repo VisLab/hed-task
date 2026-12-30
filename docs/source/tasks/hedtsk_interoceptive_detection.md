@@ -7,34 +7,25 @@
 
 Participants report on a signal from their own body, usually the heartbeat, without feeling for a pulse, while the signal is recorded or controlled. They count their heartbeats during timed intervals, judge whether tones or lights are in time with their heart, or, in one form, say whether a load was added to their breathing. How closely the reports match the real signal measures how well they sense their own body.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants report on a signal from their own body (counting heartbeats over timed intervals, judging whether outside stimuli coincide with beats, or detecting a load added to breathing). The signal itself is recorded or controlled by the experimenter.
-- Compares: Reports of the internal signal (counts, synchrony judgments, detected loads) against the signal actually recorded or delivered.
-- Game type: <a href="vocabulary.html#game-monitor-self">Monitor yourself</a>
-- Attention on: <a href="vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily signal</a>
-- Answer asked: Depends on the variation
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+**Does:** Participants report on a signal from their own body (counting heartbeats over timed intervals, judging whether outside stimuli coincide with beats, or detecting a load added to breathing). The signal itself is recorded or controlled by the experimenter.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Reports of the internal signal (counts, synchrony judgments, detected loads) against the signal actually recorded or delivered.
 
-- Varies:
-  - Task variant (counting vs. discrimination)
-  - Interval duration
-  - Stimulus timing relative to R-wave (synchronous vs. delayed)
-  - Attention condition (interoceptive focus vs. exteroceptive distraction)
-  - Pharmacological manipulation (beta-blockers, isoproterenol)
-  - Interoceptive signal (breathing resistance vs. heartbeat)
-- Measures:
-  - Interoceptive accuracy score (1 - |counted - actual| / actual)
-  - Heartbeat discrimination d-prime
-  - Confidence ratings (interoceptive sensibility)
-  - Heart rate variability as a covariate
-  - Heartbeat-evoked potential (HEP) amplitude as a neural index
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-monitor-self">monitor_self</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Varies:** Task variant (counting vs. discrimination); Interval duration; Stimulus timing relative to R-wave (synchronous vs. delayed); Attention condition (interoceptive focus vs. exteroceptive distraction); Pharmacological manipulation (beta-blockers, isoproterenol); Interoceptive signal (breathing resistance vs. heartbeat)
+
+**Measures:** Interoceptive accuracy score (1 - |counted - actual| / actual); Heartbeat discrimination d-prime; Confidence ratings (interoceptive sensibility); Heart rate variability as a covariate; Heartbeat-evoked potential (HEP) amplitude as a neural index
 
 ## Cognitive processes
 
@@ -48,63 +39,61 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 5 variations follow, each written in full, in the stored order and all on the same level.
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+<div id="variation-heartbeat-counting-schandry" class="variation-anchor"></div>
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-confidence-accuracy-paradigm"></span>Confidence-Accuracy Paradigm
-  - On each trial the participant counts their heartbeats over a timed interval, says how many they counted and rates how confident they are in the count.
-  - - Compares: Confidence in each report against the accuracy of that report.
-    - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-count">count</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
-    - <a href="vocabulary.html#answer-label-confidence-in-own-answer">Confidence in own answer</a>: a place on a continuous scale, on each item; the player is told beforehand. A line from no confidence to full confidence in the best-known version; other versions use numbered steps.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily signal</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-heartbeat-counting-schandry"></span>Heartbeat Counting (Schandry)
-  - Without feeling for a pulse, the participant silently counts their own heartbeats during timed intervals, such as 25, 35 and 45 seconds, and reports each count. The real heartbeats are recorded.
-  - - Compares: Counted heartbeats against recorded heartbeats.
-    - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-count">count</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a number, on each item; the player is told beforehand.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily signal</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
-* - <span id="variation-heartbeat-discrimination-whitehead"></span>Heartbeat Discrimination (Whitehead)
-  - Tones locked to each heartbeat, either at once or after a delay, are played, and the participant says whether the tones were in time with their heart.
-  - - Compares: Tones in time with the heartbeat against delayed tones, in how often they are judged to be in time.
-    - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-compare-with-outside-signal">compare with outside signal</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily signal</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-physiological-recording">physiological recording</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
-* - <span id="variation-interoceptive-attention-manipulation"></span>Interoceptive Attention Manipulation
-  - In alternating blocks the participant attends to their heartbeat or to an outside tone or display, while heart and brain responses are recorded.
-  - - Compares: Heart and brain responses while attending to the heartbeat against while attending to an outside stimulus.
-    - No answer is asked.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily signal</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-    - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-* - <span id="variation-respiratory-interoception-variant"></span>Respiratory Interoception Variant
-  - The participant breathes through a mouthpiece and says on each breath whether an added resistance made it harder; the load is adjusted until the smallest one they can detect is found.
-  - - Compares: Breaths with added resistance against breaths without, in the smallest detectable load.
-    - Answer asked: <a href="vocabulary.html#rule-monitor-self-answer-asked-detect-change">detect change</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-```
+### Heartbeat Counting (Schandry)
+
+Without feeling for a pulse, the participant silently counts their own heartbeats during timed intervals, such as 25, 35 and 45 seconds, and reports each count. The real heartbeats are recorded.
+
+**Compares:** Counted heartbeats against recorded heartbeats.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-monitor-self">monitor_self</a></div><div class="kv"><a href="vocabulary.html#rule-monitor-self-attention-on">attention_on</a>: <a href="vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily_signal</a></div><div class="kv"><a href="vocabulary.html#rule-monitor-self-answer-asked">answer_asked</a>: <a href="vocabulary.html#rule-monitor-self-answer-asked-count">count</a></div></td><td><div><b>Presented:</b> the participant&#x27;s own heartbeat, recorded by ECG or pulse oximetry.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily_signal</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-number">number</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-block-duration">block_duration</a></div></td></tr></table>
+
+<div id="variation-heartbeat-discrimination-whitehead" class="variation-anchor"></div>
+
+### Heartbeat Discrimination (Whitehead)
+
+Tones locked to each heartbeat, either at once or after a delay, are played, and the participant says whether the tones were in time with their heart.
+
+**Compares:** Tones in time with the heartbeat against delayed tones, in how often they are judged to be in time.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-monitor-self">monitor_self</a></div><div class="kv"><a href="vocabulary.html#rule-monitor-self-attention-on">attention_on</a>: <a href="vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily_signal</a></div><div class="kv"><a href="vocabulary.html#rule-monitor-self-answer-asked">answer_asked</a>: <a href="vocabulary.html#rule-monitor-self-answer-asked-compare-with-outside-signal">compare_with_outside_signal</a></div></td><td><div><b>Presented:</b> a train of tones locked to each heartbeat, immediate or delayed.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic_presentation</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>, <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily_signal</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-physiological-recording">physiological_recording</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+
+<div id="variation-confidence-accuracy-paradigm" class="variation-anchor"></div>
+
+### Confidence-Accuracy Paradigm
+
+On each trial the participant counts their heartbeats over a timed interval, says how many they counted and rates how confident they are in the count.
+
+**Compares:** Confidence in each report against the accuracy of that report.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-monitor-self">monitor_self</a></div><div class="kv"><a href="vocabulary.html#rule-monitor-self-attention-on">attention_on</a>: <a href="vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily_signal</a></div><div class="kv"><a href="vocabulary.html#rule-monitor-self-answer-asked">answer_asked</a>: <a href="vocabulary.html#rule-monitor-self-answer-asked-count">count</a></div></td><td><div><b>Presented:</b> the participant&#x27;s own heartbeat, recorded by ECG or pulse oximetry, and a confidence scale.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily_signal</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-number">number</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div class="kv"><a href="vocabulary.html#answer-label-confidence-in-own-answer">confidence_in_own_answer</a>: <a href="vocabulary.html#answer-form-continuous">continuous</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>A line from no confidence to full confidence in the best-known version; other versions use numbered steps.</div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-interoceptive-attention-manipulation" class="variation-anchor"></div>
+
+### Interoceptive Attention Manipulation
+
+In alternating blocks the participant attends to their heartbeat or to an outside tone or display, while heart and brain responses are recorded.
+
+**Compares:** Heart and brain responses while attending to the heartbeat against while attending to an outside stimulus.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-monitor-self">monitor_self</a></div><div class="kv"><a href="vocabulary.html#rule-monitor-self-attention-on">attention_on</a>: <a href="vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily_signal</a></div><div class="kv"><a href="vocabulary.html#rule-monitor-self-answer-asked">answer_asked</a>: <a href="vocabulary.html#rule-monitor-self-answer-asked-none">none</a></div></td><td><div><b>Presented:</b> the participant&#x27;s own heartbeat and an outside tone or display, in alternating blocks.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic_presentation</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a>, <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-bodily-signal">bodily_signal</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+
+<div id="variation-respiratory-interoception-variant" class="variation-anchor"></div>
+
+### Respiratory Interoception Variant
+
+The participant breathes through a mouthpiece and says on each breath whether an added resistance made it harder; the load is adjusted until the smallest one they can detect is found.
+
+**Compares:** Breaths with added resistance against breaths without, in the smallest detectable load.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-monitor-self">monitor_self</a></div><div class="kv"><a href="vocabulary.html#rule-monitor-self-attention-on">attention_on</a>: <a href="vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily_signal</a></div><div class="kv"><a href="vocabulary.html#rule-monitor-self-answer-asked">answer_asked</a>: <a href="vocabulary.html#rule-monitor-self-answer-asked-detect-change">detect_change</a></div></td><td><div><b>Presented:</b> a mouthpiece with an adjustable breathing resistance.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-somatic">somatic_presentation</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
 
 ## Studies compared with this task
 

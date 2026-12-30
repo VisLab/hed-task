@@ -7,37 +7,25 @@
 
 The participant produces as many different items as possible in a fixed time (often 60 seconds) that meet a constraint: a starting letter, a semantic category, a grammatical class, alternating categories, or - outside words - drawing new designs. Letter fluency loads on frontal executive search and self-monitoring; category fluency also draws on temporal semantic stores. Beyond the count, the runs of similar words (clustering) and the changes between runs (switching) separate automatic retrieval from effortful search. The task is sensitive to frontal lesions, dementia, schizophrenia and ageing and is a mainstay of clinical test batteries.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participant produces items aloud, or draws them, under a constraint within a timed interval. An examiner records all responses.
-- Compares: Items produced under one kind of constraint against items produced under another.
-- Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
-- What is produced: <a href="vocabulary.html#rule-solve-problem-what-is-produced-many-answers">many answers</a>
-- Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
-- Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
-- What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-items-meeting-constraint">items meeting constraint</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
-- Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
+**Does:** Participant produces items aloud, or draws them, under a constraint within a timed interval. An examiner records all responses.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Items produced under one kind of constraint against items produced under another.
 
-- Varies:
-  - Constraint type (phonemic letter vs. semantic category)
-  - Letter difficulty (e.g., F vs. Q)
-  - Category breadth (animals vs. tools)
-  - Time interval (30 s, 60 s, 90 s)
-  - Switching vs. free-generation instructions
-  - Response type (drawing designs vs. saying words)
-- Measures:
-  - Total correct words
-  - Number of perseverations and rule violations
-  - Cluster size (mean words per semantic/phonemic cluster)
-  - Number of switches between clusters
-  - Temporal production curve (words per 15-s quartile)
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-many-answers">many_answers</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-items-meeting-constraint">items_meeting_constraint</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-block-duration">block_duration</a></div></td></tr></table>
+
+**Varies:** Constraint type (phonemic letter vs. semantic category); Letter difficulty (e.g., F vs. Q); Category breadth (animals vs. tools); Time interval (30 s, 60 s, 90 s); Switching vs. free-generation instructions; Response type (drawing designs vs. saying words)
+
+**Measures:** Total correct words; Number of perseverations and rule violations; Cluster size (mean words per semantic/phonemic cluster); Number of switches between clusters; Temporal production curve (words per 15-s quartile)
 
 ## Cognitive processes
 
@@ -52,55 +40,63 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 5 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-letter-fluency" class="variation-anchor"></div>
 
-- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+### Letter Fluency
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+The examiner names a letter and the participant says as many different words starting with it as they can in a fixed time, usually a minute; the examiner records them.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-action-verb-fluency"></span>Action / Verb Fluency
-  - The participant says as many verbs as they can, for things that people can do, in a fixed time.
-  - - Compares: Verbs produced for actions against words produced for a category.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-* - <span id="variation-design-fluency"></span>Design Fluency
-  - The participant draws as many different designs as possible in a fixed time on a grid of dots, joining the dots with a set number of lines, instead of saying words.
-  - - Compares: New designs drawn against repeated designs and rule breaks.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-    - Also engages: [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-* - <span id="variation-letter-fluency"></span>Letter Fluency
-  - The examiner names a letter and the participant says as many different words starting with it as they can in a fixed time, usually a minute; the examiner records them.
-  - - Compares: Words produced for an easy starting letter against a hard one.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-* - <span id="variation-semantic-category-fluency"></span>Semantic / Category Fluency
+**Compares:** Words produced for an easy starting letter against a hard one.
 
-    Cognitive Atlas: [category fluency test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949923), [semantic fluency task](https://www.cognitiveatlas.org/task/id/trm_4f241bd52b509) (close match)
-  - The examiner names a category, such as animals, and the participant says as many members of it as they can in a fixed time.
-  - - Compares: Words produced for a broad category against a narrow one.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-* - <span id="variation-switching-fluency"></span>Switching Fluency
-  - The participant alternates between two categories, one word at a time, for a minute.
-  - - Compares: Words produced when alternating between two categories against producing from one category freely.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-    - Also engages: [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
-```
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-many-answers">many_answers</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-items-meeting-constraint">items_meeting_constraint</a></div></td><td><div><b>Presented:</b> a starting letter (such as F, A or S) given by the examiner.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-letters">letters</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div></td></tr></table>
+
+<div id="variation-semantic-category-fluency" class="variation-anchor"></div>
+
+### Semantic / Category Fluency
+
+The examiner names a category, such as animals, and the participant says as many members of it as they can in a fixed time.
+
+**Compares:** Words produced for a broad category against a narrow one.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-many-answers">many_answers</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-items-meeting-constraint">items_meeting_constraint</a></div></td><td><div><b>Presented:</b> a semantic category (such as animals or tools) given by the examiner.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div></td></tr></table>
+
+**Cognitive Atlas:** [category fluency test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949923), [semantic fluency task](https://www.cognitiveatlas.org/task/id/trm_4f241bd52b509) (close match)
+
+<div id="variation-action-verb-fluency" class="variation-anchor"></div>
+
+### Action / Verb Fluency
+
+The participant says as many verbs as they can, for things that people can do, in a fixed time.
+
+**Compares:** Verbs produced for actions against words produced for a category.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-many-answers">many_answers</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-items-meeting-constraint">items_meeting_constraint</a></div></td><td><div><b>Presented:</b> an instruction to name actions, given by the examiner.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div></td></tr></table>
+
+<div id="variation-switching-fluency" class="variation-anchor"></div>
+
+### Switching Fluency
+
+The participant alternates between two categories, one word at a time, for a minute.
+
+**Compares:** Words produced when alternating between two categories against producing from one category freely.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-many-answers">many_answers</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-items-meeting-constraint">items_meeting_constraint</a></div></td><td><div><b>Presented:</b> two semantic categories given by the examiner, to be used in turn.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div></td></tr></table>
+
+**Also engages:** [Set shifting](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-set-shifting)
+
+<div id="variation-design-fluency" class="variation-anchor"></div>
+
+### Design Fluency
+
+The participant draws as many different designs as possible in a fixed time on a grid of dots, joining the dots with a set number of lines, instead of saying words.
+
+**Compares:** New designs drawn against repeated designs and rule breaks.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-many-answers">many_answers</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-items-meeting-constraint">items_meeting_constraint</a></div></td><td><div><b>Presented:</b> grids of dots on paper, on which designs are drawn with a fixed number of lines.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-writing-device">writing_device</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div></td></tr></table>
+
+**Also engages:** [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
 
 ## Key references
 

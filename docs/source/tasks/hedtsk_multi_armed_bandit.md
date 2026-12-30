@@ -7,41 +7,25 @@
 
 Participants choose repeatedly among several options, such as the arms of slot machines, that pay out with probabilities or amounts they are not told and must learn from the outcomes. They must decide between exploiting the option that currently looks best and exploring others that might be better. Choice sequences show how people learn values and balance exploration and exploitation.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants choose repeatedly among several options (arms) that pay out stochastically, with payoffs they are not told. They must balance exploring uncertain options with exploiting the one that looks best.
-- Compares: Choices of the option that currently looks best (exploiting) against choices of other options (exploring), and how they change as payoffs are learned.
-- Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
-- Contingency cue: Depends on the variation
-- Contingency stability: Depends on the variation
-- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
-- Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
-- Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore vs exploit</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-- Sign: Depends on the variation
-- Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-- What: Depends on the variation
-- Real: Depends on the variation
-- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
+**Does:** Participants choose repeatedly among several options (arms) that pay out stochastically, with payoffs they are not told. They must balance exploring uncertain options with exploiting the one that looks best.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Choices of the option that currently looks best (exploiting) against choices of other options (exploring), and how they change as payoffs are learned.
 
-- Varies:
-  - Number of arms
-  - Reward distributions (stationary vs. drifting)
-  - Horizon length
-  - Information asymmetry
-  - Cue before each trial (contextual vs. none)
-  - Effort cost of sampling an option
-- Measures:
-  - Total reward earned
-  - Exploration-exploitation ratio
-  - Fit to reinforcement learning models (learning rate, inverse temperature)
-  - Regret
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore_vs_exploit</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-number-of-trials">number_of_trials</a></div></td></tr></table>
+
+**Varies:** Number of arms; Reward distributions (stationary vs. drifting); Horizon length; Information asymmetry; Cue before each trial (contextual vs. none); Effort cost of sampling an option
+
+**Measures:** Total reward earned; Exploration-exploitation ratio; Fit to reinforcement learning models (learning rate, inverse temperature); Regret
 
 ## Cognitive processes
 
@@ -57,75 +41,77 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 6 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-stationary-bandit" class="variation-anchor"></div>
 
-- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+### Stationary Bandit
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+The participant repeatedly chooses among several options, such as slot machines, each paying out with a fixed probability that they must learn from the outcomes of their choices.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-bandit-with-effort-cost"></span>Bandit with Effort Cost
-  - Choosing or sampling an option costs key presses or a hard task, so exploring carries an effort cost on top of the usual exploration tradeoff.
-  - - Compares: Choices of options that cost effort to sample against options that cost none.
-    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort cost</a>
-    - Also engages: [Effort allocation](../processes/reward_anticipation_and_motivation.md#hed-effort-allocation)
-* - <span id="variation-contextual-bandit"></span>Contextual Bandit
+**Compares:** Choices of the best-known option against choices of other options as payoffs are learned.
 
-    Cognitive Atlas: [contextual bandit](https://www.cognitiveatlas.org/task/id/tsk_3ICXMd8R3ekcb)
-  - A cue shown on each trial predicts which option is better on that trial, so the participant learns which choice goes with which cue.
-  - - Compares: Choices that follow the cue's predicted best option against choices that ignore it.
-    - Contingency cue: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per trial cue</a>
-    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
-    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
-    - Also engages: [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
-* - <span id="variation-four-armed-bandit-with-reversal"></span>Four-Armed Bandit with Reversal
-  - Four options whose reward probabilities swap at unannounced points, so the participant has to notice that the best option has changed and find the new one.
-  - - Compares: Choices before a swap against choices after it, as the new best option is found.
-    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 4 categories, on each item; the player is told beforehand.
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
-    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
-    - Also engages: [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
-* - <span id="variation-restless-volatile-bandit"></span>Restless (Volatile) Bandit
-  - Each option's reward probability or amount drifts slowly and randomly over the session, so the best option changes and the participant must keep checking the others.
-  - - Compares: Choices that track the drifting best option against choices that stay with an option that is no longer best.
-    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-drifting">drifting</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
-    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
-* - <span id="variation-social-bandit"></span>Social Bandit
-  - The choices or the outcomes of another player are shown before or alongside the participant's own choice.
-  - - Compares: Choices made when another player's choices or outcomes are shown against choices made without them.
-    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
-    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>
-    - Also engages: [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
-* - <span id="variation-stationary-bandit"></span>Stationary Bandit
-  - The participant repeatedly chooses among several options, such as slot machines, each paying out with a fixed probability that they must learn from the outcomes of their choices.
-  - - Compares: Choices of the best-known option against choices of other options as payoffs are learned.
-    - Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
-    - What: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>
-```
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-cue">contingency_cue</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-stability">contingency_stability</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k_hidden_outcome</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge">outcome_knowledge</a>: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore_vs_exploit</a></div></td><td><div><b>Presented:</b> several options, the arms of a slot machine, each paying out rewards with an unknown fixed probability.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value_amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-gain">gain</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#motivator-what">what</a>: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a></div><div class="kv"><a href="vocabulary.html#motivator-real">real</a>: <a href="vocabulary.html#motivator-real-paid">paid</a></div><div class="kv"><a href="vocabulary.html#facet-feedback">feedback</a>: <a href="vocabulary.html#facet-feedback-trial-feedback">trial_feedback</a></div></td></tr></table>
+
+<div id="variation-restless-volatile-bandit" class="variation-anchor"></div>
+
+### Restless (Volatile) Bandit
+
+Each option's reward probability or amount drifts slowly and randomly over the session, so the best option changes and the participant must keep checking the others.
+
+**Compares:** Choices that track the drifting best option against choices that stay with an option that is no longer best.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-cue">contingency_cue</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-stability">contingency_stability</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-drifting">drifting</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k_hidden_outcome</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge">outcome_knowledge</a>: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore_vs_exploit</a></div></td><td><div><b>Presented:</b> several options whose reward probabilities or amounts drift slowly and randomly.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value_amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-gain">gain</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#motivator-what">what</a>: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a></div><div class="kv"><a href="vocabulary.html#motivator-real">real</a>: <a href="vocabulary.html#motivator-real-paid">paid</a></div><div class="kv"><a href="vocabulary.html#facet-feedback">feedback</a>: <a href="vocabulary.html#facet-feedback-trial-feedback">trial_feedback</a></div></td></tr></table>
+
+<div id="variation-contextual-bandit" class="variation-anchor"></div>
+
+### Contextual Bandit
+
+A cue shown on each trial predicts which option is better on that trial, so the participant learns which choice goes with which cue.
+
+**Compares:** Choices that follow the cue's predicted best option against choices that ignore it.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-cue">contingency_cue</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-per-trial-cue">per_trial_cue</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-stability">contingency_stability</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k_hidden_outcome</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge">outcome_knowledge</a>: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore_vs_exploit</a></div></td><td><div><b>Presented:</b> several options, with a cue on each trial that signals which option pays better.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value_amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-gain">gain</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#motivator-what">what</a>: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a></div><div class="kv"><a href="vocabulary.html#motivator-real">real</a>: <a href="vocabulary.html#motivator-real-paid">paid</a></div><div class="kv"><a href="vocabulary.html#facet-feedback">feedback</a>: <a href="vocabulary.html#facet-feedback-trial-feedback">trial_feedback</a></div></td></tr></table>
+
+**Also engages:** [Associative learning](../processes/associative_learning_and_reinforcement.md#hed-associative-learning)
+
+**Cognitive Atlas:** [contextual bandit](https://www.cognitiveatlas.org/task/id/tsk_3ICXMd8R3ekcb)
+
+<div id="variation-four-armed-bandit-with-reversal" class="variation-anchor"></div>
+
+### Four-Armed Bandit with Reversal
+
+Four options whose reward probabilities swap at unannounced points, so the participant has to notice that the best option has changed and find the new one.
+
+**Compares:** Choices before a swap against choices after it, as the new best option is found.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-cue">contingency_cue</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-stability">contingency_stability</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-reversal">reversal</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k_hidden_outcome</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge">outcome_knowledge</a>: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore_vs_exploit</a></div></td><td><div><b>Presented:</b> four options whose reward probabilities swap at unannounced points.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value_amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 4</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-gain">gain</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#motivator-what">what</a>: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a></div><div class="kv"><a href="vocabulary.html#motivator-real">real</a>: <a href="vocabulary.html#motivator-real-paid">paid</a></div><div class="kv"><a href="vocabulary.html#facet-feedback">feedback</a>: <a href="vocabulary.html#facet-feedback-trial-feedback">trial_feedback</a></div></td></tr></table>
+
+**Also engages:** [Reversal learning](../processes/associative_learning_and_reinforcement.md#hed-reversal-learning)
+
+<div id="variation-social-bandit" class="variation-anchor"></div>
+
+### Social Bandit
+
+The choices or the outcomes of another player are shown before or alongside the participant's own choice.
+
+**Compares:** Choices made when another player's choices or outcomes are shown against choices made without them.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-cue">contingency_cue</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-stability">contingency_stability</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k_hidden_outcome</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge">outcome_knowledge</a>: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore_vs_exploit</a></div></td><td><div><b>Presented:</b> several options, with the choices or outcomes of another player shown to the participant.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value_amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-gain">gain</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#motivator-what">what</a>: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a></div><div class="kv"><a href="vocabulary.html#motivator-real">real</a>: <a href="vocabulary.html#motivator-real-paid">paid</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-social-interaction">social_interaction</a></div><div class="kv"><a href="vocabulary.html#facet-feedback">feedback</a>: <a href="vocabulary.html#facet-feedback-trial-feedback">trial_feedback</a></div></td></tr></table>
+
+**Also engages:** [Social decision making](../processes/social_cognition_and_strategic_social_choice.md#hed-social-decision-making)
+
+<div id="variation-bandit-with-effort-cost" class="variation-anchor"></div>
+
+### Bandit with Effort Cost
+
+Choosing or sampling an option costs key presses or a hard task, so exploring carries an effort cost on top of the usual exploration tradeoff.
+
+**Compares:** Choices of options that cost effort to sample against options that cost none.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-cue">contingency_cue</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-stability">contingency_stability</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k_hidden_outcome</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge">outcome_knowledge</a>: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-explore-vs-exploit">explore_vs_exploit</a></div></td><td><div><b>Presented:</b> several options, each of which costs effort (key presses or a demanding task) to choose or sample.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value_amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-both">both</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#motivator-what">what</a>: <a href="vocabulary.html#motivator-what-points">points</a>, <a href="vocabulary.html#motivator-what-money">money</a>, <a href="vocabulary.html#motivator-what-effort-cost">effort_cost</a></div><div class="kv"><a href="vocabulary.html#motivator-real">real</a>: <a href="vocabulary.html#motivator-real-paid">paid</a></div><div class="kv"><a href="vocabulary.html#facet-feedback">feedback</a>: <a href="vocabulary.html#facet-feedback-trial-feedback">trial_feedback</a></div></td></tr></table>
+
+**Also engages:** [Effort allocation](../processes/reward_anticipation_and_motivation.md#hed-effort-allocation)
 
 ## Studies compared with this task
 

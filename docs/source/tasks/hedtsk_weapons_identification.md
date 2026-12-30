@@ -7,36 +7,25 @@
 
 The participant quickly classifies an object, for example as a weapon or a harmless tool, while the face of a person, shown just before the object or in the same picture, is irrelevant to the answer. The social group of the person shown affects errors and speed, which reveals a bias between the group and the category of the object.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: A person's face, from one of two social groups, is shown just before an object or in the same picture as it. The participant classifies the object, for example as a weapon or a tool, under time pressure.
-- Compares: Classifications of objects when the person shown belongs to one social group against classifications when the person belongs to the other group.
-- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
-- Competitor: Depends on the variation
-- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
-- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
-- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
-- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+**Does:** A person's face, from one of two social groups, is shown just before an object or in the same picture as it. The participant classifies the object, for example as a weapon or a tool, under time pressure.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Classifications of objects when the person shown belongs to one social group against classifications when the person belongs to the other group.
 
-- Varies:
-  - Face race
-  - Object type (weapon vs. tool)
-  - Presentation duration
-  - Response deadline
-- Measures:
-  - Signal-detection measures of racial bias (criterion shift)
-  - Error rate for weapon/tool by face race
-  - RT differences
-  - Shooter bias (shoot/don't-shoot variants)
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Varies:** Face race; Object type (weapon vs. tool); Presentation duration; Response deadline
+
+**Measures:** Signal-detection measures of racial bias (criterion shift); Error rate for weapon/tool by face race; RT differences; Shooter bias (shoot/don't-shoot variants)
 
 ## Cognitive processes
 
@@ -51,42 +40,39 @@ Every variation of the task is designed to engage:
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 3 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-face-prime-weapons-identification" class="variation-anchor"></div>
 
-- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+### Face-Prime Weapons Identification
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+A Black or a White face is flashed briefly and replaced by a picture of a weapon or a tool. The participant presses a key to say which it was, within a short deadline.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-face-prime-weapons-identification"></span>Face-Prime Weapons Identification
-  - A Black or a White face is flashed briefly and replaced by a picture of a weapon or a tool. The participant presses a key to say which it was, within a short deadline.
-  - - Compares: Weapon and tool classifications after Black faces against after White faces.
-    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-* - <span id="variation-first-person-shooter-correll-et-al-2002"></span>First-Person Shooter (Correll et al., 2002)
-  - A photograph shows a man holding either a gun or a harmless object. The participant presses a key to shoot or not to shoot, within a deadline.
-  - - Compares: Decisions to shoot at Black men against White men, armed and unarmed.
-    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant dimension</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-* - <span id="variation-weapons-identification-in-virtual-reality"></span>Weapons Identification in Virtual Reality
-  - The scenes are shown in an immersive virtual environment. The participant aims a hand-held controller and pulls its trigger to shoot, or holds back, at a person who holds a weapon or a harmless object.
-  - - Compares: Decisions to shoot after Black faces against White faces, for weapons and for harmless objects.
-    - Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding prime</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive display</a>, <a href="vocabulary.html#facet-task-io-device-handheld-controller">handheld controller</a>
-    - Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
-```
+**Compares:** Weapon and tool classifications after Black faces against after White faces.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-ignoring-distractor">identify_ignoring_distractor</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: whether the picture is a weapon or a tool</div><div class="kv"><a href="vocabulary.html#working-ignored">ignored</a>: the Black or White face flashed just before the picture</div></div></td><td><div><b>Presented:</b> a briefly shown Black or White face followed by a picture of a weapon (gun, knife) or a tool.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding_prime</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+<div id="variation-first-person-shooter-correll-et-al-2002" class="variation-anchor"></div>
+
+### First-Person Shooter (Correll et al., 2002)
+
+A photograph shows a man holding either a gun or a harmless object. The participant presses a key to shoot or not to shoot, within a deadline.
+
+**Compares:** Decisions to shoot at Black men against White men, armed and unarmed.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-ignoring-irrelevant-dimension">identify_ignoring_irrelevant_dimension</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: whether the man holds a gun or a harmless object, by a key press to shoot or not to shoot</div><div class="kv"><a href="vocabulary.html#working-ignored">ignored</a>: everything else about the man in the photograph</div></div></td><td><div><b>Presented:</b> photographs of Black and White men, each holding a gun or a harmless object.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant_dimension</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+<div id="variation-weapons-identification-in-virtual-reality" class="variation-anchor"></div>
+
+### Weapons Identification in Virtual Reality
+
+The scenes are shown in an immersive virtual environment. The participant aims a hand-held controller and pulls its trigger to shoot, or holds back, at a person who holds a weapon or a harmless object.
+
+**Compares:** Decisions to shoot after Black faces against White faces, for weapons and for harmless objects.
+
+<div class="phase-gaps"><b>Not written yet.</b> The stored rule <code>competitor: preceding_prime</code> says that something shown just before the target favours one response. The description names nothing of the kind, so the phrase <code>ignored</code> is not written.</div>
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-ignoring-distractor">identify_ignoring_distractor</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: whether the person holds a weapon or a harmless object, by pulling the trigger or holding back</div></div></td><td><div><b>Presented:</b> virtual scenes with a Black or White face and a weapon or a tool.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-immersive-display">immersive_display</a>, <a href="vocabulary.html#facet-task-io-device-handheld-controller">handheld_controller</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div><div class="kv"><a href="vocabulary.html#facet-experimental-environment">experimental_environment</a>: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual_world</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-preceding-prime">preceding_prime</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
 
 ## Key references
 

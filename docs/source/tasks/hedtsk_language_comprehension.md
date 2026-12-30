@@ -7,49 +7,25 @@
 
 The participant reads or listens to language - single sentences, passages or whole stories - shown all at once, a word or a phrase at a time at the participant's own pace, or heard as continuous speech. No judgment is asked while it runs; a question about the content follows. Reading times, eye movements or brain responses at places that are hard to understand, such as a temporarily ambiguous or an unexpected word, are compared with those at easier places, or are related to the language as it unfolds.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Sentences, passages or stories are read or heard. A question about the content follows each item, and the participant knows it is coming; no judgment is made while the item is read or heard.
-- Compares: Places in the language that are hard to understand (ambiguous, implausible or unpredictable) against easier places, or the response at each word against a property of that word.
-- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
-- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
-- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
-- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
-- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
-- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
-- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-content-question">content question</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+**Does:** Sentences, passages or stories are read or heard. A question about the content follows each item, and the participant knows it is coming; no judgment is made while the item is read or heard.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Places in the language that are hard to understand (ambiguous, implausible or unpredictable) against easier places, or the response at each word against a property of that word.
 
-- Varies:
-  - Ambiguity type (main verb/reduced relative, NP/S, etc.)
-  - Disambiguation point
-  - Plausibility
-  - Context sentences
-  - Syntactic ambiguity at the critical region (reduced relative clause, garden-path)
-  - Semantic plausibility (plausible vs. implausible continuation)
-  - Discourse coherence (coherent vs. incoherent continuation)
-  - Anaphor type (pronoun, repeated name, definite NP)
-  - Word predictability (high vs. low cloze probability)
-  - Syntactic complexity (embedded clause, long-distance dependency)
-  - Reading unit (phrase or clause vs. single word)
-  - Text length (single sentence vs. multi-sentence passage)
-- Measures:
-  - Reading time at disambiguating region (self-paced reading, eye tracking)
-  - Regression probability
-  - ERP (P600, N400)
-  - Comprehension question accuracy
-  - Reading time at the critical region (ms)
-  - Spillover reading time (region + 1, + 2)
-  - Wrap-up effects (sentence-final reading time)
-  - Reading time differences between conditions at the critical region
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Varies:** Ambiguity type (main verb/reduced relative, NP/S, etc.); Disambiguation point; Plausibility; Context sentences; Syntactic ambiguity at the critical region (reduced relative clause, garden-path); Semantic plausibility (plausible vs. implausible continuation); Discourse coherence (coherent vs. incoherent continuation); Anaphor type (pronoun, repeated name, definite NP); Word predictability (high vs. low cloze probability); Syntactic complexity (embedded clause, long-distance dependency); Reading unit (phrase or clause vs. single word); Text length (single sentence vs. multi-sentence passage)
+
+**Measures:** Reading time at disambiguating region (self-paced reading, eye tracking); Regression probability; ERP (P600, N400); Comprehension question accuracy; Reading time at the critical region (ms); Spillover reading time (region + 1, + 2); Wrap-up effects (sentence-final reading time); Reading time differences between conditions at the critical region
 
 ## Cognitive processes
 
@@ -61,54 +37,67 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 5 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-garden-path-reading" class="variation-anchor"></div>
 
-- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-content-question">content question</a>
-- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand.
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+### Garden-Path Reading
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+The participant reads sentences that contain a temporary syntactic ambiguity, such as 'The horse raced past the barn fell', at their own pace and answers a question about each one afterwards.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-cross-modal-self-paced-listening"></span>Cross-Modal Self-Paced Listening
-  - The sentence is spoken in segments; each key press plays the next segment, and the time between presses is the listening time.
-  - - Compares: Listening time at the critical segment against the same place in a control sentence.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Discourse processing](../processes/language_comprehension_and_production.md#hed-discourse-processing), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Word recognition](../processes/language_comprehension_and_production.md#hed-word-recognition), [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
-* - <span id="variation-cumulative-self-paced-reading"></span>Cumulative Self-Paced Reading
-  - As in self-paced reading, each key press shows the next word or phrase, but the earlier words stay on screen so the reader can look back at them.
-  - - Compares: Reading time at the critical region against a control sentence, with the earlier words still visible.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Also engages: [Discourse processing](../processes/language_comprehension_and_production.md#hed-discourse-processing), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Word recognition](../processes/language_comprehension_and_production.md#hed-word-recognition)
-* - <span id="variation-eye-tracking-reading"></span>Eye-Tracking Reading
-  - The whole sentence is shown at once and the participant reads it freely while the eyes are tracked, so gaze time at each word and looks back to earlier words are recorded instead of key-press times.
-  - - Compares: Gaze time and looks back at the disambiguating word of an ambiguous sentence against an unambiguous one.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Syntactic parsing](../processes/language_comprehension_and_production.md#hed-syntactic-parsing), [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension), [Reading](../processes/language_comprehension_and_production.md#hed-reading), [Error detection](../processes/inhibitory_control_and_conflict_monitoring.md#hed-error-detection), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
-* - <span id="variation-garden-path-reading"></span>Garden-Path Reading
-  - The participant reads sentences that contain a temporary syntactic ambiguity, such as 'The horse raced past the barn fell', at their own pace and answers a question about each one afterwards.
-  - - Compares: Reading at the disambiguating word of an ambiguous sentence against the same place in an unambiguous one.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Also engages: [Syntactic parsing](../processes/language_comprehension_and_production.md#hed-syntactic-parsing), [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension), [Reading](../processes/language_comprehension_and_production.md#hed-reading), [Error detection](../processes/inhibitory_control_and_conflict_monitoring.md#hed-error-detection), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
-* - <span id="variation-self-paced-reading"></span>Self-Paced Reading
-  - A sentence or passage is revealed a word or a phrase at a time: each key press shows the next piece and hides the previous one, and the time between presses is the reading time. A question follows each item.
-  - - Compares: Reading time at the critical word or phrase against the same place in a control sentence.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Also engages: [Discourse processing](../processes/language_comprehension_and_production.md#hed-discourse-processing), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Word recognition](../processes/language_comprehension_and_production.md#hed-word-recognition)
-```
+**Compares:** Reading at the disambiguating word of an ambiguous sentence against the same place in an unambiguous one.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-content-question">content_question</a></div></td><td><div><b>Presented:</b> written sentences with a temporary syntactic ambiguity (garden-path sentences such as The horse raced past the barn fell), varying in ambiguity type, disambiguation point, plausibility and preceding context.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-text">text</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-single-items">single_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Syntactic parsing](../processes/language_comprehension_and_production.md#hed-syntactic-parsing), [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension), [Reading](../processes/language_comprehension_and_production.md#hed-reading), [Error detection](../processes/inhibitory_control_and_conflict_monitoring.md#hed-error-detection), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
+
+<div id="variation-eye-tracking-reading" class="variation-anchor"></div>
+
+### Eye-Tracking Reading
+
+The whole sentence is shown at once and the participant reads it freely while the eyes are tracked, so gaze time at each word and looks back to earlier words are recorded instead of key-press times.
+
+**Compares:** Gaze time and looks back at the disambiguating word of an ambiguous sentence against an unambiguous one.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-content-question">content_question</a></div></td><td><div><b>Presented:</b> written sentences with a temporary syntactic ambiguity (garden-path sentences such as The horse raced past the barn fell), varying in ambiguity type, disambiguation point, plausibility and preceding context.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-text">text</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-single-items">single_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye_tracker</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Syntactic parsing](../processes/language_comprehension_and_production.md#hed-syntactic-parsing), [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension), [Reading](../processes/language_comprehension_and_production.md#hed-reading), [Error detection](../processes/inhibitory_control_and_conflict_monitoring.md#hed-error-detection), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
+
+<div id="variation-self-paced-reading" class="variation-anchor"></div>
+
+### Self-Paced Reading
+
+A sentence or passage is revealed a word or a phrase at a time: each key press shows the next piece and hides the previous one, and the time between presses is the reading time. A question follows each item.
+
+**Compares:** Reading time at the critical word or phrase against the same place in a control sentence.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-content-question">content_question</a></div></td><td><div><b>Presented:</b> sentences or passages revealed one word or phrase at a time, with a comprehension question after each.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-text">text</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-single-items">single_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Discourse processing](../processes/language_comprehension_and_production.md#hed-discourse-processing), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Word recognition](../processes/language_comprehension_and_production.md#hed-word-recognition)
+
+<div id="variation-cumulative-self-paced-reading" class="variation-anchor"></div>
+
+### Cumulative Self-Paced Reading
+
+As in self-paced reading, each key press shows the next word or phrase, but the earlier words stay on screen so the reader can look back at them.
+
+**Compares:** Reading time at the critical region against a control sentence, with the earlier words still visible.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-content-question">content_question</a></div></td><td><div><b>Presented:</b> sentences or passages revealed one word or phrase at a time, with a comprehension question after each.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-text">text</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-single-items">single_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Discourse processing](../processes/language_comprehension_and_production.md#hed-discourse-processing), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Word recognition](../processes/language_comprehension_and_production.md#hed-word-recognition)
+
+<div id="variation-cross-modal-self-paced-listening" class="variation-anchor"></div>
+
+### Cross-Modal Self-Paced Listening
+
+The sentence is spoken in segments; each key press plays the next segment, and the time between presses is the listening time.
+
+**Compares:** Listening time at the critical segment against the same place in a control sentence.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-content-question">content_question</a></div></td><td><div><b>Presented:</b> sentences or passages revealed one word or phrase at a time, with a comprehension question after each.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-text">text</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-single-items">single_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Discourse processing](../processes/language_comprehension_and_production.md#hed-discourse-processing), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Word recognition](../processes/language_comprehension_and_production.md#hed-word-recognition), [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
 
 ## Studies compared with this task
 

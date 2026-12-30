@@ -7,38 +7,25 @@
 
 Participants choose cards one at a time from four decks to win as much money as they can. Each card gives a win and sometimes a loss: two decks give large wins but larger losses and lose money over time, and two give smaller wins and small losses and gain over time. Over about 100 choices healthy participants learn to prefer the decks that gain. The task is sensitive to damage of ventromedial prefrontal cortex, where patients fail to develop that preference despite normal intellectual functioning, and it operationalizes the Somatic Marker Hypothesis.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Four decks of cards are shown, and the participant draws one card at a time from any deck. Each draw gives a win and sometimes a loss; two decks gain over time and two lose over time.
-- Compares: Choices of the decks that gain over time against choices of the decks with large wins that lose over time, as play goes on.
-- Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
-- Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
-- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k hidden outcome</a>
-- Outcome knowledge: Depends on the variation
-- Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount vs risk</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-- Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-- Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-- What: Depends on the variation
-- Real: Depends on the variation
-- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-reward-probability">reward probability</a>
+**Does:** Four decks of cards are shown, and the participant draws one card at a time from any deck. Each draw gives a win and sometimes a loss; two decks gain over time and two lose over time.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Choices of the decks that gain over time against choices of the decks with large wins that lose over time, as play goes on.
 
-- Varies:
-  - Reward/penalty schedule
-  - Number of trials
-  - Deck position
-  - Variant payoff structures
-  - Outcome information (stated probabilities vs. discovered by experience)
-- Measures:
-  - Net score (advantageous - disadvantageous deck selections)
-  - Learning curve across blocks
-  - Anticipatory SCR before deck selection
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-both">both</a></div><div class="kv"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-number-of-trials">number_of_trials</a>, <a href="vocabulary.html#setting-reward-probability">reward_probability</a></div></td></tr></table>
+
+**Varies:** Reward/penalty schedule; Number of trials; Deck position; Variant payoff structures; Outcome information (stated probabilities vs. discovered by experience)
+
+**Measures:** Net score (advantageous - disadvantageous deck selections); Learning curve across blocks; Anticipatory SCR before deck selection
 
 ## Cognitive processes
 
@@ -53,50 +40,47 @@ Every variation of the task is designed to engage:
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 4 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-standard-igt" class="variation-anchor"></div>
 
-- What: <a href="vocabulary.html#motivator-what-money">money</a>
-- Real: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
+### Standard IGT
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+The participant draws cards one at a time from any of four decks to win as much money as they can. Each card gives a win and sometimes a loss; two decks give large wins but larger losses and lose money overall, and two give small wins and small losses and gain overall. Nothing is said about the decks, and over about 100 draws people learn to prefer the good ones.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-child-versions"></span>Child Versions
-  - A version for children, such as the Hungry Donkey or the Children's Gambling Task: the same kind of choice among options with good and bad long-run results, with a cartoon character, fewer trials and simpler feedback.
-  - - Compares: Choices of the advantageous options against the disadvantageous ones, in children.
-    - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
-* - <span id="variation-igt-with-explicit-probabilities"></span>IGT with Explicit Probabilities
-  - The win and loss amounts and probabilities of each deck are stated before play, so the participant chooses among described options instead of learning them by drawing cards.
-  - - Compares: Choices of the advantageous decks against the disadvantageous ones when the odds are stated.
-    - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 4 categories, on each item; the player is told beforehand.
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-* - <span id="variation-soochow-gambling-sgt"></span>Soochow Gambling (SGT)
-  - Four decks again, but the payoff schedule is arranged so that how often a deck wins is set against how much it wins overall: the decks that are best over time are not the ones that win most often.
-  - - Compares: Choices of decks that are best overall against decks that win more often.
-    - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 4 categories, on each item; the player is told beforehand.
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-* - <span id="variation-standard-igt"></span>Standard IGT
-  - The participant draws cards one at a time from any of four decks to win as much money as they can. Each card gives a win and sometimes a loss; two decks give large wins but larger losses and lose money overall, and two give small wins and small losses and gain overall. Nothing is said about the decks, and over about 100 draws people learn to prefer the good ones.
-  - - Compares: Choices of the advantageous decks against the disadvantageous decks, block by block.
-    - Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 4 categories, on each item; the player is told beforehand.
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game objects</a>
-```
+**Compares:** Choices of the advantageous decks against the disadvantageous decks, block by block.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-cue">contingency_cue</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-stability">contingency_stability</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k_hidden_outcome</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge">outcome_knowledge</a>: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount_vs_risk</a></div></td><td><div><b>Presented:</b> four decks of cards, each draw showing a money win and sometimes a loss, two decks with large wins and larger losses and two with small wins and small losses.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value_amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 4</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-both">both</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#motivator-what">what</a>: <a href="vocabulary.html#motivator-what-money">money</a></div><div class="kv"><a href="vocabulary.html#motivator-real">real</a>: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a></div><div class="kv"><a href="vocabulary.html#facet-feedback">feedback</a>: <a href="vocabulary.html#facet-feedback-trial-feedback">trial_feedback</a></div></td></tr></table>
+
+<div id="variation-soochow-gambling-sgt" class="variation-anchor"></div>
+
+### Soochow Gambling (SGT)
+
+Four decks again, but the payoff schedule is arranged so that how often a deck wins is set against how much it wins overall: the decks that are best over time are not the ones that win most often.
+
+**Compares:** Choices of decks that are best overall against decks that win more often.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-cue">contingency_cue</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-stability">contingency_stability</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k_hidden_outcome</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge">outcome_knowledge</a>: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount_vs_risk</a></div></td><td><div><b>Presented:</b> four decks of cards with money wins and losses, arranged so that win frequency and overall gain differ.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value_amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 4</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-both">both</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#motivator-what">what</a>: <a href="vocabulary.html#motivator-what-money">money</a></div><div class="kv"><a href="vocabulary.html#motivator-real">real</a>: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a></div><div class="kv"><a href="vocabulary.html#facet-feedback">feedback</a>: <a href="vocabulary.html#facet-feedback-trial-feedback">trial_feedback</a></div></td></tr></table>
+
+<div id="variation-child-versions" class="variation-anchor"></div>
+
+### Child Versions
+
+A version for children, such as the Hungry Donkey or the Children's Gambling Task: the same kind of choice among options with good and bad long-run results, with a cartoon character, fewer trials and simpler feedback.
+
+**Compares:** Choices of the advantageous options against the disadvantageous ones, in children.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-cue">contingency_cue</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-stability">contingency_stability</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k_hidden_outcome</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge">outcome_knowledge</a>: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount_vs_risk</a></div></td><td><div><b>Presented:</b> cartoon pictures of options with simple win and loss feedback.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value_amounts</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-both">both</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#motivator-what">what</a>: <a href="vocabulary.html#motivator-what-money">money</a></div><div class="kv"><a href="vocabulary.html#motivator-real">real</a>: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a></div><div class="kv"><a href="vocabulary.html#facet-feedback">feedback</a>: <a href="vocabulary.html#facet-feedback-trial-feedback">trial_feedback</a></div><div class="kv"><a href="vocabulary.html#facet-designed-for">designed_for</a>: <a href="vocabulary.html#facet-designed-for-children">children</a></div></td></tr></table>
+
+<div id="variation-igt-with-explicit-probabilities" class="variation-anchor"></div>
+
+### IGT with Explicit Probabilities
+
+The win and loss amounts and probabilities of each deck are stated before play, so the participant chooses among described options instead of learning them by drawing cards.
+
+**Compares:** Choices of the advantageous decks against the disadvantageous ones when the odds are stated.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-cue">contingency_cue</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-stability">contingency_stability</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-k-hidden-outcome">k_hidden_outcome</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge">outcome_knowledge</a>: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-described">described</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-amount-vs-risk">amount_vs_risk</a></div></td><td><div><b>Presented:</b> four decks whose win and loss amounts and probabilities are stated, with cards drawn from them.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-value-amounts">value_amounts</a>, <a href="vocabulary.html#facet-stimulus-type-game-objects">game_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 4</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-both">both</a></div><div class="kv phase-same"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#motivator-what">what</a>: <a href="vocabulary.html#motivator-what-money">money</a></div><div class="kv"><a href="vocabulary.html#motivator-real">real</a>: <a href="vocabulary.html#motivator-real-paid">paid</a>, <a href="vocabulary.html#motivator-real-hypothetical">hypothetical</a></div><div class="kv"><a href="vocabulary.html#facet-feedback">feedback</a>: <a href="vocabulary.html#facet-feedback-trial-feedback">trial_feedback</a></div></td></tr></table>
 
 ## Studies compared with this task
 

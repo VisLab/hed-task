@@ -14,7 +14,8 @@ import jsonschema  # noqa: E402
 
 import generate_docs  # noqa: E402
 import paper_models  # noqa: E402
-from generators import paper_pages, task_pages, vocabulary_pages  # noqa: E402
+import phase_form  # noqa: E402
+from generators import paper_pages, phase_form_pages, vocabulary_pages  # noqa: E402
 from generators.utils import load_json  # noqa: E402
 
 DATA_DIR = ROOT / "data"
@@ -440,25 +441,31 @@ class TestPages(PaperTestCase):
         self.assertEqual(page.count("**What does the player produce?**"), 1)
         self.assertLess(page.index("## Settings"), page.index("## Answers"))
 
-    def test_an_answer_line_is_in_plain_words(self):
-        line = task_pages._answer_line(catalog_answer(options=4))
-        self.assertTrue(line.endswith(">Game answer</a>: one of 4 categories, on each item; the player is told beforehand."))
-        line = task_pages._answer_line(
-            catalog_answer("own_state", "ordered_scale", told="not_stated", options=7, note="Pain.")
-        )
-        self.assertIn("one step on a scale of 7 steps", line)
-        self.assertTrue(line.endswith("is not stated. Pain."))
-
     def test_a_task_page_shows_the_answers_of_each_variation(self):
-        names = {i: t["canonical_name"] for i, t in self.vocab.tasks.items()}
-        games = task_pages._Games(self.vocab, self.game_defs, names)
+        # The task pages show the phase form (provisional, 2026-12-30): an answer is a line
+        # under "Responds:" in the phase it is given in, its label and its form both linked.
+        stored = load_json(DATA_DIR / "task_details.json")
+        converter = phase_form.load(DATA_DIR)
+        facets = load_json(DATA_DIR / "task_facet_defs.json")["facets"]
+        phase = phase_form_pages.PhasePages(phase_form.task_files(converter, stored), self.game_defs, facets, converter.defs)
+        label = '<a href="vocabulary.html#answer-label-{0}">{1}</a>: <a href="vocabulary.html#answer-form-{2}">{3}</a>'
         for hedtsk_id, texts in (
-            (INTEROCEPTIVE, ["Confidence in own answer</a>: a place on a continuous scale", "- No answer is asked."]),
-            (METAMEMORY, ["Prediction of own memory</a>: a number, asked later"]),
+            (
+                INTEROCEPTIVE,
+                [
+                    label.format("confidence-in-own-answer", "confidence_in_own_answer", "continuous", "continuous"),
+                    "<div><b>Responds:</b> nothing</div>",
+                ],
+            ),
+            (
+                METAMEMORY,
+                [
+                    label.format("prediction-of-own-memory", "prediction_of_own_memory", "number", "number"),
+                    '<a href="vocabulary.html#answer-when-answer-later">answer_later</a>',
+                ],
+            ),
         ):
-            task = self.vocab.tasks[hedtsk_id]
-            page = task_pages._variations_section(task, task["variants"], {}, {}, names, games)
-            page += task_pages._task_section(task, task["variants"], task_pages._Questions(self.game_defs), names, games)
+            page = "".join(phase.variation_section(hedtsk_id, var) for var in phase.files[hedtsk_id]["variations"])
             for text in texts:
                 self.assertIn(text, page)
             self.assertNotIn("Inserted judgment", page)

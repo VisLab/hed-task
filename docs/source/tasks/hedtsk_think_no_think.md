@@ -7,39 +7,25 @@
 
 The participant first learns pairs of items, usually words, until each cue brings its partner to mind. Cues are then shown again, some with an instruction to recall the partner and some with an instruction to keep it from coming to mind, while other pairs are not shown at all. A final memory test shows whether trying not to think of a memory makes it harder to retrieve later, compared with memories that were left alone.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants learn cue-target pairs to criterion. In the critical phase, cues are shown, and for each one the participant either recalls its partner (think) or keeps it from coming to mind (no-think). A final test probes all pairs, including pairs not shown in the critical phase.
-- Compares: Memory for pairs suppressed in the critical phase against pairs not shown in it (baseline) and against pairs that were recalled.
-- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
-- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn to criterion</a>
-- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
-- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a>
-- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
-- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
-- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
-- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
+**Does:** Participants learn cue-target pairs to criterion. In the critical phase, cues are shown, and for each one the participant either recalls its partner (think) or keeps it from coming to mind (no-think). A final test probes all pairs, including pairs not shown in the critical phase.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Memory for pairs suppressed in the critical phase against pairs not shown in it (baseline) and against pairs that were recalled.
 
-- Varies:
-  - Think vs. no-think vs. baseline (not presented in critical phase)
-  - Number of suppression repetitions
-  - Independent probe test (IP: novel cue for same target)
-  - Intrusion report after each no-think trial
-  - Material valence (negative vs. neutral)
-  - Suppression strategy (thought substitution vs. direct blocking)
-- Measures:
-  - Suppression-induced forgetting (baseline - no-think recall)
-  - Think benefit (think - baseline)
-  - IP test (demonstrates inhibitory vs. associative interference account)
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-learn-something">learn_something</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#working-what-is-learned">what_is_learned</a>: <a href="vocabulary.html#working-what-is-learned-material">material</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn_to_criterion</a></div></td><td><div><b>Presented:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-paired-items">paired_items</a></div></div></td></tr><tr><td class="kv">2. recall or suppress on cue <span class="phase-was">(no phase name)</span></td><td></td><td></td></tr><tr><td class="kv">3. <a href="vocabulary.html#working-phase-take-test">take_test</a></td><td></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-number-of-repetitions">number_of_repetitions</a></div></td></tr></table>
+
+**Varies:** Think vs. no-think vs. baseline (not presented in critical phase); Number of suppression repetitions; Independent probe test (IP: novel cue for same target); Intrusion report after each no-think trial; Material valence (negative vs. neutral); Suppression strategy (thought substitution vs. direct blocking)
+
+**Measures:** Suppression-induced forgetting (baseline - no-think recall); Think benefit (think - baseline); IP test (demonstrates inhibitory vs. associative interference account)
 
 ## Cognitive processes
 
@@ -55,42 +41,47 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 3 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-word-pair-think-no-think" class="variation-anchor"></div>
 
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved trials</a>
+### Word-Pair Think/No-Think
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+Participants learn pairs of words, then see the cue words one at a time, each marked to recall its partner or to keep it from coming to mind, over several repetitions. They are then tested on every pair, including pairs that were never shown in the second phase.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-emotional-tnt"></span>Emotional TNT
-  - Participants learn pairs of unpleasant or neutral words, or of faces and disturbing scenes, and then try to recall or to suppress the partners when shown the cues.
-  - - Compares: Suppression-induced forgetting of negative pairs against neutral pairs.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
-    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-    - Also engages: [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
-* - <span id="variation-tnt-with-intrusion-reporting"></span>TNT with Intrusion Reporting
-  - Participants learn word pairs and then see cues marked to recall the partner or to suppress it. After each suppression trial they report whether the partner came to mind anyway.
-  - - Compares: Suppression trials on which the partner intruded against those on which it did not, and recall of suppressed against baseline pairs.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
-    - <a href="vocabulary.html#answer-label-own-state">Own state</a>: one of a set of categories, on each item; the player is told beforehand. Whether the partner came to mind, asked after each suppression trial.
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-    - Also engages: [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
-* - <span id="variation-word-pair-think-no-think"></span>Word-Pair Think/No-Think
-  - Participants learn pairs of words, then see the cue words one at a time, each marked to recall its partner or to keep it from coming to mind, over several repetitions. They are then tested on every pair, including pairs that were never shown in the second phase.
-  - - Compares: Recall of suppressed partners against partners of pairs that were not shown.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-```
+**Compares:** Recall of suppressed partners against partners of pairs that were not shown.
+
+<div class="phase-gaps"><b>Not written yet.</b> The second phase has no phase name: on each cue the participant recalls what was learned or keeps it from coming to mind. The phase is written with no name and a label. The stored interval (<code>retention_interval: minutes</code>, <code>interval_filler: nothing</code>) is the stretch between the learning and the final test, which the second phase fills. No hold phase is written; the two stored answers are kept and not shown as rules. The description does not say how the pairs are learned to the criterion, so <code>cycles: learn_to_criterion</code> is written as a rule of the first phase, and no test is written inside that phase.</div>
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-learn-something">learn_something</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv phase-same"><a href="vocabulary.html#working-what-is-learned">what_is_learned</a>: <a href="vocabulary.html#working-what-is-learned-material">material</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn_to_criterion</a></div></td><td><div><b>Presented:</b> cue-target word pairs (such as ordeal-roach).</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div><div class="kv phase-same"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-paired-items">paired_items</a></div></div><div><b>Responds:</b> nothing</div></td></tr><tr><td class="kv phase-same">2. recall or suppress on cue <span class="phase-was">(no phase name)</span></td><td></td><td><div><b>Presented:</b> the cue words one at a time, each marked to recall its partner or to keep its partner from coming to mind, over several repetitions.</div><div><b>Responds:</b> nothing</div></td></tr><tr><td class="kv phase-same">3. <a href="vocabulary.html#working-phase-take-test">take_test</a></td><td><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued_recall</a></div></td><td><div><b>Presented:</b> the cue word of every pair, including pairs never shown in the second phase.</div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div></td></tr><tr class="phase-all"><td>Every phase</td><td></td><td><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved_trials</a></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a></div></div></details>
+
+<div id="variation-tnt-with-intrusion-reporting" class="variation-anchor"></div>
+
+### TNT with Intrusion Reporting
+
+Participants learn word pairs and then see cues marked to recall the partner or to suppress it. After each suppression trial they report whether the partner came to mind anyway.
+
+**Compares:** Suppression trials on which the partner intruded against those on which it did not, and recall of suppressed against baseline pairs.
+
+<div class="phase-gaps"><b>Not written yet.</b> The second phase has no phase name: on each cue the participant recalls what was learned or keeps it from coming to mind. The phase is written with no name and a label. The stored interval (<code>retention_interval: minutes</code>, <code>interval_filler: nothing</code>) is the stretch between the learning and the final test, which the second phase fills. No hold phase is written; the two stored answers are kept and not shown as rules. The description does not name the final test; the test is taken from the stored answer and from the task. <code>cycles: learn_to_criterion</code> is written as a rule of the first phase.</div>
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-learn-something">learn_something</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv phase-same"><a href="vocabulary.html#working-what-is-learned">what_is_learned</a>: <a href="vocabulary.html#working-what-is-learned-material">material</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn_to_criterion</a></div></td><td><div><b>Presented:</b> cue-target word pairs.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div><div class="kv phase-same"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-paired-items">paired_items</a></div></div><div><b>Responds:</b> nothing</div></td></tr><tr><td class="kv phase-same">2. recall or suppress on cue <span class="phase-was">(no phase name)</span></td><td></td><td><div><b>Presented:</b> the cues one at a time, each marked to recall the partner or to suppress the partner.</div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-own-state">own_state</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>Whether the partner came to mind, asked after each suppression trial.</div></div></td></tr><tr><td class="kv phase-same">3. <a href="vocabulary.html#working-phase-take-test">take_test</a></td><td><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued_recall</a></div></td><td><div><b>Presented:</b> the cue word of every pair.</div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div></td></tr><tr class="phase-all"><td>Every phase</td><td></td><td><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved_trials</a></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a></div></div></details>
+
+**Also engages:** [Metacognitive monitoring](../processes/awareness_agency_and_metacognition.md#hed-metacognitive-monitoring)
+
+<div id="variation-emotional-tnt" class="variation-anchor"></div>
+
+### Emotional TNT
+
+Participants learn pairs of unpleasant or neutral words, or of faces and disturbing scenes, and then try to recall or to suppress the partners when shown the cues.
+
+**Compares:** Suppression-induced forgetting of negative pairs against neutral pairs.
+
+<div class="phase-gaps"><b>Not written yet.</b> The second phase has no phase name: on each cue the participant recalls what was learned or keeps it from coming to mind. The phase is written with no name and a label. The stored interval (<code>retention_interval: minutes</code>, <code>interval_filler: nothing</code>) is the stretch between the learning and the final test, which the second phase fills. No hold phase is written; the two stored answers are kept and not shown as rules. The description does not name the final test; the test is taken from the stored answer and from the task. <code>cycles: learn_to_criterion</code> is written as a rule of the first phase.</div>
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-learn-something">learn_something</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv phase-same"><a href="vocabulary.html#working-what-is-learned">what_is_learned</a>: <a href="vocabulary.html#working-what-is-learned-material">material</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-learn-to-criterion">learn_to_criterion</a></div></td><td><div><b>Presented:</b> pairs of unpleasant or neutral words, or faces paired with disturbing or neutral scenes.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a>, <a href="vocabulary.html#facet-stimulus-type-faces">faces</a>, <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a></div><div class="kv phase-same"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-paired-items">paired_items</a></div></div><div><b>Responds:</b> nothing</div></td></tr><tr><td class="kv phase-same">2. recall or suppress on cue <span class="phase-was">(no phase name)</span></td><td></td><td><div><b>Presented:</b> the cues one at a time, each marked to recall the partner or to suppress the partner.</div><div><b>Responds:</b> nothing</div></td></tr><tr><td class="kv phase-same">3. <a href="vocabulary.html#working-phase-take-test">take_test</a></td><td><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued_recall</a></div></td><td><div><b>Presented:</b> the cue of every pair.</div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div></td></tr><tr class="phase-all"><td>Every phase</td><td></td><td><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-interleaved-trials">interleaved_trials</a></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-emotional-aspect">emotional_aspect</a>: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional_stimuli</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-minutes">minutes</a></div></div></details>
+
+**Also engages:** [Emotion regulation](../processes/emotion_perception_and_regulation.md#hed-emotion-regulation)
 
 ## Key references
 
