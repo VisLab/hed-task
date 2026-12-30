@@ -7,37 +7,25 @@
 
 A field of dots is shown, some of which move together in one direction while the others move at random, and the participant reports the direction of the shared motion. The share of dots that move together sets how hard the choice is, so the task shows how the decision grows from weak evidence. Accuracy and response time across levels of coherence are the measures.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: A field of dots is shown. A proportion of the dots move together in one direction and the rest move at random. The participant reports the direction of the shared motion.
-- Compares: Fields in which a larger share of the dots move together against fields in which a smaller share do.
-- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
-- Competitor: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise or mask</a>
-- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
-- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
-- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
-- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-reward-magnitude">reward magnitude</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
+**Does:** A field of dots is shown. A proportion of the dots move together in one direction and the rest move at random. The participant reports the direction of the shared motion.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Fields in which a larger share of the dots move together against fields in which a smaller share do.
 
-- Varies:
-  - Coherence level (% coherent dots)
-  - Speed-accuracy instructions
-  - Number of alternatives
-  - Reward asymmetry
-  - Stimulus duration (free response vs. fixed-duration interrogation)
-- Measures:
-  - Accuracy and RT as functions of coherence
-  - Psychometric and chronometric functions
-  - Drift rate and threshold parameters from diffusion model fits
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-ignoring-distractor">identify_ignoring_distractor</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise_or_mask</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-reward-magnitude">reward_magnitude</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus_intensity</a></div></td></tr></table>
+
+**Varies:** Coherence level (% coherent dots); Speed-accuracy instructions; Number of alternatives; Reward asymmetry; Stimulus duration (free response vs. fixed-duration interrogation)
+
+**Measures:** Accuracy and RT as functions of coherence; Psychometric and chronometric functions; Drift rate and threshold parameters from diffusion model fits
 
 ## Cognitive processes
 
@@ -51,39 +39,39 @@ Every variation of the task is designed to engage:
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 3 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-two-direction-dot-motion" class="variation-anchor"></div>
 
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-random-dots">random dots</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+### Two-Direction Dot Motion
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+A field of dots is shown on the screen, some of which move together to one side and the others at random. The participant presses a key for the direction of the shared motion, one of two directions, as fast as they can.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-multi-alternative-motion-discrimination"></span>Multi-Alternative Motion Discrimination
+**Compares:** Fields with a larger share of dots moving together against fields with a smaller share.
 
-    Cognitive Atlas: [motion discrimination task](https://www.cognitiveatlas.org/task/id/trm_553fc63a54ae6) (close match)
-  - The shared motion can be in any one of four or more directions, and the participant indicates which, often by looking toward it.
-  - - Compares: Choices among four or more directions against choices between two.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
-* - <span id="variation-pulse-paradigm"></span>Pulse Paradigm
-  - The dots stay at zero or low coherence, and a brief burst of coherent motion lasting 100 ms is inserted at a chosen moment of the trial. The participant reports the direction of the motion.
-  - - Compares: Pulses of coherent motion at different moments of a trial, in how far each sways the choice.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-* - <span id="variation-two-direction-dot-motion"></span>Two-Direction Dot Motion
-  - A field of dots is shown on the screen, some of which move together to one side and the others at random. The participant presses a key for the direction of the shared motion, one of two directions, as fast as they can.
-  - - Compares: Fields with a larger share of dots moving together against fields with a smaller share.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-```
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv phase-same"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-ignoring-distractor">identify_ignoring_distractor</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: the direction, one of two, of the dots that move together</div><div class="kv"><a href="vocabulary.html#working-ignored">ignored</a>: the dots that move at random</div></div></td><td><div><b>Presented:</b> a field of moving dots, a variable proportion moving together in one direction and the rest at random.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-random-dots">random_dots</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise_or_mask</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+<div id="variation-pulse-paradigm" class="variation-anchor"></div>
+
+### Pulse Paradigm
+
+The dots stay at zero or low coherence, and a brief burst of coherent motion lasting 100 ms is inserted at a chosen moment of the trial. The participant reports the direction of the motion.
+
+**Compares:** Pulses of coherent motion at different moments of a trial, in how far each sways the choice.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv phase-same"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-ignoring-distractor">identify_ignoring_distractor</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: the direction of a brief burst of shared motion</div><div class="kv"><a href="vocabulary.html#working-ignored">ignored</a>: the dots that move at random</div></div></td><td><div><b>Presented:</b> a field of dots at zero or low coherence with a brief 100 ms burst of coherent motion.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-random-dots">random_dots</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise_or_mask</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+<div id="variation-multi-alternative-motion-discrimination" class="variation-anchor"></div>
+
+### Multi-Alternative Motion Discrimination
+
+The shared motion can be in any one of four or more directions, and the participant indicates which, often by looking toward it.
+
+**Compares:** Choices among four or more directions against choices between two.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv phase-same"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-ignoring-distractor">identify_ignoring_distractor</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: which of four or more directions the shared motion has, often by looking toward it</div><div class="kv"><a href="vocabulary.html#working-ignored">ignored</a>: the dots that move at random</div></div></td><td><div><b>Presented:</b> a field of dots in which the coherent motion goes in one of four or more directions.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-random-dots">random_dots</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye_tracker</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-noise-or-mask">noise_or_mask</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+**Cognitive Atlas:** [motion discrimination task](https://www.cognitiveatlas.org/task/id/trm_553fc63a54ae6) (close match)
 
 ## Studies compared with this task
 

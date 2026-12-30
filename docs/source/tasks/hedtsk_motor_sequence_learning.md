@@ -7,35 +7,25 @@
 
 The participant practices a movement pattern that stays the same or repeats, over many repetitions in blocks, as quickly and accurately as possible. Most often it is a fixed sequence of finger presses such as 4-1-3-2-4, but it can be a series of reaches, steps, eye movements, spoken syllables or notes played or sung, or a dance. With practice they get faster and make fewer errors, and the skill can be retested after sleep or transferred to the other side of the body or to a new sequence. The change in speed and accuracy across practice measures motor skill learning.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants practice a movement pattern that stays the same or repeats, such as a fixed series of key presses, reaches or steps, in blocks, as quickly and accurately as they can. Over practice, performance speeds up and becomes more automatic. Optional: after practice the pattern is performed with the other side of the body, another effector or mirror-reversed.
-- Compares: Later practice against earlier practice, and practiced patterns against new ones.
-- Game type: <a href="vocabulary.html#game-produce-movement">Make a movement</a>
-- Movement: Depends on the variation
-- Pacing: Depends on the variation
-- Selection: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-list-length">list length</a>, <a href="vocabulary.html#setting-number-of-repetitions">number of repetitions</a>
+**Does:** Participants practice a movement pattern that stays the same or repeats, such as a fixed series of key presses, reaches or steps, in blocks, as quickly and accurately as they can. Over practice, performance speeds up and becomes more automatic. Optional: after practice the pattern is performed with the other side of the body, another effector or mirror-reversed.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Later practice against earlier practice, and practiced patterns against new ones.
 
-- Varies:
-  - Sequence length and complexity
-  - Explicit vs. implicit instruction
-  - Amount of practice
-  - Sleep consolidation intervals
-  - Number of hands (bimanual vs. unimanual)
-  - Movement type (continuous tracking with hidden repeating path)
-- Measures:
-  - Sequence execution time
-  - Error rate
-  - Offline gains (improvement after sleep)
-  - Transfer to new sequences
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-list-length">list_length</a>, <a href="vocabulary.html#setting-number-of-repetitions">number_of_repetitions</a></div></td></tr></table>
+
+**Varies:** Sequence length and complexity; Explicit vs. implicit instruction; Amount of practice; Sleep consolidation intervals; Number of hands (bimanual vs. unimanual); Movement type (continuous tracking with hidden repeating path)
+
+**Measures:** Sequence execution time; Error rate; Offline gains (improvement after sleep); Transfer to new sequences
 
 ## Cognitive processes
 
@@ -50,57 +40,57 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 4 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-keypress-sequence-learning" class="variation-anchor"></div>
 
-- No answer is asked.
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
+### Keypress Sequence Learning
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+A digit sequence such as 4-1-3-2-4, or a row of spatial cues, names the keys to press, and the participant presses them in that order over and over, as fast and accurately as possible, in blocks of practice.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-continuous-tracking-sequence"></span>Continuous Tracking + Sequence
-  - The participant follows a moving target with a joystick or mouse, and part of the target's path secretly repeats from trial to trial while the rest is new each time.
-  - - Compares: Tracking of the repeating part of the path against tracking of parts that never repeat.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
-    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
-    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
-* - <span id="variation-finger-opposition"></span>Finger Opposition
-  - The thumb touches each of the other fingers in a fixed order, over and over and as fast as possible, with no keys or screen; the order is given by instruction.
-  - - Compares: Later against earlier practice, in speed and errors.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
-    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest possible</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
-* - <span id="variation-keypress-sequence-learning"></span>Keypress Sequence Learning
-  - A digit sequence such as 4-1-3-2-4, or a row of spatial cues, names the keys to press, and the participant presses them in that order over and over, as fast and accurately as possible, in blocks of practice.
-  - - Compares: Later blocks against earlier blocks of practice, and the trained sequence against untrained ones.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
-    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest possible</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
-* - <span id="variation-transfer-tests"></span>Transfer Tests
-  - After practice the participant performs the trained sequence with the other hand, with other fingers or mirror-reversed, to test what has been learned.
-  - - Compares: The trained sequence with the new hand or fingers against the same sequence with the trained ones.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
-    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest possible</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-    - Phases: <a href="vocabulary.html#phase-transfer">transfer</a>
-    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
-```
+**Compares:** Later blocks against earlier blocks of practice, and the trained sequence against untrained ones.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest_possible</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> spatial cues or a digit sequence (such as 4-1-3-2-4) naming the fingers to press in order.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
+
+<div id="variation-finger-opposition" class="variation-anchor"></div>
+
+### Finger Opposition
+
+The thumb touches each of the other fingers in a fixed order, over and over and as fast as possible, with no keys or screen; the order is given by instruction.
+
+**Compares:** Later against earlier practice, in speed and errors.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest_possible</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> a finger order given by instruction, such as thumb to index, middle, ring and little finger.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
+
+<div id="variation-transfer-tests" class="variation-anchor"></div>
+
+### Transfer Tests
+
+After practice the participant performs the trained sequence with the other hand, with other fingers or mirror-reversed, to test what has been learned.
+
+**Compares:** The trained sequence with the new hand or fingers against the same sequence with the trained ones.
+
+<div class="phase-gaps"><b>Not written yet.</b> The stored phases are <code>transfer</code> alone; the practice before it is read from the description. The practice is written <code>learn_something</code> with <code>what_is_learned: skill</code> because a later phase uses what was learned (provisional, 2026-12-29; hed-task <code>.status/decisions.md:3532</code>), so the form has no phase <code>perform_game</code>, which the base form states. <code>transfer</code> is the stored name of the last phase; its working name is deferred.</div>
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-learn-something">learn_something</a> <span class="phase-was">added</span></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#working-what-is-learned">what_is_learned</a>: <a href="vocabulary.html#working-what-is-learned-skill">skill</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest_possible</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> a key sequence to press over and over, in blocks of practice.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a></div></div><div><b>Responds:</b> nothing</div></td></tr><tr><td class="kv">2. <a href="vocabulary.html#working-phase-transfer">transfer</a> <span class="phase-was">added</span></td><td><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-fastest-possible">fastest_possible</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> the trained sequence, to perform with the other hand, with other fingers or mirror-reversed.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a></div></div><div><b>Responds:</b> nothing</div></td></tr><tr class="phase-all"><td>Every phase</td><td></td><td><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
+
+<div id="variation-continuous-tracking-sequence" class="variation-anchor"></div>
+
+### Continuous Tracking + Sequence
+
+The participant follows a moving target with a joystick or mouse, and part of the target's path secretly repeats from trial to trial while the rest is new each time.
+
+**Compares:** Tracking of the repeating part of the path against tracking of parts that never repeat.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced_path</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> a moving target on a screen whose path contains a repeating segment.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
 
 ## Key references
 

@@ -7,31 +7,25 @@
 
 Participants look at color photographs chosen for their emotional content, such as those of the International Affective Picture System (IAPS), a validated set of 1,182 images that vary in valence (pleasant, unpleasant, neutral) and arousal (calm to exciting). Each picture is shown for a few seconds and no overt response is needed. When each picture is rated, as the participant is told in advance, the task is the Affective Stimulus Rating Task. The task is a standard way to evoke emotion in neuroimaging and psychophysiology, and it consistently activates the amygdala (for high-arousal images), visual cortex (enhanced processing of emotional pictures) and prefrontal regions.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants view emotionally valenced pictures, each shown for several seconds. Participants view without responding while physiological or neural signals are recorded; a rating after the whole set that was not announced in advance is allowed.
-- Compares: Pleasant or unpleasant pictures against neutral pictures, in physiological and neural responses.
-- Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
-- Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-attend">attend</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit emotion task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
+**Does:** Participants view emotionally valenced pictures, each shown for several seconds. Participants view without responding while physiological or neural signals are recorded; a rating after the whole set that was not announced in advance is allowed.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Pleasant or unpleasant pictures against neutral pictures, in physiological and neural responses.
 
-- Varies:
-  - Emotional valence (positive, negative, neutral) and arousal level of the images
-  - Viewing instructions (passive, reappraise, suppress)
-  - Picture selection (single discrete emotion per block vs. mixed valence and arousal)
-- Measures:
-  - Skin conductance
-  - Startle reflex magnitude
-  - Corrugator and zygomatic EMG
-  - ERP components (LPP)
-  - FMRI amygdala/PFC activation
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-emotional-aspect">emotional_aspect</a>: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit_emotion_task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional_stimuli</a></div></td></tr></table>
+
+**Varies:** Emotional valence (positive, negative, neutral) and arousal level of the images; Viewing instructions (passive, reappraise, suppress); Picture selection (single discrete emotion per block vs. mixed valence and arousal)
+
+**Measures:** Skin conductance; Startle reflex magnitude; Corrugator and zygomatic EMG; ERP components (LPP); fMRI amygdala/PFC activation
 
 ## Cognitive processes
 
@@ -46,31 +40,27 @@ Every variation of the task is designed to engage:
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 2 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-iaps-picture-viewing" class="variation-anchor"></div>
 
-- No answer is asked.
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+### IAPS Picture Viewing
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed. Pleasant, unpleasant and neutral pictures are mixed.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-category-specific-selection"></span>Category-Specific Selection
-  - Pictures are chosen to evoke one discrete emotion at a time, such as fear or disgust, and are shown in blocks of a single emotion instead of a mixed set that varies in pleasantness and arousal.
-  - - Compares: Pictures of one discrete emotion against neutral pictures or pictures of another emotion.
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-* - <span id="variation-iaps-picture-viewing"></span>IAPS Picture Viewing
-  - The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed. Pleasant, unpleasant and neutral pictures are mixed.
-  - - Compares: Pleasant or unpleasant pictures against neutral pictures, in physiological and neural responses.
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-```
+**Compares:** Pleasant or unpleasant pictures against neutral pictures, in physiological and neural responses.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-attend">attend</a></div></td><td><div><b>Presented:</b> color photographs from a validated set such as the International Affective Picture System, varying in emotional valence (pleasant, unpleasant, neutral) and arousal.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv phase-same"><a href="vocabulary.html#facet-emotional-aspect">emotional_aspect</a>: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit_emotion_task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional_stimuli</a></div></td></tr></table>
+
+<div id="variation-category-specific-selection" class="variation-anchor"></div>
+
+### Category-Specific Selection
+
+Pictures are chosen to evoke one discrete emotion at a time, such as fear or disgust, and are shown in blocks of a single emotion instead of a mixed set that varies in pleasantness and arousal.
+
+**Compares:** Pictures of one discrete emotion against neutral pictures or pictures of another emotion.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-attend">attend</a></div></td><td><div><b>Presented:</b> photographs chosen to evoke a single discrete emotion, shown in blocks of one emotion.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv phase-same"><a href="vocabulary.html#facet-emotional-aspect">emotional_aspect</a>: <a href="vocabulary.html#facet-emotional-aspect-explicit-emotion-task">explicit_emotion_task</a>, <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional_stimuli</a></div></td></tr></table>
 
 ## Key references
 

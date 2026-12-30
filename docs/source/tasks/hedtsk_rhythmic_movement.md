@@ -7,33 +7,25 @@
 
 The participant repeats a movement, most often tapping a finger on a key, but also tapping a foot, clapping or moving the body to music, at their own rate, as fast as possible, or in time with a pacing signal such as a metronome. The movement runs in blocks of a few tens of seconds, usually alternating with rest. The rate and the steadiness of the intervals between movements measure motor speed and timing, and the brain activity during the movement is a standard way to map the motor system. The movement or rhythm is one the participant can already make; nothing is learned.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: The participant repeats a movement, such as tapping a finger or a foot, at their own rate or in time with a signal. Blocks of movement of 20 to 40 seconds alternate with rest periods.
-- Compares: Movement under one condition against movement under another, such as one hand against the other, self-paced against paced, or one pattern against another, or movement blocks against rest.
-- Game type: <a href="vocabulary.html#game-produce-movement">Make a movement</a>
-- Movement: Depends on the variation
-- Pacing: Depends on the variation
-- Selection: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed emphasis</a>
-- Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>, <a href="vocabulary.html#setting-presentation-rate">presentation rate</a>
+**Does:** The participant repeats a movement, such as tapping a finger or a foot, at their own rate or in time with a signal. Blocks of movement of 20 to 40 seconds alternate with rest periods.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Movement under one condition against movement under another, such as one hand against the other, self-paced against paced, or one pattern against another, or movement blocks against rest.
 
-- Varies:
-  - Hand (dominant vs. non-dominant)
-  - Pacing rate
-  - Tapping duration
-  - Sequence complexity (single finger vs. sequence)
-  - Tapping pattern (unequal rhythm vs. even beat)
-- Measures:
-  - Tapping rate (taps/sec)
-  - Inter-tap interval variability
-  - Synchronization error and drift in paced conditions
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-block-duration">block_duration</a>, <a href="vocabulary.html#setting-presentation-rate">presentation_rate</a></div></td></tr></table>
+
+**Varies:** Hand (dominant vs. non-dominant); Pacing rate; Tapping duration; Sequence complexity (single finger vs. sequence); Tapping pattern (unequal rhythm vs. even beat)
+
+**Measures:** Tapping rate (taps/sec); Inter-tap interval variability; Synchronization error and drift in paced conditions
 
 ## Cognitive processes
 
@@ -47,78 +39,93 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 7 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-self-paced-finger-tapping" class="variation-anchor"></div>
 
-- No answer is asked.
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
+### Self-Paced Finger Tapping
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+The participant taps one finger on a key over and over for a block of several tens of seconds, at a comfortable rate of about two to three taps a second, with nothing presented to pace them, and rests between blocks.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-auditorily-paced-tapping"></span>Auditorily-Paced Tapping
-  - The participant taps one finger on a key in time with a series of clicks heard through headphones, trying to land each tap on a click.
-  - - Compares: Taps timed to the clicks against the clicks themselves (timing error and drift), at different rates.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
-    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
-* - <span id="variation-complex-rhythmic-patterns"></span>Complex Rhythmic Patterns
-  - The participant listens to a rhythm made of unequal intervals, such as long-short-short, and taps it with one finger, instead of tapping an even beat.
-  - - Compares: Tapping an uneven rhythm against tapping an even beat.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
-    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
-* - <span id="variation-continuation-paradigm"></span>Continuation Paradigm
-  - The participant taps in time with a metronome and then, when it stops, keeps tapping at the same rate by themselves.
-  - - Compares: Tapping with the pacing signal against tapping without it after the signal has stopped.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
-    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
-* - <span id="variation-self-paced-finger-tapping"></span>Self-Paced Finger Tapping
-  - The participant taps one finger on a key over and over for a block of several tens of seconds, at a comfortable rate of about two to three taps a second, with nothing presented to pace them, and rests between blocks.
-  - - Compares: Tapping blocks against rest, or one hand against the other.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
-    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
-* - <span id="variation-sequential-multi-finger"></span>Sequential Multi-Finger
-  - A fixed order of fingers, such as index, middle, ring, little, is tapped over and over on a row of keys, instead of one finger repeating.
-  - - Compares: Tapping a finger sequence against tapping with a single finger, or longer sequences against shorter ones.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a>
-    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Motor sequence learning](../processes/motor_preparation_timing_and_execution.md#hed-motor-sequence-learning)
-* - <span id="variation-unimanual-vs-bimanual"></span>Unimanual vs. Bimanual
-  - Both hands tap at once, in unison or alternating, instead of one hand tapping alone.
-  - - Compares: Tapping with both hands against tapping with one hand, in unison against alternating.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
-    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
-* - <span id="variation-visually-paced-tapping"></span>Visually-Paced Tapping
-  - The participant taps one finger on a key in time with a shape that flashes on a screen, trying to land each tap on a flash.
-  - - Compares: Taps timed to the flashes against the flashes themselves (timing error and drift), at different rates.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a>
-    - Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally paced</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
-```
+**Compares:** Tapping blocks against rest, or one hand against the other.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> nothing is presented; the participant taps a key at their own rate.</div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div></td></tr></table>
+
+**Also engages:** [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
+
+<div id="variation-auditorily-paced-tapping" class="variation-anchor"></div>
+
+### Auditorily-Paced Tapping
+
+The participant taps one finger on a key in time with a series of clicks heard through headphones, trying to land each tap on a click.
+
+**Compares:** Taps timed to the clicks against the clicks themselves (timing error and drift), at different rates.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> a metronome series of clicks at a set rate.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div></td></tr></table>
+
+**Also engages:** [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+
+<div id="variation-visually-paced-tapping" class="variation-anchor"></div>
+
+### Visually-Paced Tapping
+
+The participant taps one finger on a key in time with a shape that flashes on a screen, trying to land each tap on a flash.
+
+**Compares:** Taps timed to the flashes against the flashes themselves (timing error and drift), at different rates.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> a shape flashing on a screen at a set rate.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div></td></tr></table>
+
+**Also engages:** [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Visual perception](../processes/face_and_object_perception.md#hed-visual-perception)
+
+<div id="variation-unimanual-vs-bimanual" class="variation-anchor"></div>
+
+### Unimanual vs. Bimanual
+
+Both hands tap at once, in unison or alternating, instead of one hand tapping alone.
+
+**Compares:** Tapping with both hands against tapping with one hand, in unison against alternating.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> a key under each hand; nothing is presented.</div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div></td></tr></table>
+
+**Also engages:** [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control)
+
+<div id="variation-sequential-multi-finger" class="variation-anchor"></div>
+
+### Sequential Multi-Finger
+
+A fixed order of fingers, such as index, middle, ring, little, is tapped over and over on a row of keys, instead of one finger repeating.
+
+**Compares:** Tapping a finger sequence against tapping with a single finger, or longer sequences against shorter ones.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> a row of keys and a fixed order of fingers to repeat.</div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div></td></tr></table>
+
+**Also engages:** [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Motor sequence learning](../processes/motor_preparation_timing_and_execution.md#hed-motor-sequence-learning)
+
+<div id="variation-complex-rhythmic-patterns" class="variation-anchor"></div>
+
+### Complex Rhythmic Patterns
+
+The participant listens to a rhythm made of unequal intervals, such as long-short-short, and taps it with one finger, instead of tapping an even beat.
+
+**Compares:** Tapping an uneven rhythm against tapping an even beat.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-sequence">sequence</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> a repeated pattern of clicks with unequal intervals.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div></td></tr></table>
+
+**Also engages:** [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
+
+<div id="variation-continuation-paradigm" class="variation-anchor"></div>
+
+### Continuation Paradigm
+
+The participant taps in time with a metronome and then, when it stops, keeps tapping at the same rate by themselves.
+
+**Compares:** Tapping with the pacing signal against tapping without it after the signal has stopped.
+
+<div class="phase-gaps"><b>Not written yet.</b> One set of rules is stored for the form, with <code>pacing: self_paced</code>. That the first stretch is paced by the metronome (<code>externally_paced</code>) is read from the description; the second stretch is written as stored. The stretch after the metronome stops is not a stored phase. Both stretches are the game of the task and are written as two phases of <code>perform_game</code>.</div>
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-externally-paced">externally_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> a metronome to tap in time with.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-clicks">clicks</a></div></div><div><b>Responds:</b> nothing</div></td></tr><tr><td class="kv">2. <a href="vocabulary.html#working-phase-perform-game">perform_game</a> <span class="phase-was">added</span></td><td><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> nothing is presented: the metronome has stopped and the player keeps tapping at the same rate.</div><div><b>Responds:</b> nothing</div></td></tr><tr class="phase-all"><td>Every phase</td><td></td><td><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructed-emphasis">instructed_emphasis</a></div></td></tr></table>
+
+**Also engages:** [Fine motor control](../processes/motor_preparation_timing_and_execution.md#hed-fine-motor-control), [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 
 ## Studies compared with this task
 

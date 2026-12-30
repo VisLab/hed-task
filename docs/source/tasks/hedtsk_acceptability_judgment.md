@@ -7,36 +7,25 @@
 
 The participant reads or hears sentences and judges whether each is acceptable - grammatical and sensible - or, at each position of a sentence, which of two words continues it. The judgment is scored, and its accuracy and speed are compared between sentences that are hard to accept (ill-formed, ambiguous or implausible) and control sentences. A response signal at a set delay can trace how accuracy grows with time.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Sentences are read or heard, whole or a word at a time. The participant judges whether each sentence, or each word that continues it, is acceptable.
-- Compares: Judgments of sentences or continuations that are hard to accept (ill-formed, ambiguous or implausible) against control sentences.
-- Game type: <a href="vocabulary.html#game-respond-to-rule">Respond under a rule</a>
-- Response demand: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always respond</a>
-- Rule asks: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a>
-- Rule source: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a>
-- Rule stability: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a>
-- Temporal structure: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete trials</a>
-- Target stimulus rate: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+**Does:** Sentences are read or heard, whole or a word at a time. The participant judges whether each sentence, or each word that continues it, is acceptable.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Judgments of sentences or continuations that are hard to accept (ill-formed, ambiguous or implausible) against control sentences.
 
-- Varies:
-  - Grammaticality (well-formed vs. ill-formed)
-  - Plausibility
-  - Syntactic ambiguity
-  - Delay of a response signal after the sentence
-  - Judgment of the whole sentence vs. a choice at every word
-- Measures:
-  - Judgment accuracy
-  - Judgment time
-  - Accuracy as a function of response-signal delay
-  - Choice time at each word
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-each-item">identify_each_item</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Varies:** Grammaticality (well-formed vs. ill-formed); Plausibility; Syntactic ambiguity; Delay of a response signal after the sentence; Judgment of the whole sentence vs. a choice at every word
+
+**Measures:** Judgment accuracy; Judgment time; Accuracy as a function of response-signal delay; Choice time at each word
 
 ## Cognitive processes
 
@@ -48,42 +37,43 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 3 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-acceptability-judgment" class="variation-anchor"></div>
 
-- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+### Acceptability Judgment
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+Each sentence is read or heard, and the participant presses one key if it is acceptable - grammatical and sensible - and another if it is not.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-acceptability-judgment"></span>Acceptability Judgment
-  - Each sentence is read or heard, and the participant presses one key if it is acceptable - grammatical and sensible - and another if it is not.
-  - - Compares: Judgments of ill-formed or implausible sentences against well-formed control sentences, in accuracy and speed.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Also engages: [Syntactic parsing](../processes/language_comprehension_and_production.md#hed-syntactic-parsing), [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension)
-* - <span id="variation-sentence-maze"></span>Sentence Maze
-  - At every position two words are shown, one that continues the sentence correctly and one that does not, and the participant picks the correct one, so choice time replaces reading time.
-  - - Compares: Choice time at a critical word against the same place in a control sentence.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Also engages: [Discourse processing](../processes/language_comprehension_and_production.md#hed-discourse-processing), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Word recognition](../processes/language_comprehension_and_production.md#hed-word-recognition)
-* - <span id="variation-speed-accuracy-tradeoff-sat-studies"></span>Speed-Accuracy Tradeoff (SAT) Studies
-  - The participant reads a sentence and judges whether it is acceptable at a signal that comes at one of several delays after the sentence ends, so accuracy is traced as a function of time.
-  - - Compares: Judgment accuracy at short against long delays after the sentence, for ambiguous against control sentences.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Syntactic parsing](../processes/language_comprehension_and_production.md#hed-syntactic-parsing), [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension), [Reading](../processes/language_comprehension_and_production.md#hed-reading), [Error detection](../processes/inhibitory_control_and_conflict_monitoring.md#hed-error-detection), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
-```
+**Compares:** Judgments of ill-formed or implausible sentences against well-formed control sentences, in accuracy and speed.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv phase-same"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-each-item">identify_each_item</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: whether the sentence is acceptable: grammatical and sensible</div></div></td><td><div><b>Presented:</b> sentences, some of them ungrammatical or implausible.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+**Also engages:** [Syntactic parsing](../processes/language_comprehension_and_production.md#hed-syntactic-parsing), [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension)
+
+<div id="variation-speed-accuracy-tradeoff-sat-studies" class="variation-anchor"></div>
+
+### Speed-Accuracy Tradeoff (SAT) Studies
+
+The participant reads a sentence and judges whether it is acceptable at a signal that comes at one of several delays after the sentence ends, so accuracy is traced as a function of time.
+
+**Compares:** Judgment accuracy at short against long delays after the sentence, for ambiguous against control sentences.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv phase-same"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-each-item">identify_each_item</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: whether the sentence is acceptable, at a signal that comes at one of several delays after the sentence ends</div></div></td><td><div><b>Presented:</b> written sentences with a temporary syntactic ambiguity (garden-path sentences such as The horse raced past the barn fell), varying in ambiguity type, disambiguation point, plausibility and preceding context.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-text">text</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+**Also engages:** [Syntactic parsing](../processes/language_comprehension_and_production.md#hed-syntactic-parsing), [Sentence comprehension](../processes/language_comprehension_and_production.md#hed-sentence-comprehension), [Reading](../processes/language_comprehension_and_production.md#hed-reading), [Error detection](../processes/inhibitory_control_and_conflict_monitoring.md#hed-error-detection), [Conflict monitoring](../processes/inhibitory_control_and_conflict_monitoring.md#hed-conflict-monitoring)
+
+<div id="variation-sentence-maze" class="variation-anchor"></div>
+
+### Sentence Maze
+
+At every position two words are shown, one that continues the sentence correctly and one that does not, and the participant picks the correct one, so choice time replaces reading time.
+
+**Compares:** Choice time at a critical word against the same place in a control sentence.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a></div><div class="kv phase-same"><a href="vocabulary.html#working-rule">rule</a>: <a href="vocabulary.html#working-rule-identify-each-item">identify_each_item</a></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-identified">identified</a>: which of two words continues the sentence correctly, at every position of the sentence</div></div></td><td><div><b>Presented:</b> sentences or passages revealed one word or phrase at a time, with a comprehension question after each.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-text">text</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-competitor">competitor</a>: <a href="vocabulary.html#rule-respond-to-rule-competitor-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-cue">cue</a>: <a href="vocabulary.html#rule-respond-to-rule-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-reference">reference</a>: <a href="vocabulary.html#rule-respond-to-rule-reference-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-response-demand">response_demand</a>: <a href="vocabulary.html#rule-respond-to-rule-response-demand-always-respond">always_respond</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-asks">rule_asks</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-source">rule_source</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-source-instructed">instructed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-rule-stability">rule_stability</a>: <a href="vocabulary.html#rule-respond-to-rule-rule-stability-fixed">fixed</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-temporal-structure">temporal_structure</a>: <a href="vocabulary.html#rule-respond-to-rule-temporal-structure-discrete-trials">discrete_trials</a></div><div class="kv"><a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate">target_stimulus_rate</a>: <a href="vocabulary.html#rule-respond-to-rule-target-stimulus-rate-frequent">frequent</a></div></div></details>
+
+**Also engages:** [Discourse processing](../processes/language_comprehension_and_production.md#hed-discourse-processing), [Semantic processing](../processes/language_comprehension_and_production.md#hed-semantic-processing), [Lexical access](../processes/language_comprehension_and_production.md#hed-lexical-access), [Word recognition](../processes/language_comprehension_and_production.md#hed-word-recognition)
 
 ## Studies compared with this task
 

@@ -7,40 +7,25 @@
 
 A set of identical objects moves about the display. A few are marked at the start as targets, then all look alike and keep moving for several seconds. At the end the participant says which objects were the targets. Accuracy as the load grows, for example with more targets or faster movement, measures how many objects can be kept in attention at once.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: A set of identical objects is shown and a few of them are marked as targets. All objects move independently for several seconds. The participant then says which objects were the targets.
-- Compares: Tracking accuracy under higher load, such as more targets or faster movement, against lower load.
-- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
-- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
-- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
-- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-- Studied material: Depends on the variation
-- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
-- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
-- Test form: Depends on the variation
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-number-of-distractors">number of distractors</a>, <a href="vocabulary.html#setting-number-of-targets">number of targets</a>
+**Does:** A set of identical objects is shown and a few of them are marked as targets. All objects move independently for several seconds. The participant then says which objects were the targets.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Tracking accuracy under higher load, such as more targets or faster movement, against lower load.
 
-- Varies:
-  - Number of targets
-  - Number of distractors
-  - Speed of motion
-  - Tracking duration
-  - Added identity report for tracked objects
-  - Occlusion during tracking (barriers or vanishing)
-  - Grouping of tracked objects (clusters vs. independent)
-- Measures:
-  - Tracking accuracy (proportion correct)
-  - Capacity estimate (Pylyshyn's 4+/-1)
-  - Effects of load on accuracy
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-number-of-distractors">number_of_distractors</a>, <a href="vocabulary.html#setting-number-of-targets">number_of_targets</a></div></td></tr></table>
+
+**Varies:** Number of targets; Number of distractors; Speed of motion; Tracking duration; Added identity report for tracked objects; Occlusion during tracking (barriers or vanishing); Grouping of tracked objects (clusters vs. independent)
+
+**Measures:** Tracking accuracy (proportion correct); Capacity estimate (Pylyshyn's 4+/-1); Effects of load on accuracy
 
 ## Cognitive processes
 
@@ -56,67 +41,59 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 5 variations follow, each written in full, in the stored order and all on the same level.
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+<div id="variation-classic-mot" class="variation-anchor"></div>
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-3d-mot-neurotracker"></span>3D MOT (NeuroTracker)
-  - Spheres move within a simulated three-dimensional volume seen through a stereoscopic display, and the participant tracks the marked ones. A staircase raises the speed after a correct answer and lowers it after an error to find the fastest speed the participant can track.
-  - - Compares: Tracking accuracy at different speeds, to find the fastest trackable speed.
-    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
-    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is several picks, one for each target.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stereoscopic-display">stereoscopic display</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive trials</a>
-* - <span id="variation-auditory-mot-analogs"></span>Auditory MOT Analogs
-  - Sounds move around the listener in a virtual auditory space. A few are marked as targets at the start, and after the movement the participant says which sounds were the targets.
-  - - Compares: Tracking accuracy with more target sounds against fewer.
-    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
-    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is several picks, one for each target.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
-* - <span id="variation-classic-mot"></span>Classic MOT
-  - Eight to sixteen identical circles are shown and a few flash as targets. All circles then move independently and randomly for several seconds, and the participant clicks on the circles they think were the targets.
-  - - Compares: Accuracy with more targets against accuracy with fewer.
-    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
-    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced choice</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, asked later; the player is told beforehand. The answer is several picks, one for each target.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-identity-mot-mit"></span>Identity-MOT (MIT)
-  - The participant tracks the targets as in the classic form. Each object also carries a hidden identity (a letter, picture or color) that is shown at the start, and at the end the participant is cued with a position and says which identity belonged to the object there.
-  - - Compares: Memory for the identity of tracked objects against memory for their positions.
-    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items with context</a>
-    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, asked later; the player is told beforehand.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-probe-based-mot"></span>Probe-Based MOT
-  - The participant tracks the targets as in the classic form. During or after the movement one object is highlighted and the participant presses yes or no for whether it is a target.
-  - - Compares: Probes on target objects against probes on distractors.
-    - Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
-    - Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-```
+### Classic MOT
+
+Eight to sixteen identical circles are shown and a few flash as targets. All circles then move independently and randomly for several seconds, and the participant clicks on the circles they think were the targets.
+
+**Compares:** Accuracy with more targets against accuracy with fewer.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced_choice</a></div></td><td><div><b>Presented:</b> 8-16 identical circles, a few briefly flashed or colored as targets, that then move independently and randomly.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-several-items">several_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>The answer is several picks, one for each target.</div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-study-then-test-studied-material">studied_material</a>: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a></div></div></details>
+
+<div id="variation-identity-mot-mit" class="variation-anchor"></div>
+
+### Identity-MOT (MIT)
+
+The participant tracks the targets as in the classic form. Each object also carries a hidden identity (a letter, picture or color) that is shown at the start, and at the end the participant is cued with a position and says which identity belonged to the object there.
+
+**Compares:** Memory for the identity of tracked objects against memory for their positions.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued_recall</a></div></td><td><div><b>Presented:</b> moving objects, each with an identity (a letter, picture or color) bound to it.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-several-items">several_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-study-then-test-studied-material">studied_material</a>: <a href="vocabulary.html#rule-study-then-test-studied-material-items-with-context">items_with_context</a></div></div></details>
+
+<div id="variation-3d-mot-neurotracker" class="variation-anchor"></div>
+
+### 3D MOT (NeuroTracker)
+
+Spheres move within a simulated three-dimensional volume seen through a stereoscopic display, and the participant tracks the marked ones. A staircase raises the speed after a correct answer and lowers it after an error to find the fastest speed the participant can track.
+
+**Compares:** Tracking accuracy at different speeds, to find the fastest trackable speed.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced_choice</a></div></td><td><div><b>Presented:</b> spheres moving in a simulated three-dimensional volume, a few marked as targets.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-several-items">several_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>The answer is several picks, one for each target.</div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stereoscopic-display">stereoscopic_display</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-adaptive-trials">adaptive_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-study-then-test-studied-material">studied_material</a>: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a></div></div></details>
+
+<div id="variation-probe-based-mot" class="variation-anchor"></div>
+
+### Probe-Based MOT
+
+The participant tracks the targets as in the classic form. During or after the movement one object is highlighted and the participant presses yes or no for whether it is a target.
+
+**Compares:** Probes on target objects against probes on distractors.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old_new</a></div></td><td><div><b>Presented:</b> moving identical objects, a few marked as targets, and one object highlighted as a probe.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-several-items">several_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-study-then-test-studied-material">studied_material</a>: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a></div></div></details>
+
+<div id="variation-auditory-mot-analogs" class="variation-anchor"></div>
+
+### Auditory MOT Analogs
+
+Sounds move around the listener in a virtual auditory space. A few are marked as targets at the start, and after the movement the participant says which sounds were the targets.
+
+**Compares:** Tracking accuracy with more target sounds against fewer.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-forced-choice">forced_choice</a></div></td><td><div><b>Presented:</b> sounds that move around the listener in virtual auditory space, a few marked as targets.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-tones">tones</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-several-items">several_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>The answer is several picks, one for each target.</div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table><details class="phase-stored"><summary>Stored today as rules of this form</summary><div class="phase-sub"><div class="kv"><a href="vocabulary.html#rule-study-then-test-studied-material">studied_material</a>: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a></div></div></details>
+
+**Also engages:** [Auditory perception](../processes/auditory_and_pre_attentive_deviance_processing.md#hed-auditory-perception)
 
 ## Key references
 

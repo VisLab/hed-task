@@ -7,38 +7,25 @@
 
 Participants watch, read or hear about a character whose belief differs from what is true, and say or show what the character thinks or will do. In the classic Sally-Anne story, Sally puts an object in one place and leaves, and Anne moves it; the participant is asked where Sally will look for it. A correct answer requires representing Sally's false belief and not the true state of the world. Performance indexes mentalizing and engages medial prefrontal cortex, precuneus and the right temporoparietal junction.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants watch, read or hear about a character who holds a belief that conflicts with reality. They say or show what the character believes or will do.
-- Compares: Trials on which the character's belief differs from reality (false belief) against trials on which it matches reality (true belief).
-- Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
-- What is produced: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one answer</a>
-- Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
-- Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
-- What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-mental-state">mental state</a>
-- Incentive: Depends on the variation
-- Sign: Depends on the variation
-- Earned by: Depends on the variation
+**Does:** Participants watch, read or hear about a character who holds a belief that conflicts with reality. They say or show what the character believes or will do.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Trials on which the character's belief differs from reality (false belief) against trials on which it matches reality (true belief).
 
-- Varies:
-  - True belief vs. false belief conditions
-  - First-order vs. second-order belief attribution
-  - Verbal vs. nonverbal response
-  - Story complexity
-  - Story type (unexpected contents vs. moved object)
-  - Belief structure (two differing beliefs, neither false)
-  - Story format (text, speech or cartoon vs. acted with props)
-  - Competition (planting a false belief against an opponent)
-- Measures:
-  - Accuracy on false-belief vs. true-belief questions
-  - RT
-  - Pass/fail classification in developmental studies
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-mental-state">mental_state</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td></td></tr></table>
+
+**Varies:** True belief vs. false belief conditions; First-order vs. second-order belief attribution; Verbal vs. nonverbal response; Story complexity; Story type (unexpected contents vs. moved object); Belief structure (two differing beliefs, neither false); Story format (text, speech or cartoon vs. acted with props); Competition (planting a false belief against an opponent)
+
+**Measures:** Accuracy on false-belief vs. true-belief questions; RT; pass/fail classification in developmental studies
 
 ## Cognitive processes
 
@@ -53,63 +40,49 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 4 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-unexpected-transfer-story" class="variation-anchor"></div>
 
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
+### Unexpected-Transfer Story
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+A child is told or shown a story, with pictures or objects, in which a character puts an object in one place and leaves; the object is moved while the character is away, and the child is asked where the character will look for it.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-adult-false-belief-with-reaction-time"></span>Adult False Belief with Reaction Time
-  - Adults read or watch many short scenarios and answer each by pressing one of several keys, so response time as well as accuracy is measured.
-  - - Compares: Accuracy and response time for false-belief scenarios against true-belief scenarios.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of a set of categories, on each item; the player is told beforehand.
-    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-cartoon-story-vignette-tasks"></span>Cartoon/Story Vignette Tasks
-  - The false-belief story is given as text, speech or a cartoon strip, and the participant answers a question about what the character believes, instead of watching it acted out with props.
-  - - Compares: Answers about the character's belief when it is false against when it is true.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; whether the player is told beforehand is not stated.
-    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
-* - <span id="variation-competitive-false-belief-deception"></span>Competitive False Belief (Deception)
-  - The participant plays against a real opponent and wins by planting a false belief in the opponent, for example by pointing to the wrong hiding place, so the answer is a move in a game and not a report.
-  - - Compares: Moves that plant a false belief in the opponent against moves that do not.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The answer is a move against the opponent, such as pointing to the wrong hiding place.
-    - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-gain">gain</a>
-    - Earned by: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint moves</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-interaction">social interaction</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
-    - Combined with: <a href="vocabulary.html#how-chained">chained</a>, <a href="vocabulary.html#game-play-economic-game">play economic game</a> (The belief worked out decides the move against an opponent)
-    - Also engages: [Competition](../processes/social_cognition_and_strategic_social_choice.md#hed-competition)
-* - <span id="variation-unexpected-transfer-story"></span>Unexpected-Transfer Story
-  - A child is told or shown a story, with pictures or objects, in which a character puts an object in one place and leaves; the object is moved while the character is away, and the child is asked where the character will look for it.
-  - - Compares: Answers about where the character will look when the character's belief is false against when it is true.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; whether the player is told beforehand is not stated.
-    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit social task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
-```
+**Compares:** Answers about where the character will look when the character's belief is false against when it is true.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one_answer</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-mental-state">mental_state</a></div></td><td><div><b>Presented:</b> a story told, read or acted out with pictures or objects, in which a character believes an object is where it no longer is.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-not-stated">not_stated</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit_social_task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div><div class="kv"><a href="vocabulary.html#facet-designed-for">designed_for</a>: <a href="vocabulary.html#facet-designed-for-children">children</a></div></td></tr></table>
+
+<div id="variation-cartoon-story-vignette-tasks" class="variation-anchor"></div>
+
+### Cartoon/Story Vignette Tasks
+
+The false-belief story is given as text, speech or a cartoon strip, and the participant answers a question about what the character believes, instead of watching it acted out with props.
+
+**Compares:** Answers about the character's belief when it is false against when it is true.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one_answer</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-mental-state">mental_state</a></div></td><td><div><b>Presented:</b> false-belief stories given as text, speech or a cartoon strip.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-not-stated">not_stated</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit_social_task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div><div class="kv"><a href="vocabulary.html#facet-designed-for">designed_for</a>: <a href="vocabulary.html#facet-designed-for-children">children</a></div></td></tr></table>
+
+<div id="variation-adult-false-belief-with-reaction-time" class="variation-anchor"></div>
+
+### Adult False Belief with Reaction Time
+
+Adults read or watch many short scenarios and answer each by pressing one of several keys, so response time as well as accuracy is measured.
+
+**Compares:** Accuracy and response time for false-belief scenarios against true-belief scenarios.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one_answer</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-mental-state">mental_state</a></div></td><td><div><b>Presented:</b> many short scenarios, as text or video, each followed by a question answered by key press.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-video">video</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit_social_task</a>, <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div></td></tr></table>
+
+<div id="variation-competitive-false-belief-deception" class="variation-anchor"></div>
+
+### Competitive False Belief (Deception)
+
+The participant plays against a real opponent and wins by planting a false belief in the opponent, for example by pointing to the wrong hiding place, so the answer is a move in a game and not a report.
+
+**Compares:** Moves that plant a false belief in the opponent against moves that do not.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one_answer</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-mental-state">mental_state</a></div></td><td><div><b>Presented:</b> a hiding game with props or pictures, in which the participant tries to mislead an opponent about where an object is.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-text">text</a>, <a href="vocabulary.html#facet-stimulus-type-real-objects">real_objects</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>The answer is a move against the opponent, such as pointing to the wrong hiding place.</div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-gain">gain</a></div><div class="kv"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-joint-moves">joint_moves</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-social-interaction">social_interaction</a>, <a href="vocabulary.html#facet-social-aspect-explicit-social-task">explicit_social_task</a></div><div class="kv"><a href="vocabulary.html#facet-designed-for">designed_for</a>: <a href="vocabulary.html#facet-designed-for-children">children</a></div><div class="kv"><a href="vocabulary.html#ways-of-combining-games">combined_with</a>: <a href="vocabulary.html#game-play-economic-game">play_economic_game</a>, <a href="vocabulary.html#ways-of-combining-games">how</a>: <a href="vocabulary.html#how-chained">chained</a></div><div class="phase-sub">The belief worked out decides the move against an opponent.</div></td></tr></table>
+
+**Also engages:** [Competition](../processes/social_cognition_and_strategic_social_choice.md#hed-competition)
 
 ## Key references
 

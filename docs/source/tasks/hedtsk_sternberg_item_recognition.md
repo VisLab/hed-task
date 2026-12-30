@@ -7,37 +7,25 @@
 
 The participant studies a small set of items, such as digits, and after a short delay a single probe item appears. The participant says whether the probe was in the set. Response time rises with the size of the set, and the slope shows how fast the memory set is scanned.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: The participant studies a small set of items, one to six digits or letters. After a short delay a probe item appears, and the participant says whether it was in the set.
-- Compares: Larger memory sets against smaller ones, and probes that were in the set against probes that were not, in response time.
-- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
-- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
-- Interval filler: Depends on the variation
-- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
-- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-items">items</a>
-- Study instruction: Depends on the variation
-- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
-- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old new</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus intensity</a>
+**Does:** The participant studies a small set of items, one to six digits or letters. After a short delay a probe item appears, and the participant says whether it was in the set.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Larger memory sets against smaller ones, and probes that were in the set against probes that were not, in response time.
 
-- Varies:
-  - Set size (1-6)
-  - Probe type (positive/present vs. negative/absent)
-  - Degraded probes
-  - Varied vs. fixed set across trials
-- Measures:
-  - RT as a function of set size (slope = scanning rate, ~38 ms/item)
-  - Intercept
-  - Accuracy
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old_new</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-set-size">set_size</a>, <a href="vocabulary.html#setting-stimulus-intensity">stimulus_intensity</a></div></td></tr></table>
+
+**Varies:** Set size (1-6); Probe type (positive/present vs. negative/absent); Degraded probes; Varied vs. fixed set across trials
+
+**Measures:** RT as a function of set size (slope = scanning rate, ~38 ms/item); Intercept; Accuracy
 
 ## Cognitive processes
 
@@ -53,76 +41,79 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 6 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-visual-digit-sternberg" class="variation-anchor"></div>
 
-- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, asked later; the player is told beforehand.
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
+### Visual Digit Sternberg
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+On each trial a set of one to six digits is shown one at a time and then removed. After a short pause a single digit appears, and the participant presses one key if it was in the set and another if it was not.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-auditory-sternberg"></span>Auditory Sternberg
-  - The memory set and the probe are spoken through headphones instead of shown, and the participant presses a key to say whether the probe was in the set.
-  - - Compares: Spoken sets and probes against shown ones.
-    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
-* - <span id="variation-cross-modal-sternberg"></span>Cross-Modal Sternberg
-  - The set is shown in one sense and the probe is given in the other, for example seen digits and a spoken probe, so the match has to be made on identity and not on how the item looks or sounds.
-  - - Compares: Sets and probes in different senses against sets and probes in the same sense.
-    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>
-    - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
-* - <span id="variation-recent-probes-sternberg"></span>Recent-Probes Sternberg
+**Compares:** Larger memory sets against smaller ones, and probes that were in the set against probes that were not.
 
-    Cognitive Atlas: [Sternberg Recent Probes](https://www.cognitiveatlas.org/task/id/trm_56674987c8f0c)
-  - The participant studies a set and judges a probe as usual, but some probes that are not in the present set were in the set of the trial before, which makes them harder to reject.
-  - - Compares: Probes that were in the previous trial's set against probes that were not, among probes that are not in the present set.
-    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Also engages: [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference)
-* - <span id="variation-sternberg-with-delay-distractors"></span>Sternberg with Delay Distractors
-  - Extra items that are not to be remembered are shown during the delay, and the participant says whether the probe was in the memory set. Some probes match the extra items.
-  - - Compares: Probes that match an item shown during the delay against probes that match no item shown.
-    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference list</a>
-    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-* - <span id="variation-sternberg-with-ignored-items"></span>Sternberg with Ignored Items
-  - Some items in the study series are marked, for example by their color, as items to ignore. The participant remembers the others and says whether the probe was one of them, although some probes match an ignored item.
-  - - Compares: Probes that match an ignored item against probes that match no item shown.
-    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-cued-subset">remember cued subset</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Also engages: [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
-* - <span id="variation-visual-digit-sternberg"></span>Visual Digit Sternberg
-  - On each trial a set of one to six digits is shown one at a time and then removed. After a short pause a single digit appears, and the participant presses one key if it was in the set and another if it was not.
-  - - Compares: Larger memory sets against smaller ones, and probes that were in the set against probes that were not.
-    - Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-    - Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-```
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old_new</a></div></td><td><div><b>Presented:</b> a memory set of 1-6 digits followed by a single probe digit.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-single-items">single_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-auditory-sternberg" class="variation-anchor"></div>
+
+### Auditory Sternberg
+
+The memory set and the probe are spoken through headphones instead of shown, and the participant presses a key to say whether the probe was in the set.
+
+**Compares:** Spoken sets and probes against shown ones.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old_new</a></div></td><td><div><b>Presented:</b> a memory set of spoken digits or letters followed by a spoken probe.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-single-items">single_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+
+<div id="variation-cross-modal-sternberg" class="variation-anchor"></div>
+
+### Cross-Modal Sternberg
+
+The set is shown in one sense and the probe is given in the other, for example seen digits and a spoken probe, so the match has to be made on identity and not on how the item looks or sounds.
+
+**Compares:** Sets and probes in different senses against sets and probes in the same sense.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old_new</a></div></td><td><div><b>Presented:</b> a memory set shown or spoken, followed by a probe in the other sense.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-single-items">single_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-headphones">headphones</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+
+<div id="variation-sternberg-with-ignored-items" class="variation-anchor"></div>
+
+### Sternberg with Ignored Items
+
+Some items in the study series are marked, for example by their color, as items to ignore. The participant remembers the others and says whether the probe was one of them, although some probes match an ignored item.
+
+**Compares:** Probes that match an ignored item against probes that match no item shown.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-cued-subset">remember_cued_subset</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old_new</a></div></td><td><div><b>Presented:</b> a series of digits or letters in which the items to ignore are marked, followed by a probe.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-single-items">single_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
+
+<div id="variation-sternberg-with-delay-distractors" class="variation-anchor"></div>
+
+### Sternberg with Delay Distractors
+
+Extra items that are not to be remembered are shown during the delay, and the participant says whether the probe was in the memory set. Some probes match the extra items.
+
+**Compares:** Probes that match an item shown during the delay against probes that match no item shown.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-interference-list">interference_list</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old_new</a></div></td><td><div><b>Presented:</b> a memory set, extra items shown during the delay, and a probe.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a>, <a href="vocabulary.html#facet-stimulus-type-letters">letters</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-single-items">single_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Interference control](../processes/inhibitory_control_and_conflict_monitoring.md#hed-interference-control)
+
+<div id="variation-recent-probes-sternberg" class="variation-anchor"></div>
+
+### Recent-Probes Sternberg
+
+The participant studies a set and judges a probe as usual, but some probes that are not in the present set were in the set of the trial before, which makes them harder to reject.
+
+**Compares:** Probes that were in the previous trial's set against probes that were not, among probes that are not in the present set.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-old-new">old_new</a></div></td><td><div><b>Presented:</b> a memory set followed by a probe that may have been in the previous trial&#x27;s set.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-numbers">numbers</a></div><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-single-items">single_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Proactive interference](../processes/long_term_memory.md#hed-proactive-interference)
+
+**Cognitive Atlas:** [Sternberg Recent Probes](https://www.cognitiveatlas.org/task/id/trm_56674987c8f0c)
 
 ## Studies compared with this task
 

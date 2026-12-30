@@ -7,43 +7,25 @@
 
 Participants observe a series of cases in each of which a possible cause is present or absent and an outcome occurs or does not, such as a food and an allergic reaction. They then rate how strongly the cause produces the outcome, or predict the outcome case by case. The ratings are set against the real contingency between cause and outcome, which shows how people infer causal strength from co-occurrence.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants observe cases showing whether a candidate cause is present and whether an outcome follows. They judge how strongly the cause produces the outcome, or predict the outcome case by case.
-- Compares: Ratings for causes after which the outcome is more frequent than without them against causes after which it is as frequent or less frequent.
-- Game type: <a href="vocabulary.html#game-study-then-test">Study, then be tested</a>
-- Cycles: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a>
-- Interval filler: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a>
-- Study and test: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a>
-- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-- Studied material: <a href="vocabulary.html#rule-study-then-test-studied-material-pairs">pairs</a>
-- Study instruction: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember all</a>
-- Study job: <a href="vocabulary.html#rule-study-then-test-study-job-view">view</a>
-- Test form: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued recall</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>, <a href="vocabulary.html#setting-target-probability">target probability</a>
+**Does:** Participants observe cases showing whether a candidate cause is present and whether an outcome follows. They judge how strongly the cause produces the outcome, or predict the outcome case by case.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Ratings for causes after which the outcome is more frequent than without them against causes after which it is as frequent or less frequent.
 
-- Varies:
-  - Contingency (delta-P value: positive, zero, negative)
-  - Outcome base rate (common vs. rare outcomes)
-  - Cue competition (blocking, backward blocking, overshadowing, relative validity)
-  - Number of trials
-  - Trial-by-trial vs. summary presentation
-  - Number of candidate causes
-  - Temporal contiguity between cause and outcome
-- Measures:
-  - Causal strength ratings
-  - Trial-by-trial prediction accuracy
-  - Judgment latency
-  - Sensitivity to contingency components (P(O|C) and P(O|~C) separately)
-  - Blocking magnitude
-  - Correspondence between judgments and normative models (delta-P, causal power, Rescorla-Wagner)
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div></td><td><div><b>Presented:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-paired-items">paired_items</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-number-of-trials">number_of_trials</a>, <a href="vocabulary.html#setting-set-size">set_size</a>, <a href="vocabulary.html#setting-target-probability">target_probability</a></div></td></tr></table>
+
+**Varies:** Contingency (delta-P value: positive, zero, negative); Outcome base rate (common vs. rare outcomes); Cue competition (blocking, backward blocking, overshadowing, relative validity); Number of trials; Trial-by-trial vs. summary presentation; Number of candidate causes; Temporal contiguity between cause and outcome
+
+**Measures:** Causal strength ratings; Trial-by-trial prediction accuracy; Judgment latency; Sensitivity to contingency components (P(O|C) and P(O|~C) separately); Blocking magnitude; Correspondence between judgments and normative models (delta-P, causal power, Rescorla-Wagner)
 
 ## Cognitive processes
 
@@ -56,38 +38,37 @@ Every variation of the task is designed to engage:
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 3 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-contingency-judgment" class="variation-anchor"></div>
 
-- Retention interval: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a>
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+### Contingency Judgment
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+Cases appear one at a time, each showing whether the candidate cause (a food, a medicine, a button press) is present and whether the outcome (an allergic reaction, a light) occurs. After the series the participant rates how strongly the cause produces the outcome.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-causal-direction-manipulation"></span>Causal Direction Manipulation
-  - The same cases are judged in two ways: predictively, asking whether the cause produces the effect, or diagnostically, asking which cause lies behind an observed effect.
-  - - Compares: Predictive judgments against diagnostic judgments on the same cases.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one step on an ordered scale, asked later; the player is told beforehand. In the diagnostic condition the question is which cause lies behind the effect.
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-contingency-judgment"></span>Contingency Judgment
-  - Cases appear one at a time, each showing whether the candidate cause (a food, a medicine, a button press) is present and whether the outcome (an allergic reaction, a light) occurs. After the series the participant rates how strongly the cause produces the outcome.
-  - - Compares: Ratings when the outcome follows the cause more often than it occurs without it against when it follows equally often or less often.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one step on an ordered scale, asked later; the player is told beforehand. The rating says how strongly the cause produces the outcome.
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-* - <span id="variation-summary-vs-sequential-presentation"></span>Summary vs. Sequential Presentation
-  - The numbers of the four kinds of case (cause with outcome, cause without, no cause with, no cause without) are shown at once in a table, and the participant rates the causal strength. There is no series of trials.
-  - - Compares: Ratings from a summary table against ratings of the same cases seen one at a time.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one step on an ordered scale, on each item; the player is told beforehand. The rating says how strongly the cause produces the outcome.
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-```
+**Compares:** Ratings when the outcome follows the cause more often than it occurs without it against when it follows equally often or less often.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued_recall</a></div></td><td><div><b>Presented:</b> trials showing whether a candidate cause (a food, a medicine, a button press) is present and whether an outcome (an allergic reaction, a light turning on) follows.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a></div><div class="kv phase-same"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-paired-items">paired_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-ordered-scale">ordered_scale</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>The rating says how strongly the cause produces the outcome.</div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-summary-vs-sequential-presentation" class="variation-anchor"></div>
+
+### Summary vs. Sequential Presentation
+
+The numbers of the four kinds of case (cause with outcome, cause without, no cause with, no cause without) are shown at once in a table, and the participant rates the causal strength. There is no series of trials.
+
+**Compares:** Ratings from a summary table against ratings of the same cases seen one at a time.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued_recall</a></div></td><td><div><b>Presented:</b> a table of the counts of the four kinds of case, or the same cases shown one at a time.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a></div><div class="kv phase-same"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-paired-items">paired_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-ordered-scale">ordered_scale</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>The rating says how strongly the cause produces the outcome.</div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-causal-direction-manipulation" class="variation-anchor"></div>
+
+### Causal Direction Manipulation
+
+The same cases are judged in two ways: predictively, asking whether the cause produces the effect, or diagnostically, asking which cause lies behind an observed effect.
+
+**Compares:** Predictive judgments against diagnostic judgments on the same cases.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-study-then-test">study_then_test</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-cycles">cycles</a>: <a href="vocabulary.html#rule-study-then-test-cycles-one">one</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-retention-interval">retention_interval</a>: <a href="vocabulary.html#rule-study-then-test-retention-interval-seconds">seconds</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-interval-filler">interval_filler</a>: <a href="vocabulary.html#rule-study-then-test-interval-filler-nothing">nothing</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-and-test">study_and_test</a>: <a href="vocabulary.html#rule-study-then-test-study-and-test-separate">separate</a></div><div class="kv"><a href="vocabulary.html#working-study-strategy">study_strategy</a>: <a href="vocabulary.html#working-study-strategy-attend-to-item">attend_to_item</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-study-instruction">study_instruction</a>: <a href="vocabulary.html#rule-study-then-test-study-instruction-remember-all">remember_all</a></div><div class="kv"><a href="vocabulary.html#rule-study-then-test-test-form">test_form</a>: <a href="vocabulary.html#rule-study-then-test-test-form-cued-recall">cued_recall</a></div></td><td><div><b>Presented:</b> cases showing candidate causes and an outcome, with questions that ask either whether a cause produces the effect or which cause lies behind it.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-pictures">pictures</a>, <a href="vocabulary.html#facet-stimulus-type-words">words</a></div><div class="kv phase-same"><a href="vocabulary.html#working-material-batch">material_batch</a>: <a href="vocabulary.html#working-material-batch-paired-items">paired_items</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-ordered-scale">ordered_scale</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-later">answer_later</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>In the diagnostic condition the question is which cause lies behind the effect.</div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
 
 ## Key references
 

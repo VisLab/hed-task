@@ -7,40 +7,25 @@
 
 Participants choose repeatedly between stimuli, usually in pairs, each rewarded with a fixed probability, and learn from feedback which is better. In some forms the stimuli are then recombined in a test without feedback, which separates learning from positive and from negative outcomes.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants choose between stimuli, usually in pairs, and receive probabilistic feedback. Optional: the stimuli are recombined in a test without feedback. Optional: the contingencies reverse or change during the session.
-- Compares: Choices of stimuli learned from probabilistic feedback, compared between stimuli of high and low reward probability, or between learning from gains and from losses.
-- Game type: <a href="vocabulary.html#game-choose-for-payoff">Choose for a payoff</a>
-- Contingency stability: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a>
-- Option set: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus pairs</a>
-- Outcome knowledge: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a>
-- Tradeoff: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability learning</a>
-- Incentive: Depends on the variation
-- Sign: Depends on the variation
-- Earned by: Depends on the variation
-- What: Depends on the variation
-- Real: Depends on the variation
-- Settings: <a href="vocabulary.html#setting-feedback-reliability">feedback reliability</a>, <a href="vocabulary.html#setting-number-of-trials">number of trials</a>, <a href="vocabulary.html#setting-set-size">set size</a>
+**Does:** Participants choose between stimuli, usually in pairs, and receive probabilistic feedback. Optional: the stimuli are recombined in a test without feedback. Optional: the contingencies reverse or change during the session.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Choices of stimuli learned from probabilistic feedback, compared between stimuli of high and low reward probability, or between learning from gains and from losses.
 
-- Varies:
-  - Feedback probability
-  - Number of training pairs
-  - Transfer test composition
-  - Dopaminergic manipulation (medication status in Parkinson's)
-  - Amount of training (extended or to criterion)
-  - Feedback type (win-only vs. loss-only vs. correct/incorrect)
-  - Stimulus discriminability
-- Measures:
-  - Training accuracy
-  - Transfer test accuracy (choose-A vs. avoid-B dissociation)
-  - Fit to actor-critic or opponent-actor learning models
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus_pairs</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability_learning</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-feedback-reliability">feedback_reliability</a>, <a href="vocabulary.html#setting-number-of-trials">number_of_trials</a>, <a href="vocabulary.html#setting-set-size">set_size</a></div></td></tr></table>
+
+**Varies:** Feedback probability; Number of training pairs; Transfer test composition; Dopaminergic manipulation (medication status in Parkinson's); Amount of training (extended or to criterion); Feedback type (win-only vs. loss-only vs. correct/incorrect); Stimulus discriminability
+
+**Measures:** Training accuracy; Transfer test accuracy (choose-A vs. avoid-B dissociation); Fit to actor-critic or opponent-actor learning models
 
 ## Cognitive processes
 
@@ -53,44 +38,37 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 2 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-symbol-pair-pst" class="variation-anchor"></div>
 
-- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: one of 2 categories, on each item; the player is told beforehand.
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Feedback: <a href="vocabulary.html#facet-feedback-trial-feedback">trial feedback</a>
-- Phases: <a href="vocabulary.html#phase-acquisition">acquisition</a>, <a href="vocabulary.html#phase-transfer">transfer</a>
+### Symbol-Pair PST
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+The participant learns, from feedback saying 'correct' or 'incorrect', which symbol of each pair (AB, CD, EF) is more often right, and is then tested on new pairings of the symbols without feedback.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-gain-only-and-loss-only-variants"></span>Gain-Only and Loss-Only Variants
-  - Feedback is a win or nothing in some blocks and a loss or nothing in others, instead of 'correct' and 'incorrect'. The participant learns which symbols are best and is then tested on new pairings.
-  - - Compares: Learning from win-or-nothing feedback against learning from loss-or-nothing feedback.
-    - Incentive: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a>
-    - Sign: <a href="vocabulary.html#motivator-sign-both">both</a>
-    - Earned by: <a href="vocabulary.html#motivator-earned-by-choice">choice</a>
-    - What: <a href="vocabulary.html#motivator-what-money">money</a>
-    - Real: <a href="vocabulary.html#motivator-real-paid">paid</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value amounts</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>
-    - Also engages: [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation), [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation), [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
-* - <span id="variation-symbol-pair-pst"></span>Symbol-Pair PST
+**Compares:** Choosing the most reliably correct symbol against avoiding the least reliably correct symbol in new pairings.
 
-    Cognitive Atlas: [Probabilistic Selection Task](https://www.cognitiveatlas.org/task/id/trm_5667483dcc371)
-  - The participant learns, from feedback saying 'correct' or 'incorrect', which symbol of each pair (AB, CD, EF) is more often right, and is then tested on new pairings of the symbols without feedback.
-  - - Compares: Choosing the most reliably correct symbol against avoiding the least reliably correct symbol in new pairings.
-    - Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>
-    - Also engages: [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation), [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation), [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
-```
+<div class="phase-gaps"><b>Not written yet.</b> <code>transfer</code> is the stored name of the last phase; its working name is deferred.</div>
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-cue">contingency_cue</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-stability">contingency_stability</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus_pairs</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge">outcome_knowledge</a>: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability_learning</a></div></td><td><div><b>Presented:</b> pairs of symbols (AB, CD, EF), each rewarded with a fixed probability such as 80 or 20 percent.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div></td></tr><tr><td class="kv">2. <a href="vocabulary.html#working-phase-transfer">transfer</a> <span class="phase-was">added</span></td><td></td><td><div><b>Presented:</b> new pairings of the symbols, with no feedback.</div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div></td></tr><tr class="phase-all"><td>Every phase</td><td></td><td><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-feedback">feedback</a>: <a href="vocabulary.html#facet-feedback-trial-feedback">trial_feedback</a></div></td></tr></table>
+
+**Also engages:** [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation), [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation), [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
+
+**Cognitive Atlas:** [Probabilistic Selection Task](https://www.cognitiveatlas.org/task/id/trm_5667483dcc371)
+
+<div id="variation-gain-only-and-loss-only-variants" class="variation-anchor"></div>
+
+### Gain-Only and Loss-Only Variants
+
+Feedback is a win or nothing in some blocks and a loss or nothing in others, instead of 'correct' and 'incorrect'. The participant learns which symbols are best and is then tested on new pairings.
+
+**Compares:** Learning from win-or-nothing feedback against learning from loss-or-nothing feedback.
+
+<div class="phase-gaps"><b>Not written yet.</b> <code>transfer</code> is the stored name of the last phase; its working name is deferred. The description does not say whether feedback is given in the test of new pairings.</div>
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-choose-for-payoff">choose_for_payoff</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-cue">contingency_cue</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-cue-none">none</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-contingency-stability">contingency_stability</a>: <a href="vocabulary.html#rule-choose-for-payoff-contingency-stability-fixed">fixed</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-choose-for-payoff-option-set">option_set</a>: <a href="vocabulary.html#rule-choose-for-payoff-option-set-stimulus-pairs">stimulus_pairs</a></div><div class="kv"><a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge">outcome_knowledge</a>: <a href="vocabulary.html#rule-choose-for-payoff-outcome-knowledge-experienced">experienced</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-choose-for-payoff-tradeoff">tradeoff</a>: <a href="vocabulary.html#rule-choose-for-payoff-tradeoff-probability-learning">probability_learning</a></div></td><td><div><b>Presented:</b> pairs of symbols, each linked with a fixed probability to a win or nothing, or to a loss or nothing.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>, <a href="vocabulary.html#facet-stimulus-type-value-amounts">value_amounts</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div></td></tr><tr><td class="kv">2. <a href="vocabulary.html#working-phase-transfer">transfer</a> <span class="phase-was">added</span></td><td></td><td><div><b>Presented:</b> new pairings of the symbols.</div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-categories">categories</a></div><div class="kv"><a href="vocabulary.html#answer-options">options</a>: 2</div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div></td></tr><tr class="phase-all"><td>Every phase</td><td></td><td><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-blocked-trials">blocked_trials</a></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-outcome">outcome</a></div><div class="kv"><a href="vocabulary.html#motivator-sign">sign</a>: <a href="vocabulary.html#motivator-sign-both">both</a></div><div class="kv"><a href="vocabulary.html#motivator-earned-by">earned_by</a>: <a href="vocabulary.html#motivator-earned-by-choice">choice</a></div><div class="kv"><a href="vocabulary.html#motivator-what">what</a>: <a href="vocabulary.html#motivator-what-money">money</a></div><div class="kv"><a href="vocabulary.html#motivator-real">real</a>: <a href="vocabulary.html#motivator-real-paid">paid</a></div><div class="kv"><a href="vocabulary.html#facet-feedback">feedback</a>: <a href="vocabulary.html#facet-feedback-trial-feedback">trial_feedback</a></div></td></tr></table>
+
+**Also engages:** [Approach motivation](../processes/reward_anticipation_and_motivation.md#hed-approach-motivation), [Avoidance motivation](../processes/reward_anticipation_and_motivation.md#hed-avoidance-motivation), [Value learning](../processes/associative_learning_and_reinforcement.md#hed-value-learning)
 
 ## Studies compared with this task
 

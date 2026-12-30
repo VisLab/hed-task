@@ -3,11 +3,11 @@
 The task catalog holds 101 traditional cognitive and behavioral neuroscience tasks, the
 starting point of the HED task models. They were drawn from the Cognitive Atlas, with gaps
 filled from the literature, and each is modeled as a game. Each task page gives the canonical
-name and aliases, a description, the game model of the base form of the task (its game
-type, rules, motivators, phases and facets, in the terms of the
-[game vocabulary](vocabulary.md)), the inclusion test that decides whether an experiment is
-an instance of the task, its variants, the cognitive processes it engages, and references.
-[The task model](../task_model.md) explains the parts.
+name and aliases, a description, the base form of the task as a list of phases (the game and
+its rules, what is presented, what the player responds with, and what holds for the whole
+task, in the terms of the [game vocabulary](vocabulary.md)), the cognitive processes it
+engages, each of its variations written in full in a section of its own, and references.
+The phase form of the task pages is provisional (2026-12-30).
 
 Tasks are filed under 20 **task families** by what the participant does,
 not by which process the task is thought to measure. The list of cognitive processes covers that
@@ -29,13 +29,17 @@ Ways in:
 
 - [Tasks by family](tasks_by_family.md) lists every task under its family, with the
   family's scope statement.
-- [Tasks and variants alphabetically](tasks_alphabetically.md) lists every task and every
-  variant in name order, one sentence each, for when you know the name.
-- [Tasks by base task](by_base_task.md) lists every task under its game type, describes the
-  game its base form plays, and links its variants.
+- [Tasks alphabetically](tasks_alphabetically.md) lists every task and every variation in
+  name order, one sentence each, for when you know the name.
+- [Base tasks](by_base_task.md) is the index of the base tasks in name order, each with its
+  game, its base phases and the number of its variations.
 - [Tasks by facet](by_facet.md) lists, for each facet value, the tasks and variants that carry it.
 - The [game vocabulary](vocabulary.md) defines every game type, rule, motivator, phase and facet
-  value used on the task pages, with the settings and the ways of combining games.
+  value used on the task pages, with the settings, the ways of combining games and the
+  working names of the phase form, and says how much each term is in use.
+- The [catalog in phase form](phase_form.md) has one row for each game and leads to a page for
+  each game: its tasks, and the variations that depart from their base form.
+- [What is not written](not_written.md) counts what the task pages leave open, by kind.
 
 ## Families at a glance
 
@@ -67,8 +71,10 @@ Ways in:
 :maxdepth: 3
 
 Tasks by family <tasks_by_family>
-Tasks and variants alphabetically <tasks_alphabetically>
-Tasks by base task <by_base_task>
+Tasks alphabetically <tasks_alphabetically>
+Base tasks <by_base_task>
 Tasks by facet <by_facet>
 Game vocabulary <vocabulary>
+Catalog in phase form <phase_form>
+What is not written <not_written>
 ```

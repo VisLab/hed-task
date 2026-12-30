@@ -7,33 +7,25 @@
 
 The participant traces a path or reaches to targets with the hand while the visual feedback of the movement is altered, for example seen in a mirror, turned by a fixed angle or shifted sideways by prism goggles. The altered view conflicts with the felt movement, and over repeated trials the participant adapts. Tracing time, errors and the rate of improvement measure sensorimotor adaptation and procedural learning, which stays intact in amnesia.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: The participant traces a path or reaches to targets with the hand while the visual feedback of the movement is altered, for example reversed in a mirror. They keep the movement accurate despite the conflict between what they see and what they feel, over repeated trials. Optional: tracing is practiced in one session and retested hours or days later with no practice between.
-- Compares: Movement with altered visual feedback against movement with normal feedback, and early trials against late trials as the participant adapts.
-- Game type: <a href="vocabulary.html#game-produce-movement">Make a movement</a>
-- Movement: Depends on the variation
-- Pacing: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self paced</a>
-- Selection: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
+**Does:** The participant traces a path or reaches to targets with the hand while the visual feedback of the movement is altered, for example reversed in a mirror. They keep the movement accurate despite the conflict between what they see and what they feel, over repeated trials. Optional: tracing is practiced in one session and retested hours or days later with no practice between.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Movement with altered visual feedback against movement with normal feedback, and early trials against late trials as the participant adapts.
 
-- Varies:
-  - Path complexity
-  - Practice blocks
-  - Dominant vs. non-dominant hand
-  - Visuomotor mapping (left-right mirror, up-down or two-axis mirror, rotation)
-  - Visual field shift (prism goggles; reach to targets)
-- Measures:
-  - Tracing time
-  - Number of boundary errors
-  - Improvement across trials (learning curve)
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-number-of-trials">number_of_trials</a></div></td></tr></table>
+
+**Varies:** Path complexity; Practice blocks; Dominant vs. non-dominant hand; Visuomotor mapping (left-right mirror, up-down or two-axis mirror, rotation); Visual field shift (prism goggles; reach to targets)
+
+**Measures:** Tracing time; Number of boundary errors; Improvement across trials (learning curve)
 
 ## Cognitive processes
 
@@ -49,48 +41,59 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 5 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-mirror-star-tracing" class="variation-anchor"></div>
 
-- No answer is asked.
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+### Mirror Star Tracing
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+The participant traces the outline of a star, or another path, with a pencil while seeing the paper and their hand only in a mirror that reverses the view, and tries to stay inside the lines across several trials.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-computerized-mirror-tracing"></span>Computerized Mirror Tracing
-  - The participant moves a mouse or stylus to trace a path shown on a screen while the cursor's movement is mirror-reversed by the software; there is no physical mirror and no feel of the track's edge.
-  - - Compares: Tracing with a reversed cursor against a normal cursor, and early against late trials.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stylus">stylus</a>
-* - <span id="variation-dual-hand-mirror-tracing"></span>Dual-Hand Mirror Tracing
-  - Both hands trace paths at the same time, each seeing its movement mirror-reversed.
-  - - Compares: Tracing with both hands in the reversed view against tracing with one hand.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-* - <span id="variation-mirror-star-tracing"></span>Mirror Star Tracing
-  - The participant traces the outline of a star, or another path, with a pencil while seeing the paper and their hand only in a mirror that reverses the view, and tries to stay inside the lines across several trials.
-  - - Compares: Tracing with the mirror-reversed view against tracing with a direct view, and early against late trials.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-writing-device">writing device</a>
-* - <span id="variation-prism-adaptation-analog"></span>Prism Adaptation Analog
-  - The participant wears goggles with prisms that shift the scene sideways and reaches to visible targets instead of tracing a shape; the first reaches miss and then adapt.
-  - - Compares: Reaches with the shifted view against reaches without it, and early against late reaches.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-aimed-movement">aimed movement</a>
-    - Also engages: [Reaching](../processes/motor_preparation_timing_and_execution.md#hed-reaching)
-* - <span id="variation-rotation-non-mirror-variants"></span>Rotation (Non-Mirror) Variants
-  - The cursor moves in a direction turned by a fixed angle from the hand's movement, instead of mirror-reversed, while the participant traces a path with a mouse or stylus.
-  - - Compares: Tracing with the rotated cursor against a normal cursor, and early against late trials.
-    - Movement: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced path</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stylus">stylus</a>
-```
+**Compares:** Tracing with the mirror-reversed view against tracing with a direct view, and early against late trials.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced_path</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> a star outline to trace on paper, and a mirror or screen that hides the hand and shows the page reversed.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-writing-device">writing_device</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-computerized-mirror-tracing" class="variation-anchor"></div>
+
+### Computerized Mirror Tracing
+
+The participant moves a mouse or stylus to trace a path shown on a screen while the cursor's movement is mirror-reversed by the software; there is no physical mirror and no feel of the track's edge.
+
+**Compares:** Tracing with a reversed cursor against a normal cursor, and early against late trials.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced_path</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> a path on a screen and a cursor whose movement is mirrored in software.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stylus">stylus</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-rotation-non-mirror-variants" class="variation-anchor"></div>
+
+### Rotation (Non-Mirror) Variants
+
+The cursor moves in a direction turned by a fixed angle from the hand's movement, instead of mirror-reversed, while the participant traces a path with a mouse or stylus.
+
+**Compares:** Tracing with the rotated cursor against a normal cursor, and early against late trials.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced_path</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> a path on a screen and a cursor whose movement is rotated by a fixed angle.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-mouse">mouse</a>, <a href="vocabulary.html#facet-task-io-device-stylus">stylus</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-prism-adaptation-analog" class="variation-anchor"></div>
+
+### Prism Adaptation Analog
+
+The participant wears goggles with prisms that shift the scene sideways and reaches to visible targets instead of tracing a shape; the first reaches miss and then adapt.
+
+**Compares:** Reaches with the shifted view against reaches without it, and early against late reaches.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-aimed-movement">aimed_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> prism goggles that shift the view sideways, and targets to reach to.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Reaching](../processes/motor_preparation_timing_and_execution.md#hed-reaching)
+
+<div id="variation-dual-hand-mirror-tracing" class="variation-anchor"></div>
+
+### Dual-Hand Mirror Tracing
+
+Both hands trace paths at the same time, each seeing its movement mirror-reversed.
+
+**Compares:** Tracing with both hands in the reversed view against tracing with one hand.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-produce-movement">produce_movement</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-movement">movement</a>: <a href="vocabulary.html#rule-produce-movement-movement-traced-path">traced_path</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-pacing">pacing</a>: <a href="vocabulary.html#rule-produce-movement-pacing-self-paced">self_paced</a></div><div class="kv"><a href="vocabulary.html#rule-produce-movement-selection">selection</a>: <a href="vocabulary.html#rule-produce-movement-selection-fixed">fixed</a></div></td><td><div><b>Presented:</b> two paths to trace, one for each hand, seen only in a mirror.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-shapes">shapes</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-writing-device">writing_device</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
 
 ## Studies compared with this task
 

@@ -10,6 +10,10 @@ Inputs, all under data/ and all edited in this repository by pull request:
     task_family_defs.tsv     the task families (membership is on each task record)
     task_facet_defs.json     the facet vocabulary
     task_game_defs.json      game types, rules, motivators, phases, settings, combinations
+    task_phase_defs.json     the working terms of the phase form (provisional)
+    task_phase_entries.json  the hand entries of the phase form (provisional); with
+                             src/phase_form.py they turn a stored task into the task file
+                             that the task pages show
     vocabulary_candidates.json  the register of candidate vocabulary
     schemas/*.schema.json    JSON Schemas for the catalog and vocabulary files
 
@@ -17,8 +21,9 @@ Two kinds of page live under docs/source/. This script writes only the catalog p
 which are tabular views of the data:
 
     tasks/**                     task index, family pages, alphabetical list, task pages,
-                                 the vocabulary page and the by-game-type and by-facet
-                                 listings
+                                 the vocabulary page, the by-facet listing, the index of
+                                 base tasks, the catalog in phase form with a page for
+                                 each game, and what is not written
     processes/**                 process index, category pages
     task_process_links.md        task-process links
     _generated/*.md              table fragments that narrative pages include, among
@@ -55,6 +60,7 @@ if str(_HERE) not in sys.path:
     sys.path.insert(0, str(_HERE))
 
 import dataset_records  # noqa: E402
+import phase_form  # noqa: E402
 from generators import (  # noqa: E402
     crossref_atlas_pages,
     crossref_brainmap_pages,
@@ -62,6 +68,7 @@ from generators import (  # noqa: E402
     eeg_many_labs_page,
     fragments,
     paper_pages,
+    phase_form_pages,
     process_pages,
     task_pages,
     vocabulary_pages,
@@ -71,7 +78,6 @@ from paper_models import (  # noqa: E402
     ANSWER_KEYS,
     FORMS_WITH_OPTIONS,
     PAPER_ONLY_FACETS,
-    Vocabulary,
     answer_label,
     answer_shape_problems,
     game_answer_notes,
@@ -814,12 +820,25 @@ def main() -> None:
     tasks_by_id: dict[str, dict] = {t["hedtsk_id"]: t for t in tasks}
     processes_by_id: dict[str, dict] = {p["process_id"]: p for p in processes}
 
+    # The phase form (provisional): the task pages show a task file computed from the stored
+    # record and the hand entries, not the record itself. Nothing stored is changed.
+    print("Validating data/task_phase_defs.json and data/task_phase_entries.json ...")
+    converter = phase_form.load(data_dir)
+    problems = converter.problems(tasks)
+    if problems:
+        sys.exit("The hand entries of the phase form are inconsistent; nothing written.\n  " + "\n  ".join(problems))
+    game_defs = load_json(data_dir / "task_game_defs.json")
+    facet_defs = load_json(data_dir / "task_facet_defs.json")["facets"]
+    task_files = [converter.task_file(task) for task in tasks]
+    phase = phase_form_pages.PhasePages(task_files, game_defs, facet_defs, converter.defs)
+    n_forms = sum(len(f["variations"]) for f in task_files)
+    print(f"  {len(task_files)} tasks and {n_forms} variations in phase form: consistent")
+
     removed = clear_generated(docs_dir)
     print(f"Removed {removed} previously generated files.")
     total = 0
 
     print("Generating docs/source/tasks/ ...")
-    game_defs = load_json(data_dir / "task_game_defs.json")
     paper_models = paper_pages.load_models(data_dir)
     n = task_pages.generate(
         docs_dir,
@@ -829,17 +848,19 @@ def main() -> None:
         atlas_map,
         brainmap_links,
         atlas_variant_map,
-        game_defs,
         paper_pages.study_lines(paper_models),
-        Vocabulary(data_dir),
         datasets,
+        phase,
     )
     total += n
     print(
         f"  Wrote {n} task files (index, tasks_by_family, {len(families)} family pages, tasks_alphabetically, "
-        f"by_base_task, {len(tasks)} task pages)."
+        f"{len(tasks)} task pages)."
     )
-    n = vocabulary_pages.generate(docs_dir, data_dir, tasks)
+    n = phase_form_pages.generate(docs_dir, phase)
+    total += n
+    print(f"  Wrote {n} phase form files (by_base_task, phase_form, {n - 3} game pages, not_written).")
+    n = vocabulary_pages.generate(docs_dir, data_dir, tasks, phase)
     total += n
     print(f"  Wrote {n} vocabulary files (vocabulary, by_facet).")
 

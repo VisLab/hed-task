@@ -7,33 +7,25 @@
 
 The participant is given a cue - a word, a sentence, a smell or an interview question - and describes a personal event, or a fact about their own life, that it brings to mind. The descriptions are scored for how specific and detailed they are and for the period of life they come from. A tendency to give general summaries instead of particular episodes, called overgeneral memory, is a marker of depression and post-traumatic stress. Imagining a future event to the same kind of cue is the Episodic Future Thinking Task, which is often run beside this one.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: The participant is given a cue (a word, a sentence, a smell or an interview question). They describe a personal event, or a fact about their own life, that the cue brings to mind. Each description is scored for specificity, detail, emotional content and period of life.
-- Compares: Memories cued by one kind of cue or from one period of life (positive against negative words, recent against remote years) against those of another, in how specific and detailed they are.
-- Game type: <a href="vocabulary.html#game-recall-from-life">Recall from life</a>
-- What is recalled: Depends on the variation
-- Specific event: Depends on the variation
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
+**Does:** The participant is given a cue (a word, a sentence, a smell or an interview question). They describe a personal event, or a fact about their own life, that the cue brings to mind. Each description is scored for specificity, detail, emotional content and period of life.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Memories cued by one kind of cue or from one period of life (positive against negative words, recent against remote years) against those of another, in how specific and detailed they are.
 
-- Varies:
-  - Cue type (word, sentence, photograph, odor)
-  - Cue valence (positive, negative, neutral)
-  - Retrieval instruction (specific episode vs. free retrieval)
-  - Time period constraint (childhood, recent, specific decade)
-  - Retrieval time limit
-- Measures:
-  - Specificity (proportion of specific vs. overgeneral memories)
-  - Retrieval latency
-  - Phenomenological detail ratings (vividness, emotional intensity, sensory detail)
-  - Temporal distribution (reminiscence bump, recency)
-  - Autobiographical Memory Interview scores (personal semantic + autobiographical incident)
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-recall-from-life">recall_from_life</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Varies:** Cue type (word, sentence, photograph, odor); Cue valence (positive, negative, neutral); Retrieval instruction (specific episode vs. free retrieval); Time period constraint (childhood, recent, specific decade); Retrieval time limit
+
+**Measures:** Specificity (proportion of specific vs. overgeneral memories); Retrieval latency; Phenomenological detail ratings (vividness, emotional intensity, sensory detail); Temporal distribution (reminiscence bump, recency); Autobiographical Memory Interview scores (personal semantic + autobiographical incident)
 
 ## Cognitive processes
 
@@ -48,69 +40,61 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 5 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-cue-word-autobiographical-memory" class="variation-anchor"></div>
 
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
+### Cue-Word Autobiographical Memory
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+Generic words such as garden, river or knife are shown one at a time. For each word the participant says aloud a personal memory it brings to mind and dates it.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-autobiographical-memory-interview-kopelman"></span>Autobiographical Memory Interview (Kopelman)
-  - An examiner asks spoken questions about the participant's own life in three periods - childhood, early adulthood and recent years - about personal facts such as names and addresses and about particular incidents. Facts and incidents are scored separately.
-  - - Compares: Memory for personal facts against memory for incidents, in each of the three life periods.
-    - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event-or-fact">event or fact</a>
-    - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-required">required</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a>
-    - Also engages: [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
-* - <span id="variation-autobiographical-memory-test-williams-broadbent"></span>Autobiographical Memory Test (Williams & Broadbent)
-  - Positive and negative emotion words are shown one at a time. For each word the participant describes an event from one particular day, within a time limit, and each answer is scored as a specific memory, a general one or no memory.
-  - - Compares: Specific events against general or missing ones, for positive against negative cue words.
-    - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a>
-    - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-required">required</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-    - Emotional aspect: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional stimuli</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-* - <span id="variation-cue-word-autobiographical-memory"></span>Cue-Word Autobiographical Memory
-  - Generic words such as garden, river or knife are shown one at a time. For each word the participant says aloud a personal memory it brings to mind and dates it.
-  - - Compares: Specific memories against general ones, and recent memories against remote ones.
-    - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a>
-    - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-not-required">not required</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The memory, described aloud.
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand. The date of the memory.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-* - <span id="variation-odor-cued-autobiographical-memory"></span>Odor-Cued Autobiographical Memory
-  - A smell, in a jar or on a strip, is presented, and the participant describes the personal memory it brings to mind.
-  - - Compares: Memories cued by smells against memories cued by words.
-    - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a>
-    - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-not-required">not required</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-olfactory">olfactory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-odor">odor</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-    - Also engages: [Olfactory perception](../processes/face_and_object_perception.md#hed-olfactory-perception)
-* - <span id="variation-sentence-cue-variant"></span>Sentence-Cue Variant
-  - A sentence stem such as 'A time when I felt proud was...' is shown in place of a single word, and the participant completes it with a personal memory.
-  - - Compares: Memories cued by stems that name one kind of event against stems that name another, in specificity and detail.
-    - What is recalled: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a>
-    - Specific event: <a href="vocabulary.html#rule-recall-from-life-specific-event-not-required">not required</a>
-    - <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-text">text</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a>
-```
+**Compares:** Specific memories against general ones, and recent memories against remote ones.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-recall-from-life">recall_from_life</a></div><div class="kv"><a href="vocabulary.html#rule-recall-from-life-what-is-recalled">what_is_recalled</a>: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a></div><div class="kv"><a href="vocabulary.html#rule-recall-from-life-specific-event">specific_event</a>: <a href="vocabulary.html#rule-recall-from-life-specific-event-not-required">not_required</a></div></td><td><div><b>Presented:</b> generic cue words such as garden, river and knife, shown one at a time.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>The memory, described aloud.</div><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div><div>The date of the memory.</div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-autobiographical-memory-test-williams-broadbent" class="variation-anchor"></div>
+
+### Autobiographical Memory Test (Williams & Broadbent)
+
+Positive and negative emotion words are shown one at a time. For each word the participant describes an event from one particular day, within a time limit, and each answer is scored as a specific memory, a general one or no memory.
+
+**Compares:** Specific events against general or missing ones, for positive against negative cue words.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-recall-from-life">recall_from_life</a></div><div class="kv"><a href="vocabulary.html#rule-recall-from-life-what-is-recalled">what_is_recalled</a>: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a></div><div class="kv"><a href="vocabulary.html#rule-recall-from-life-specific-event">specific_event</a>: <a href="vocabulary.html#rule-recall-from-life-specific-event-required">required</a></div></td><td><div><b>Presented:</b> positive and negative emotion words, shown one at a time.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-emotional-aspect">emotional_aspect</a>: <a href="vocabulary.html#facet-emotional-aspect-emotional-stimuli">emotional_stimuli</a></div></td></tr></table>
+
+<div id="variation-autobiographical-memory-interview-kopelman" class="variation-anchor"></div>
+
+### Autobiographical Memory Interview (Kopelman)
+
+An examiner asks spoken questions about the participant's own life in three periods - childhood, early adulthood and recent years - about personal facts such as names and addresses and about particular incidents. Facts and incidents are scored separately.
+
+**Compares:** Memory for personal facts against memory for incidents, in each of the three life periods.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-recall-from-life">recall_from_life</a></div><div class="kv"><a href="vocabulary.html#rule-recall-from-life-what-is-recalled">what_is_recalled</a>: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event-or-fact">event_or_fact</a></div><div class="kv"><a href="vocabulary.html#rule-recall-from-life-specific-event">specific_event</a>: <a href="vocabulary.html#rule-recall-from-life-specific-event-required">required</a></div></td><td><div><b>Presented:</b> a structured spoken interview with questions about personal facts and incidents from three life periods.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-text">text</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-examiner">examiner</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Speech perception](../processes/language_comprehension_and_production.md#hed-speech-perception)
+
+<div id="variation-sentence-cue-variant" class="variation-anchor"></div>
+
+### Sentence-Cue Variant
+
+A sentence stem such as 'A time when I felt proud was...' is shown in place of a single word, and the participant completes it with a personal memory.
+
+**Compares:** Memories cued by stems that name one kind of event against stems that name another, in specificity and detail.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-recall-from-life">recall_from_life</a></div><div class="kv"><a href="vocabulary.html#rule-recall-from-life-what-is-recalled">what_is_recalled</a>: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a></div><div class="kv"><a href="vocabulary.html#rule-recall-from-life-specific-event">specific_event</a>: <a href="vocabulary.html#rule-recall-from-life-specific-event-not-required">not_required</a></div></td><td><div><b>Presented:</b> sentence stems that steer retrieval towards one kind of event.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-text">text</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-odor-cued-autobiographical-memory" class="variation-anchor"></div>
+
+### Odor-Cued Autobiographical Memory
+
+A smell, in a jar or on a strip, is presented, and the participant describes the personal memory it brings to mind.
+
+**Compares:** Memories cued by smells against memories cued by words.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-recall-from-life">recall_from_life</a></div><div class="kv"><a href="vocabulary.html#rule-recall-from-life-what-is-recalled">what_is_recalled</a>: <a href="vocabulary.html#rule-recall-from-life-what-is-recalled-event">event</a></div><div class="kv"><a href="vocabulary.html#rule-recall-from-life-specific-event">specific_event</a>: <a href="vocabulary.html#rule-recall-from-life-specific-event-not-required">not_required</a></div></td><td><div><b>Presented:</b> odors in jars or on strips.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-olfactory">olfactory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-odor">odor</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-microphone">microphone</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Olfactory perception](../processes/face_and_object_perception.md#hed-olfactory-perception)
 
 ## Studies compared with this task
 

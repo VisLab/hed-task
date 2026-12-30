@@ -7,36 +7,25 @@
 
 The participant stays awake, relaxed and still, and does nothing in particular, for a block with no stimulus to process and no response to make, while brain or body activity is recorded. The eyes are closed, or open and kept on a fixation cross or dot. Rest serves as a baseline at the start or end of a session, as the block between task blocks (the fixation baseline of block-design fMRI and of many EEG designs), or as the whole recording in resting-state studies. With no task to direct it, thought wanders, and what the participant was thinking can be asked afterwards. Holding gaze on a target throughout the trials of another task, as in spatial cueing, is recorded in that task as a second game of holding a state, combined throughout.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: The participant remains awake and still, with no stimulus to process and no response to make, for a block of seconds to minutes. The eyes are closed, or open and kept on a fixation target.
-- Compares: Rest blocks against task blocks, or one eye state against another (closed, open, on a fixation target).
-- Game type: <a href="vocabulary.html#game-hold-state">Hold a state</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-block-duration">block duration</a>
+**Does:** The participant remains awake and still, with no stimulus to process and no response to make, for a block of seconds to minutes. The eyes are closed, or open and kept on a fixation target.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Rest blocks against task blocks, or one eye state against another (closed, open, on a fixation target).
 
-- Varies:
-  - Eye state (open or closed)
-  - Block duration
-  - Position relative to task blocks (before, between, after)
-  - Instruction to let the mind wander versus to stay alert
-  - Target form and size
-  - Background (blank, static scene)
-  - Whether gaze is monitored and fed back
-- Measures:
-  - Spontaneous EEG or MEG spectra and microstates
-  - Resting-state fMRI connectivity
-  - Heart rate and respiration
-  - Self-reported drowsiness or thought content after the block
-  - Baseline neural activity for contrast with task blocks
-  - Fixation stability (gaze dispersion, saccade and blink counts) when eye-tracked
-  - Fixation breaks during the other task's trials
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-hold-state">hold_state</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-block-duration">block_duration</a></div></td></tr></table>
+
+**Varies:** Eye state (open or closed); Block duration; Position relative to task blocks (before, between, after); Instruction to let the mind wander versus to stay alert; Target form and size; Background (blank, static scene); Whether gaze is monitored and fed back
+
+**Measures:** Spontaneous EEG or MEG spectra and microstates; Resting-state fMRI connectivity; Heart rate and respiration; Self-reported drowsiness or thought content after the block; Baseline neural activity for contrast with task blocks; Fixation stability (gaze dispersion, saccade and blink counts) when eye-tracked; Fixation breaks during the other task's trials
 
 ## Cognitive processes
 
@@ -48,34 +37,33 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 2 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-resting-state-recording" class="variation-anchor"></div>
 
-- No answer is asked.
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>
+### Resting-State Recording
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+The participant sits still and relaxed, awake, with eyes closed or open on a fixation cross, for three to ten minutes while spontaneous activity is recorded, with nothing to process and nothing to do.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-fixation-cross-block"></span>Fixation Cross Block
+**Compares:** Rest against task blocks, or eyes closed against eyes open.
 
-    Cognitive Atlas: [fixation task](https://www.cognitiveatlas.org/task/id/trm_4c898f72228f3)
-  - A fixation cross or dot is shown at the center of a blank or static background for the whole block. The participant keeps looking at it and makes no response.
-  - - Compares: Looking at the fixation target during the block against the blocks of other tasks it serves as a baseline for.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-    - Also engages: [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention), [Goal maintenance](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-goal-maintenance), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
-* - <span id="variation-resting-state-recording"></span>Resting-State Recording
-  - The participant sits still and relaxed, awake, with eyes closed or open on a fixation cross, for three to ten minutes while spontaneous activity is recorded, with nothing to process and nothing to do.
-  - - Compares: Rest against task blocks, or eyes closed against eyes open.
-    - Also engages: [Self-referential processing](../processes/awareness_agency_and_metacognition.md#hed-self-referential-processing), [Autobiographical memory](../processes/long_term_memory.md#hed-autobiographical-memory), [Consolidation](../processes/long_term_memory.md#hed-consolidation)
-```
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-hold-state">hold_state</a></div></td><td><div><b>Presented:</b> nothing is presented except, with the eyes open, a fixation cross.</div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Self-referential processing](../processes/awareness_agency_and_metacognition.md#hed-self-referential-processing), [Autobiographical memory](../processes/long_term_memory.md#hed-autobiographical-memory), [Consolidation](../processes/long_term_memory.md#hed-consolidation)
+
+<div id="variation-fixation-cross-block" class="variation-anchor"></div>
+
+### Fixation Cross Block
+
+A fixation cross or dot is shown at the center of a blank or static background for the whole block. The participant keeps looking at it and makes no response.
+
+**Compares:** Looking at the fixation target during the block against the blocks of other tasks it serves as a baseline for.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-hold-state">hold_state</a></div></td><td><div><b>Presented:</b> a fixation cross or dot at the center of the screen, on a blank or static background.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-symbols">symbols</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-continuous-recording">continuous_recording</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+**Also engages:** [Sustained attention](../processes/selective_and_sustained_attention.md#hed-sustained-attention), [Goal maintenance](../processes/cognitive_flexibility_and_higher_order_executive_function.md#hed-goal-maintenance), [Response inhibition](../processes/inhibitory_control_and_conflict_monitoring.md#hed-response-inhibition)
+
+**Cognitive Atlas:** [fixation task](https://www.cognitiveatlas.org/task/id/trm_4c898f72228f3)
 
 ## Studies compared with this task
 

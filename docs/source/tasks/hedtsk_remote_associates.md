@@ -7,33 +7,25 @@
 
 On each trial the participant is given three words that seem unrelated and must find a fourth word that links all three, for example cottage, Swiss and cake with cheese. Solving takes a broad search of semantic memory, setting aside tempting but wrong associates, and noticing the link, sometimes with a sudden sense of insight. The number of items solved and the time taken measure convergent creative thinking.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Three seemingly unrelated words are presented (for example pine, crab, sauce). The participant finds a single word that forms a compound or common phrase with, or is related to, each of them (apple).
-- Compares: Items whose answer is weakly linked to the three words against items whose answer is strongly linked.
-- Game type: <a href="vocabulary.html#game-solve-problem">Solve a puzzle</a>
-- What is produced: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one answer</a>
-- Attempts: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single attempt</a>
-- Problem in view: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays in view</a>
-- What is worked out: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-linking-item">linking item</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Settings: <a href="vocabulary.html#setting-number-of-trials">number of trials</a>
+**Does:** Three seemingly unrelated words are presented (for example pine, crab, sauce). The participant finds a single word that forms a compound or common phrase with, or is related to, each of them (apple).
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Items whose answer is weakly linked to the three words against items whose answer is strongly linked.
 
-- Varies:
-  - Item difficulty (associative strength of solution to each cue)
-  - Number of items
-  - Time limit
-  - Hint or masked prime before the item
-- Measures:
-  - Number correct
-  - RT to solution
-  - Solution probability as a function of associative strength
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-linking-item">linking_item</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#settings">settings</a>: <a href="vocabulary.html#setting-number-of-trials">number_of_trials</a></div></td></tr></table>
+
+**Varies:** Item difficulty (associative strength of solution to each cue); Number of items; Time limit; Hint or masked prime before the item
+
+**Measures:** Number correct; RT to solution; Solution probability as a function of associative strength
 
 ## Cognitive processes
 
@@ -46,35 +38,37 @@ Every variation of the task is designed to engage:
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 3 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-classic-rat" class="variation-anchor"></div>
 
-- <a href="vocabulary.html#answer-label-game-answer">Game answer</a>: a free response, on each item; the player is told beforehand.
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-words">words</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
+### Classic RAT
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+Three words appear and the participant has a limited time to type or say a fourth word that goes with all three; the link may be a compound, a phrase or a relation of meaning.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-classic-rat"></span>Classic RAT
-  - Three words appear and the participant has a limited time to type or say a fourth word that goes with all three; the link may be a compound, a phrase or a relation of meaning.
-  - - Compares: Items whose answer is weakly linked to the three words against items whose answer is strongly linked.
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-* - <span id="variation-compound-rat-crat"></span>Compound RAT (CRAT)
-  - Three words appear and the participant has a limited time to find the fourth word; here the answer always forms a compound word or phrase with each of the three words (pine, crab and sauce go with apple), never a link of meaning alone.
-  - - Compares: Compound items whose answer is weakly linked to the three words against compound items whose answer is strongly linked.
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed time trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline trials</a>
-* - <span id="variation-timed-vs-untimed-rat"></span>Timed vs. Untimed RAT
-  - Three words appear with no time limit; the participant keeps working until they find the fourth word or give up, sometimes with a break before the unsolved items are tried again.
-  - - Compares: Items solved with no time limit against items solved under a time limit.
-    - Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
-```
+**Compares:** Items whose answer is weakly linked to the three words against items whose answer is strongly linked.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one_answer</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-linking-item">linking_item</a></div></td><td><div><b>Presented:</b> triples of words, each linked to one answer word by a compound, a phrase or meaning, with answers of varying associative strength.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-compound-rat-crat" class="variation-anchor"></div>
+
+### Compound RAT (CRAT)
+
+Three words appear and the participant has a limited time to find the fourth word; here the answer always forms a compound word or phrase with each of the three words (pine, crab and sauce go with apple), never a link of meaning alone.
+
+**Compares:** Compound items whose answer is weakly linked to the three words against compound items whose answer is strongly linked.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one_answer</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-linking-item">linking_item</a></div></td><td><div><b>Presented:</b> triples of words, each forming a compound word or phrase with one answer word.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-fixed-time-trials">fixed_time_trials</a>, <a href="vocabulary.html#facet-trial-structure-deadline-trials">deadline_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
+
+<div id="variation-timed-vs-untimed-rat" class="variation-anchor"></div>
+
+### Timed vs. Untimed RAT
+
+Three words appear with no time limit; the participant keeps working until they find the fourth word or give up, sometimes with a break before the unsolved items are tried again.
+
+**Compares:** Items solved with no time limit against items solved under a time limit.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-solve-problem">solve_problem</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-what-is-produced">what_is_produced</a>: <a href="vocabulary.html#rule-solve-problem-what-is-produced-one-answer">one_answer</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-attempts">attempts</a>: <a href="vocabulary.html#rule-solve-problem-attempts-single-attempt">single_attempt</a></div><div class="kv"><a href="vocabulary.html#rule-solve-problem-problem-in-view">problem_in_view</a>: <a href="vocabulary.html#rule-solve-problem-problem-in-view-stays-in-view">stays_in_view</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-solve-problem-what-is-worked-out">what_is_worked_out</a>: <a href="vocabulary.html#rule-solve-problem-what-is-worked-out-linking-item">linking_item</a></div></td><td><div><b>Presented:</b> triples of words, each linked to one answer word, given without a time limit.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-words">words</a></div></div><div><b>Responds:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#answer-label-game-answer">game_answer</a>: <a href="vocabulary.html#answer-form-free-response">free_response</a></div><div class="kv"><a href="vocabulary.html#answer-when">when</a>: <a href="vocabulary.html#answer-when-answer-each-item">answer_each_item</a></div><div class="kv"><a href="vocabulary.html#answer-told">told</a>: <a href="vocabulary.html#answer-told-told-in-advance">told_in_advance</a></div></div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div></td></tr></table>
 
 ## Key references
 

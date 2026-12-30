@@ -7,29 +7,25 @@
 
 The participant, most often an infant, watches events acted out or on a screen. Some events keep what the participant should expect from what they already know, and others break it: a hidden object that seems to have vanished, a count that comes out wrong, or a person who searches where they could not know an object is. No question is asked and no answer is given; how long or where the participant looks, or a brain response, is the measure. It differs from the Mismatch Negativity Task in where the expectation comes from: there it is built within the task by repeating one event, and the deviant is rare; here it comes from what the participant already knows, and the unexpected event is shown about as often as the expected one.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: The participant watches events, acted out or on a screen; nothing is asked. Some events break what the participant should expect, and others keep it. Looking time, where the participant looks, or a brain response is recorded.
-- Compares: Events that break what the participant should expect against events that keep it.
-- Game type: <a href="vocabulary.html#game-experience-passively">Experience passively</a>
-- Instruction: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-nothing-asked">nothing asked</a>
+**Does:** The participant watches events, acted out or on a screen; nothing is asked. Some events break what the participant should expect, and others keep it. Looking time, where the participant looks, or a brain response is recorded.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Events that break what the participant should expect against events that keep it.
 
-- Varies:
-  - Expected against unexpected event
-  - Domain of the expectation (objects, number, other people's beliefs or goals)
-  - Whether the person in the scene saw what happened (true against false belief)
-  - Looking after the event against looking before it (anticipatory looking)
-- Measures:
-  - Looking time at each event
-  - Proportion of anticipatory looks to each place
-  - Brain responses to expected and unexpected events
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-nothing-asked">nothing_asked</a></div></td></tr></table>
+
+**Varies:** Expected against unexpected event; Domain of the expectation (objects, number, other people's beliefs or goals); Whether the person in the scene saw what happened (true against false belief); Looking after the event against looking before it (anticipatory looking)
+
+**Measures:** Looking time at each event; Proportion of anticipatory looks to each place; Brain responses to expected and unexpected events
 
 ## Cognitive processes
 
@@ -41,47 +37,43 @@ Each variation lists the further processes it engages.
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 3 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-object-persistence" class="variation-anchor"></div>
 
-- No answer is asked.
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+### Object Persistence
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+An object is hidden behind a screen. The infant then sees an event that could happen only if the hidden object had stopped existing, such as a screen that rotates back through the space the object fills, or a matching event that respects the object, such as a screen that stops against it. How long the infant looks at each event is recorded.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-anticipatory-looking"></span>Anticipatory Looking
-  - The participant watches a video of a character whose object is moved while the character is away, and an eye tracker records where the participant looks just before the character acts, instead of a spoken answer.
-  - - Compares: Looks to the place where the character believes the object is against looks to where it really is.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-video">video</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
-    - Designed for: <a href="vocabulary.html#facet-designed-for-children">children</a>
-    - Also engages: [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking), [Self-other distinction](../processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
-* - <span id="variation-false-belief-looking-time"></span>False Belief (Looking Time)
-  - Infants watch an actor who searches where the actor should believe the object is, or where it really is, and how long the infant looks is recorded; no question is asked.
-  - - Compares: Looking time when the actor searches where the object really is against where the actor should believe it is.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
-    - Social aspect: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social stimuli</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
-    - Designed for: <a href="vocabulary.html#facet-designed-for-infants">infants</a>
-    - Also engages: [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking), [Self-other distinction](../processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
-* - <span id="variation-object-persistence"></span>Object Persistence
-  - An object is hidden behind a screen. The infant then sees an event that could happen only if the hidden object had stopped existing, such as a screen that rotates back through the space the object fills, or a matching event that respects the object, such as a screen that stops against it. How long the infant looks at each event is recorded.
-  - - Compares: Looking time at the impossible event against the possible one.
-    - Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-    - Stimulus type: <a href="vocabulary.html#facet-stimulus-type-real-objects">real objects</a>
-    - Task I/O device: <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye tracker</a>
-    - Designed for: <a href="vocabulary.html#facet-designed-for-infants">infants</a>
-    - Also engages: [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
-```
+**Compares:** Looking time at the impossible event against the possible one.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a></div></td><td><div><b>Presented:</b> live or filmed events with real objects and a moving screen.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-real-objects">real_objects</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye_tracker</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-nothing-asked">nothing_asked</a></div><div class="kv"><a href="vocabulary.html#facet-designed-for">designed_for</a>: <a href="vocabulary.html#facet-designed-for-infants">infants</a></div></td></tr></table>
+
+**Also engages:** [Visual working memory](../processes/short_term_and_working_memory.md#hed-visual-working-memory)
+
+<div id="variation-false-belief-looking-time" class="variation-anchor"></div>
+
+### False Belief (Looking Time)
+
+Infants watch an actor who searches where the actor should believe the object is, or where it really is, and how long the infant looks is recorded; no question is asked.
+
+**Compares:** Looking time when the actor searches where the object really is against where the actor should believe it is.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a></div></td><td><div><b>Presented:</b> short staged or filmed scenes in which an actor searches for an object that was moved without the actor&#x27;s knowledge.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-real-objects">real_objects</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye_tracker</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-nothing-asked">nothing_asked</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div><div class="kv"><a href="vocabulary.html#facet-designed-for">designed_for</a>: <a href="vocabulary.html#facet-designed-for-infants">infants</a></div></td></tr></table>
+
+**Also engages:** [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking), [Self-other distinction](../processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
+
+<div id="variation-anticipatory-looking" class="variation-anchor"></div>
+
+### Anticipatory Looking
+
+The participant watches a video of a character whose object is moved while the character is away, and an eye tracker records where the participant looks just before the character acts, instead of a spoken answer.
+
+**Compares:** Looks to the place where the character believes the object is against looks to where it really is.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-experience-passively">experience_passively</a></div><div class="kv phase-same"><a href="vocabulary.html#rule-experience-passively-instruction">instruction</a>: <a href="vocabulary.html#rule-experience-passively-instruction-none">none</a></div></td><td><div><b>Presented:</b> a video in which a character reaches for an object that was moved without the character&#x27;s knowledge.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a>, <a href="vocabulary.html#facet-stimulus-modality-auditory">auditory_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-video">video</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a>, <a href="vocabulary.html#facet-task-io-device-eye-tracker">eye_tracker</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-nothing-asked">nothing_asked</a></div><div class="kv"><a href="vocabulary.html#facet-social-aspect">social_aspect</a>: <a href="vocabulary.html#facet-social-aspect-social-stimuli">social_stimuli</a></div><div class="kv"><a href="vocabulary.html#facet-designed-for">designed_for</a>: <a href="vocabulary.html#facet-designed-for-children">children</a></div></td></tr></table>
+
+**Also engages:** [Perspective taking](../processes/social_cognition_and_strategic_social_choice.md#hed-perspective-taking), [Self-other distinction](../processes/social_cognition_and_strategic_social_choice.md#hed-self-other-distinction), [Social perception](../processes/social_cognition_and_strategic_social_choice.md#hed-social-perception)
 
 ## Further references
 

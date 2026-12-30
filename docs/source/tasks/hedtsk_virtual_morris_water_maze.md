@@ -7,33 +7,25 @@
 
 Participants move through a virtual space to reach a goal location that is not marked, and must work out where it is from landmarks, boundaries or their own movement. In the usual setup they start from different positions in a circular arena and learn where a hidden platform is across trials; path length, latency and heading error index learning, and probe trials without the platform show where they search. The task engages hippocampal spatial mapping and separates place-based from response-based navigation.
 
+*The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
+
 ## Base form
 
-What every variation of the task has. The terms of the game are defined in the
+What every variation has. Each variation below is written in full.
+<span class="phase-same">A line in gray italics is the same as in the base form.</span>
+Where a variation differs, the answer of the base form is shown beside its own, and a
+phase it adds is marked. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
-- Does: Participants move through a virtual space to find, or return to, a location that is not marked. They locate it from the environment's landmarks or boundaries, or from their own movement, across trials.
-- Compares: Search near the goal location against search elsewhere, as learning proceeds, after the goal is removed, or when the cues are changed.
-- Game type: <a href="vocabulary.html#game-navigate">Find the way</a>
-- Incentive: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions only</a>
-- Experimental environment: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual world</a>
+**Does:** Participants move through a virtual space to find, or return to, a location that is not marked. They locate it from the environment's landmarks or boundaries, or from their own movement, across trials.
 
-An experiment is an instance of the task when it has the base form, varies at least
-one of the variables and records at least one of the measures below.
+**Compares:** Search near the goal location against search elsewhere, as learning proceeds, after the goal is removed, or when the cues are changed.
 
-- Varies:
-  - Cue availability and configuration
-  - Platform position
-  - Probe trials (platform removed to assess spatial knowledge)
-  - Visible vs. hidden platform
-  - Maze layout (radial corridors or Y/T maze vs. open pool)
-  - Environment scale (large-scale virtual town vs. single arena)
-- Measures:
-  - Path length and latency to reach the hidden platform
-  - Probe trial time in target quadrant
-  - Probe trial proximity to platform location
-  - Learning curve across trials
-  - Heading error
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-navigate">navigate</a></div></td><td></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv"><a href="vocabulary.html#facet-experimental-environment">experimental_environment</a>: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual_world</a></div></td></tr></table>
+
+**Varies:** Cue availability and configuration; Platform position; Probe trials (platform removed to assess spatial knowledge); Visible vs. hidden platform; Maze layout (radial corridors or Y/T maze vs. open pool); Environment scale (large-scale virtual town vs. single arena)
+
+**Measures:** Path length and latency to reach the hidden platform; Probe trial time in target quadrant; Probe trial proximity to platform location; Learning curve across trials; Heading error
 
 ## Cognitive processes
 
@@ -47,33 +39,37 @@ Every variation of the task is designed to engage:
 
 ## Variations
 
-The forms of the task that studies use, each described in full.
+The 3 variations follow, each written in full, in the stored order and all on the same level.
 
-Every variation listed here also has, beyond the base form:
+<div id="variation-hidden-platform-water-maze" class="variation-anchor"></div>
 
-- No answer is asked.
-- Stimulus modality: <a href="vocabulary.html#facet-stimulus-modality-visual">visual</a>
-- Stimulus type: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a>
-- Task I/O device: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys or buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer screen</a>
-- Trial structure: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self paced trials</a>
+### Hidden-Platform Water Maze
 
-```{list-table}
-:widths: 20 40 40
-:header-rows: 1
+Participants navigate a virtual circular arena from different starting positions to find a hidden platform, using distant landmarks, and over trials learn where it is. On probe trials the platform is removed and the search is recorded.
 
-* - Variation
-  - Description
-  - Variation differences
-* - <span id="variation-boundary-based-vs-landmark-based-navigation"></span>Boundary-Based vs. Landmark-Based Navigation
-  - The environment offers the shape of its enclosure, separate landmark objects, or both, and at test the two are moved independently to see which guides the participant to the goal.
-  - - Compares: Search guided by the enclosure's shape against search guided by the landmark objects.
-* - <span id="variation-hidden-platform-water-maze"></span>Hidden-Platform Water Maze
-  - Participants navigate a virtual circular arena from different starting positions to find a hidden platform, using distant landmarks, and over trials learn where it is. On probe trials the platform is removed and the search is recorded.
-  - - Compares: Time and path length to the hidden platform on later trials against earlier trials, and search near the platform's location against elsewhere when it is removed.
-* - <span id="variation-path-integration-tasks"></span>Path Integration Tasks
-  - After moving along a path, the landmarks vanish or the scene goes dark, and the participant must return to, or point to, the start using only their own movement.
-  - - Compares: Return or pointing errors when only self-motion is available against when landmarks are available.
-```
+**Compares:** Time and path length to the hidden platform on later trials against earlier trials, and search near the platform's location against elsewhere when it is removed.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-navigate">navigate</a></div></td><td><div><b>Presented:</b> a virtual circular arena with distant landmarks and a hidden (or visible) goal platform.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv phase-same"><a href="vocabulary.html#facet-experimental-environment">experimental_environment</a>: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual_world</a></div></td></tr></table>
+
+<div id="variation-path-integration-tasks" class="variation-anchor"></div>
+
+### Path Integration Tasks
+
+After moving along a path, the landmarks vanish or the scene goes dark, and the participant must return to, or point to, the start using only their own movement.
+
+**Compares:** Return or pointing errors when only self-motion is available against when landmarks are available.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-navigate">navigate</a></div></td><td><div><b>Presented:</b> a virtual space in which the participant is moved or moves along a path and then loses the landmarks.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv phase-same"><a href="vocabulary.html#facet-experimental-environment">experimental_environment</a>: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual_world</a></div></td></tr></table>
+
+<div id="variation-boundary-based-vs-landmark-based-navigation" class="variation-anchor"></div>
+
+### Boundary-Based vs. Landmark-Based Navigation
+
+The environment offers the shape of its enclosure, separate landmark objects, or both, and at test the two are moved independently to see which guides the participant to the goal.
+
+**Compares:** Search guided by the enclosure's shape against search guided by the landmark objects.
+
+<table class="phase-form"><tr><th>Phase</th><th>Game information</th><th>Additional information</th></tr><tr><td class="kv phase-same">1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a></td><td><div class="kv phase-same"><a href="vocabulary.html#game-types">game</a>: <a href="vocabulary.html#game-navigate">navigate</a></div></td><td><div><b>Presented:</b> a virtual enclosure with landmark objects, whose boundary and landmarks can be moved independently.</div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-sensory-presentation">sensory_presentation</a>: <a href="vocabulary.html#facet-stimulus-modality-visual">visual_presentation</a></div><div class="kv"><a href="vocabulary.html#working-presented-material">presented_material</a>: <a href="vocabulary.html#facet-stimulus-type-scenes">scenes</a></div></div><div><b>Responds:</b> nothing</div><div><b>Run:</b></div><div class="phase-sub"><div class="kv"><a href="vocabulary.html#working-io-device">io_device</a>: <a href="vocabulary.html#facet-task-io-device-joystick">joystick</a>, <a href="vocabulary.html#facet-task-io-device-keys-or-buttons">keys_or_buttons</a>, <a href="vocabulary.html#facet-task-io-device-computer-screen">computer_screen</a></div><div class="kv"><a href="vocabulary.html#facet-trial-structure">trial_structure</a>: <a href="vocabulary.html#facet-trial-structure-self-paced-trials">self_paced_trials</a></div></div></td></tr><tr class="phase-all"><td>Whole task</td><td></td><td><div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>: <a href="vocabulary.html#motivator-incentive-instructions-only">instructions_only</a></div><div class="kv phase-same"><a href="vocabulary.html#facet-experimental-environment">experimental_environment</a>: <a href="vocabulary.html#facet-experimental-environment-virtual-world">virtual_world</a></div></td></tr></table>
 
 ## Studies compared with this task
 

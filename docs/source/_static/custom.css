@@ -401,3 +401,106 @@ body[data-theme="dark"] .dev-banner {
     margin-top: 0.75rem;
     padding-top: 0.75rem;
 }
+
+/* The phase form of a task page (provisional): a table of three columns for the base
+   form and for each variation, written as raw HTML by src/generators/phase_form_pages.py.
+   The colors are the theme's own variables, so the table holds in the dark theme. */
+table.phase-form {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 0.5rem 0 1rem;
+    font-size: var(--font-size--small);
+    line-height: 1.45;
+}
+
+table.phase-form th,
+table.phase-form td {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.3rem 0.6rem;
+    border: 1px solid var(--color-background-border);
+}
+
+table.phase-form th {
+    background: var(--color-background-secondary);
+}
+
+table.phase-form td:first-child {
+    width: 23%;
+}
+
+table.phase-form td:nth-child(2) {
+    width: 34%;
+}
+
+/* The rows that are not one phase: "Every phase", "Whole task", "again and again". */
+table.phase-form tr.phase-all td {
+    background: var(--color-background-secondary);
+}
+
+/* A term and its answer: set in the monospace face, as the names of the vocabulary are. */
+table.phase-form .kv a,
+table.phase-form .kv code,
+details.phase-stored .kv a,
+details.phase-stored .kv code {
+    font-family: var(--font-stack--monospace);
+    font-size: 0.92em;
+    background: none;
+    border: none;
+    padding: 0;
+}
+
+/* The lines under a title ("Presented:", a named rule) are indented. */
+.phase-sub {
+    padding-left: 2ch;
+}
+
+/* A line that is the same as in the base form: gray and in italics, two signs, so that
+   the mark does not rest on color alone. */
+.phase-same,
+.phase-same a,
+.phase-same a:visited {
+    color: var(--color-foreground-secondary);
+    font-style: italic;
+}
+
+/* "(base form: ...)", "added", "(no phase name)": said in words; the gray only sets
+   the remark apart from the answer. */
+.phase-was,
+.phase-was a,
+.phase-was a:visited {
+    color: var(--color-foreground-secondary);
+}
+
+/* What is not written for a variation: a box with a bar at the left and the words
+   "Not written yet." The amber is translucent, so it reads on both themes. */
+.phase-gaps {
+    border-left: 4px solid #d9a400;
+    background: rgba(217, 164, 0, 0.14);
+    padding: 0.35rem 0.7rem;
+    margin: 0.5rem 0;
+    font-size: var(--font-size--small);
+}
+
+details.phase-stored {
+    margin: -0.5rem 0 1rem;
+    font-size: var(--font-size--small);
+    color: var(--color-foreground-secondary);
+}
+
+details.phase-stored summary {
+    cursor: pointer;
+}
+
+/* The anchor of a variation stands just above its heading and takes no room. */
+.variation-anchor {
+    height: 0;
+    scroll-margin-top: 0.5rem;
+}
+
+/* A name of the vocabulary in the cell that carries its anchor is not broken across
+   lines: `respond_to_rule` stays one word however narrow its column. */
+td span[id]:empty + code,
+td a[href^="#"] > code {
+    white-space: nowrap;
+}
