@@ -60,7 +60,7 @@
             },
             {
               "value": "location_cue",
-              "definition": "A cue says where the target will appear."
+              "definition": "An item shown before the target marks a place where the target may appear, whether or not the player is told that the item says anything about the target. In: the box that flashes before the target in a spatial cueing task; the pair of faces before the probe of a dot-probe task. Out: an item that says only that the target is coming, which is `alerting_cue`."
             },
             {
               "value": "incentive_cue",
@@ -212,7 +212,7 @@
             },
             {
               "value": "switches_on_cue",
-              "definition": "The rule changes and a cue says which rule applies."
+              "definition": "The rule changes from one trial to the next, or within a trial, and the player knows which rule applies: from a cue, from a known order, or by the player's own choice. Out: a rule that is the same for a whole block, which is `changes_by_block`; a change the player must find out from feedback, which is `shifts_unsignalled`."
             }
           ]
         },

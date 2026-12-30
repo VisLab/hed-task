@@ -22,4 +22,9 @@ those phases, those phases and more, or other phases.
 
 ## Variations that depart from their base form
 
-No variation departs from its base form.
+1 variation of 28: the phases are not exactly the phases of the base form,
+or a line gives another answer than the one the base form states.
+
+| Variation | Task | Its phases | What differs |
+|---|---|---|---|
+| <a href="../hedtsk_false_belief.html#variation-competitive-false-belief-deception">Competitive False Belief (Deception)</a> | False Belief | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#motivator-incentive">incentive</a>: <a href="../vocabulary.html#motivator-incentive-outcome">outcome</a> (base form: <a href="../vocabulary.html#motivator-incentive-instructions-only">instructions_only</a>) |

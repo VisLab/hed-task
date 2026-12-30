@@ -3390,7 +3390,7 @@
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "seconds",
-          "studied_material": "items",
+          "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
           "test_form": "same_changed"
@@ -3483,7 +3483,7 @@
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "seconds",
-          "studied_material": "items",
+          "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
           "test_form": "cued_recall"
@@ -11142,7 +11142,11 @@
     "rules": {
       "what_is_worked_out": "mental_state"
     },
-    "motivators": {},
+    "motivators": {
+      "incentive": [
+        "instructions_only"
+      ]
+    },
     "task_facets": {},
     "candidates": [
       "cand_solve_problem__answer_form__verbal_answer",
@@ -12634,7 +12638,7 @@
           "cycles": "repeated_lists",
           "interval_filler": "nothing",
           "study_and_test": "separate",
-          "retention_interval": "minutes",
+          "retention_interval": "seconds",
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
@@ -19864,7 +19868,7 @@
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "seconds",
-          "studied_material": "items",
+          "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
           "test_form": "forced_choice"
@@ -19955,7 +19959,7 @@
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "seconds",
-          "studied_material": "items",
+          "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
           "test_form": "forced_choice"
@@ -20002,7 +20006,7 @@
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "seconds",
-          "studied_material": "items",
+          "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
           "test_form": "old_new"
@@ -20047,7 +20051,7 @@
           "interval_filler": "nothing",
           "study_and_test": "separate",
           "retention_interval": "seconds",
-          "studied_material": "items",
+          "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
           "test_form": "forced_choice"
@@ -22132,6 +22136,16 @@
           ]
         },
         "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "letters"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
           "trial_structure": [
             "fixed_time_trials"
           ]
@@ -25275,10 +25289,6 @@
       "comparison": "Responses to the cue that predicts the event against responses to a cue that does not."
     },
     "game_type": "undergo_conditioning",
-    "rules": {
-      "what_is_paired": "cue_against_control",
-      "link_told": "not_told"
-    },
     "motivators": {
       "incentive": [
         "outcome"
@@ -25490,7 +25500,8 @@
         },
         "phases": [
           "acquisition",
-          "extinction"
+          "extinction",
+          "test"
         ],
         "material": "A cue paired with a shock in one setting and extinguished in another, and a test in the original or a new setting.",
         "candidates": [
@@ -25542,7 +25553,8 @@
         },
         "phases": [
           "acquisition",
-          "extinction"
+          "extinction",
+          "test"
         ],
         "material": "A cue paired with a shock and then extinguished, followed by a few unsignalled shocks and a test of the cue.",
         "candidates": [
@@ -25757,7 +25769,7 @@
         },
         "phases": [
           "acquisition",
-          "extinction"
+          "test"
         ],
         "material": "Two cues (a light and a tone) presented together and followed by a mild shock.",
         "hed_process_ids": [
@@ -28616,8 +28628,7 @@
     },
     "game_type": "choose_for_payoff",
     "rules": {
-      "option_set": "stimulus_dependent",
-      "tradeoff": "probability_learning"
+      "option_set": "stimulus_dependent"
     },
     "motivators": {
       "incentive": [
@@ -28813,6 +28824,10 @@
             "fixed_time_trials"
           ]
         },
+        "phases": [
+          "acquisition",
+          "test"
+        ],
         "material": "Cue cards linked to rain or sunshine, shown either for prediction with feedback or together with the outcome.",
         "candidates": [
           "cand_respond_to_rule__rule_source__learned_from_observation"
@@ -34981,7 +34996,7 @@
         "comparison": "Trials with the stimulus or its accompanying tone on the side opposite the response against trials with them on the same side.",
         "rules": {
           "competitor": "irrelevant_dimension",
-          "cue": "alerting_cue",
+          "cue": "none",
           "reference": "none",
           "response_demand": "always_respond",
           "rule_asks": "classify",
@@ -37899,7 +37914,7 @@
         "description": "Some stimuli afford only one of the tasks (a letter alone, a digit alone) and others afford both (a letter and a digit together); a cue says which task to do.",
         "comparison": "Switch against repeat trials with stimuli that afford one task against stimuli that afford both.",
         "rules": {
-          "competitor": "none",
+          "competitor": "previous_rule",
           "cue": "rule_cue",
           "reference": "none",
           "response_demand": "always_respond",
@@ -39412,9 +39427,6 @@
           ]
         },
         "task_facets": {
-          "stimulus_modality": [
-            "auditory"
-          ],
           "task_io_device": [
             "microphone"
           ],
@@ -44952,10 +44964,10 @@
         "description": "The scenes are shown in an immersive virtual environment. The participant aims a hand-held controller and pulls its trigger to shoot, or holds back, at a person who holds a weapon or a harmless object.",
         "comparison": "Decisions to shoot after Black faces against White faces, for weapons and for harmless objects.",
         "rules": {
-          "competitor": "preceding_prime",
+          "competitor": "irrelevant_dimension",
           "cue": "none",
           "reference": "none",
-          "response_demand": "always_respond",
+          "response_demand": "withhold_on_some",
           "rule_asks": "classify",
           "rule_source": "instructed",
           "rule_stability": "fixed",
@@ -45270,11 +45282,6 @@
       "comparison": "Responses after what decides the right choice changes (a reversal within a feature or a shift to another feature), which may keep the old answer, against responses under the answer just learned."
     },
     "game_type": "choose_for_payoff",
-    "rules": {
-      "contingency_stability": "rule_shift",
-      "option_set": "stimulus_dependent",
-      "tradeoff": "rule_learning"
-    },
     "motivators": {},
     "task_facets": {},
     "candidates": [
@@ -46506,7 +46513,7 @@
         "comparison": "Cue trials on which the intended response is made against those on which it is missed, and ongoing-task performance with the intention held against without it.",
         "rules": {
           "cycles": "one",
-          "interval_filler": "nothing",
+          "interval_filler": "distraction",
           "study_and_test": "separate",
           "retention_interval": "minutes",
           "studied_material": "items",
@@ -47516,7 +47523,7 @@
         },
         "combined_with": [
           {
-            "game_type": "produce_movement",
+            "game_type": "respond_to_rule",
             "how": "chained",
             "note": "The effort task chosen is carried out after each choice."
           }
@@ -47767,7 +47774,7 @@
         },
         "combined_with": [
           {
-            "game_type": "produce_movement",
+            "game_type": "respond_to_rule",
             "how": "chained",
             "note": "The effort task chosen is carried out after each choice."
           }
@@ -51564,7 +51571,7 @@
         "description": "A digit tells the participant which finger to lift while a video shows another person's hand lifting the same finger, lifting a different finger, or staying still. The participant ignores the video.",
         "comparison": "A hand lifting a different finger than the instructed one against a hand lifting the same finger or staying still.",
         "rules": {
-          "competitor": "none",
+          "competitor": "irrelevant_dimension",
           "cue": "none",
           "reference": "none",
           "response_demand": "always_respond",
@@ -51658,7 +51665,7 @@
         "description": "The participant hears a syllable while preparing to say a syllable aloud that is either the same or different. The heard syllable takes the place of the observed action.",
         "comparison": "A heard syllable that differs from the instructed one against a heard syllable that matches it.",
         "rules": {
-          "competitor": "none",
+          "competitor": "irrelevant_dimension",
           "cue": "none",
           "reference": "none",
           "response_demand": "always_respond",
@@ -51707,7 +51714,7 @@
         "description": "On each trial the participant is told either to imitate the movement they see or to make the instructed movement regardless, while a video shows a hand lifting the same finger or a different finger.",
         "comparison": "Trials on which the observed movement conflicts with the response against trials on which it agrees, under each of the two instructions.",
         "rules": {
-          "competitor": "none",
+          "competitor": "irrelevant_dimension",
           "cue": "rule_cue",
           "reference": "none",
           "response_demand": "always_respond",
@@ -54108,7 +54115,6 @@
     },
     "game_type": "monitor_self",
     "rules": {
-      "attention_on": "bodily_signal",
       "answer_asked": "none"
     },
     "motivators": {
@@ -55024,7 +55030,7 @@
             "self_paced_trials"
           ]
         },
-        "material": "Sentences or passages revealed one word or phrase at a time, with a comprehension question after each.",
+        "material": "Sentences shown one position at a time; at every position two words appear, one that continues the sentence and one that does not.",
         "hed_process_ids": [
           "hed_discourse_processing",
           "hed_semantic_processing",

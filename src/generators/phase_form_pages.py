@@ -69,6 +69,10 @@ _PROPER = {
 }
 
 
+# What the mark "added" beside a phase means; written on every page that uses the mark.
+ADDED_LINE = 'A phase marked "added" is a phase of the variation that the base form does not state.'
+
+
 def esc(text: object) -> str:
     """Escape text for HTML and turn `code` spans into <code>."""
     parts = html.escape(str(text)).split("`")
@@ -128,7 +132,6 @@ class Terms:
         }
         self.stored_phases = {p["phase"]: p["definition"] for p in game_defs["phases"]}
         self.working = {t["key"]: t for t in phase_defs["terms"]}
-        self.phrases = tuple(t["key"] for t in phase_defs["terms"] if t["kind"] == "phrase")
         # anchor -> the tasks and the variations that show the term, and one of them to link to
         self.uses: dict[str, dict] = {}
         # (key, value) of a term a page shows that has no entry on the vocabulary page, or no definition there
@@ -407,15 +410,21 @@ class _Tables:
             out += self.titled("Run", "", run)
         return out
 
-    def rule_lines(self, rules: dict, base: dict) -> str:
-        """Return the lines of the column "Game information"; under a named rule, its phrases are indented."""
-        phrases = self.terms.phrases
-        under = phrases + (("what_is_learned",) if "rule" in rules else ())
-        lines = [self.from_base(k, v, base) for k, v in rules.items() if k not in under]
-        texts = "".join(f'<div class="kv">{self.link(k)}: {esc(v)}</div>' for k, v in rules.items() if k in phrases)
-        texts += "".join(self.from_base(k, v, base) for k, v in rules.items() if k in under and k not in phrases)
-        cut = 1 + [k for k in rules if k not in under].index("rule") if "rule" in rules else 0
-        return "".join(lines[:cut]) + (f'<div class="phase-sub">{texts}</div>' if texts else "") + "".join(lines[cut:])
+    def rule_lines(self, rules: dict, base: dict, words: dict | None = None) -> str:
+        """Return the lines of the column "Game information"; the words of a rule are indented under its line.
+
+        Parameters:
+            rules: The rules of the phase.
+            base: What the base form states, or an empty map for the base form itself.
+            words: Rule -> the words that say its answer for this form, where any are written.
+        """
+        words = words or {}
+        out = []
+        for key, value in rules.items():
+            out.append(self.from_base(key, value, base))
+            if key in words:
+                out.append(f'<div class="phase-sub">{esc(words[key])}</div>')
+        return "".join(out)
 
     def phase_name(self, phase: dict) -> str:
         """Return the name of a phase as a link, or the label of a phase that has no name."""
@@ -475,6 +484,8 @@ class _Tables:
         if base.get("settings"):
             more += self.kv("settings", base["settings"])
         more += self.combined_lines(base.get("combined_with"))
+        if not rows:
+            rows.append(f"<tr><td>No phase is in every variation</td><td>{self.kv('game', base['game'])}</td><td></td></tr>")
         rows.append(f'<tr class="phase-all"><td>Whole task</td><td></td><td>{more}</td></tr>')
         return self._HEAD + "".join(rows) + "</table>"
 
@@ -494,13 +505,16 @@ class _Tables:
         left = list(base["phases"])
         for number, phase in enumerate(var["phases"], 1):
             added, same = ' <span class="phase-was">added</span>', ""
-            if phase["phase"] in left:
+            if not base["phases"]:
+                added = ""  # the base form states no phases, so no phase is added to them
+            elif phase["phase"] in left:
                 left.remove(phase["phase"])
                 added, same = "", " phase-same"
             game = self.from_base("game", base["game"], base) if number == 1 else ""
             rows.append(
                 f'<tr><td class="kv{same}">{number}. {self.phase_name(phase)}{added}</td>'
-                f"<td>{game}{self.rule_lines(phase['rules'], base)}</td><td>{self.additional(phase, common, base)}</td></tr>"
+                f"<td>{game}{self.rule_lines(phase['rules'], base, phase.get('words'))}</td>"
+                f"<td>{self.additional(phase, common, base)}</td></tr>"
             )
         for entry in order:
             if isinstance(entry, dict):
@@ -589,10 +603,14 @@ class PhasePages:
 
     def variations_intro(self, task_id: str) -> str:
         """Return the sentence under the heading "Variations" of a task page."""
-        n = len(self.files[task_id]["variations"])
+        task_file = self.files[task_id]
+        n = len(task_file["variations"])
+        base = [p["phase"] for p in task_file["base_form"]["phases"]]
+        adds = base and any(_added(base, [p["phase"] for p in v["phases"]]) for v in task_file["variations"])
+        added = f"{ADDED_LINE}\n" if adds else ""
         if n == 1:
-            return "The one variation follows, written in full.\n\n"
-        return f"The {n} variations follow, each written in full, in the stored order and all on the same level.\n\n"
+            return f"The one variation follows, written in full.\n{added}\n"
+        return f"The {n} variations follow, each written in full, in the stored order and all on the same level.\n{added}\n"
 
     def variation_section(self, task_id: str, var: dict, level: int = 3, extra: list[str] | None = None) -> str:
         """Return the section of one variation of a task page, in Markdown.
@@ -624,7 +642,9 @@ class PhasePages:
     # ------------------------------------------------------------------ counts
 
     def phase_links(self, phases: list[dict], game: str, prefix: str = "") -> str:
-        """Return the names of the phases of a form as links, in order."""
+        """Return the names of the phases of a form as links, in order; "none stated" for a base form with none."""
+        if not phases:
+            return "none stated"
         out = []
         for phase in phases:
             if phase["phase"] is None:
@@ -642,11 +662,11 @@ class PhasePages:
         used = {f["base_form"]["game"] for f in self.files.values()}
         return [g for g in self.game_defs["game_types"] if g["game_type"] in used]
 
-    def named_rule(self, task_file: dict) -> str | None:
-        """Return the named rule the base form of a task states, if it states one."""
+    def asks(self, task_file: dict) -> str | None:
+        """Return what the rule asks as the base form of a task states it, if it states it."""
         for phase in task_file["base_form"]["phases"]:
-            if "rule" in phase["rules"]:
-                return phase["rules"]["rule"]
+            if "asks" in phase["rules"]:
+                return phase["rules"]["asks"]
         return None
 
 
@@ -793,7 +813,7 @@ def _game_page(phase: PhasePages, game: dict) -> str:
     terms = phase.terms
     files = sorted((f for f in phase.files.values() if f["base_form"]["game"] == gt), key=lambda f: f["name"].casefold())
     forms = sum(len(f["variations"]) for f in files)
-    with_rule = any(phase.named_rule(f) for f in files)
+    with_asks = any(phase.asks(f) for f in files)
     parts = [
         f"# {game['name']}\n\n",
         PROVISIONAL_LINE + "\n\n",
@@ -801,21 +821,27 @@ def _game_page(phase: PhasePages, game: dict) -> str:
         f"{count_phrase(len(files), 'task')}, {count_phrase(forms, 'variation')}.\n\n",
         "## Tasks\n\n",
         "For each task: the phases of its base form, and how many of its variations have exactly\n"
-        "those phases, those phases and more, or other phases.\n\n",
+        "those phases, those phases and more, or other phases.\n"
+        + (
+            "Where no phase is in every variation of a task, its base form states none and the three counts are 0.\n"
+            if any(not f["base_form"]["phases"] for f in files)
+            else ""
+        )
+        + "\n",
     ]
-    headers = ["Task", "Base phases"] + (["Named rule"] if with_rule else [])
+    headers = ["Task", "Base phases"] + (["Asks"] if with_asks else [])
     headers += ["Variations", "Exactly the base phases", "More phases", "Other phases", "With gaps"]
     rows, departures = [], []
     for task_file in files:
         fit = base_fit(task_file)
         counts = Counter(fit.values())
-        rule = phase.named_rule(task_file)
+        asks = phase.asks(task_file)
         row = [
             f"[{_short(task_file['name'])}](../{task_file['id']}.md)",
             phase.phase_links(task_file["base_form"]["phases"], gt, "../"),
         ]
-        if with_rule:
-            row.append(terms.link(gt, "rule", rule, "../") if rule else "-")
+        if with_asks:
+            row.append(terms.link(gt, "asks", asks, "../") if asks else "-")
         row += [str(len(task_file["variations"]))] + [str(counts.get(k, 0)) for k in ("exactly", "more", "other")]
         row.append(str(_gaps(task_file)))
         rows.append(row)
@@ -845,7 +871,9 @@ def _game_page(phase: PhasePages, game: dict) -> str:
     if departures:
         parts.append(
             f"{count_phrase(len(departures), 'variation')} of {forms}: the phases are not exactly the phases of the base form,\n"
-            "or a line gives another answer than the one the base form states.\n\n"
+            "or a line gives another answer than the one the base form states.\n"
+            + (f"{ADDED_LINE}\n" if any(" added" in row[3] for row in departures) else "")
+            + "\n"
         )
         parts.append(table(["Variation", "Task", "Its phases", "What differs"], departures) + "\n")
     else:
@@ -903,17 +931,6 @@ def _not_written(phase: PhasePages) -> str:
         hits = [(f, v, count(v)) for f, v in forms if count(v)]
         example = phase.variation_link(hits[0][0]["id"], hits[0][1]) if hits else "-"
         rows.append([label, str(sum(n for _, _, n in hits)), str(len(hits)), example])
-    ruled_games = {f["base_form"]["game"] for f, v in forms if any("rule" in p["rules"] for p in v["phases"])}
-    unruled = [
-        (f, v)
-        for f, v in forms
-        if f["base_form"]["game"] in ruled_games and not any("rule" in p["rules"] for p in v["phases"])
-    ]
-    if ruled_games:
-        example = phase.variation_link(unruled[0][0]["id"], unruled[0][1]) if unruled else "-"
-        rows.append(
-            ["Variations with no named rule, in a game whose forms have one", str(len(unruled)), str(len(unruled)), example]
-        )
     parts.append(table(["What", "Count", "Variations", "One example"], rows) + "\n\n")
 
     parts.append("## Terms with no written definition\n\n")

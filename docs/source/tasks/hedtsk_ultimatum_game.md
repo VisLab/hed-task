@@ -39,6 +39,7 @@ Every variation of the task is designed to engage:
 ## Variations
 
 The 7 variations follow, each written in full, in the stored order and all on the same level.
+A phase marked "added" is a phase of the variation that the base form does not state.
 
 <div id="variation-one-shot-ultimatum-game" class="variation-anchor"></div>
 

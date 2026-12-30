@@ -20,6 +20,7 @@ those phases, those phases and more, or other phases.
 
 3 variations of 28: the phases are not exactly the phases of the base form,
 or a line gives another answer than the one the base form states.
+A phase marked "added" is a phase of the variation that the base form does not state.
 
 | Variation | Task | Its phases | What differs |
 |---|---|---|---|

@@ -32,9 +32,10 @@
         {
           "value": "take_test",
           "stored_as": [
-            "test"
+            "test",
+            "transfer"
           ],
-          "definition": "The player responds from what was learned or kept in an earlier phase, or from what the player knew before the session; nothing new is to be learned."
+          "definition": "What was learned or kept in an earlier phase, or what the player knew before the session, is called on, and nothing new is to be learned: the player answers from it, or the player's reaction to it is recorded."
         },
         {
           "value": "perform_for_calibration",
@@ -49,14 +50,6 @@
             "closed_loop_use"
           ],
           "definition": null
-        },
-        {
-          "value": "transfer",
-          "stored_as": [
-            "transfer"
-          ],
-          "definition": null,
-          "note": "The stored name; its working name is deferred."
         }
       ]
     },
@@ -101,52 +94,43 @@
       ]
     },
     {
-      "key": "rule",
-      "kind": "named_rule",
-      "game": "respond_to_rule",
-      "question": "What is the one rule of the game?",
+      "key": "tested_on",
+      "kind": "phase_rule",
+      "of_phase": "take_test",
+      "question": "Does the test use what the earlier phase used, or new material or new conditions? The line is written only where the stored phase is `transfer`; a test without the line is not said to use the same material (provisional, 2026-12-30).",
       "values": [
         {
-          "value": "identify_each_item",
-          "definition": "The player reports one feature of each item: what the item is, which class it is in, where it is, how much of a quality it has, or something that goes with the item. Every item is answered, and nothing presented is to be passed over."
+          "value": "same_material",
+          "definition": "The test uses what was studied or trained, under the conditions of the earlier phase."
         },
         {
-          "value": "identify_ignoring_irrelevant_dimension",
-          "definition": "The player reports one feature of each item. Another feature or part of the same item calls for a different response, and is to be ignored."
-        },
-        {
-          "value": "identify_ignoring_distractor",
-          "definition": "The player reports one feature of a target. Something else is presented with the target - in it, beside it, around it, or just before or after it - and the player is not to respond to that other thing. The other thing may call for a different response, may call for none and draw attention away, or may make the target hard to perceive."
-        },
-        {
-          "value": "respond_or_withhold",
-          "definition": "The player presses, speaks or moves for some items and does nothing for the others. Which items are passed over is told by their kind, or by a signal that comes with or just after an item."
+          "value": "new_material_or_conditions",
+          "definition": "The test uses material that the earlier phase did not use, or the same material under conditions that the earlier phase did not have: new pairings of the trained items, changed displays, the other hand."
         }
       ]
     },
     {
-      "key": "identified",
-      "kind": "phrase",
-      "game": "respond_to_rule",
-      "question": "What does the player report, about each item or about the target among other things? Where the report is only that an item of a stated kind has come, the phrase says which kind; where the way of reporting matters, the phrase says it."
+      "key": "retention_interval",
+      "kind": "phase_rule",
+      "of_phase": "hold_in_memory",
+      "game": "study_then_test",
+      "stored_as": "retention_interval",
+      "question": "How long is it held? A rule of the phase `hold_in_memory` in any game, with the stored answers of the game Study, then be tested (provisional, 2026-12-30)."
     },
     {
-      "key": "ignored",
-      "kind": "phrase",
-      "game": "respond_to_rule",
-      "question": "What is presented with the item or the target that the player is not to respond to?"
+      "key": "interval_filler",
+      "kind": "phase_rule",
+      "of_phase": "hold_in_memory",
+      "game": "study_then_test",
+      "stored_as": "interval_filler",
+      "question": "What fills the interval? A rule of the phase `hold_in_memory` in any game, with the stored answers of the game Study, then be tested (provisional, 2026-12-30)."
     },
     {
-      "key": "withheld",
-      "kind": "phrase",
+      "key": "asks",
+      "kind": "rule",
       "game": "respond_to_rule",
-      "question": "When is the player to give no response?"
-    },
-    {
-      "key": "cued",
-      "kind": "phrase",
-      "game": "respond_to_rule",
-      "question": "What comes just before the item, and what does it tell the player?"
+      "stored_as": "rule_asks",
+      "question": "What does the rule ask about each stimulus? The label `asks` is a working word and is not settled (provisional, 2026-12-30)."
     },
     {
       "key": "study_strategy",
@@ -172,11 +156,11 @@
         },
         {
           "value": "carry_out_item",
-          "definition": null
+          "definition": "The player acts each item out."
         },
         {
           "value": "generate_item",
-          "definition": null
+          "definition": "The player produces each item instead of being given it, as by completing a word from a stem."
         }
       ]
     },
@@ -273,7 +257,11 @@
       "not_a_batch": [
         "sequence_order",
         "items_with_context"
-      ]
+      ],
+      "said_by_test_form": {
+        "sequence_order": "serial_recall",
+        "items_with_context": "source_attribution"
+      }
     },
     {
       "key": "io_device",
@@ -295,7 +283,8 @@
       "what": "outcome_worth_less"
     },
     "transfer": {
-      "phase": "transfer"
+      "phase": "take_test",
+      "tested_on": "new_material_or_conditions"
     },
     "test": {
       "phase": "take_test"
@@ -315,10 +304,6 @@
     {
       "kind": "phase_without_a_name",
       "definition": "A stretch that no phase name fits is written as a phase with a label and no name."
-    },
-    {
-      "kind": "stored_name_kept",
-      "definition": "A phase keeps its stored name, because its working name is deferred."
     },
     {
       "kind": "not_said_by_the_description",
@@ -341,20 +326,12 @@
       "definition": "Something true of the form has no place in the task file: two versions of one form, a phase that only one condition has, rounds that differ from one another."
     },
     {
-      "kind": "no_named_rule",
-      "definition": "No named rule fits what the player is told to do; the stored rules are shown as they are."
-    },
-    {
       "kind": "game_differs_from_task",
       "definition": "The form plays another game than its task; it is written under the game of the task, as stored."
     },
     {
       "kind": "term_stretched",
       "definition": "A term is used a little outside its definition, or is borrowed from another game."
-    },
-    {
-      "kind": "phases_differ_from_base_form",
-      "definition": "The form does not have a phase that the base form states."
     },
     {
       "kind": "stored_answer_not_shown",

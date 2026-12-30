@@ -42,6 +42,7 @@ Each variation lists the further processes it engages.
 ## Variations
 
 The 4 variations follow, each written in full, in the stored order and all on the same level.
+A phase marked "added" is a phase of the variation that the base form does not state.
 
 <div id="variation-drifting-reward-two-stage" class="variation-anchor"></div>
 

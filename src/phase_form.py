@@ -26,8 +26,11 @@ from pathlib import Path
 STUDY_GAME = "study_then_test"
 RULE_GAME = "respond_to_rule"
 PERFORM, LEARN, HOLD, TEST, UPDATE = "perform_game", "learn_something", "hold_in_memory", "take_test", "update_expectation"
-# The phrases under the named rule of a form of the game Respond under a rule, in page order.
-PHRASES = ("identified", "ignored", "withheld", "cued")
+# The stored rule of the game Respond under a rule that every form shows, at its default or not.
+RULE_LINE = "rule_asks"
+# The stored rules of that game that a form shows with words when they are not at their default;
+# the other rules not at their default are shown with their stored answer alone.
+WORDED_RULES = ("competitor", "response_demand", "cue", "rule_stability", "rule_source", "reference")
 # The stored facets that are written in a phase; the others are written for the whole form.
 PLACED_FACETS = ("stimulus_modality", "stimulus_type", "task_io_device", "trial_structure")
 # The parts of an answer line that are not its label.
@@ -53,8 +56,7 @@ BASE_PLACE = {
     "test_form": TEST,
 }
 ENTRY_KEYS = {
-    "rule",
-    *PHRASES,
+    "words",
     "what_is_learned",
     "study_strategy",
     "judged_property",
@@ -78,6 +80,7 @@ SPEC_KEYS = {
     "rules_exact",
     "what",
     "test_form",
+    "tested_on",
     "cycles",
     "facets",
     "material",
@@ -93,7 +96,7 @@ class _State:
         self.used: set[str] = set()  # stored rules written in a phase
         self.kept: dict[str, str] = {}  # stored rules kept and not shown as rules
         self.said: dict[str, str] = {}  # stored rules that the structure says
-        self.replaced: dict[str, str] = {}  # stored rules that a named rule stands for
+        self.at_default: dict[str, str] = {}  # stored rules at their default, which no phase shows
         self.placed: Counter = Counter()  # how often each stored answer line is written
         self.when_said = False
 
@@ -104,9 +107,10 @@ class PhaseForm:
     Parameters:
         phase_defs: The loaded data/task_phase_defs.json.
         entries: The loaded data/task_phase_entries.json.
+        game_defs: The loaded data/task_game_defs.json, for the default of each stored rule.
     """
 
-    def __init__(self, phase_defs: dict, entries: dict) -> None:
+    def __init__(self, phase_defs: dict, entries: dict, game_defs: dict) -> None:
         self.defs = phase_defs
         self.terms = {t["key"]: t for t in phase_defs["terms"]}
         self.stored_phase = phase_defs["stored_phases"]
@@ -114,11 +118,16 @@ class PhaseForm:
         self.variation_entries = entries["variations"]
         self.gap_kinds = {k["kind"] for k in phase_defs["gap_kinds"]}
         self.phase_names = {v["value"] for v in self.terms["phase"]["values"]}
-        self.named_rules = {v["value"] for v in self.terms["rule"]["values"]}
+        self.tested_on = {v["value"] for v in self.terms["tested_on"]["values"]}
+        self.defaults = {
+            g["game_type"]: {r["rule"]: r.get("default") for r in g.get("rules", [])} for g in game_defs["game_types"]
+        }
         self.strategy = self._stored_values("study_strategy")
         self.judged = self._stored_values("judged_property")
         self.batch = self._stored_values("material_batch")
         self.not_a_batch = set(self.terms["material_batch"]["not_a_batch"])
+        # A stored answer that is not a batch, and the test form that says the rest of it.
+        self.said_by_test_form = self.terms["material_batch"]["said_by_test_form"]
         self.suffix = self.terms["sensory_presentation"]["value_suffix"]
         # Stored rules shown under a working name with their stored answers: game -> {stored: working}.
         self.renamed: dict[str, dict[str, str]] = {}
@@ -191,6 +200,11 @@ class PhaseForm:
             if "cycles" not in state.used and rules["cycles"] == "one" and "cycles" not in hand.get("kept", []):
                 said["cycles"] = rules["cycles"]
             said.update(state.said)
+            stored = kept.get("studied_material")
+            test_form = self.said_by_test_form.get(stored)
+            if test_form and any(p["rules"].get("test_form") == test_form for p in phases):
+                # the test form on the page says that the order or the source is kept
+                said["studied_material"] = kept.pop("studied_material")
             for name in rules:
                 if name in state.used or name in said:
                     continue
@@ -199,7 +213,6 @@ class PhaseForm:
                     self.notes.append(f"{var['variant_id']}: stored rule {name} kept without a hand entry")
         elif var.get("phases"):
             said["phases"] = var["phases"]
-        kept.update(state.replaced)
         if var.get("phases"):
             names = iter(p["phase"] for p in phases)
             wanted = [self.stored_phase[s]["phase"] for s in var["phases"]]
@@ -230,6 +243,8 @@ class PhaseForm:
             out["said_by_the_structure"] = said
         if kept:
             out["stored_as_rules_today"] = kept
+        if state.at_default:
+            out["rules_at_default"] = state.at_default
         if var["material"] not in [p.get("presented", {}).get("material") for p in phases]:
             out["material_as_stored"] = var["material"]
         return out
@@ -263,6 +278,11 @@ class PhaseForm:
         if name is None:
             phase["label"] = spec["label"]
         phase["rules"] = self._rules(spec, game, var, hand, state)
+        names = self.renamed.get(game, {})
+        words = {names.get(k, k): text for k, text in hand.get("words", {}).items()}
+        words = {k: text for k, text in words.items() if k in phase["rules"]}
+        if words and (name == PERFORM or spec.get("rules") == "game"):
+            phase["words"] = words
         if name == HOLD:
             return phase
         presented = self._presented(spec, game, var, hand, state)
@@ -304,8 +324,8 @@ class PhaseForm:
         """Return the rules of the game of a variation, as the phase in which the game is played states them.
 
         The study game: the stored rules, the two about taking the material in under their working
-        names. Respond under a rule: one named rule with its phrases, the stored rules kept apart;
-        the stored rules as they are where no named rule fits. Any other game: the stored rules.
+        names. Respond under a rule: what the rule asks, then every other stored rule that is not
+        at its default; the rules at their default are kept apart. Any other game: the stored rules.
         """
         rules = var.get("rules") or {}
         if game == STUDY_GAME:
@@ -318,14 +338,13 @@ class PhaseForm:
                     out.update({k: v for k, v in taken.items() if k == "study_instruction"})
                 else:
                     out[name] = rules[name]
-                    state.used.add(name)
             return out
-        if game == RULE_GAME:
-            if hand.get("rule") is None:
-                return dict(rules)
-            state.replaced = dict(rules)
-            return {"rule": hand["rule"], **{k: hand[k] for k in PHRASES if k in hand}}
         names = self.renamed.get(game, {})
+        if game == RULE_GAME:
+            defaults = self.defaults[game]
+            state.at_default = {k: v for k, v in rules.items() if k != RULE_LINE and v == defaults[k]}
+            shown = [RULE_LINE, *(k for k in rules if k != RULE_LINE and k not in state.at_default)]
+            return {names.get(k, k): rules[k] for k in shown}
         return {names.get(k, k): v for k, v in rules.items()}
 
     def _rules(self, spec: dict, game: str, var: dict, hand: dict, state: _State) -> dict:
@@ -363,11 +382,17 @@ class PhaseForm:
                     state.used.add("test_form")
         elif name == UPDATE:
             out["what_is_changed"] = spec["what"]
+        if spec.get("tested_on"):
+            # the rule of a test comes before the rules of the game that the test is played under
+            out = {"tested_on": spec["tested_on"], **out}
         for rule, value in spec.get("rules_change", {}).items():
             if value is None:
                 out.pop(rule, None)
             else:
                 out[rule] = value
+        if study:
+            # a stored rule is written where a phase shows it with its stored answer
+            state.used.update(k for k, v in out.items() if rules.get(k) == v)
         return out
 
     def _presented(self, spec: dict, game: str, var: dict, hand: dict, state: _State) -> dict:
@@ -436,18 +461,20 @@ class PhaseForm:
 
     # ------------------------------------------------------------------ a task
 
-    def shared_rule(self, task: dict) -> str | None:
-        """Return the named rule that every named form of a task has, or None when there are two or none."""
-        names = {self.variation_entries.get(v["variant_id"], {}).get("rule") for v in task["variants"]} - {None}
-        return names.pop() if len(names) == 1 else None
+    def shared_asks(self, task: dict) -> str | None:
+        """Return what the rule asks where every variation of a task stores the same answer, or None."""
+        answers = {(v.get("rules") or {}).get(RULE_LINE) for v in task["variants"]}
+        return answers.pop() if len(answers) == 1 else None
 
     def base_form(self, task: dict) -> dict:
         """Return the base form of a task: what the task record itself stores, above its variations.
 
         The task record stores no phases. The phases are from the hand entry of the task; where
-        there is none the base form has the one phase `perform_game`. An answer the task states is
+        there is none the base form has the one phase `perform_game`. The hand entry states no
+        phases where no phase is in every variation. An answer the task states is
         written in the phase it belongs to, or in the first phase. For Respond under a rule the
-        first phase states the named rule that the forms share, where they share one.
+        first phase states what the rule asks: the answer the task stores, or the answer that
+        every variation stores where the task stores none.
         """
         game = task["game_type"]
         test = task["inclusion_test"]
@@ -459,10 +486,12 @@ class PhaseForm:
                 phase["label"] = entry["label"]
             phase["rules"] = dict(entry["rules"])
             phases.append(phase)
-        if game == RULE_GAME and self.shared_rule(task):
-            phases[0]["rules"] = {"rule": self.shared_rule(task), **phases[0]["rules"]}
         names = [p["phase"] for p in phases]
         renamed = self.renamed.get(game, {})
+        if game == RULE_GAME and phases:
+            asks = (task.get("rules") or {}).get(RULE_LINE) or self.shared_asks(task)
+            if asks:
+                phases[0]["rules"] = {renamed.get(RULE_LINE, RULE_LINE): asks, **phases[0]["rules"]}
         for rule, value in (task.get("rules") or {}).items():
             target = phases[names.index(BASE_PLACE[rule])] if BASE_PLACE.get(rule) in names else phases[0]
             if rule == "studied_material":
@@ -516,12 +545,20 @@ class PhaseForm:
                     out.append(f"{where}: a phase with no name needs a label")
             elif spec["phase"] not in self.phase_names:
                 out.append(f"{where}: unknown phase {spec['phase']!r}")
+            given = spec.get("rules")
+            tested_on = spec.get("tested_on") or (given.get("tested_on") if isinstance(given, dict) else None)
+            if tested_on and spec.get("phase") != TEST:
+                out.append(f"{where}: `tested_on` is a rule of the phase {TEST!r} only")
+            elif tested_on and tested_on not in self.tested_on:
+                out.append(f"{where}: unknown answer of `tested_on` {tested_on!r}")
 
         for task_id, entry in self.task_entries.items():
             if task_id not in by_task:
                 out.append(f"tasks/{task_id}: no such task")
             for spec in entry.get("base_phases", []):
                 check_phase(f"tasks/{task_id}", spec)
+            if entry.get("base_phases") == [] and (by_task.get(task_id) or {}).get("rules"):
+                out.append(f"tasks/{task_id}: a base form with no phases has no place for the rules the task states")
         for variant_id, entry in self.variation_entries.items():
             where = f"variations/{variant_id}"
             if variant_id not in by_var:
@@ -530,13 +567,12 @@ class PhaseForm:
             task, var = by_var[variant_id]
             if set(entry) - ENTRY_KEYS:
                 out.append(f"{where}: unknown keys {sorted(set(entry) - ENTRY_KEYS)}")
-            if "rule" in entry:
-                if task["game_type"] != RULE_GAME:
-                    out.append(f"{where}: a named rule on a form of the game {task['game_type']}")
-                elif entry["rule"] is not None and entry["rule"] not in self.named_rules:
-                    out.append(f"{where}: unknown named rule {entry['rule']!r}")
-                elif entry["rule"] is not None and "identified" not in entry:
-                    out.append(f"{where}: a named rule without the phrase `identified`")
+            stored = var.get("rules") or {}
+            for name in entry.get("words", {}):
+                if name not in stored:
+                    out.append(f"{where}: words for {name!r}, which is not a stored rule of the form")
+                elif task["game_type"] == RULE_GAME and name != RULE_LINE and stored[name] == self.defaults[RULE_GAME][name]:
+                    out.append(f"{where}: words for {name!r}, which is at its default")
             for spec in entry.get("phases", []):
                 check_phase(where, spec)
                 if set(spec) - SPEC_KEYS:
@@ -547,9 +583,14 @@ class PhaseForm:
             for name in entry.get("said", []) + entry.get("kept", []):
                 if name not in (var.get("rules") or {}):
                     out.append(f"{where}: {name!r} is not a stored rule of the form")
-        for variant_id, (task, _var) in by_var.items():
-            if task["game_type"] == RULE_GAME and "rule" not in self.variation_entries.get(variant_id, {}):
-                out.append(f"variations/{variant_id}: a form of Respond under a rule with no `rule` (a name or null)")
+        for variant_id, (task, var) in by_var.items():
+            if task["game_type"] != RULE_GAME:
+                continue
+            words = self.variation_entries.get(variant_id, {}).get("words", {})
+            defaults = self.defaults[RULE_GAME]
+            for name in (RULE_LINE, *(r for r in WORDED_RULES if var["rules"][r] != defaults[r])):
+                if name not in words:
+                    out.append(f"variations/{variant_id}: no words for the stored rule {name!r}")
         return out
 
 
@@ -563,7 +604,8 @@ def load(data_dir: Path, phase_dir: Path | None = None) -> PhaseForm:
     phase_dir = phase_dir or data_dir
     phase_defs = json.loads((phase_dir / "task_phase_defs.json").read_text(encoding="utf-8"))
     entries = json.loads((phase_dir / "task_phase_entries.json").read_text(encoding="utf-8"))
-    return PhaseForm(phase_defs, entries)
+    game_defs = json.loads((data_dir / "task_game_defs.json").read_text(encoding="utf-8"))
+    return PhaseForm(phase_defs, entries, game_defs)
 
 
 def task_files(converter: PhaseForm, tasks: list[dict]) -> list[dict]:
@@ -577,14 +619,17 @@ def task_files(converter: PhaseForm, tasks: list[dict]) -> list[dict]:
 def base_fit(task_file: dict) -> dict[str, str]:
     """Return, for each variation id, how its phases stand to the phases of the base form.
 
-    "exactly" the base phases; "more" (the base phases in order, and others); or "other".
+    "exactly" the base phases; "more" (the base phases in order, and others); "other"; or
+    "no_base_phases" where the base form states none.
     """
     base = [p["phase"] for p in task_file["base_form"]["phases"]]
     out = {}
     for var in task_file["variations"]:
         names = [p["phase"] for p in var["phases"]]
         rest = iter(names)
-        if names == base:
+        if not base:
+            out[var["id"]] = "no_base_phases"
+        elif names == base:
             out[var["id"]] = "exactly"
         elif all(any(b == n for n in rest) for b in base):
             out[var["id"]] = "more"

@@ -129,14 +129,14 @@ class TestTaskPage(TaskPagesTestCase):
 
     def test_a_line_that_is_the_same_as_in_the_base_form_is_marked(self):
         section = self.section(PAVLOVIAN, "Differential Fear Conditioning")
-        same = '<div class="kv phase-same"><a href="vocabulary.html#rule-undergo-conditioning-link-told">link_told</a>'
+        same = '<div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>'
         self.assertIn(same, section)
         self.assertIn('<td class="kv phase-same">1. ', section)
 
     def test_a_line_that_differs_shows_the_answer_of_the_base_form(self):
-        section = self.section(PAVLOVIAN, "Contextual Conditioning")
-        self.assertIn('what-is-paired-setting">setting</a> <span class="phase-was">(base form: <a href=', section)
-        self.assertIn('what-is-paired-cue-against-control">cue_against_control</a>)</span>', section)
+        section = self.section(PAVLOVIAN, "Appetitive Conditioning")
+        self.assertIn('motivator-sign-gain">gain</a> <span class="phase-was">(base form: <a href=', section)
+        self.assertIn('motivator-sign-loss">loss</a>)</span>', section)
 
     def test_a_phase_the_variation_adds_is_marked_in_words(self):
         section = self.section(PAVLOVIAN, "Differential Fear Conditioning")
@@ -186,9 +186,9 @@ class TestTerms(TaskPagesTestCase):
         section = page.split("## Working names of the phase form\n")[1]
         row = next(line for line in section.splitlines() if 'id="working-phase-update-expectation"' in line)
         self.assertIn('<a href="#phase-extinction">`extinction`</a>', row)
-        self.assertIn("3 tasks, 12 variations; e.g. <a href=", row)
+        self.assertIn("3 tasks, 11 variations; e.g. <a href=", row)
         row = next(line for line in section.splitlines() if 'id="working-study-strategy-carry-out-item"' in line)
-        self.assertIn("no written definition", row)
+        self.assertIn("The player acts each item out.", row)
         self.assertIn("one task only", row)
 
     def test_a_stored_name_says_under_which_working_name_it_is_shown(self):
@@ -236,7 +236,7 @@ class TestListings(TaskPagesTestCase):
         self.assertEqual(letters, sorted(set(letters)))
         row = next(line for line in rows if line.startswith("| [Pavlovian Conditioning]("))
         self.assertIn(f"]({PAVLOVIAN}.md) | [Undergo conditioning](games/undergo_conditioning.md) | ", row)
-        self.assertTrue(row.endswith(">perform_game</a> | 10 | 8 |"), row)
+        self.assertTrue(row.endswith(">perform_game</a> | 10 | 7 |"), row)
         self.assertNotIn("Base game `", self.base_tasks)
 
     def test_first_sentence_skips_abbreviations(self):
@@ -266,7 +266,7 @@ class TestTheCatalogInTheLarge(TaskPagesTestCase):
     def test_a_game_page_counts_how_the_variations_stand_to_the_base_form(self):
         page = self.game_pages["undergo_conditioning"]
         row = next(line for line in page.splitlines() if line.startswith("| [Pavlovian Conditioning]("))
-        self.assertTrue(row.endswith(" | 10 | 0 | 10 | 0 | 8 |"), row)
+        self.assertTrue(row.endswith(" | 10 | 0 | 10 | 0 | 7 |"), row)
         departs = page.split("## Variations that depart from their base form")[1]
         self.assertIn("10 variations of 10", departs)
         self.assertIn("1 phase added", departs)
