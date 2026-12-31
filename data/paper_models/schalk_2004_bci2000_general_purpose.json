@@ -210,10 +210,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 1",
+              "quote": "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": "Each target is one trial: the participant moves until it disappears and then relaxes."
         }
       },
       "answers": [],
@@ -738,10 +744,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "Experiment Protocol, Task 2",
+              "quote": "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes."
+            }
+          ],
+          "reasoning": "Each target is one trial: the participant imagines the movement until it disappears and then relaxes."
         }
       },
       "answers": [],
@@ -1222,14 +1234,9 @@
               "source": "dataset_readme",
               "where": "Experiment Protocol",
               "quote": "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:"
-            },
-            {
-              "source": "dataset_sidecar",
-              "where": "value, Levels",
-              "quote": "\"BASE1T0\": \"baseline (eyes open)\", \"BASE2T0\": \"baseline (eyes closed)\""
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each baseline is one continuous minute with no trials: the README names no target or event in it, and the sidecar has a single code for each baseline run."
+          "reasoning": "Each baseline is one unbroken minute of rest, and nothing in it marks a trial."
         }
       },
       "answers": [],

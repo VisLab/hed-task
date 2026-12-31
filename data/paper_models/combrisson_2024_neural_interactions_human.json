@@ -189,10 +189,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "On each trial, one pair was randomly presented."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral task and set-up",
+              "quote": "The chosen cue was colored in red for 250 ms and then the outcome was displayed on the screen after 1000 ms."
+            }
+          ],
+          "reasoning": "Each choice between two symbols is one trial that ends with its outcome."
         }
       },
       "answers": [

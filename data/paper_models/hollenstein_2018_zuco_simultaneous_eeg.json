@@ -1086,10 +1086,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 2: Normal reading (Wikipedia)",
+              "quote": "Please read the following sentences. After you read each sentence, press 1 to continue. Press 6 to start the task."
+            }
+          ],
+          "reasoning": "Each sentence is one trial, which ends when the participant presses the key for the next one."
         }
       },
       "answers": [

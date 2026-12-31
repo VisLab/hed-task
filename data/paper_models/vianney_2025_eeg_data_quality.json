@@ -180,7 +180,7 @@
               "quote": "Resting-state EEG was collected when participants were sitting quietly with their eyes closed (EC) for 3 min and eyes open (EO) for 3 min."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each eye state is one unbroken 3-minute recording with no trials."
+          "reasoning": "Each eye state is one unbroken stretch of rest, and nothing in it marks a trial."
         }
       },
       "answers": [],
@@ -639,10 +639,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 2",
+              "quote": "Two to five minutes of 16-channel EEG when performing a Raven's progressive matrix task"
+            }
+          ],
+          "reasoning": "Each matrix is one problem with its own answer; the paper itself gives only the length of the recording."
         }
       },
       "answers": [

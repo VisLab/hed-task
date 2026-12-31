@@ -684,6 +684,11 @@
       "goals": {
         "perform_game_1": "judge whether each sentence is acceptable"
       }
+    },
+    "hedtsk_continuous_recognition": {
+      "goals": {
+        "perform_game_1": "say of each item whether it has appeared before"
+      }
     }
   },
   "variations": {
@@ -2788,17 +2793,6 @@
       },
       "acts": {
         "perform_game_1": "gives a judgment about each scene"
-      }
-    },
-    "hedvar_recognition_memory__continuous_mst": {
-      "gaps": [
-        {
-          "kind": "not_said_by_the_description",
-          "text": "`study_strategy: judge_item` is written from the stored rule. What is judged is not said, so `judged_property` is not written."
-        }
-      ],
-      "goals": {
-        "perform_game_1": "say whether each item is new, repeated or similar to an earlier one"
       }
     },
     "hedvar_recognition_memory__mst_for_faces": {
@@ -6517,11 +6511,6 @@
         "perform_game_1": "follow the targets as they move and then pick them out"
       }
     },
-    "hedvar_recognition_memory__continuous_recognition": {
-      "goals": {
-        "perform_game_1": "say for each item whether it has appeared before"
-      }
-    },
     "hedvar_operation_span__original_form": {
       "goals": {
         "perform_game_1": "do each job, remember each item, and recall the items in order"
@@ -6604,6 +6593,24 @@
       },
       "goals": {
         "perform_game_1": "press each time a target appears in a rapid stream of pictures"
+      }
+    },
+    "hedvar_continuous_recognition__original_form": {
+      "words": {
+        "rule_asks": "whether the item is the same as one shown earlier in the stream",
+        "reference": "every item shown so far"
+      },
+      "goals": {
+        "perform_game_1": "say of each item whether it has appeared before"
+      }
+    },
+    "hedvar_continuous_recognition__continuous_mst": {
+      "words": {
+        "rule_asks": "whether the picture is the same as an earlier picture, similar to one, or new",
+        "reference": "every picture shown so far"
+      },
+      "goals": {
+        "perform_game_1": "say whether each item is new, repeated or similar to an earlier one"
       }
     }
   }

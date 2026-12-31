@@ -180,10 +180,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            }
+          ],
+          "reasoning": "Each word or sentence is one trial with its own time window."
         }
       },
       "answers": [],
@@ -790,10 +796,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            }
+          ],
+          "reasoning": "Each word or sentence is one trial with its own time window."
         }
       },
       "answers": [],
@@ -1365,10 +1377,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            }
+          ],
+          "reasoning": "Each word or sentence is one trial with its own time window."
         }
       },
       "answers": [],

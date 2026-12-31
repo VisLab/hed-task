@@ -294,14 +294,9 @@
               "source": "paper",
               "where": "Paradigm #1, Stimuli & Experimental Design",
               "quote": "rest with eyes closed for 40 s"
-            },
-            {
-              "source": "paper",
-              "where": "Paradigm #1, Stimuli & Experimental Design",
-              "quote": "this procedure was repeated 5 times"
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). "
+          "reasoning": "The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial."
         }
       },
       "answers": [],
@@ -724,10 +719,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Each trial began with the presentation of the fixation spot for 500 ms, after which the foreground and surround stimuli were simultaneously presented for 2,400 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
+            }
+          ],
+          "reasoning": "Each showing of the grating disks is one trial with its own fixation period, and an interval separates it from the next."
         }
       },
       "answers": [],
@@ -1212,7 +1218,7 @@
           "basis": "inferred",
           "fit": "exact",
           "evidence": [],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each clip plays through; there are no trials."
+          "reasoning": "Each clip plays through without a break, and nothing in it marks a trial."
         }
       },
       "answers": [],
@@ -2412,10 +2418,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "after viewing each presentation, the participant attempted to reproduce the sequence to the best of their ability by sequentially clicking the different locations using a computer mouse."
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #5, Stimuli & Experimental Design",
+              "quote": "The same sequence was presented a total of 5 times"
+            }
+          ],
+          "reasoning": "Each showing of the sequence, with the participant's reproduction of it, is one trial, done five times."
         }
       },
       "answers": [

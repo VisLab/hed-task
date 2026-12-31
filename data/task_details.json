@@ -7204,7 +7204,7 @@
           "rule_asks": "generate",
           "rule_source": "instructed",
           "rule_stability": "fixed",
-          "temporal_structure": "continuous",
+          "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
         "answers": [
@@ -7248,7 +7248,7 @@
           "rule_asks": "generate",
           "rule_source": "instructed",
           "rule_stability": "fixed",
-          "temporal_structure": "continuous",
+          "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
         "answers": [
@@ -7292,7 +7292,7 @@
           "rule_asks": "generate",
           "rule_source": "instructed",
           "rule_stability": "fixed",
-          "temporal_structure": "continuous",
+          "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
         "answers": [
@@ -7387,7 +7387,7 @@
           "rule_asks": "generate",
           "rule_source": "instructed",
           "rule_stability": "fixed",
-          "temporal_structure": "continuous",
+          "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
         "answers": [
@@ -11834,9 +11834,6 @@
       "comparison": "Movement under one condition against movement under another, such as one hand against the other, self-paced against paced, or one pattern against another, or movement blocks against rest."
     },
     "game_type": "produce_movement",
-    "rules": {
-      "temporal_structure": "continuous"
-    },
     "motivators": {
       "incentive": [
         "instructed_emphasis"
@@ -11862,7 +11859,7 @@
           "movement": "repeated_movement",
           "pacing": "self_paced",
           "selection": "fixed",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -11892,7 +11889,7 @@
           "movement": "repeated_movement",
           "pacing": "externally_paced",
           "selection": "fixed",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -11933,7 +11930,7 @@
           "movement": "repeated_movement",
           "pacing": "externally_paced",
           "selection": "fixed",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -11974,7 +11971,7 @@
           "movement": "repeated_movement",
           "pacing": "self_paced",
           "selection": "fixed",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -12007,7 +12004,7 @@
           "movement": "sequence",
           "pacing": "self_paced",
           "selection": "fixed",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -12041,7 +12038,7 @@
           "movement": "sequence",
           "pacing": "self_paced",
           "selection": "fixed",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -12082,7 +12079,7 @@
           "movement": "repeated_movement",
           "pacing": "self_paced",
           "selection": "fixed",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -18968,9 +18965,6 @@
       "comparison": "Later practice against earlier practice, and practiced patterns against new ones."
     },
     "game_type": "produce_movement",
-    "rules": {
-      "temporal_structure": "continuous"
-    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -18996,7 +18990,7 @@
           "movement": "sequence",
           "pacing": "fastest_possible",
           "selection": "fixed",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -19034,7 +19028,7 @@
           "movement": "sequence",
           "pacing": "fastest_possible",
           "selection": "fixed",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -19068,7 +19062,7 @@
           "movement": "sequence",
           "pacing": "fastest_possible",
           "selection": "fixed",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -19109,7 +19103,7 @@
           "movement": "traced_path",
           "pacing": "externally_paced",
           "selection": "fixed",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -22888,7 +22882,7 @@
     "description": "The participant studies items, such as words, pictures, faces or places, and is then tested with studied items mixed with others: new items, or lures that resemble a studied item. The participant judges each test item old or new (or old, similar or new), or picks the studied item from a set. How often studied items are accepted, and how often new items and lures are wrongly accepted, measures how well studied items are told from others; harder test items, such as a studied face in a new view, show how far the memory generalizes.",
     "inclusion_test": {
       "procedure": [
-        "Items are studied, in a separate phase or within one continuous stream.",
+        "Items are studied in a phase of their own.",
         "At test studied items are mixed with new items or with lures that resemble studied items.",
         "The participant judges each test item as studied or not, or picks the studied item from a set."
       ],
@@ -22898,7 +22892,6 @@
         "Retention interval",
         "Confidence judgment",
         "Response deadline",
-        "Study and test structure (continuous vs. separate lists)",
         "Test phase difficulty (same view, novel view, contrast-degraded)",
         "Number of target/distractor faces",
         "Stimulus type (cars vs. faces)",
@@ -22907,7 +22900,6 @@
         "Encoding depth",
         "Number of items",
         "Stimulus type (objects, scenes, faces)",
-        "Study and test structure (continuous vs. separate phases)",
         "Judged attribute (item location vs. item identity)"
       ],
       "measurements": [
@@ -23090,59 +23082,6 @@
           ]
         },
         "material": "Studied items, each shown at test beside one or more new items.",
-        "hed_process_ids": [
-          "hed_recollection",
-          "hed_familiarity",
-          "hed_retrieval",
-          "hed_episodic_memory"
-        ]
-      },
-      {
-        "variant_id": "hedvar_recognition_memory__continuous_recognition",
-        "name": "Continuous Recognition",
-        "description": "Items appear in one continuous stream, and for each item the participant says whether it is new or has appeared before. An item may repeat again later.",
-        "comparison": "Repeated items against new items, in how often each is called old.",
-        "rules": {
-          "cycles": "one",
-          "interval_filler": "nothing",
-          "study_and_test": "merged",
-          "retention_interval": "seconds",
-          "studied_material": "items",
-          "study_instruction": "remember_all",
-          "study_job": "view",
-          "test_form": "old_new",
-          "temporal_structure": "discrete_trials"
-        },
-        "answers": [
-          {
-            "game_answer": "categories",
-            "options": 2,
-            "when": "answer_later",
-            "told": "told_in_advance"
-          }
-        ],
-        "motivators": {
-          "incentive": [
-            "instructions_only"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "words"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials",
-            "deadline_trials"
-          ]
-        },
-        "material": "A stream of items, many of which repeat.",
         "hed_process_ids": [
           "hed_recollection",
           "hed_familiarity",
@@ -23421,61 +23360,6 @@
           "stimulus_similarity"
         ],
         "material": "Indoor and outdoor scenes, with lures that are slightly altered versions of studied scenes.",
-        "hed_process_ids": [
-          "hed_pattern_separation",
-          "hed_pattern_completion",
-          "hed_episodic_memory",
-          "hed_familiarity"
-        ]
-      },
-      {
-        "variant_id": "hedvar_recognition_memory__continuous_mst",
-        "name": "Continuous MST",
-        "description": "Pictures appear in one continuous stream, and as each appears the participant says whether it is new, a repeat of an earlier picture, or similar to an earlier picture.",
-        "comparison": "Pictures that resemble an earlier picture against repeated and new pictures.",
-        "rules": {
-          "cycles": "one",
-          "interval_filler": "nothing",
-          "study_and_test": "merged",
-          "retention_interval": "seconds",
-          "studied_material": "items",
-          "study_instruction": "remember_all",
-          "study_job": "incidental_judgment",
-          "test_form": "old_new",
-          "temporal_structure": "discrete_trials"
-        },
-        "answers": [
-          {
-            "game_answer": "categories",
-            "options": 3,
-            "when": "answer_later",
-            "told": "told_in_advance"
-          }
-        ],
-        "motivators": {
-          "incentive": [
-            "instructions_only"
-          ]
-        },
-        "task_facets": {
-          "stimulus_modality": [
-            "visual"
-          ],
-          "stimulus_type": [
-            "pictures"
-          ],
-          "task_io_device": [
-            "keys_or_buttons",
-            "computer_screen"
-          ],
-          "trial_structure": [
-            "fixed_time_trials"
-          ]
-        },
-        "settings": [
-          "stimulus_similarity"
-        ],
-        "material": "A stream of pictures in which some repeat and some are similar to earlier pictures.",
         "hed_process_ids": [
           "hed_pattern_separation",
           "hed_pattern_completion",
@@ -24243,6 +24127,260 @@
     "candidates": [
       "cand_study_then_test__studied_material__faces_across_views",
       "cand_study_then_test__test_form__lure_discrimination"
+    ]
+  },
+  {
+    "hedtsk_id": "hedtsk_continuous_recognition",
+    "canonical_name": "Continuous Recognition Task",
+    "aliases": [
+      "Continuous Recognition",
+      "Continuous Recognition Memory Task",
+      "Continuous Recognition Paradigm"
+    ],
+    "short_definition": "Saying of each item in one stream whether it has appeared earlier in the stream; how often repeated and new items are called old, by the number of items in between, measures recognition memory.",
+    "description": "Items such as words or pictures are presented one at a time in a single stream, and some of them come again later. For each item the participant says at once whether it is new or has appeared before, so every item is answered and is also something to remember for later. There is no separate study list and no separate test. The number of items between the first and the second showing of an item, the lag, sets how long the item must be remembered. In the mnemonic similarity form some pictures resemble an earlier picture without being the same, and the participant has a third answer for them.",
+    "inclusion_test": {
+      "procedure": [
+        "Items are presented one at a time in one stream, and some items come again later in the stream.",
+        "The participant says of each item, as it appears, whether it has appeared before in the stream."
+      ],
+      "manipulations": [
+        "Lag (number of items between the first and the second presentation)",
+        "Number of repetitions of an item",
+        "Lure similarity (mnemonic similarity parameter)",
+        "Stimulus type (words, pictures, faces)",
+        "Response deadline"
+      ],
+      "measurements": [
+        "Hit rate by lag",
+        "False alarm rate",
+        "d-prime (discriminability)",
+        "RT",
+        "Lure discrimination index (LDI: p('similar'|lure) - p('similar'|foil))",
+        "ERP old/new effects"
+      ],
+      "comparison": "Items that have appeared before against new items, by the number of items in between."
+    },
+    "game_type": "respond_to_rule",
+    "rules": {
+      "reference": "held_in_mind",
+      "rule_asks": "compare"
+    },
+    "motivators": {
+      "incentive": [
+        "instructions_only"
+      ]
+    },
+    "task_facets": {},
+    "settings": [
+      "lag"
+    ],
+    "variants": [
+      {
+        "variant_id": "hedvar_continuous_recognition__original_form",
+        "name": "Continuous Recognition",
+        "description": "Items appear in one continuous stream, and for each item the participant says whether it is new or has appeared before. An item may repeat again later.",
+        "comparison": "Repeated items against new items, in how often each is called old.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "held_in_mind",
+          "response_demand": "always_respond",
+          "rule_asks": "compare",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "answers": [
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "words"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials",
+            "deadline_trials"
+          ]
+        },
+        "material": "A stream of items, many of which repeat.",
+        "hed_process_ids": [
+          "hed_recollection",
+          "hed_retrieval"
+        ]
+      },
+      {
+        "variant_id": "hedvar_continuous_recognition__continuous_mst",
+        "name": "Continuous MST",
+        "description": "Pictures appear in one continuous stream, and as each appears the participant says whether it is new, a repeat of an earlier picture, or similar to an earlier picture.",
+        "comparison": "Pictures that resemble an earlier picture against repeated and new pictures.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "held_in_mind",
+          "response_demand": "always_respond",
+          "rule_asks": "compare",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "discrete_trials",
+          "target_stimulus_rate": "frequent"
+        },
+        "answers": [
+          {
+            "game_answer": "categories",
+            "options": 3,
+            "when": "answer_each_item",
+            "told": "told_in_advance"
+          }
+        ],
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "settings": [
+          "stimulus_similarity"
+        ],
+        "material": "A stream of pictures in which some repeat and some are similar to earlier pictures.",
+        "hed_process_ids": [
+          "hed_pattern_separation",
+          "hed_pattern_completion"
+        ]
+      }
+    ],
+    "source_task_numbers": [],
+    "status": "complete",
+    "families": [
+      {
+        "family_id": "recall_and_recognition",
+        "role": "primary",
+        "confidence": "review",
+        "rationale": "Each item judged old or new against the earlier items of the stream; moved out of the Recognition Memory Task on 2026-12-31"
+      }
+    ],
+    "hed_process_ids": [
+      "hed_recognition",
+      "hed_episodic_memory",
+      "hed_familiarity"
+    ],
+    "references": [
+      {
+        "title": "Retention of information under conditions approaching a steady state.",
+        "authors": "Shepard, R. N., & Teghtsoonian, M.",
+        "year": 1961,
+        "journal": "Journal of Experimental Psychology",
+        "venue": "Journal of Experimental Psychology",
+        "venue_type": "journal",
+        "volume": "62",
+        "issue": "3",
+        "pages": "302-309",
+        "ids": {
+          "doi": "10.1037/h0048606",
+          "openalex_id": "W2057507047",
+          "pmid": "13911664",
+          "pmcid": null,
+          "s2_id": null,
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1037/h0048606",
+        "oa_status": "closed",
+        "citation_string": "Shepard, R. N., & Teghtsoonian, M. (1961). Retention of information under conditions approaching a steady state. *Journal of Experimental Psychology*, 62(3), 302-309.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-12-31",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Overcoming interference: An fMRI investigation of pattern separation in the medial temporal lobe",
+        "authors": "Kirwan, C. B., & Stark, C. E.",
+        "year": 2007,
+        "journal": "Learning & Memory",
+        "venue": "Learning & Memory",
+        "venue_type": "journal",
+        "volume": "14",
+        "issue": "9",
+        "pages": "625-633",
+        "ids": {
+          "doi": "10.1101/lm.663507",
+          "openalex_id": "W2143437002",
+          "pmid": "17848502",
+          "pmcid": null,
+          "s2_id": "1c63dd75c758f129c73a94bcce78eb8043da9e0b",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1101/lm.663507",
+        "oa_status": "diamond",
+        "citation_string": "Kirwan, C. B., & Stark, C. E. L. (2007). Overcoming interference: An fMRI investigation of pattern separation in the medial temporal lobe. *Learning & Memory*, 14(9), 625-633.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "historical"
+        ]
+      },
+      {
+        "title": "Pattern Separation in the Human Hippocampal CA3 and Dentate Gyrus",
+        "authors": "Bakker, A., Kirwan, C. B., Miller, M., & Stark, C. E. L.",
+        "year": 2008,
+        "journal": "Science",
+        "venue": "Science",
+        "venue_type": "journal",
+        "volume": "319",
+        "issue": "5870",
+        "pages": "1640-1642",
+        "ids": {
+          "doi": "10.1126/science.1152882",
+          "openalex_id": "W1977694851",
+          "pmid": "18356518",
+          "pmcid": null,
+          "s2_id": "9114179dcfc72eececfa90671e734a19a0694ea4",
+          "arxiv_id": null
+        },
+        "url": "https://doi.org/10.1126/science.1152882",
+        "oa_status": "green",
+        "citation_string": "Bakker, A., Kirwan, C. B., Miller, M., & Stark, C. E. L. (2008). Pattern separation in the human hippocampal CA3 and dentate gyrus. *Science*, 319(5870), 1640-1642.",
+        "source": "crossref",
+        "confidence": "high",
+        "verified_on": "2026-04-20",
+        "roles": [
+          "unknown"
+        ]
+      }
     ]
   },
   {
@@ -39515,8 +39653,7 @@
     "game_type": "respond_to_rule",
     "rules": {
       "reference": "held_in_mind",
-      "rule_asks": "localize",
-      "temporal_structure": "continuous"
+      "rule_asks": "localize"
     },
     "motivators": {
       "incentive": [
@@ -39544,7 +39681,7 @@
           "rule_asks": "localize",
           "rule_source": "instructed",
           "rule_stability": "fixed",
-          "temporal_structure": "continuous",
+          "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
         "answers": [
@@ -39588,7 +39725,7 @@
           "rule_asks": "localize",
           "rule_source": "instructed",
           "rule_stability": "fixed",
-          "temporal_structure": "continuous",
+          "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
         "answers": [
@@ -39632,7 +39769,7 @@
           "rule_asks": "localize",
           "rule_source": "instructed",
           "rule_stability": "fixed",
-          "temporal_structure": "continuous",
+          "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
         "answers": [
@@ -39675,7 +39812,7 @@
           "rule_asks": "localize",
           "rule_source": "instructed",
           "rule_stability": "fixed",
-          "temporal_structure": "continuous",
+          "temporal_structure": "discrete_trials",
           "target_stimulus_rate": "frequent"
         },
         "answers": [
@@ -46257,8 +46394,7 @@
     "game_type": "solve_problem",
     "rules": {
       "what_is_produced": "many_answers",
-      "what_is_worked_out": "items_meeting_constraint",
-      "temporal_structure": "continuous"
+      "what_is_worked_out": "items_meeting_constraint"
     },
     "motivators": {
       "incentive": [
@@ -46285,7 +46421,7 @@
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "items_meeting_constraint",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -46323,7 +46459,7 @@
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "items_meeting_constraint",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -46361,7 +46497,7 @@
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "items_meeting_constraint",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -46399,7 +46535,7 @@
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "items_meeting_constraint",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -46440,7 +46576,7 @@
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
           "what_is_worked_out": "items_meeting_constraint",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -54170,7 +54306,7 @@
           "attempts": "single_attempt",
           "problem_in_view": "held_in_mind",
           "what_is_worked_out": "result_of_operations",
-          "temporal_structure": "continuous"
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {

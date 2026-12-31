@@ -1,6 +1,6 @@
 # Tasks alphabetically
 
-All 101 tasks and 570 variations in name order, one sentence each. A
+All 102 tasks and 570 variations in name order, one sentence each. A
 variation links to its section on the page of its base task. [Tasks by base task](by_base_task.md)
 is the index of the base tasks alone, and [Tasks by family](tasks_by_family.md) groups the
 tasks by family.
@@ -140,9 +140,10 @@ tasks by family.
 - <a href="hedtsk_causal_learning.html#variation-contingency-judgment">Contingency Judgment</a>, variation of [Causal Learning Task](hedtsk_causal_learning.md): Cases appear one at a time, each showing whether the candidate cause (a food, a medicine, a button press) is present and whether the outcome (an allergic reaction, a light) occurs.
 - <a href="hedtsk_rhythmic_movement.html#variation-continuation-paradigm">Continuation Paradigm</a>, variation of [Rhythmic Movement Task](hedtsk_rhythmic_movement.md): The participant taps in time with a metronome and then, when it stops, keeps tapping at the same rate by themselves.
 - <a href="hedtsk_sensory_masking.html#variation-continuous-flash-suppression-threshold">Continuous Flash Suppression Threshold</a>, variation of [Sensory Masking Task](hedtsk_sensory_masking.md): A flashing pattern shown to one eye keeps a faint image shown to the other eye out of sight for seconds.
-- <a href="hedtsk_recognition_memory.html#variation-continuous-mst">Continuous MST</a>, variation of [Recognition Memory Task](hedtsk_recognition_memory.md): Pictures appear in one continuous stream, and as each appears the participant says whether it is new, a repeat of an earlier picture, or similar to an earlier picture.
+- <a href="hedtsk_continuous_recognition.html#variation-continuous-mst">Continuous MST</a>, variation of [Continuous Recognition Task](hedtsk_continuous_recognition.md): Pictures appear in one continuous stream, and as each appears the participant says whether it is new, a repeat of an earlier picture, or similar to an earlier picture.
 - <a href="hedtsk_prisoners_dilemma.html#variation-continuous-pd">Continuous PD</a>, variation of [Prisoner's Dilemma Task](hedtsk_prisoners_dilemma.md): Each player chooses how much to cooperate on a scale, for example how much of an endowment to give the partner, instead of making a yes-or-no choice.
-- <a href="hedtsk_recognition_memory.html#variation-continuous-recognition">Continuous Recognition</a>, variation of [Recognition Memory Task](hedtsk_recognition_memory.md): Items appear in one continuous stream, and for each item the participant says whether it is new or has appeared before.
+- <a href="hedtsk_continuous_recognition.html#variation-continuous-recognition">Continuous Recognition</a>, variation of [Continuous Recognition Task](hedtsk_continuous_recognition.md): Items appear in one continuous stream, and for each item the participant says whether it is new or has appeared before.
+- [Continuous Recognition Task](hedtsk_continuous_recognition.md): Saying of each item in one stream whether it has appeared earlier in the stream; how often repeated and new items are called old, by the number of items in between, measures recognition memory.
 - <a href="hedtsk_change_detection.html#variation-continuous-report-precision">Continuous Report / Precision</a>, variation of [Change Detection Task](hedtsk_change_detection.md): One place in the array is probed and the participant reproduces the remembered color on a continuous scale such as a color wheel, instead of judging whether it changed.
 - <a href="hedtsk_motor_sequence_learning.html#variation-continuous-tracking-sequence">Continuous Tracking + Sequence</a>, variation of [Motor Sequence Learning Task](hedtsk_motor_sequence_learning.md): The participant follows a moving target with a joystick or mouse, and part of the target's path secretly repeats from trial to trial while the rest is new each time.
 - <a href="hedtsk_imitation_inhibition.html#variation-controlled-imitation-reverse">Controlled Imitation (Reverse)</a>, variation of [Imitation-Inhibition Task](hedtsk_imitation_inhibition.md): On each trial the participant is told either to imitate the movement they see or to make the instructed movement regardless, while a video shows a hand lifting the same finger or a different finger.
@@ -764,6 +765,7 @@ Category Learning <hedtsk_category_learning>
 Causal Learning <hedtsk_causal_learning>
 Change Detection <hedtsk_change_detection>
 Contextual Cueing <hedtsk_contextual_cueing>
+Continuous Recognition <hedtsk_continuous_recognition>
 Deck Gambling <hedtsk_iowa_gambling>
 Delay Discounting <hedtsk_delay_discounting>
 Delayed Match-to-Sample <hedtsk_delayed_match_to_sample>

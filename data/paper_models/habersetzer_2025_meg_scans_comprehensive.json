@@ -844,10 +844,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-olsa",
+              "quote": "Sentences during the following OLSA task were presented with an inter-stimulus interval (ISI) of at least 1 s, with an additional 200 ms jitter."
+            }
+          ],
+          "reasoning": "Each sentence is one item with its own onset and a gap after it, although the background noise runs on."
         }
       },
       "answers": [],
@@ -1314,10 +1320,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "At the beginning of each audiobook block, prior to the audiobook playback, 60 short frequency sweeps (up-chirps from 0.1 Hz to 10 kHz)35,36 were presented with an ISI of at least 1.1 s, plus 200 ms jitter."
+            }
+          ],
+          "reasoning": "Each sweep is one item with its own onset, and a gap of at least 1.1 s follows it."
         }
       },
       "answers": [],
@@ -1837,10 +1849,10 @@
             {
               "source": "paper",
               "where": "Methods, Study Design, task-audiobook",
-              "quote": "The audiobooks were continuously triggered every second, aligned with the audio stream."
+              "quote": "Each audiobook was divided into two parts for presentation."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The story runs without trial boundaries; the triggers every second are for the recording and are not events for the participant."
+          "reasoning": "Each part of the story is heard without a break, and nothing in it marks a trial; the questions come after it."
         }
       },
       "answers": [

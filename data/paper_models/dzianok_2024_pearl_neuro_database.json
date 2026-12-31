@@ -1205,10 +1205,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "the interval between the whole trials (understood as a memory set, retention, probes) was set in the range of 1300–2800 ms (increments of 100 ms"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Sternberg memory task",
+              "quote": "Three probes were presented after each memory set, and each included one letter from the consonant set"
+            }
+          ],
+          "reasoning": "Each letter string with its retention period and its three probes is one trial."
         }
       },
       "answers": [
@@ -1870,7 +1881,7 @@
               "quote": "During the fMRI session, a closed-eye condition was used that lasted for 12 minutes."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each eye condition is one unbroken recording with no trials."
+          "reasoning": "Each eye state is one unbroken stretch of rest, and nothing in it marks a trial."
         }
       },
       "answers": [],

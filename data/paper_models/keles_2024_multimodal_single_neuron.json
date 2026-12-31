@@ -310,16 +310,11 @@
           "evidence": [
             {
               "source": "paper",
-              "where": "Background & Summary",
-              "quote": "This task was intentionally designed as a classic trial-by-trial design to allow direct comparison of neural responses to continuous versus trial-by-trial protocols."
-            },
-            {
-              "source": "paper",
               "where": "Methods, Task",
-              "quote": "The sequence of these images was randomized for each run"
+              "quote": "In the movie watching phase, participants were instructed to watch the audio-visual movie."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The movie runs without trials; the test is a run of trials with novel and familiar frames in random order. How long each frame stays up and whether the next trial waits for the response is not stated; the trigger list has an inter-trial interval that starts at the key press."
+          "reasoning": "The movie plays through without a break, and nothing in it marks a trial; the recognition test after it is laid out differently, one picture at a time."
         }
       },
       "answers": [
@@ -1078,7 +1073,7 @@
           "basis": "inferred",
           "fit": "exact",
           "evidence": [],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The movie plays through with no trials; the seven questions follow it."
+          "reasoning": "The movie plays through without a break, and nothing in it marks a trial; the seven questions come after it."
         }
       },
       "answers": [

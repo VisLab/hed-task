@@ -1430,15 +1430,15 @@
       "rule": "temporal_structure",
       "question": "How is play laid out in time?",
       "default": "discrete_trials",
-      "note": "Asked of every game. `continuous` means nothing marks the start or the end of a trial (tracking, tapping, rest, drawing through a display). A run of trials with no pause between them, as in N-Back, is `discrete_trials`. How fast the items come is the setting `presentation_rate`, and whether the program or the participant sets the pace is the facet `trial_structure`; neither is an answer to this rule.",
+      "note": "Asked of every game. `continuous` means nothing marks the start or the end of a trial (a rest recording, a film, a drive). A run of trials with no pause between them, as in N-Back, is `discrete_trials`, and so is a block of tapping or clenching that alternates with rest. How fast the items come is the setting `presentation_rate`, and whether the program or the participant sets the pace is the facet `trial_structure`; neither is an answer to this rule.",
       "values": [
         {
           "value": "discrete_trials",
-          "definition": "One trial at a time, each with its own start and end, whether or not there is a pause between them."
+          "definition": "Play is a series of trials. A trial is a unit that comes again and again, such as cue, stimulus, response, feedback and the rest that follows; the rest belongs to the trial before it. A trial may be long and may hold steady play: twenty seconds of clenching the hand followed by twenty seconds of rest is one trial. A stimulus followed by one long response is one trial as well, also when it is given only once: a letter is named and the player says words beginning with it for a minute. It makes no difference whether there is a pause between trials."
         },
         {
           "value": "continuous",
-          "definition": "Play runs without a break and nothing marks the start or the end of a trial: tracking a moving target, tapping at a steady rate, resting with eyes closed, a display that never stops with events to respond to."
+          "definition": "Play runs on, nothing marks the start or the end of a trial, and nothing is given to be answered at a set moment: one rest recording, one film, one drive, a display that never stops in which events come to respond to. A block of steady play that alternates with rest is `discrete_trials`, and so is one stimulus with one long response."
         },
         {
           "value": "rapid_stream",

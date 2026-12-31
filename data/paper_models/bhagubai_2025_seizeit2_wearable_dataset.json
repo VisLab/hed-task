@@ -135,7 +135,7 @@
               "quote": "with a total of 2850 recordings with an average duration of 4 hours per recording (most recordings are sequential from 24 hour recording sessions)."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). There are no trials: the recording runs continuously for hours, cut into files of about 4 hours."
+          "reasoning": "The monitoring runs on for hours with nothing presented, so nothing marks a trial."
         }
       },
       "answers": [],

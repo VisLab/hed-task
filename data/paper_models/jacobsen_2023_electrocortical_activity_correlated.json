@@ -226,14 +226,9 @@
               "source": "paper",
               "where": "Methods, Experiment design",
               "quote": "Participants completed a split-belt walking paradigm (Fig. 2), walking for 40 min with the following conditions: 15 min of pre-adaptation, 15 min of adaptation, and 10 min of post-adaptation."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Statistical analysis",
-              "quote": "We extracted the last 30 strides of pre-adaptation, the initial 10 strides of adaptation and post-adaptation"
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Walking is continuous; the conditions follow one another as periods of walking, not as blocks of trials, and strides are counted only in the analysis. blocked_trials was weighed and not given, because there are no trials."
+          "reasoning": "The walking goes on through each period, and a change of belt speed does not mark a trial."
         }
       },
       "answers": [],

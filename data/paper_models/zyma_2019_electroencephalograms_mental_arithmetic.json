@@ -187,7 +187,7 @@
           "reasoning": "Repeated subtraction: the result of operations the participant already knows."
         },
         "temporal_structure": {
-          "value": "continuous",
+          "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -198,11 +198,11 @@
             },
             {
               "source": "paper",
-              "where": "Section 2.3, Characteristics of Participating Subjects",
-              "quote": "is the difference between the initial 4-digit number and the subtraction result, divided by the subtrahend."
+              "where": "Section 3.1, Experiment Design",
+              "quote": "Then the participants performed a mental arithmetic task ... for 4 min."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each participant does one problem: the score is computed from one initial number and one final result. The subtractions run on at the participant's own pace for 4 min with no trial boundaries."
+          "reasoning": "The two numbers are given once and the participant subtracts for 4 minutes: one stimulus with one long response, which is one trial."
         }
       },
       "answers": [
@@ -728,11 +728,11 @@
           "evidence": [
             {
               "source": "paper",
-              "where": "Section 2.2, EEG Selection",
-              "quote": "Every recording includes separate artifact-free EEG segments of 180 s for resting state and 60 s for mental counting."
+              "where": "Section 3.1, Experiment Design",
+              "quote": "EEG registration of the rest state with closed eyes was made (over the next 3 min)."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Rest with eyes closed is one unbroken 180-s segment with nothing presented, so there are no trials."
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
         }
       },
       "answers": [],

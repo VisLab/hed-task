@@ -2,7 +2,7 @@
 
 *The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
 
-A stimulus appears; the player applies a rule they were given and responds. Game type <a href="../vocabulary.html#game-respond-to-rule">respond_to_rule</a>; 42 tasks, 269 variations.
+A stimulus appears; the player applies a rule they were given and responds. Game type <a href="../vocabulary.html#game-respond-to-rule">respond_to_rule</a>; 43 tasks, 271 variations.
 
 ## Tasks
 
@@ -20,6 +20,7 @@ those phases, those phases and more, or other phases.
 | [Biological Motion Perception](../hedtsk_biological_motion_perception.md) | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | - | 6 | 6 | 0 | 0 | 0 |
 | [Body Ownership Illusion](../hedtsk_body_ownership_illusion.md) | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#rule-respond-to-rule-rule-asks-estimate">estimate</a> | 7 | 7 | 0 | 0 | 1 |
 | [Contextual Cueing](../hedtsk_contextual_cueing.md) | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> | 6 | 5 | 1 | 0 | 1 |
+| [Continuous Recognition](../hedtsk_continuous_recognition.md) | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#rule-respond-to-rule-rule-asks-compare">compare</a> | 2 | 2 | 0 | 0 | 0 |
 | [Dot-Probe](../hedtsk_dot_probe.md) | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | - | 4 | 4 | 0 | 0 | 0 |
 | [Eriksen Flanker](../hedtsk_eriksen_flanker.md) | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#rule-respond-to-rule-rule-asks-classify">classify</a> | 8 | 8 | 0 | 0 | 0 |
 | [Face Processing](../hedtsk_face_processing.md) | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | - | 13 | 13 | 0 | 0 | 0 |
@@ -56,7 +57,7 @@ those phases, those phases and more, or other phases.
 
 ## Variations that depart from their base form
 
-55 variations of 269: the phases are not exactly the phases of the base form,
+56 variations of 271: the phases are not exactly the phases of the base form,
 or a line gives another answer than the one the base form states.
 A phase marked "added" is a phase of the variation that the base form does not state.
 
@@ -72,6 +73,7 @@ A phase marked "added" is a phase of the variation that the base form does not s
 | <a href="../hedtsk_body_ownership_illusion.html#variation-kinesthetic-mirror-illusion">Kinesthetic Mirror Illusion</a> | Body Ownership Illusion | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: rate how much the hidden hand feels as if it moves (base form: rate how much the counterpart body part feels like one&#x27;s own) |
 | <a href="../hedtsk_body_ownership_illusion.html#variation-threat-response-paradigm">Threat Response Paradigm</a> | Body Ownership Illusion | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: watch the rubber hand while it and the hidden hand are stroked, and then while it is threatened (base form: rate how much the counterpart body part feels like one&#x27;s own); has gaps |
 | <a href="../hedtsk_contextual_cueing.html#variation-transfer-of-contextual-cueing">Transfer of Contextual Cueing</a> | Contextual Cueing | <ul class="phase-list"><li><a href="../vocabulary.html#working-phase-perform-game">perform_game</a></li><li><a href="../vocabulary.html#working-phase-take-test">take_test</a></li></ul> | 1 phase added; has gaps |
+| <a href="../hedtsk_continuous_recognition.html#variation-continuous-mst">Continuous MST</a> | Continuous Recognition | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: say whether each item is new, repeated or similar to an earlier one (base form: say of each item whether it has appeared before); <a href="../vocabulary.html#settings">settings</a>: <a href="../vocabulary.html#setting-stimulus-similarity">stimulus_similarity</a> (base form: <a href="../vocabulary.html#setting-lag">lag</a>) |
 | <a href="../hedtsk_eriksen_flanker.html#variation-combined-flanker-go-no-go">Combined Flanker + Go/No-Go</a> | Eriksen Flanker | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: respond to the central item, ignoring its neighbors, unless signalled to hold back (base form: respond to the central item and ignore the items beside it) |
 | <a href="../hedtsk_eriksen_flanker.html#variation-hybrid-simon-flanker">Hybrid Simon-Flanker</a> | Eriksen Flanker | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: respond to the central item and ignore its place and its neighbors (base form: respond to the central item and ignore the items beside it); <a href="../vocabulary.html#settings">settings</a>: <a href="../vocabulary.html#setting-eccentricity">eccentricity</a> (base form: <a href="../vocabulary.html#setting-proportion-congruent">proportion_congruent</a>, <a href="../vocabulary.html#setting-spatial-separation">spatial_separation</a>) |
 | <a href="../hedtsk_eriksen_flanker.html#variation-emotion-in-context">Emotion-in-Context</a> | Eriksen Flanker | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: name the emotion of the face and ignore the body or scene (base form: respond to the central item and ignore the items beside it); <a href="../vocabulary.html#settings">settings</a>: <a href="../vocabulary.html#setting-stimulus-intensity">stimulus_intensity</a> (base form: <a href="../vocabulary.html#setting-proportion-congruent">proportion_congruent</a>, <a href="../vocabulary.html#setting-spatial-separation">spatial_separation</a>) |

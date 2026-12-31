@@ -217,10 +217,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "A trial (see figure 1(c)) began with the appearance of a 5 × 5 grid of dots and a white cue at the center of the screen."
+            },
+            {
+              "source": "paper",
+              "where": "Methods 2.1.4, Experimental design",
+              "quote": "Consequently, the screen turned blank for 2 s, indicating a trial break period (figure 1(c))."
+            }
+          ],
+          "reasoning": "Each reach out and back is one trial, from the appearance of the grid to the blank screen."
         }
       },
       "answers": [],

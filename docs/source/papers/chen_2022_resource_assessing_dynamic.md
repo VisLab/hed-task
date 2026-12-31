@@ -449,7 +449,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The participant is asked to look at the fixation cross and has nothing to answer or report; keeping the eyes on the cross is the whole job, which is Hold a state. |
-| Rule: *How is play laid out in time?* | **<a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default)** | continuous (differs) | assumed | The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper. |
+| Rule: *How is play laid out in time?* | **<a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default)** | continuous (differs) | stated | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>The paper divides the rest into trials of a 7-s cross and a 1-s blank screen, and the blank marks the end of each one. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost; payment for taking part is not a motivator. |
 | Phases | none | none | inferred | Methods, Session 1: Resting-state: "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."<br>Each trial is a cross and a blank with nothing to do in either; no phase of the vocabulary applies. |
@@ -506,7 +506,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Food choice task: 1 answers are still `assumed`
 - Image choice task: 1 answers are still `assumed`
 - Word choice task: 1 answers are still `assumed`
-- Resting state with a timed fixation cross (dataset label resting): 2 answers are still `assumed`
+- Resting state with a timed fixation cross (dataset label resting): 1 answers are still `assumed`
 - Resting state with a timed fixation cross (dataset label resting): 1 differences from the base form of hedtsk_rest
 - Resting state with a timed fixation cross (dataset label resting):   rule temporal_structure: 'discrete_trials', catalog 'continuous'
 - Resting state with a timed fixation cross (dataset label resting): relation is 'base_form' but the job differs (1 of the lines above)

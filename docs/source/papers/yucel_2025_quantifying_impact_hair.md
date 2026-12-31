@@ -60,7 +60,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | stated | Methods, Experimental paradigms: "During the resting-state measurement, participants were instructed to remain as still and mentally idle as possible."<br>The participant is told to keep still and mentally idle; nothing is presented and nothing is reported, so the whole job is to hold an instructed state. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | stated | Methods, Experimental paradigms: "Participants completed the following tasks: two runs of 3-min resting state and one run of a 6-min ball-squeezing task."<br>Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each rest run is a single 3-min recording with no trials. |
+| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | stated | Methods, Experimental paradigms: "Participants completed the following tasks: two runs of 3-min resting state and one run of a 6-min ball-squeezing task."<br>The rest runs without a break, and nothing in it marks a trial. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | The paper mentions no reward or payment tied to the rest runs; the participant rests because asked to. |
 | Phases | none | none | inferred | Each run is one unbroken rest period. |
@@ -124,7 +124,7 @@ The participant sits in front of a screen holding a rubber ball in each hand. A 
 
 **New variant of [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md).** The nearest catalog task is the Finger Tapping Task, the simple repeated motor task used to map motor cortex, which the paper calls a widely used motor task in fNIRS. Here the whole hand squeezes a rubber ball instead of a finger tapping a key, a word cue names the hand on each trial, and left and right trials are interleaved in fixed-time trials rather than blocks. The hand-grasping execution task of hed-task data/paper_models/guttmann_flury_2025_dataset_combining_eeg.json is matched the same way.
 
-The model differs from the base form on 6 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -139,7 +139,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a> (default) | repeated movement | stated | Methods, Experimental paradigms: "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."<br>Methods, Experimental paradigms: "They continued the squeezing motion until instructed to stop."<br>The same squeeze of a ball is made over and over through each 5-s period. |
 | Rule: *What sets the timing of the movement?* | **<a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a>** | self paced (differs) | stated | Methods, Experimental paradigms: "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."<br>Methods, Experimental paradigms: "They continued the squeezing motion until instructed to stop."<br>A cue on the screen starts each run of squeezes and an instruction stops it; within it the participant squeezes at a self-selected frequency. |
 | Rule: *What decides which movement or target?* | **<a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a>** | fixed (differs) | stated | Methods, Experimental paradigms: "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."<br>Methods, Experimental paradigms: "Each run consisted of 15 trials for both the left-hand and right-hand ball-squeezing conditions, presented in a fully randomized order."<br>The cue of each trial names the hand, left or right, in random order. |
-| Rule: *How is play laid out in time?* | **<a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default)** | continuous (differs) | assumed | The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper. |
+| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Methods, Experimental paradigms: "Each stimulus lasted 5 s, with rest intervals varying randomly between 5 and 15 s."<br>Methods, Experimental paradigms: "Each run consisted of 15 trials for both the left-hand and right-hand ball-squeezing conditions, presented in a fully randomized order."<br>Each cued squeezing period is one trial of 5 s, with a rest before the next. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | **<a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a>** | instructed emphasis (differs) | assumed | No reward, payment tied to performance, or speed instruction is mentioned; the participant squeezes because asked to. |
 | Phases | none | none | inferred | The run is one series of cued squeezing periods and rests, with no separate part described. |
@@ -204,11 +204,10 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 
 - Resting state, runs 1 and 2 (dataset labels 001RestingLH, 002RestingRH, 003RestingLH, 004RestingRH): 1 answers are still `assumed`
 - Resting state, runs 1 and 2 (dataset labels 001RestingLH, 002RestingRH, 003RestingLH, 004RestingRH): 0 differences from the base form of hedtsk_rest
-- Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH): 2 answers are still `assumed`
-- Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH): 6 differences from the base form of hedtsk_rhythmic_movement
+- Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH): 1 answers are still `assumed`
+- Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH): 5 differences from the base form of hedtsk_rhythmic_movement
 - Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH):   rule pacing: 'cued_start', catalog 'self_paced'
 - Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH):   rule selection: 'cued', catalog 'fixed'
-- Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH):   rule temporal_structure: 'discrete_trials', catalog 'continuous'
 - Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH):   motivator incentive: ['instructions_only'], catalog ['instructed_emphasis']
 - Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH):   facet task_io_device: ['computer_screen'], catalog ['keys_or_buttons']
 - Left- and right-hand ball-squeezing task (dataset labels 009BallLH, 010BallRH):   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['blocked_trials']

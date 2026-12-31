@@ -185,15 +185,10 @@
             {
               "source": "paper",
               "where": "Methods, 1.1 Experimental setup",
-              "quote": "While the participants were within the desired maximal distance of 20 m, the lead vehicle occasionally (20–40 s inter-stimulus-interval, randomized) decelerated abruptly"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, 1.1 Experimental setup",
               "quote": "Three blocks (45 min each) of driving were conducted"
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Driving runs without a break for 45 minutes; the braking events fall into it at random times and are not trials the participant starts or that come at a set pace. All three blocks are the same condition, so blocked_trials does not apply."
+          "reasoning": "Each 45-min drive runs without a break, and the car ahead brakes inside it at times the driver cannot foresee."
         }
       },
       "answers": [],

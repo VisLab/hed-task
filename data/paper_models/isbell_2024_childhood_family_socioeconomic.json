@@ -219,10 +219,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Oddball tasks, Passive auditory oddball",
+              "quote": "A frequent tone was presented at 80 dB for 100 ms in 80% of trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Oddball tasks, Passive auditory oddball",
+              "quote": "Interstimulus intervals jittered between 450–550 ms."
+            }
+          ],
+          "reasoning": "Each tone is one item with its own onset, and a silent gap follows it."
         }
       },
       "answers": [],

@@ -135,14 +135,9 @@
               "source": "paper",
               "where": "Materials and methods, Electroencephalography (EEG)",
               "quote": "To obtain resting data, EEG was recorded for 5 min using an Elekta Neuromag Vectorview system with a low-impedance 60-channel cap following the 10-10 system."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and methods, Power spectral density (PSD)",
-              "quote": "Segmenting EEG data of ~ 5 min length into 30 s results in 9 to 10 segments for each subject."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). About five minutes of continuous EEG with no trials; the analysis cuts it into 30-s segments afterwards."
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
         }
       },
       "answers": [],

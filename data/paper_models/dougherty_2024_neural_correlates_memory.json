@@ -176,10 +176,16 @@
       "rules": {
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
+            }
+          ],
+          "reasoning": "Each ride to a named business is one trial, which starts with the instruction on the screen and ends on arrival."
         }
       },
       "answers": [],
@@ -644,10 +650,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each experimental session consisted of a series of delivery days (trials) during which subjects navigated to deliver items and subsequently recalled these items"
+            }
+          ],
+          "reasoning": "Each delivery day is one trial, made of a run of deliveries and the recall of that day's items."
         }
       },
       "answers": [
@@ -1482,10 +1494,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
+            }
+          ],
+          "reasoning": "Each business shown is one trial, with 6 s to recall the item delivered there."
         }
       },
       "answers": [
@@ -2057,10 +2075,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Courier task, Game Play",
+              "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
+            }
+          ],
+          "reasoning": "The single 2-min recall period that closes each block of five delivery days is one trial with a set start and end."
         }
       },
       "answers": [

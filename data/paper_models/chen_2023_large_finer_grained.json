@@ -984,10 +984,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
+            }
+          ],
+          "reasoning": "Each arithmetic problem is one trial, which ends with the answer or after 4 s."
         }
       },
       "answers": [

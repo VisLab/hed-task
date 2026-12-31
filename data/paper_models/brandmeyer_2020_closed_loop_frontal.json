@@ -320,19 +320,9 @@
               "source": "paper",
               "where": "Materials and Methods, Experimental Protocol",
               "quote": "Each Neurofeedback training session consisted of six 5-min training blocks, separated by short 2–3 min breaks."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
-              "quote": "This procedure ensured that the dynamic range for the feedback value would adjust to participants’ theta changes over time."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Real-Time Data Processing of Neurofeedback",
-              "quote": "Dynamic range at the end of each of the 5 min block, was used as a starting point for the following 5 min blocks."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each block is 5 min with no trials, so continuous_recording is exact. The mapping from theta power to color is rescaled all the time: when the feedback reaches its top the upper edge of the range is raised, so a participant who does better needs more theta for the same blue, and the range carries over from block to block. That is difficulty following performance, which adaptive_trials names, but without trials and without a staircase on a stimulus; adaptive_trials is the nearest value. See not_in_vocabulary."
+          "reasoning": "Each training block runs for 5 min without a break, and nothing inside it marks a trial."
         }
       },
       "answers": [],
@@ -536,7 +526,7 @@
               "quote": "Dynamic range at the end of each of the 5 min block, was used as a starting point for the following 5 min blocks."
             }
           ],
-          "reasoning": "Each block is 5 min with no trials, so continuous_recording is exact. The mapping from theta power to color is rescaled all the time: when the feedback reaches its top the upper edge of the range is raised, so a participant who does better needs more theta for the same blue, and the range carries over from block to block. That is difficulty following performance, which adaptive_trials names, but without trials and without a staircase on a stimulus; adaptive_trials is the nearest value. See not_in_vocabulary."
+          "reasoning": "Each block is 5 min with no trials, so no value for how trials are paced or mixed applies. The mapping from theta power to color is rescaled all the time: when the feedback reaches its top the upper edge of the range is raised, so a participant who does better needs more theta for the same blue, and the range carries over from block to block. That is difficulty following performance, which adaptive_trials names, but without trials and without a staircase on a stimulus; adaptive_trials is the nearest value. See not_in_vocabulary."
         },
         "feedback": {
           "value": [

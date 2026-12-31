@@ -187,17 +187,12 @@
           "fit": "exact",
           "evidence": [
             {
-              "source": "paper",
-              "where": "Methods, Procedure, EEG tasks",
-              "quote": "In regular intervals of 63 s, the participants were instructed via speakers to either open or close their eyes."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG processing",
-              "quote": "RS data were segmented into eight segments of 63 s length, with half of the epochs reflecting the eyes-open condition (four epochs) and the other half the eyes-closed condition."
+              "source": "dataset_readme",
+              "where": "README.md line 20, Dataset description",
+              "quote": "All participants started with a resting state (RS) of approximately eight minutes, where periods of open and closed eyes were included (each period was 63seconds, leading to 4.2 minutes of open eyes and 4.2 minutes of closed eyes resting state)."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One continuous recording made of alternating 63-s periods of eyes open and eyes closed."
+          "reasoning": "The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial."
         }
       },
       "answers": [],

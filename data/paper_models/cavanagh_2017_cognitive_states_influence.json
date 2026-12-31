@@ -1463,10 +1463,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "All training trials began with an inter-trial-interval of 1000 msec."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, 2.3 Value of volition task",
+              "quote": "Then, the stimulus pairs were presented for a maximum of 4000 msec, and disappeared immediately after the choice was made."
+            }
+          ],
+          "reasoning": "Each pair of shapes is one trial with its own instruction, choice and feedback; the test phase runs in trials as well, without the feedback."
         }
       },
       "answers": [

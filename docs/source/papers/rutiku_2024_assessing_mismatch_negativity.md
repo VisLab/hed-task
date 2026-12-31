@@ -55,7 +55,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | Experience passively | stated | Figure 1 caption: "The task of the participant is to watch a movie with subtitles and not pay any attention to the sound sequence."<br>2.4 Behavioral performance: "There was no task for the Optimum-1 paradigm besides watching a movie."<br>2.2.1 Optimum-1 (for MMN): "Participants were asked to concentrate on the movie and give a short summary of what they had seen after the paradigm was finished."<br>The sounds are what the recording is about, and the participant is told to ignore them and is never asked about them. The summary that is asked for is about the movie, so watching the movie is a second job and not the main game. |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-none">none</a> | none | stated | Figure 1 caption: "The task of the participant is to watch a movie with subtitles and not pay any attention to the sound sequence."<br>The participant is told to ignore the sounds. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | assumed | The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper. |
+| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | inferred | 2.2.1 Optimum-1 (for MMN): "All sounds were separated by a fixed ISI of 500 ms."<br>Each chord is one item with its own onset, and a silent gap of 500 ms follows it. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | The paper names no payment, reward or outcome that depends on what the participant does. |
 | Phases | none | none | inferred | The run has one phase; nothing is trained and then tested. |
@@ -354,7 +354,7 @@ Not stated: whether the rare group of a block was named to the participants, whe
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Optimum-1 (for MMN): 3 answers are still `assumed`
+- Optimum-1 (for MMN): 2 answers are still `assumed`
 - Optimum-1 (for MMN): 4 differences from hedvar_mismatch_negativity__multi_feature_mmn_optimum
 - Optimum-1 (for MMN):   facet stimulus_modality: ['auditory', 'visual'], catalog ['auditory']
 - Optimum-1 (for MMN):   facet stimulus_type: ['text', 'tones', 'video'], catalog ['tones']

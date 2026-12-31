@@ -166,14 +166,9 @@
               "source": "paper",
               "where": "Methods, EEG data collection and processing",
               "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG data collection and processing",
-              "quote": "The filtered data were then segmented into 1-s epochs"
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One unbroken 2-minute recording; the 1-s epochs are cut in the analysis, not trials."
+          "reasoning": "The display runs without a break for 2 minutes, and nothing in it marks a trial."
         }
       },
       "answers": [],

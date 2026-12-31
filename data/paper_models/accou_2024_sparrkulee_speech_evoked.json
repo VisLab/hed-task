@@ -357,19 +357,9 @@
               "source": "paper",
               "where": "Figure 1 caption",
               "quote": "A trial was defined as an uninterrupted EEG measurement when a stimulus was playing. In this study, trials were approximately 15 min in length."
-            },
-            {
-              "source": "paper",
-              "where": "2.2.2 EEG",
-              "quote": "All participants listened to 6, 7, 8, or 10 trials, each of approximately 15 min."
-            },
-            {
-              "source": "paper",
-              "where": "2.2.3 Ses-Shortstories01",
-              "quote": "Two out of ten trials were randomly chosen for each participant and presented in speech-weighted noise (SNR = 5 dB)."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each recording is one uninterrupted stretch of speech of about 15 minutes with no trials inside it. Each condition (a stimulus category, noise or not, video or not) fills a whole recording, so conditions are run in blocks; the order of the recordings is random per participant."
+          "reasoning": "Each recording is one unbroken stretch of speech of about 15 minutes, and nothing inside it marks a trial; the question comes after it."
         }
       },
       "answers": [
@@ -1185,7 +1175,7 @@
               "quote": "When the participant listened to silence, which happened at the start and end of the experiment, the task was restingState."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One uninterrupted silent recording at each end of the EEG part."
+          "reasoning": "The participant sits in silence without a break, and nothing marks a trial."
         }
       },
       "answers": [],

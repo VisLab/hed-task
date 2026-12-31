@@ -64,7 +64,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-imagine-action">Imagine performing an action</a> | Imagine performing an action | stated | Methods, Paradigm #1: Motor Imagery: "Participants are directed to engage in kinesthetic motor imagery by imagining grasping with either their left or right hand, involving all fingers."<br>Methods, Paradigm #1: Motor Imagery: "Upon cue onset, participants initiate the mental task, imagining grasping the corresponding hand three times at a self-paced rhythm of approximately 1 Hz."<br>On a cue the participant imagines a movement without making it, and the measure is the recording made meanwhile (ERD/ERS and classification of left against right). Nothing is produced and nothing is reported, which is Imagine performing an action. |
 | Rule: *What kind of action does the player imagine?* | <a href="../tasks/vocabulary.html#rule-imagine-action-imagined-action-moving">moving</a> (default) | moving | stated | Methods, Paradigm #1: Motor Imagery: "Participants are directed to engage in kinesthetic motor imagery by imagining grasping with either their left or right hand, involving all fingers."<br>The imagined action is a grasp with the whole hand. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | assumed | The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper. |
+| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Methods, Paradigm #1: Motor Imagery: "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."<br>Methods, Paradigm #1: Motor Imagery: "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."<br>Each cue is one trial, from its fixation cross to the rest period that follows it. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | The paper mentions no payment, reward or score in any task; nothing is won or lost. |
 | Phases | none | none | inferred | Methods, Paradigms: "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."<br>Each task is one run of fixed trials; there is no calibration or closed-loop phase, as the decoding is done afterwards. |
@@ -139,7 +139,7 @@ A red rectangle appears to the left or the right of a fixation cross for 4 s, an
 
 **New variant of [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md).** The catalog has no task of cued, executed hand movements for decoding; Finger Tapping is the nearest Make a movement task. Here the whole hand grasps three times in a 4-s window, the hand is chosen by a visual cue on each trial, and the measure is ERD/ERS, not tapping rate or timing. The task is the executed twin of the Motor Imagery base form (hedtsk_motor_imagery), which lists 'the same movement really made' as a comparison condition.
 
-The model differs from the base form on 6 answers; they are marked in the table below.
+The model differs from the base form on 5 answers; they are marked in the table below.
 
 ### Game model
 
@@ -154,7 +154,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-repeated-movement">repeated movement</a> (default) | repeated movement | stated | Methods, Paradigm #1: Motor Imagery: "Upon cue onset, participants initiate the mental task, imagining grasping the corresponding hand three times at a self-paced rhythm of approximately 1 Hz."<br>Methods, Paradigm #2: Motor Execution: "The sole distinction lies in participants physically executing the hand grasping movements during ME tasks."<br>A whole-hand grasp made three times in a row is the same simple movement repeated. |
 | Rule: *What sets the timing of the movement?* | **<a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a>** | self paced (differs) | stated | Methods, Paradigm #1: Motor Imagery: "Upon cue onset, participants initiate the mental task, imagining grasping the corresponding hand three times at a self-paced rhythm of approximately 1 Hz."<br>The cue starts each run of three grasps; the participant makes them at about one a second with no beat to follow. |
 | Rule: *What decides which movement or target?* | **<a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a>** | fixed (differs) | stated | Methods, Paradigm #1: Motor Imagery: "Subsequently, a red rectangle cue randomly appears on either side of the cross for 4 seconds."<br>Methods, Paradigm #2: Motor Execution: "Trigger codes and cues remain consistent across both tasks."<br>The side on which the rectangle appears says which hand to use on each trial. |
-| Rule: *How is play laid out in time?* | **<a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default)** | continuous (differs) | assumed | The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper. |
+| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Methods, Paradigm #1: Motor Imagery: "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."<br>Methods, Paradigm #1: Motor Imagery: "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."<br>Each cue is one trial, from its fixation cross to the rest period that follows it. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | **<a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a>** | instructed emphasis (differs) | assumed | The paper mentions no payment, reward or score in any task; nothing is won or lost. |
 | Phases | none | none | inferred | Methods, Paradigms: "Trial durations were fixed, but Welcome and Goodbye recording times varied based on when the experimenter launched and stopped the Python code."<br>Each task is one run of fixed trials; there is no calibration or closed-loop phase, as the decoding is done afterwards. |
@@ -435,15 +435,14 @@ Not stated in the paper: the wording of the instructions, any practice, payment,
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Motor imagery of hand grasping (MI): 2 answers are still `assumed`
+- Motor imagery of hand grasping (MI): 1 answers are still `assumed`
 - Motor imagery of hand grasping (MI): 2 differences from the base form of hedtsk_motor_imagery
 - Motor imagery of hand grasping (MI):   facet stimulus_type: ['shapes'], catalog ['symbols']
 - Motor imagery of hand grasping (MI):   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']
-- Motor execution of hand grasping (ME): 2 answers are still `assumed`
-- Motor execution of hand grasping (ME): 6 differences from the base form of hedtsk_rhythmic_movement
+- Motor execution of hand grasping (ME): 1 answers are still `assumed`
+- Motor execution of hand grasping (ME): 5 differences from the base form of hedtsk_rhythmic_movement
 - Motor execution of hand grasping (ME):   rule pacing: 'cued_start', catalog 'self_paced'
 - Motor execution of hand grasping (ME):   rule selection: 'cued', catalog 'fixed'
-- Motor execution of hand grasping (ME):   rule temporal_structure: 'discrete_trials', catalog 'continuous'
 - Motor execution of hand grasping (ME):   motivator incentive: ['instructions_only'], catalog ['instructed_emphasis']
 - Motor execution of hand grasping (ME):   facet task_io_device: ['computer_screen'], catalog ['keys_or_buttons']
 - Motor execution of hand grasping (ME):   facet trial_structure: ['fixed_time_trials', 'interleaved_trials'], catalog ['blocked_trials']

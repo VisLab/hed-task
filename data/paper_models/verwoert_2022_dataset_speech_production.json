@@ -137,10 +137,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "was presented on the screen for a duration of 2 seconds during which the participant read the word aloud once"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "After the word, a fixation cross was displayed for 1 second."
+            }
+          ],
+          "reasoning": "Each word is one trial, and a fixation cross separates it from the next."
         }
       },
       "answers": [],

@@ -211,10 +211,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."
+            }
+          ],
+          "reasoning": "Each cue is one trial, from its fixation cross to the rest period that follows it."
         }
       },
       "answers": [],
@@ -828,10 +839,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."
+            }
+          ],
+          "reasoning": "Each cue is one trial, from its fixation cross to the rest period that follows it."
         }
       },
       "answers": [],

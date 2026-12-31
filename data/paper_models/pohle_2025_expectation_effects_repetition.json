@@ -828,10 +828,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Each block consisted of 24 trials, and every trial started with the delivery of one laser stimulus, which was either repeated after 1 s (repetition trial) or was not repeated (omission trial)."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental Procedure",
+              "quote": "Trials were separated by an interval chosen randomly from the range 8–12 s (uniform distribution) during which the laser beam was shifted to a new random position"
+            }
+          ],
+          "reasoning": "Each laser pulse, with its repetition or without one, is one trial, and 8 to 12 s separate it from the next."
         }
       },
       "answers": [

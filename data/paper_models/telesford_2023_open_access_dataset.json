@@ -512,10 +512,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Checkerboard stimulus",
+              "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
+            }
+          ],
+          "reasoning": "Each 20-s period of flicker is one trial, with 20 s of rest before it."
         }
       },
       "answers": [],
@@ -1003,7 +1009,7 @@
               "quote": "Participants had one rest scan per session, and each scan had a duration of 10 minutes."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One ten-minute run with no trials."
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
         }
       },
       "answers": [],
@@ -1396,7 +1402,7 @@
               "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The animation moves without a break for the whole run."
+          "reasoning": "The animation moves without a break for the whole run, and nothing in it marks a trial."
         }
       },
       "answers": [],
@@ -1825,7 +1831,7 @@
               "quote": "Videos varied between 258 s and 600 s."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each video plays through; there are no trials."
+          "reasoning": "Each video plays through without a break, and nothing in it marks a trial."
         }
       },
       "answers": [],

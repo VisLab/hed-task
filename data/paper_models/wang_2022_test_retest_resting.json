@@ -437,7 +437,7 @@
               "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each eye state is one unbroken recording of five minutes."
+          "reasoning": "Each eye state is one unbroken stretch of rest, and nothing in it marks a trial."
         }
       },
       "answers": [],
@@ -886,14 +886,9 @@
               "source": "paper",
               "where": "Methods, Released EEG recordings, EEG cognitive state",
               "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Segmentation of EEG data",
-              "quote": "The recorded EEG data of each experimental session was further segmented into five parts according to the markers of the onset time of the state, which is corresponding to the five states (eyes-closed, eyes-open, memory, music, and subtraction)."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One stretch of recording for the state, with no trials described."
+          "reasoning": "The remembering goes on for five minutes, and nothing in it marks a trial."
         }
       },
       "answers": [],
@@ -1313,14 +1308,9 @@
               "source": "paper",
               "where": "Methods, Released EEG recordings, EEG cognitive state",
               "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Segmentation of EEG data",
-              "quote": "The recorded EEG data of each experimental session was further segmented into five parts according to the markers of the onset time of the state, which is corresponding to the five states (eyes-closed, eyes-open, memory, music, and subtraction)."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One stretch of recording for the state, with no trials described."
+          "reasoning": "The silent singing goes on for five minutes, and nothing in it marks a trial."
         }
       },
       "answers": [],
@@ -1747,7 +1737,7 @@
           "reasoning": "Repeated subtraction, an operation the participant already knows."
         },
         "temporal_structure": {
-          "value": "continuous",
+          "value": "discrete_trials",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -1755,14 +1745,9 @@
               "source": "paper",
               "where": "Methods, Released EEG recordings, EEG cognitive state",
               "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Segmentation of EEG data",
-              "quote": "The recorded EEG data of each experimental session was further segmented into five parts according to the markers of the onset time of the state, which is corresponding to the five states (eyes-closed, eyes-open, memory, music, and subtraction)."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One run of counting with no trials; a probe can pause it."
+          "reasoning": "The start number is given once and the participant counts down from it for five minutes: one stimulus with one long response, which is one trial; a question can interrupt it."
         }
       },
       "answers": [

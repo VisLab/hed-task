@@ -2213,7 +2213,7 @@
               "quote": "Resting-state EEG was collected from patients sitting in a quiet room with their eyes open for two minutes."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One unbroken two-minute recording."
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
         }
       },
       "answers": [],

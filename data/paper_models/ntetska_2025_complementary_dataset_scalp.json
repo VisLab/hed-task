@@ -151,16 +151,6 @@
           "evidence": [
             {
               "source": "paper",
-              "where": "3.1 Recordings",
-              "quote": "Each stimulation frequency was presented for a standard interval of time"
-            },
-            {
-              "source": "paper",
-              "where": "3.1 Recordings",
-              "quote": "The structured sequence of stimulation was identical for all subjects, supporting comparability across groups"
-            },
-            {
-              "source": "paper",
               "where": "2.1 EEG Recordings",
               "quote": "Each recording lasted approximately 4.86 min for the AD group (min = 1.30 min, max = 8.77 min), 4.42 min for the FTD group (min = 1.25 min,"
             },
@@ -170,7 +160,7 @@
               "quote": "max = 10.05 min), and 6.43 min for the CN group (min = 3.17 min, max = 9.17 min)."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each participant gives one continuous recording with no trials and no responses; within it each frequency is presented for its own stretch of time in a fixed ascending order, so the levels of the stimulation frequency are blocked."
+          "reasoning": "The light flashes on through the recording, and a change of its rate does not mark a trial."
         }
       },
       "answers": [],

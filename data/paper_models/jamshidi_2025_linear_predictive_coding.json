@@ -128,14 +128,9 @@
               "source": "paper",
               "where": "Abstract, Methods",
               "quote": "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."
-            },
-            {
-              "source": "paper",
-              "where": "2.2. Study design",
-              "quote": "Truncation analysis was used to evaluate the robustness of the classifier under three levels of data length shortening (90 %, 66 %, or 50 %) at the end of the two minute data segments."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each patient gives one continuous recording, of which a two-minute segment was analysed; there are no trials."
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
         }
       },
       "answers": [],

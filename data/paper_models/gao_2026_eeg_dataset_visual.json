@@ -151,10 +151,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigm",
+              "quote": "Each trial lasted 17 seconds and followed a structured sequence"
+            }
+          ],
+          "reasoning": "Each picture with the imagery and the rest that follow it is one trial of 17 s."
         }
       },
       "answers": [],

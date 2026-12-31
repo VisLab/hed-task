@@ -2020,10 +2020,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Stimuli and Tasks, Passive auditory oddball MMN",
+              "quote": "The stimuli were 1000 Hz pure auditory tones, 100 ms in duration (including 5 ms rise and fall times), separated by a silent ISI of 450-550 ms."
+            }
+          ],
+          "reasoning": "Each tone is one item with its own onset, and a silent gap follows it."
         }
       },
       "answers": [],

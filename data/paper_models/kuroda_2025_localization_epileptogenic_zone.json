@@ -133,14 +133,9 @@
               "source": "paper",
               "where": "Methods, Extraoperative iEEG Recording",
               "quote": "We recorded video-iEEG signals for 2–7 days"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Computation of the Occurrence Rate of High-Frequency Oscillation",
-              "quote": "We detected HFO events during the earliest available 5-minute, artifact-free iEEG segment recorded during slow-wave sleep, at least 2 hours apart from habitual seizures."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The video-iEEG is recorded without break for days and the analysed 5 minutes are one continuous segment with no trials."
+          "reasoning": "The patient sleeps while the recording runs on, and nothing marks a trial."
         }
       },
       "answers": [],

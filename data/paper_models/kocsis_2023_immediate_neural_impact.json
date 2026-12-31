@@ -1025,10 +1025,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Speech stimuli and behavioral task",
+              "quote": "Four different word pairs were used with three different preceding sentences (12 different sentences altogether) that biased listeners to expect one endpoint (/b/ or /p/) over the other, totaling 288 experimental trials."
+            }
+          ],
+          "reasoning": "Each sentence with its target word is one trial."
         }
       },
       "answers": [],

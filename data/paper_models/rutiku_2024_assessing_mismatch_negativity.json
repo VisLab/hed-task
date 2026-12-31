@@ -210,10 +210,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "All sounds were separated by a fixed ISI of 500 ms."
+            }
+          ],
+          "reasoning": "Each chord is one item with its own onset, and a silent gap of 500 ms follows it."
         }
       },
       "answers": [],

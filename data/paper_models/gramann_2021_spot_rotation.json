@@ -261,10 +261,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and task",
+              "quote": "A trial started with the onset of a red pole, which participants had to face and align with."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and task",
+              "quote": "The experiment was self-paced and participants advanced the experiment by starting and ending each trial"
+            }
+          ],
+          "reasoning": "Each turn away and back is one trial, which the participant starts and ends with a button press."
         }
       },
       "answers": [

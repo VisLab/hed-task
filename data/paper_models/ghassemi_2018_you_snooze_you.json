@@ -123,7 +123,7 @@
               "quote": "Recording time (h) 7.7 (0.7) 7.7 (0.7) 7.7 (0.7)"
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The night is recorded without break and has no trials; the 30-second epochs are units of the later scoring, not trials."
+          "reasoning": "The patient sleeps through the night while the recording runs on, and nothing marks a trial."
         }
       },
       "answers": [],

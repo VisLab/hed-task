@@ -201,10 +201,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "Trials began with a 5-s presentation of a central fixation cross"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Subjects and task",
+              "quote": "After a self-selected, variable delay, the subject initiated the next trial by pressing either response button, triggering the reappearance of the fixation cross."
+            }
+          ],
+          "reasoning": "Each set of eight letters with its probe is one trial, which the participant starts with a button press."
         }
       },
       "answers": [

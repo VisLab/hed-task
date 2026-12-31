@@ -181,10 +181,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
+            }
+          ],
+          "reasoning": "Each pair of characters is one trial that ends with the choice and its feedback; the test phase runs in trials as well, without the feedback."
         }
       },
       "answers": [

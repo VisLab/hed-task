@@ -218,10 +218,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5. Emotion processing and regulation task",
+              "quote": "At the onset of each trial, participants were presented with a 1 s cue instructing them to either WATCH or REAPPRAISE the forthcoming stimulus."
+            },
+            {
+              "source": "paper",
+              "where": "2.5. Emotion processing and regulation task",
+              "quote": "Following the rating, a fixation cross was presented during the inter-trial interval, with its duration randomly sampled from a uniform distribution between 1 and 2 s."
+            }
+          ],
+          "reasoning": "Each picture is one trial, from its instruction word to its two ratings."
         }
       },
       "answers": [

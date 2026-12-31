@@ -204,10 +204,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5. Memory recall task",
+              "quote": "Participants were instructed to visualize the speciﬁc person or place cued as vividly as possible for 4000 msec, until the words “Get Ready” were presented on the screen, which indicated that the next trial was about to begin."
+            }
+          ],
+          "reasoning": "Each pair of names with the recall that follows is one trial, and the words Get Ready announce the next one."
         }
       },
       "answers": [],

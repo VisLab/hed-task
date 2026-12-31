@@ -229,7 +229,7 @@
               "quote": "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each eye state is one unbroken 3-min block."
+          "reasoning": "Each eye state is one unbroken stretch of rest, and nothing in it marks a trial."
         }
       },
       "answers": [],
@@ -605,10 +605,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "During each run, participants performed 40 trials (20 per MI-task, presented in a random order) each trial lasting 8 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."
+            }
+          ],
+          "reasoning": "Each cued imagery period is one trial of 8 s, from the green cross to the black screen."
         }
       },
       "answers": [],

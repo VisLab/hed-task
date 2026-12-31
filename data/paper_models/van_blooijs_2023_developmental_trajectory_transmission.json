@@ -137,10 +137,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, N1 latency calculation",
+              "quote": "For each electrode, ten epochs with a time window of 2 s prestimulus to 3 s poststimulus, time-locked to the stimulus, are corrected for baseline"
+            }
+          ],
+          "reasoning": "Each pulse is one event with its own onset, and 5 s pass before the next."
         }
       },
       "answers": [],

@@ -2935,10 +2935,16 @@
       "rules": {
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1: Resting-state",
+              "quote": "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."
+            }
+          ],
+          "reasoning": "The paper divides the rest into trials of a 7-s cross and a 1-s blank screen, and the blank marks the end of each one."
         }
       },
       "answers": [],

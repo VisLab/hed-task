@@ -64,7 +64,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | Experience passively | inferred | Method, Oddball tasks, Passive auditory oddball: "Participants were told they would hear a series of sounds and were instructed to ignore the sounds while watching the silent video."<br>The participant is told to disregard the tones and no response is collected, so nothing is judged or chosen; the EEG reaction to the tones is the measure. |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-none">none</a> | none | stated | Method, Oddball tasks, Passive auditory oddball: "Participants were told they would hear a series of sounds and were instructed to ignore the sounds while watching the silent video."<br>The participant is told to ignore the sounds; the vocabulary's `none` covers material the player is told to ignore. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | assumed | The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper. |
+| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Method, Oddball tasks, Passive auditory oddball: "A frequent tone was presented at 80 dB for 100 ms in 80% of trials."<br>Method, Oddball tasks, Passive auditory oddball: "Interstimulus intervals jittered between 450–550 ms."<br>Each tone is one item with its own onset, and a silent gap follows it. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Method, Participants: "All participants received cash for their participation."<br>Participants were paid cash for taking part; nothing in the task depends on performance, so nothing is won or lost. |
 | Phases | none | none | inferred | Method, Oddball tasks, Passive auditory oddball: "The task began with 15 frequent tones to allow for the auditory system to habituate to the standard tone."<br>An opening run of 15 standard tones lets the auditory system habituate to the standard; it is part of the stream, not a phase with its own job. |
@@ -442,7 +442,6 @@ This paper does not describe this task. participants.tsv of the dataset (column 
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Passive auditory oddball: 1 answers are still `assumed`
 - Passive auditory oddball: 3 differences from the base form of hedtsk_mismatch_negativity
 - Passive auditory oddball:   facet stimulus_modality: ['auditory', 'visual'], catalog ['auditory']
 - Passive auditory oddball:   facet stimulus_type: ['tones', 'video'], catalog ['tones']

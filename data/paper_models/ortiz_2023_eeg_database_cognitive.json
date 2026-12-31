@@ -231,10 +231,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experience protocol",
+              "quote": "Sixteen trials while the subject wears the exoskeleton and performs different mental tasks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experience protocol",
+              "quote": "24 seconds of MI task, with the exoskeleton moving and the subject focused on the kinesthetic imagination of the limbs movement."
+            }
+          ],
+          "reasoning": "Each walk in the exoskeleton is one trial, and its imagery period has its own start and end."
         }
       },
       "answers": [],
@@ -893,10 +904,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experience protocol",
+              "quote": "Sixteen trials while the subject wears the exoskeleton and performs different mental tasks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experience protocol",
+              "quote": "22 seconds of a regressive mental count task, with the exoskeleton moving. The user had to perform a cumulative subtraction of a big number (e.g. 900) minus a smaller number (typically between 5 and 10, but it was adjusted for every subject)."
+            }
+          ],
+          "reasoning": "Each walk in the exoskeleton is one trial, and its counting period has its own start and end."
         }
       },
       "answers": [

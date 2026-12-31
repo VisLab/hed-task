@@ -66,7 +66,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | inferred | Methods, Subjects and Experimental Design: "During the actual experiment, randomized innocuous and noxious electrical stimuli at 5 Hz were applied by a neurometer (Neurotron Inc. Baltimore, MD). Each stimulus lasted 5 seconds, followed by a 25 second rest."<br>Abstract: "Here we used functional NIRS to evaluate brain activation to an innocuous and a noxious electrical stimulus on healthy human subjects"<br>Stimuli are applied to the participant and the measure is the hemodynamic response to them. The methods describe no judgment, choice or response during the run, so the participant only receives what is presented. |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-attend">attend</a> (default) | assumed | The paper does not say what participants were told to do during the run. The default is taken; none (no instruction) is as likely. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | assumed | The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper. |
+| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | stated | Methods, Subjects and Experimental Design: "Each stimulus lasted 5 seconds, followed by a 25 second rest. Each run lasted 12.5 minutes and consisted of 12 innocuous and 12 noxious stimuli which were randomly ordered (Figure 7, panel C)."<br>Each 5-s train of current is one trial, with 25 s of rest after it. |
 | Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-outcome">outcome</a> | inferred | Methods, Subjects and Experimental Design: "Each run lasted 12.5 minutes and consisted of 12 innocuous and 12 noxious stimuli which were randomly ordered (Figure 7, panel C)."<br>Half of the stimuli are set to a pain rating of 7 of 10; they come in a random order fixed in advance, whatever the participant does. |
 | Motivator: *Can the player gain, lose, or both?* | <a href="../tasks/vocabulary.html#motivator-sign-loss">loss</a> | inferred | The only outcome delivered is an unpleasant (painful) or a neutral stimulus; nothing is gained. |
@@ -234,6 +234,6 @@ Not stated: whether the stimulation was continuous or in trains while the curren
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Innocuous and noxious electrical stimulation of the left thumb: 2 answers are still `assumed`
+- Innocuous and noxious electrical stimulation of the left thumb: 1 answers are still `assumed`
 - Pain rating of rising electrical stimulation (current setting): 1 answers are still `assumed`
 - Pain rating of rising electrical stimulation (current setting): 1 answers use the nearest value

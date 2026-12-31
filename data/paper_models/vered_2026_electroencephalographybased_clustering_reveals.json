@@ -154,7 +154,7 @@
               "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each condition is given as 4 min of one activity with nothing presented, so there are no trial boundaries."
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
         }
       },
       "answers": [],
@@ -545,7 +545,7 @@
               "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each condition is given as 4 min of one activity with nothing presented, so there are no trial boundaries."
+          "reasoning": "The walking goes on for 4 minutes without a break, and nothing marks a trial."
         }
       },
       "answers": [],

@@ -236,10 +236,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and materials",
+              "quote": "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"
+            }
+          ],
+          "reasoning": "Each sentence is one trial, although its words follow one another at a steady two per second, and some sentences are followed by a question."
         }
       },
       "answers": [
@@ -844,10 +855,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Participants read 80 relatively short sentences (average length eight words, range 5"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "All words were presented at the same rate as the replication experiment."
+            }
+          ],
+          "reasoning": "Each sentence is one trial, although its words follow one another at a steady two per second."
         }
       },
       "answers": [],

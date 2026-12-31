@@ -410,14 +410,9 @@
               "source": "langer_2017",
               "where": "Paradigm #1, Stimuli & Experimental Design",
               "quote": "rest with eyes closed for 40 s"
-            },
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #1, Stimuli & Experimental Design",
-              "quote": "this procedure was repeated 5 times, alternating between eyes opened and eyes closed"
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). From Langer 2017: one continuous recording divided into alternating eyes-open and eyes-closed blocks. Shirazi 2024 gives no block lengths."
+          "reasoning": "The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial."
         }
       },
       "answers": [],
@@ -924,10 +919,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Each trial began with the presentation of the fixation spot for 500 ms, after which the foreground and surround stimuli were simultaneously presented for 2,400 ms."
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
+            }
+          ],
+          "reasoning": "Each showing of the grating disks is one trial with its own fixation period, and an interval separates it from the next."
         }
       },
       "answers": [],
@@ -1679,7 +1685,7 @@
               "quote": "The recorded event markers for each movie presentation include only the start and stop times."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each film plays through; there are no trials."
+          "reasoning": "Each film plays through without a break, and only its start and its end are marked."
         }
       },
       "answers": [],
@@ -3054,10 +3060,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "participants were asked to repeat the sequence using a"
+            },
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "sequence was repeated five times"
+            }
+          ],
+          "reasoning": "Each showing of the sequence, with the participant's reproduction of it, is one trial, done five times."
         }
       },
       "answers": [

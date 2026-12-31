@@ -247,14 +247,9 @@
               "source": "paper",
               "where": "Materials and Methods, Procedure",
               "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Data processing and artifact rejection",
-              "quote": "For each subject and each of the 2 conditions meditation practice (MED) and instructed mind wandering (IMW), we applied a spectral decomposition to the continuous data of each channel."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each block is one unbroken 20-minute recording with no trials, analysed as continuous data."
+          "reasoning": "The meditation runs on through the 20-min session, and nothing in it marks a trial."
         }
       },
       "answers": [
@@ -1042,14 +1037,9 @@
               "source": "paper",
               "where": "Materials and Methods, Procedure",
               "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Data processing and artifact rejection",
-              "quote": "For each subject and each of the 2 conditions meditation practice (MED) and instructed mind wandering (IMW), we applied a spectral decomposition to the continuous data of each channel."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each block is one unbroken 20-minute recording with no trials, analysed as continuous data."
+          "reasoning": "The remembering runs on through the 20-min session, and nothing in it marks a trial."
         }
       },
       "answers": [

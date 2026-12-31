@@ -1078,7 +1078,7 @@
               "quote": "Rest data is also included."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). A rest recording has no trials; the README gives no detail."
+          "reasoning": "A rest recording has nothing that marks a trial; the README gives no detail."
         }
       },
       "answers": [],

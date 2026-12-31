@@ -177,10 +177,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental protocol",
+              "quote": "Each trial concluded when the subject returned to the designated rest position, defined as placing their hand on their knee. The next trial was manually triggered by the experimenter once the participant was ready."
+            }
+          ],
+          "reasoning": "Each reach is one trial, which ends when the hand is back on the knee."
         }
       },
       "answers": [],

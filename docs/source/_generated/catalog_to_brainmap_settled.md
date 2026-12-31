@@ -15,6 +15,7 @@
 | [Causal Learning Task](../tasks/hedtsk_causal_learning.md) | - |
 | [Change Detection Task](../tasks/hedtsk_change_detection.md) | [Visual Object Identification](https://www.brainmap.org/taxonomy/paradigms/Visual_Object_Identification.html) (related, provisional) |
 | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | - |
+| [Continuous Recognition Task](../tasks/hedtsk_continuous_recognition.md) | - |
 | [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md) | - |
 | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | [Delay Discounting](https://www.brainmap.org/taxonomy/paradigms/Delay_Discounting.html) (exact, provisional) |
 | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | - |

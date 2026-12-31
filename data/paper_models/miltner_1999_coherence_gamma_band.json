@@ -720,10 +720,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 3 (design)",
+              "quote": "These trials were interspersed randomly with 60 trials in which a light of the alternate colour was presented for 3 s without noxious stimulation (CS-)."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 3 (design)",
+              "quote": "The intertrial interval was 4 s."
+            }
+          ],
+          "reasoning": "Each 3-s light is one trial, with 4 s before the next."
         }
       },
       "answers": [

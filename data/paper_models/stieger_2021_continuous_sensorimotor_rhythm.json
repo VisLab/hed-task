@@ -211,10 +211,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings",
+              "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
+            }
+          ],
+          "reasoning": "Each target is one trial, which ends when the ball touches an edge or after 6 s."
         }
       },
       "answers": [],
@@ -856,10 +867,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings",
+              "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
+            }
+          ],
+          "reasoning": "Each target is one trial, which ends when the ball touches an edge or after 6 s."
         }
       },
       "answers": [],
@@ -1501,10 +1523,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings",
+              "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
+            }
+          ],
+          "reasoning": "Each target is one trial, which ends when the ball touches an edge or after 6 s."
         }
       },
       "answers": [],

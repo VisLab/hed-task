@@ -15,6 +15,7 @@ hedtsk_category_learning	Category Learning Task	exact	trm_4cacf22a22d80	Probabil
 hedtsk_causal_learning	Causal Learning Task	none						No causal or contingency learning entry
 hedtsk_change_detection	Change Detection Task	exact	trm_5154906cbead5	Change Detection Task	460	4	2	
 hedtsk_contextual_cueing	Contextual Cueing Task	exact	trm_4f24492504ca0	contextual cueing task	287	2	1	
+hedtsk_continuous_recognition	Continuous Recognition Task	exact	tsk_4a57abb9499c7	continuous recognition paradigm	525	3	1	Was a variation of the Recognition Memory Task until 2026-12-31
 hedtsk_delay_discounting	Delay Discounting Task	exact	tsk_4a57abb949e98	temporal discounting task	123	6	4	Atlas name is temporal discounting task, alias delay discounting
 hedtsk_delayed_match_to_sample	Delayed Match-to-Sample Task	exact	tsk_4a57abb9499e3	delayed match to sample task	226	7	3	
 hedtsk_dictator_game	Dictator Game Task	none						Atlas has ultimatum, trust and prisoner's dilemma but no dictator game
@@ -65,7 +66,7 @@ hedtsk_psychomotor_vigilance	Psychomotor Vigilance Task	close	trm_50b55d8a6da00	
 hedtsk_random_dot_kinematogram	Random Dot Kinematogram Task	exact	trm_4f244ad7dcde7	dot motion task	131	4	2	
 hedtsk_rapid_serial_visual_presentation	Rapid Serial Visual Presentation Task	exact	tsk_4a57abb949879	rapid serial visual presentation task	203	3	3	Attentional blink is a separate Atlas entry trm_551f06a08dcc4
 hedtsk_ravens_progressive_matrices	Matrix Reasoning Task	exact	tsk_SJ4Q7gOYfy25Y	Raven's Progressive Matrices Test	492	1	2	Missed by the 2025 harvest, which dropped entries with non-ASCII names
-hedtsk_recognition_memory	Recognition Memory Task	exact	tsk_4a57abb949d40	recognition memory test	2015	2	6	The Cambridge Face Memory Test and the Mnemonic similarity task are variations of this task
+hedtsk_recognition_memory	Recognition Memory Task	exact	tsk_4a57abb949d40	recognition memory test	2015	2	5	The Cambridge Face Memory Test and the Mnemonic similarity task are variations of this task
 hedtsk_remember_know	Remember/Know Task	exact	trm_4da63146f12d7	remember/know task	28		1	28-char definition, zero concepts
 hedtsk_remote_associates	Remote Associates Task	exact	tsk_ZMTNk4Oce5b2j	Remote Associates Test	843		1	843-char definition but zero concepts
 hedtsk_rest	Rest Task	close	trm_4c8a834779883	rest eyes open	102		3	Atlas splits rest by eye state; rest eyes closed trm_54e69c642d89b is the second entry, and each is narrower than the Rest Task

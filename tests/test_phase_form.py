@@ -188,13 +188,26 @@ class TestTaskFiles(PhaseFormTestCase):
         self.assertEqual(fit, {"exactly": 5, "other": 2})
 
     def test_a_base_form_states_the_phases_of_most_variations_and_the_others_are_counted(self):
-        # Recognition Memory: study, hold and test; two forms have three tests, and in two the
-        # study and the test are on every trial, so those four are not the base phases exactly
+        # Recognition Memory: study, hold and test; two forms have three tests, so those two are
+        # not the base phases exactly
         task_file = self.by_id[RECOGNITION]
         names = [p["phase"] for p in task_file["base_form"]["phases"]]
         self.assertEqual(names, ["perform_game", "hold_in_memory", "take_test"])
         fit = Counter(phase_form.base_fit(task_file).values())
-        self.assertEqual(fit, {"exactly": 9, "more": 2, "other": 2})
+        self.assertEqual(fit, {"exactly": 9, "more": 2})
+
+    def test_continuous_recognition_is_a_stream_answered_item_by_item_and_not_a_study_form(self):
+        # each item of one stream is judged against the earlier items, as in N-Back (provisional, 2026-12-31)
+        task_file = self.by_id["hedtsk_continuous_recognition"]
+        self.assertEqual(task_file["base_form"]["game"], "respond_to_rule")
+        self.assertEqual([p["phase"] for p in task_file["base_form"]["phases"]], ["perform_game"])
+        self.assertEqual(set(phase_form.base_fit(task_file).values()), {"exactly"})
+        for form in task_file["variations"]:
+            (phase,) = form["phases"]
+            self.assertEqual(phase["rules"]["reference"], "held_in_mind")
+            self.assertEqual([a["when"] for a in phase["responses"]], ["answer_each_item"])
+        merged = [v["variant_id"] for t in self.tasks for v in t["variants"] if v["rules"].get("study_and_test") == "merged"]
+        self.assertEqual(merged, [])
 
     def test_no_phase_is_named_learn_something(self):
         names = {p["phase"] for f in self.files for v in f["variations"] for p in v["phases"]}

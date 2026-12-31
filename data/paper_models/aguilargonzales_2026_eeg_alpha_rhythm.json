@@ -251,14 +251,9 @@
               "source": "paper",
               "where": "2.3. Experimental procedure",
               "quote": "Each condition consisted of four blocks of 2 min each."
-            },
-            {
-              "source": "paper",
-              "where": "2.3. Experimental procedure",
-              "quote": "The order of conditions was randomized across participants"
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). A block is 2 minutes of unbroken attention with no trials. Each condition is run in its own four blocks."
+          "reasoning": "Attention to the sound is kept up through each 2-min block, and nothing inside it marks a trial."
         }
       },
       "answers": [
@@ -1069,7 +1064,7 @@
               "quote": "Before each experimental condition, participants underwent resting-state EEG measurements with opened and closed eyes (1.5 min each, with the VR headset mounted)."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each eye state is one span of 1.5 min with no trials."
+          "reasoning": "Each eye state is one unbroken stretch of rest, and nothing in it marks a trial."
         }
       },
       "answers": [],

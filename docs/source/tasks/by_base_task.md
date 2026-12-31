@@ -1,6 +1,6 @@
 # Tasks by base task
 
-The 101 base tasks of the catalog in name order. Each name links to the page of the
+The 102 base tasks of the catalog in name order. Each name links to the page of the
 task, which gives its base form and then each of its variations in a section of its own.
 The game links to the page of that game, and each phase to its definition in the
 [game vocabulary](vocabulary.md). [Tasks alphabetically](tasks_alphabetically.md) lists the
@@ -42,6 +42,7 @@ task shows the phases of each variation.
 | [Causal Learning](hedtsk_causal_learning.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 3 | - | - |
 | [Change Detection](hedtsk_change_detection.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 4 | - | - |
 | [Contextual Cueing](hedtsk_contextual_cueing.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 6 | 1 | 1 |
+| [Continuous Recognition](hedtsk_continuous_recognition.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 2 | - | - |
 
 ## D
 
@@ -149,7 +150,7 @@ task shows the phases of each variation.
 | [Radial Arm Maze](hedtsk_virtual_radial_arm_maze.md) | [Find the way](games/navigate.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 5 | - | - |
 | [Random Dot Kinematogram](hedtsk_random_dot_kinematogram.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 3 | - | - |
 | [Rapid Serial Visual Presentation](hedtsk_rapid_serial_visual_presentation.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 10 | - | - |
-| [Recognition Memory](hedtsk_recognition_memory.md) | [Study, then be tested](games/study_then_test.md) | <ul class="phase-list"><li><a href="vocabulary.html#working-phase-perform-game">perform_game</a></li><li><a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a></li><li><a href="vocabulary.html#working-phase-take-test">take_test</a></li></ul> | 13 | 4 | 8 |
+| [Recognition Memory](hedtsk_recognition_memory.md) | [Study, then be tested](games/study_then_test.md) | <ul class="phase-list"><li><a href="vocabulary.html#working-phase-perform-game">perform_game</a></li><li><a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a></li><li><a href="vocabulary.html#working-phase-take-test">take_test</a></li></ul> | 11 | 2 | 7 |
 | [Remember/Know](hedtsk_remember_know.md) | [Study, then be tested](games/study_then_test.md) | <ul class="phase-list"><li><a href="vocabulary.html#working-phase-perform-game">perform_game</a></li><li><a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a></li><li><a href="vocabulary.html#working-phase-take-test">take_test</a></li></ul> | 3 | - | - |
 | [Remote Associates](hedtsk_remote_associates.md) | [Solve a puzzle](games/solve_problem.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 3 | - | - |
 | [Rest](hedtsk_rest.md) | [Hold a state](games/hold_state.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 2 | - | - |

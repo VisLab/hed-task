@@ -54,7 +54,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-produce-movement-movement-speech">speech</a> | inferred | Each word is read aloud once. |
 | Rule: *What sets the timing of the movement?* | <a href="../tasks/vocabulary.html#rule-produce-movement-pacing-cued-start">cued start</a> | inferred | The word appearing is the signal to speak; the 2-s display is long enough for slow speakers and is in the settings. |
 | Rule: *What decides which movement or target?* | <a href="../tasks/vocabulary.html#rule-produce-movement-selection-cued">cued</a> | inferred | The word shown says what to say. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | assumed | The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper. |
+| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | stated | Methods, Experimental design: "was presented on the screen for a duration of 2 seconds during which the participant read the word aloud once"<br>Methods, Experimental design: "After the word, a fixation cross was displayed for 1 second."<br>Each word is one trial, and a fixation cross separates it from the next. |
 | Answers | no answer is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | assumed | Nothing is won or lost, and no payment or reward is mentioned; the paper says only that participants joined voluntarily. |
 | Phases | none | inferred | No phase is described. The decoding was done offline after the recording; no decoder was used while the participant was reading, so calibration and closed_loop_use do not apply. |
@@ -123,4 +123,4 @@ The paper does not state: the exact instruction (the dataset README gives one fr
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Reading single words aloud (dataset label wordProduction): 2 answers are still `assumed`
+- Reading single words aloud (dataset label wordProduction): 1 answers are still `assumed`

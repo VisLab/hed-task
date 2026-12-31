@@ -175,14 +175,9 @@
               "source": "paper",
               "where": "Section 2.2, Data Statistics",
               "quote": "The average duration of each record is 15 min."
-            },
-            {
-              "source": "paper",
-              "where": "Section 1, Introduction",
-              "quote": "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). There are no trials: each recording is one continuous stretch of about 15 minutes of spontaneous activity."
+          "reasoning": "The recording is one stretch of about 15 minutes with nothing presented, so nothing marks a trial."
         }
       },
       "answers": [],
@@ -653,7 +648,7 @@
               "quote": "The average duration of each record is 15 min."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). There are no trials: the recording is one continuous stretch of sleep."
+          "reasoning": "The child sleeps while the recording runs on, and nothing marks a trial."
         }
       },
       "answers": [],

@@ -139,14 +139,9 @@
               "source": "paper",
               "where": "Methods, Extraoperative video-iEEG",
               "quote": "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Identification of slow-wave sleep",
-              "quote": "and analyzed the earliest available, artifact-free, 20 min slow-wave sleep iEEG epochs that were at least 2 ho apart from ictal events"
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The iEEG is recorded without break for days and the analysed 20 minutes are one continuous epoch with no trials; the 30-second epochs are units of the sleep check, not trials."
+          "reasoning": "The patient sleeps while the recording runs on, and nothing marks a trial."
         }
       },
       "answers": [],

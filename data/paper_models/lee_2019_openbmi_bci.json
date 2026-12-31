@@ -146,10 +146,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "For all blocks, the first 3 s of each trial began with a black fixation cross that appeared at the center of the monitor to prepare subjects for the MI task."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "After each task, the screen remained blank for 6 s (± 1.5 s)."
+            }
+          ],
+          "reasoning": "Each cued imagery period is one trial, from its fixation cross to the blank screen."
         }
       },
       "answers": [

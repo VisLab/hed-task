@@ -192,10 +192,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "Each game consisted of three phases: Decision (2s), Response (2s) and Feedback (1s)"
+            }
+          ],
+          "reasoning": "Each game is one trial of 5 s, from the decision to its feedback."
         }
       },
       "answers": [

@@ -831,10 +831,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, Exemplar tasks",
+              "quote": "outcomes (see Fig. 2A) were presented for 500 ms and were immediately followed by a 1000 ms inter-trial-interval with a fixation cross."
+            }
+          ],
+          "reasoning": "Each pair of doors is one trial that ends with its outcome, and an interval with a fixation cross separates it from the next."
         }
       },
       "answers": [
@@ -1449,7 +1455,7 @@
               "quote": "The participant navigates a Delton-class Starfighter through a continuous environment with hostile enemies and performance upgrades."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). "
+          "reasoning": "Play goes on for 30 minutes in an environment without breaks, and a round ends only when the health bar runs out."
         }
       },
       "answers": [],

@@ -158,10 +158,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Again, this information remained on the screen for 1000 msec and was followed by an intertrial interval of 500 msec."
+            }
+          ],
+          "reasoning": "Each choice between two cards is one trial that ends with the outcomes of both."
         }
       },
       "answers": [

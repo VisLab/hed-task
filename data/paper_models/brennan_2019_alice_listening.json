@@ -154,12 +154,12 @@
           "fit": "exact",
           "evidence": [
             {
-              "source": "dataset_readme",
-              "where": "README",
-              "quote": "was divided into 12 segments; a digital trigger was sent at the onset of each segment"
+              "source": "paper",
+              "where": "Introduction",
+              "quote": "asking participants to simply listen passively to a 12 minute audiobook story"
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One unbroken 12.4-minute story with no trials. The dataset README says the audio was divided into 12 segments with a trigger at the onset of each; whether there were pauses between segments is not stated."
+          "reasoning": "The story is one unbroken recording of 12 minutes, and nothing in it marks a trial; the questions come after it."
         }
       },
       "answers": [

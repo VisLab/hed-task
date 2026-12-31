@@ -207,14 +207,9 @@
               "source": "dataset_readme",
               "where": "README.md, Raw data files (lines 33-34)",
               "quote": "The files contain no events; the whole continuous segment is resting-state data."
-            },
-            {
-              "source": "paper",
-              "where": "1.2. Subject directories and raw data",
-              "quote": "all raw EEG ﬁles are of equal length and sample frequency"
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One continuous four-minute recording with no trials or events."
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
         }
       },
       "answers": [],

@@ -135,7 +135,7 @@
               "quote": "phase-locking between rest-state signals that lack event-initiated epochs."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Five minutes of continuous data with no trials or stimulus events; the analysis cuts it into 600-ms windows afterwards."
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
         }
       },
       "answers": [],

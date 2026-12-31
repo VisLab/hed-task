@@ -133,14 +133,9 @@
               "source": "paper",
               "where": "Methods, Clinical Data",
               "quote": "The EEG monitoring is typically started within hours of cardiac arrest and continues for several hours to days depending on the patients’ condition"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG data",
-              "quote": "Patients may need to have brain monitoring interrupted transiently while in the ICU, so gaps in the data can be present."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The EEG runs without trials for hours to days, with gaps only where monitoring was interrupted; the 10-second epochs and hourly summaries are units of the later analysis, not trials."
+          "reasoning": "The monitoring runs on for hours to days with nothing presented, so nothing marks a trial."
         }
       },
       "answers": [],

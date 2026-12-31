@@ -205,14 +205,9 @@
               "source": "paper",
               "where": "Materials and Methods, Experiment design",
               "quote": "Both perturbation types were presented using predefined pseudorandom sequences. Subjects were exposed to each perturbation for 10 min conditions of 150 perturbations each (75 per side)."
-            },
-            {
-              "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "Subjects were exposed to pull and visual rotation perturbations during separate 10 min trials of standing and walking, leading to four total trials per subject."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each combination of physical task and perturbation type has its own 10-minute block, as the paper states. That standing or walking runs without a break for those 10 minutes, with perturbations dropped into it and no trials the participant starts or ends, is not said in so many words; it follows from the description of 10-minute conditions of 150 perturbations each."
+          "reasoning": "The participant stands or walks for 10 min at a stretch, and the perturbations come inside it."
         }
       },
       "answers": [],

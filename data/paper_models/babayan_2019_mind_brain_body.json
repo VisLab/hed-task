@@ -250,7 +250,7 @@
               "quote": "A 16-min rs-EEG was recorded"
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One continuous 16-minute recording with no trials; the eye-state blocks are conditions of a continuous recording."
+          "reasoning": "The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial."
         }
       },
       "answers": [],

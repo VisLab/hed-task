@@ -399,10 +399,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, PEERS Experiment 2",
+              "quote": "In addition to immediate free recall trials, as in Experiments 1 and 3, this experiment introduced delayed free recall and continual distractor-free recall, with distractor intervals of varying duration."
+            }
+          ],
+          "reasoning": "Each list is one trial: its words are shown one at a time and then recalled."
         }
       },
       "answers": [
@@ -1338,10 +1344,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, PEERS Experiments 1 and 3",
+              "quote": "Half of the sessions were randomly chosen to include a ﬁnal free recall test before recognition (in ﬁnal-free recall [FFR], subjects attempt to recall as many words as they can remember from all 16 lists)."
+            }
+          ],
+          "reasoning": "The single 5-min recall period near the end of a session is one trial with a set start and end."
         }
       },
       "answers": [
@@ -1982,10 +1994,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Lessons Learned, Measuring Recognition",
+              "quote": "conﬁdence ratings after subjects made their recognition responses."
+            }
+          ],
+          "reasoning": "Each test word is one trial with its own answer and confidence rating."
         }
       },
       "answers": [
@@ -2739,10 +2757,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, PEERS Experiment 4",
+              "quote": "Each session consisted of 24 trials, with each trial containing a list of 24 individually presented words followed by a 24-s distractor period (see Figure 1C)."
+            },
+            {
+              "source": "paper",
+              "where": "Method, PEERS Experiment 4",
+              "quote": "A free recall test followed the postlist distractor on each list."
+            }
+          ],
+          "reasoning": "Each list is one trial: its words are shown one at a time and then, after arithmetic, recalled."
         }
       },
       "answers": [
@@ -3579,10 +3608,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, PEERS Experiment 5",
+              "quote": "These 576 immediate recall trials occurred in 24 blocks of 24 items, each preceded by a countdown, thus mimicking the 24-list structure of Experiment 4."
+            },
+            {
+              "source": "paper",
+              "where": "Method, PEERS Experiment 5",
+              "quote": "After reading each word, they waited 1 s (or longer) before saying it aloud."
+            }
+          ],
+          "reasoning": "Each word is one trial: it is read, held for at least 1 s and said aloud."
         }
       },
       "answers": [
@@ -4337,10 +4377,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, PEERS Experiment 5",
+              "quote": "We administered this long-delay recall task at the start of Sessions 6 through 10, giving subjects 10 min to recall as many of the 576 words as they could remember."
+            }
+          ],
+          "reasoning": "The single 10-min recall period of a session is one trial with a set start and end."
         }
       },
       "answers": [

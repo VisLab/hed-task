@@ -177,7 +177,7 @@
               "quote": "PAF was obtained via a 5-minute eyes-closed resting-state electroencephalography recording from 63 electrodes."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each recording is one 5-minute block with no trials."
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
         }
       },
       "answers": [],

@@ -952,10 +952,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "afer each 10-second trial, par\\cipants were explicitly asked to judge whether 22 they thought the tones played in synchrony with or delayed rela\\ve to their heartbeats."
+            }
+          ],
+          "reasoning": "Each 10-s train of tones with the judgment that follows it is one trial."
         }
       },
       "answers": [

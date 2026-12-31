@@ -267,19 +267,9 @@
               "source": "paper",
               "where": "Methods, Calibration",
               "quote": "The calibration task consisted of a single 15 min block and was designed for the acquisition of EEG baseline activity."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral measures",
-              "quote": "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One unbroken 15-minute drive with the vehicle state logged throughout. There are no trials, so interleaved_trials does not apply; left and right perturbations are mixed at random within the drive, which is recorded under manipulations."
+          "reasoning": "The drive is one unbroken block of 15 minutes, and the pushes to the car come inside it."
         }
       },
       "answers": [],
@@ -802,19 +792,9 @@
               "source": "paper",
               "where": "Methods, Driving",
               "quote": "The driving task consisted of 6 blocks of 10 min each with breaks of approximately one minute between blocks."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral measures",
-              "quote": "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each 10-minute block is an unbroken drive with the vehicle state logged throughout; there are no trials, so interleaved_trials does not apply; left and right perturbations and the two speed limits vary within the drive, which is recorded under manipulations. The blocks do not hold different conditions, so blocked_trials is not given."
+          "reasoning": "Each 10-min block is one unbroken drive, and the pushes to the car and the speed signs come inside it."
         }
       },
       "answers": [

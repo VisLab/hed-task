@@ -299,10 +299,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The retrieval was followed by an inter-trial interval (ITI) of 5 s."
+            }
+          ],
+          "reasoning": "Each run of digits with its recall is one trial, and an interval of 5 s separates it from the next."
         }
       },
       "answers": [
@@ -1115,10 +1126,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In the control condition (passive listening), presentation of the digits and the delay period was followed immediately by an ITI of the same duration."
+            }
+          ],
+          "reasoning": "Each run of digits is one trial, and an interval separates it from the next."
         }
       },
       "answers": [],
@@ -1652,7 +1674,7 @@
               "quote": "Before the WM task, we recorded 4 minutes of resting state EEG."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One 4-minute recording with no trials."
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
         }
       },
       "answers": [],

@@ -236,32 +236,22 @@
           "reasoning": "The prompt says which gesture to make each time."
         },
         "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
+          "value": "discrete_trials",
+          "basis": "stated",
           "fit": "exact",
           "evidence": [
             {
               "source": "paper",
-              "where": "Methods, Discrete-gesture corpus",
-              "quote": "These combinations usually included the full set of trained gestures but, in some stages, were restricted to specific subsets (for example, pinches only, thumb swipes only)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Discrete-gesture corpus",
-              "quote": "In around 10% of stages, instead of prompting specific timing, the participants were asked to complete sequences of 3–5 gestures at their own pace."
+              "where": "Results, Scalable sEMG recording platform",
+              "quote": "a prompter instructed participants to perform nine distinct gestures with a randomized order and intergesture interval."
             },
             {
               "source": "paper",
               "where": "Extended Data Fig. 4 caption, d",
               "quote": "Gestures were separated by blank intervals in which no gesture was to be performed."
-            },
-            {
-              "source": "paper",
-              "where": "Results, Scalable sEMG recording platform",
-              "quote": "a prompter instructed participants to perform nine distinct gestures with a randomized order and intergesture interval."
             }
           ],
-          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). In most stages the prompts come as an unbroken scrolling stream, timed by the program, with no trials (continuous_recording). In about one stage in ten the participant makes short sequences at their own pace (self_paced_trials); this is inferred, since the paper does not say how the next sequence was started or whether the program waited for each to be done. Gesture subsets and postures are held for a stage (blocked_trials)."
+          "reasoning": "Each prompted gesture is one trial: its prompt reaches the line at a set time, and a blank interval separates it from the next."
         }
       },
       "answers": [],
@@ -425,7 +415,7 @@
               "quote": "a prompter instructed participants to perform nine distinct gestures with a randomized order and intergesture interval."
             }
           ],
-          "reasoning": "In most stages the prompts come as an unbroken scrolling stream, timed by the program, with no trials (continuous_recording). In about one stage in ten the participant makes short sequences at their own pace (self_paced_trials); this is inferred, since the paper does not say how the next sequence was started or whether the program waited for each to be done. Gesture subsets and postures are held for a stage (blocked_trials)."
+          "reasoning": "In most stages the prompts scroll past at times set by the program, not by the participant. In about one stage in ten the participant makes short sequences at their own pace (self_paced_trials); this is inferred, since the paper does not say how the next sequence was started or whether the program waited for each to be done. Gesture subsets and postures are held for a stage (blocked_trials)."
         },
         "feedback": {
           "value": [],
@@ -818,10 +808,16 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "inferred",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Generic sEMG decoder baselines, Handwriting",
+              "quote": "reflecting the latency for a participant to initiate writing after a prompt appeared and to advance to the next prompt once complete."
+            }
+          ],
+          "reasoning": "Each prompt is one trial, which ends when the participant has written it and goes on to the next."
         }
       },
       "answers": [],
@@ -1366,10 +1362,21 @@
         },
         "temporal_structure": {
           "value": "discrete_trials",
-          "basis": "assumed",
+          "basis": "stated",
           "fit": "exact",
-          "evidence": [],
-          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Wrist corpus",
+              "quote": "Once a target was acquired, the rectangular target disappeared, and one of the remaining targets was prompted, initiating the next trial, in a random sequence."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Wrist corpus",
+              "quote": "Each trial consisted of a 1-min random target trajectory"
+            }
+          ],
+          "reasoning": "Each target to be reached is one trial; in the last part each minute of following a moving target is also a trial, although the following itself runs without a break."
         }
       },
       "answers": [],
