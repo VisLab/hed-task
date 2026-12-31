@@ -16,4 +16,11 @@ those phases, those phases and more, or other phases.
 
 ## Variations that depart from their base form
 
-No variation departs from its base form.
+3 variations of 8: the phases are not exactly the phases of the base form,
+or a line gives another answer than the one the base form states.
+
+| Variation | Task | Its phases | What differs |
+|---|---|---|---|
+| <a href="../hedtsk_virtual_morris_water_maze.html#variation-path-integration-tasks">Path Integration Tasks</a> | Place Navigation | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: return to the start, or point to it (base form: find the way to a place that is not marked) |
+| <a href="../hedtsk_virtual_radial_arm_maze.html#variation-partially-baited-maze-4-of-8">Partially Baited Maze (4 of 8)</a> | Radial Arm Maze | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: learn which arms hold rewards and enter each of them only once (base form: collect the rewards without entering any arm twice) |
+| <a href="../hedtsk_virtual_radial_arm_maze.html#variation-probabilistic-reward-maze">Probabilistic Reward Maze</a> | Radial Arm Maze | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: learn which arms pay off most often and collect the rewards (base form: collect the rewards without entering any arm twice) |

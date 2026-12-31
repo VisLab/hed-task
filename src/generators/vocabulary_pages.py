@@ -224,9 +224,8 @@ def _vocabulary(games: dict, facets: list[dict], phase: PhasePages | None = None
 # The kinds of working term of data/task_phase_defs.json, in page order, with their headings.
 _WORKING_KINDS = (
     ("phase", "Phases"),
+    ("phase_line", "Lines of a phase in plain words"),
     ("phase_rule", "Rules of a phase"),
-    ("named_rule", "Named rules"),
-    ("phrase", "Phrases of a named rule"),
     ("rule", "Rules under a working name"),
     ("facet", "Facets under a working name"),
 )
@@ -235,8 +234,8 @@ _WORKING_KINDS = (
 def _working_section(phase: PhasePages) -> str:
     """Return the section of the working names of the phase form, each beside the stored name it stands for.
 
-    A term with answers of its own has a table of them; the terms without (a phrase, or a
-    stored rule or facet shown under another name with its stored answers) share one table
+    A term with answers of its own has a table of them; the terms without (a stored rule or
+    facet shown under another name with its stored answers) share one table
     for each kind. The definitions are those of data/task_phase_defs.json; none is written here.
 
     Parameters:

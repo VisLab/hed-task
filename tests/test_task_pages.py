@@ -129,14 +129,14 @@ class TestTaskPage(TaskPagesTestCase):
 
     def test_a_line_that_is_the_same_as_in_the_base_form_is_marked(self):
         section = self.section(PAVLOVIAN, "Differential Fear Conditioning")
-        same = '<div class="kv phase-same"><a href="vocabulary.html#rule-undergo-conditioning-link-told">link_told</a>'
+        same = '<div class="kv phase-same"><a href="vocabulary.html#motivator-incentive">incentive</a>'
         self.assertIn(same, section)
         self.assertIn('<td class="kv phase-same">1. ', section)
 
     def test_a_line_that_differs_shows_the_answer_of_the_base_form(self):
-        section = self.section(PAVLOVIAN, "Contextual Conditioning")
-        self.assertIn('what-is-paired-setting">setting</a> <span class="phase-was">(base form: <a href=', section)
-        self.assertIn('what-is-paired-cue-against-control">cue_against_control</a>)</span>', section)
+        section = self.section(PAVLOVIAN, "Appetitive Conditioning")
+        self.assertIn('motivator-sign-gain">gain</a> <span class="phase-was">(base form: <a href=', section)
+        self.assertIn('motivator-sign-loss">loss</a>)</span>', section)
 
     def test_a_phase_the_variation_adds_is_marked_in_words(self):
         section = self.section(PAVLOVIAN, "Differential Fear Conditioning")
@@ -186,9 +186,9 @@ class TestTerms(TaskPagesTestCase):
         section = page.split("## Working names of the phase form\n")[1]
         row = next(line for line in section.splitlines() if 'id="working-phase-update-expectation"' in line)
         self.assertIn('<a href="#phase-extinction">`extinction`</a>', row)
-        self.assertIn("3 tasks, 12 variations; e.g. <a href=", row)
+        self.assertIn("3 tasks, 11 variations; e.g. <a href=", row)
         row = next(line for line in section.splitlines() if 'id="working-study-strategy-carry-out-item"' in line)
-        self.assertIn("no written definition", row)
+        self.assertIn("The player acts each item out.", row)
         self.assertIn("one task only", row)
 
     def test_a_stored_name_says_under_which_working_name_it_is_shown(self):
@@ -236,7 +236,7 @@ class TestListings(TaskPagesTestCase):
         self.assertEqual(letters, sorted(set(letters)))
         row = next(line for line in rows if line.startswith("| [Pavlovian Conditioning]("))
         self.assertIn(f"]({PAVLOVIAN}.md) | [Undergo conditioning](games/undergo_conditioning.md) | ", row)
-        self.assertTrue(row.endswith(">perform_game</a> | 10 | 8 |"), row)
+        self.assertTrue(row.endswith(">perform_game</a> | 10 | 7 |"), row)
         self.assertNotIn("Base game `", self.base_tasks)
 
     def test_first_sentence_skips_abbreviations(self):
@@ -266,7 +266,7 @@ class TestTheCatalogInTheLarge(TaskPagesTestCase):
     def test_a_game_page_counts_how_the_variations_stand_to_the_base_form(self):
         page = self.game_pages["undergo_conditioning"]
         row = next(line for line in page.splitlines() if line.startswith("| [Pavlovian Conditioning]("))
-        self.assertTrue(row.endswith(" | 10 | 0 | 10 | 0 | 8 |"), row)
+        self.assertTrue(row.endswith(" | 10 | 0 | 10 | 0 | 7 |"), row)
         departs = page.split("## Variations that depart from their base form")[1]
         self.assertIn("10 variations of 10", departs)
         self.assertIn("1 phase added", departs)
@@ -281,6 +281,70 @@ class TestTheCatalogInTheLarge(TaskPagesTestCase):
         self.assertEqual(sum(int(r.split("|")[3]) for r in rows), sentences)
         for row in rows:
             self.assertIn(".html#variation-", row)
+
+
+class TestGoalLine(TaskPagesTestCase):
+    """The line of a phase table that says, in plain words, what the player is trying to do in the phase."""
+
+    def setUp(self):
+        self.tables = phase_form_pages._Tables(self.phase.terms, "respond_to_rule", {})
+
+    def test_the_goal_is_a_line_of_words_after_a_term_that_links_to_the_vocabulary(self):
+        line = self.tables.goal_line({"goal": "name the color"})
+        self.assertEqual(line, '<div class="kv"><a href="vocabulary.html#working-goal">goal</a>: name the color</div>')
+
+    def test_a_goal_in_the_words_of_the_base_form_is_marked_as_the_same(self):
+        line = self.tables.goal_line({"goal": "name the color"}, "name the color")
+        self.assertIn('class="kv phase-same"', line)
+        self.assertEqual(self.tables.differs, [])
+
+    def test_a_goal_in_other_words_shows_the_goal_of_the_base_form(self):
+        line = self.tables.goal_line({"goal": "name the color"}, "say what is shown")
+        self.assertIn('name the color <span class="phase-was">(base form: say what is shown)</span>', line)
+        self.assertEqual(self.tables.differs, [("goal", "name the color", "say what is shown")])
+
+    def test_a_phase_whose_goal_a_gap_says_is_missing_reads_not_written(self):
+        line = self.tables.goal_line({"goal": None}, "say what is shown")
+        self.assertIn("</a>: not written</div>", line)
+        self.assertEqual(self.tables.differs, [])
+
+    def test_a_phase_with_no_goal_entry_has_no_line(self):
+        self.assertEqual(self.tables.goal_line({"phase": "perform_game"}), "")
+
+    def test_the_goal_is_the_first_line_of_the_game_information_after_the_game(self):
+        phases = [{"phase": "perform_game", "goal": "g", "rules": {}}, {"phase": "take_test", "goal": "h", "rules": {}}]
+        table = self.tables.base_table({"game": "respond_to_rule", "motivators": {}, "phases": phases})
+        goal = '<div class="kv"><a href="vocabulary.html#working-goal">goal</a>: '
+        self.assertIn(f"respond_to_rule</a></div>{goal}g</div>", table)
+        self.assertIn(f"take_test</a></td><td>{goal}h</div>", table)
+
+    def test_a_phase_stands_for_the_base_phase_of_its_name_with_the_same_goal(self):
+        base_names, base_goals = ["perform_game", "take_test"], ["find the target", "name the target"]
+        learn = {"phase": "perform_game", "goal": "memorize the targets"}
+        play = {"phase": "perform_game", "goal": "find the target"}
+        test = {"phase": "take_test", "goal": "say where the target was"}
+        stands_for = phase_form_pages.stands_for
+        self.assertEqual(stands_for(base_names, base_goals, [learn, play, test]), [None, 0, 1])
+        self.assertEqual(stands_for(base_names, base_goals, [play, play, test]), [0, None, 1])
+        self.assertEqual(stands_for(base_names, base_goals, [learn, test]), [0, 1])
+        self.assertEqual(stands_for([], [], [learn]), [None])
+
+    def test_a_phase_with_no_answer_reads_nothing_or_its_act(self):
+        phase = {"phase": "perform_game", "rules": {}, "presented": {"material": "A digit sequence."}}
+        self.assertIn("<div><b>Responds:</b> nothing</div>", self.tables.additional(phase, {}, {}))
+        acted = self.tables.additional({**phase, "act": "presses the keys <in order>"}, {}, {})
+        self.assertIn("<div><b>Responds:</b> presses the keys &lt;in order&gt;</div>", acted)
+        self.assertNotIn("nothing", acted)
+
+    def test_a_wait_that_nothing_fills_reads_nothing_or_its_act(self):
+        wait = {"phase": "hold_in_memory", "rules": {"interval_filler": "nothing"}}
+        self.assertIn("<div><b>Responds:</b> nothing</div>", self.tables.additional(wait, {}, {}))
+        acted = self.tables.additional({**wait, "act": "carries on"}, {}, {})
+        self.assertIn("<div><b>Presented:</b> nothing</div><div><b>Responds:</b> carries on</div>", acted)
+
+    def test_the_vocabulary_page_defines_the_goal(self):
+        self.assertEqual(self.phase.terms.target("respond_to_rule", "goal"), ("working-goal", True))
+        self.assertIn("### Lines of a phase in plain words", vocabulary_pages._working_section(self.phase))
 
 
 if __name__ == "__main__":

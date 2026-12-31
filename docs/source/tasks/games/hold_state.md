@@ -15,4 +15,9 @@ those phases, those phases and more, or other phases.
 
 ## Variations that depart from their base form
 
-No variation departs from its base form.
+1 variation of 2: the phases are not exactly the phases of the base form,
+or a line gives another answer than the one the base form states.
+
+| Variation | Task | Its phases | What differs |
+|---|---|---|---|
+| <a href="../hedtsk_rest.html#variation-fixation-cross-block">Fixation Cross Block</a> | Rest | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: keep looking at the cross and stay still (base form: stay awake, relaxed and still, with nothing else to do) |

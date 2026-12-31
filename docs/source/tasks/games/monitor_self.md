@@ -16,13 +16,9 @@ those phases, those phases and more, or other phases.
 
 ## Variations that depart from their base form
 
-5 variations of 11: the phases are not exactly the phases of the base form,
+1 variation of 11: the phases are not exactly the phases of the base form,
 or a line gives another answer than the one the base form states.
 
 | Variation | Task | Its phases | What differs |
 |---|---|---|---|
-| <a href="../hedtsk_meditation.html#variation-open-monitoring-meditation">Open Monitoring Meditation</a> | Meditation | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#rule-monitor-self-attention-on">attention_on</a>: <a href="../vocabulary.html#rule-monitor-self-attention-on-whatever-arises">whatever_arises</a> (base form: <a href="../vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily_signal</a>) |
-| <a href="../hedtsk_meditation.html#variation-mantra-meditation">Mantra Meditation</a> | Meditation | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#rule-monitor-self-attention-on">attention_on</a>: <a href="../vocabulary.html#rule-monitor-self-attention-on-repeated-phrase">repeated_phrase</a> (base form: <a href="../vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily_signal</a>) |
-| <a href="../hedtsk_meditation.html#variation-loving-kindness-meditation">Loving-Kindness Meditation</a> | Meditation | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#rule-monitor-self-attention-on">attention_on</a>: <a href="../vocabulary.html#rule-monitor-self-attention-on-feeling">feeling</a> (base form: <a href="../vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily_signal</a>) |
-| <a href="../hedtsk_meditation.html#variation-practitioner-s-own-practice">Practitioner&#x27;s Own Practice</a> | Meditation | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#rule-monitor-self-attention-on">attention_on</a>: <a href="../vocabulary.html#rule-monitor-self-attention-on-own-practice">own_practice</a> (base form: <a href="../vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily_signal</a>) |
-| <a href="../hedtsk_meditation.html#variation-guided-meditation">Guided Meditation</a> | Meditation | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#rule-monitor-self-attention-on">attention_on</a>: <a href="../vocabulary.html#rule-monitor-self-attention-on-as-guided">as_guided</a> (base form: <a href="../vocabulary.html#rule-monitor-self-attention-on-bodily-signal">bodily_signal</a>) |
+| <a href="../hedtsk_interoceptive_detection.html#variation-interoceptive-attention-manipulation">Interoceptive Attention Manipulation</a> | Interoceptive Detection | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: keep attention on the heartbeat, or on an outside tone or display (base form: notice one&#x27;s own heartbeat or breathing and report on it) |

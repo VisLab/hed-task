@@ -27,12 +27,12 @@ the alternative or the doubt. Comments go to the
 
 Ways in:
 
+- [Tasks by base task](by_base_task.md) is the index of the base tasks in name order, each with its
+  game, its base phases and the number of its variations.
 - [Tasks by family](tasks_by_family.md) lists every task under its family, with the
   family's scope statement.
 - [Tasks alphabetically](tasks_alphabetically.md) lists every task and every variation in
   name order, one sentence each, for when you know the name.
-- [Base tasks](by_base_task.md) is the index of the base tasks in name order, each with its
-  game, its base phases and the number of its variations.
 - [Tasks by facet](by_facet.md) lists, for each facet value, the tasks and variants that carry it.
 - The [game vocabulary](vocabulary.md) defines every game type, rule, motivator, phase and facet
   value used on the task pages, with the settings, the ways of combining games and the
@@ -70,9 +70,9 @@ Ways in:
 :hidden:
 :maxdepth: 3
 
+Tasks by base task <by_base_task>
 Tasks by family <tasks_by_family>
 Tasks alphabetically <tasks_alphabetically>
-Base tasks <by_base_task>
 Tasks by facet <by_facet>
 Game vocabulary <vocabulary>
 Catalog in phase form <phase_form>

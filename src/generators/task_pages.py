@@ -296,11 +296,11 @@ def _write_task_index(
         "say how families are assigned.\n\n",
         REVIEW_NOTE.format(unit="family") + "\n",
         "Ways in:\n\n",
+        "- [Tasks by base task](by_base_task.md) is the index of the base tasks in name order, each with its\n"
+        "  game, its base phases and the number of its variations.\n",
         "- [Tasks by family](tasks_by_family.md) lists every task under its family, with the\n  family's scope statement.\n",
         "- [Tasks alphabetically](tasks_alphabetically.md) lists every task and every variation in\n"
         "  name order, one sentence each, for when you know the name.\n",
-        "- [Base tasks](by_base_task.md) is the index of the base tasks in name order, each with its\n"
-        "  game, its base phases and the number of its variations.\n",
         "- [Tasks by facet](by_facet.md) lists, for each facet value, the tasks and variants that carry it.\n",
         "- The [game vocabulary](vocabulary.md) defines every game type, rule, motivator, phase and facet\n"
         "  value used on the task pages, with the settings, the ways of combining games and the\n"
@@ -324,9 +324,9 @@ def _write_task_index(
     parts.append(
         _toctree(
             [
+                ("Tasks by base task", "by_base_task"),
                 ("Tasks by family", "tasks_by_family"),
                 ("Tasks alphabetically", "tasks_alphabetically"),
-                ("Base tasks", "by_base_task"),
                 ("Tasks by facet", "by_facet"),
                 ("Game vocabulary", "vocabulary"),
                 ("Catalog in phase form", "phase_form"),
@@ -501,7 +501,7 @@ def _write_alphabetical(tasks_dir: Path, sorted_tasks: list[dict]) -> int:
     parts: list[str] = [
         "# Tasks alphabetically\n\n",
         f"All {len(sorted_tasks)} tasks and {n_variants} variations in name order, one sentence each. A\n"
-        "variation links to its section on the page of its base task. [Base tasks](by_base_task.md)\n"
+        "variation links to its section on the page of its base task. [Tasks by base task](by_base_task.md)\n"
         "is the index of the base tasks alone, and [Tasks by family](tasks_by_family.md) groups the\n"
         "tasks by family.\n\n",
     ]

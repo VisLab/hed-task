@@ -15,4 +15,9 @@ those phases, those phases and more, or other phases.
 
 ## Variations that depart from their base form
 
-No variation departs from its base form.
+1 variation of 5: the phases are not exactly the phases of the base form,
+or a line gives another answer than the one the base form states.
+
+| Variation | Task | Its phases | What differs |
+|---|---|---|---|
+| <a href="../hedtsk_emotion_regulation.html#variation-situation-selection-modification">Situation Selection/Modification</a> | Emotion Regulation | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: choose which picture or clip to see, or end a clip early (base form: change or hide one&#x27;s reaction to what is shown, or just look, as instructed) |
