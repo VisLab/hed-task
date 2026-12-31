@@ -1295,7 +1295,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "apply_learning"
         },
         "answers": [
           {
@@ -1340,7 +1340,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "apply_learning"
         },
         "answers": [
           {
@@ -1435,7 +1435,7 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "apply_learning"
         },
         "answers": [
           {
@@ -24248,10 +24248,10 @@
           {
             "game_type": "respond_to_rule",
             "how": "interleaved",
-            "note": "A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered."
+            "note": "An equation to check comes before each letter to be remembered; the participant clicks whether the equation is true or false."
           }
         ],
-        "material": "Simple math equations to verify, such as (2 x 3) + 1 = 8, each followed by a letter to remember."
+        "material": "Simple math equations to verify, such as (2 x 3) + 1 = 8, each followed by a letter to remember, in sets of three to seven pairs."
       },
       {
         "variant_id": "hedvar_operation_span__reading_span_rspan",
@@ -24301,7 +24301,7 @@
           {
             "game_type": "respond_to_rule",
             "how": "interleaved",
-            "note": "A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered."
+            "note": "A sentence to judge comes before each word or letter to be remembered; the participant judges whether the sentence makes sense."
           }
         ],
         "material": "Sentences to judge, each followed by a word or letter to remember.",
@@ -24357,7 +24357,7 @@
           {
             "game_type": "respond_to_rule",
             "how": "interleaved",
-            "note": "A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered."
+            "note": "A pattern to judge comes before each position to be remembered; the participant judges whether the pattern is symmetrical."
           }
         ],
         "material": "Patterns to judge for symmetry, each followed by a position in a grid to remember.",
@@ -24412,7 +24412,7 @@
           {
             "game_type": "respond_to_rule",
             "how": "interleaved",
-            "note": "A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered."
+            "note": "A counting job comes on each display: the participant counts the target shapes and says the total, and the total is the item to be remembered."
           }
         ],
         "material": "Displays of shapes to count, the totals being what must be remembered.",
@@ -24468,7 +24468,7 @@
           {
             "game_type": "respond_to_rule",
             "how": "interleaved",
-            "note": "A processing job, such as checking an equation, judging a sentence or counting shapes, comes before each item to be remembered."
+            "note": "An equation to check comes before each letter to be remembered; the participant clicks whether the equation is true or false."
           }
         ],
         "material": "Simple math equations to verify, each followed by a letter to remember, in sets that change size."
@@ -50458,7 +50458,7 @@
             "deadline_trials"
           ]
         },
-        "material": "Cue words, each used to recall a past event or to imagine a future one.",
+        "material": "Cue words, each used to imagine an event in the participant's own future.",
         "candidates": [
           "cand_report_on_self__report_of__imagined_future_event"
         ]
@@ -50579,7 +50579,7 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "apply_learning"
         },
         "answers": [
           {
@@ -50625,7 +50625,7 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "apply_learning"
         },
         "answers": [
           {
@@ -50674,7 +50674,7 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "apply_learning"
         },
         "answers": [
           {

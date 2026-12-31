@@ -34,7 +34,7 @@ variations by name as well.
 | Task | Game | Base phases | Variations | With gaps |
 |---|---|---|---|---|
 | [Category Learning](hedtsk_category_learning.md) | [Choose for a payoff](games/choose_for_payoff.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 6 | 2 |
-| [Causal Learning](hedtsk_causal_learning.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 3 | 3 |
+| [Causal Learning](hedtsk_causal_learning.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 3 | - |
 | [Change Detection](hedtsk_change_detection.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 4 | - |
 | [Contextual Cueing](hedtsk_contextual_cueing.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 6 | 1 |
 

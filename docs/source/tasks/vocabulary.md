@@ -208,7 +208,7 @@ Rules of the game type `study_then_test`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="rule-study-then-test-test-form-cued-recall"></span>`cued_recall` | Recall given a cue, such as one member of a studied pair. | 9 tasks, 30 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
+| <span id="rule-study-then-test-test-form-cued-recall"></span>`cued_recall` | Recall given a cue, such as one member of a studied pair. | 8 tasks, 24 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-sequential-agl">Sequential AGL</a> |
 | <span id="rule-study-then-test-test-form-forced-choice"></span>`forced_choice` | Pick the studied item from a set of alternatives. | 4 tasks, 14 variations; e.g. <a href="hedtsk_delayed_match_to_sample.html#variation-picture-dmts">Picture DMTS</a> |
 | <span id="rule-study-then-test-test-form-free-recall"></span>`free_recall` | Recall as much as possible, in any order. | 3 tasks, 16 variations; e.g. <a href="hedtsk_directed_forgetting.html#variation-item-method-directed-forgetting">Item-Method Directed Forgetting</a> |
 | <span id="rule-study-then-test-test-form-serial-recall"></span>`serial_recall` | Recall in the order of presentation. | 2 tasks, 18 variations; e.g. <a href="hedtsk_memory_span.html#variation-spoken-digit-span">Spoken Digit Span</a> |
@@ -218,6 +218,7 @@ Rules of the game type `study_then_test`.
 | <span id="rule-study-then-test-test-form-source-attribution"></span>`source_attribution` | Say where or how each item was studied. | 3 tasks, 8 variations; e.g. <a href="hedtsk_directed_forgetting.html#variation-directed-forgetting-with-source-memory">Directed Forgetting with Source Memory</a> |
 | <span id="rule-study-then-test-test-form-content-question"></span>`content_question` | Answer a question about the content of the material: what happened, what was said, who did what. The answer may be open, yes or no, or picked from alternatives. Picking the studied item from a set is `forced_choice`, and saying whether an item was studied is `old_new`. | 1 task, 5 variations; one task only; e.g. <a href="hedtsk_language_comprehension.html#variation-garden-path-reading">Garden-Path Reading</a> |
 | <span id="rule-study-then-test-test-form-externalized-free-recall"></span>`externalized_free_recall` | Free recall in which the player says every word that comes to mind, including words the player believes to be wrong. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_free_recall.html#variation-externalized-free-recall">Externalized Free Recall</a> |
+| <span id="rule-study-then-test-test-form-apply-learning"></span>`apply_learning` | The test asks for a judgment, a rating or a new item that follows from what was learned, not for the studied material itself. | 2 tasks, 6 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
 
 ### Recall from life
 

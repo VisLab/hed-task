@@ -454,6 +454,10 @@
             {
               "value": "externalized_free_recall",
               "definition": "Free recall in which the player says every word that comes to mind, including words the player believes to be wrong."
+            },
+            {
+              "value": "apply_learning",
+              "definition": "The test asks for a judgment, a rating or a new item that follows from what was learned, not for the studied material itself."
             }
           ]
         }
