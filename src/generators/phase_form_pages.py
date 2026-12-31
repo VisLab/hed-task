@@ -10,7 +10,7 @@ while it does so where each term is used. task_pages.py takes the two sections "
 
 Files written by `generate`, all under docs/source/tasks/ (a generated path):
 
-- by_base_task.md          the index "Base tasks": every base task in name order, under a
+- by_base_task.md          the index "Tasks by base task": every base task in name order, under a
                            heading for each initial letter, with its game, its base phases and
                            the number of its variations
 - phase_form.md            the catalog in phase form: one row for each game
@@ -768,11 +768,11 @@ def _gaps(task_file: dict) -> int:
 
 
 def _base_tasks(phase: PhasePages) -> str:
-    """Return the Markdown of by_base_task.md, the index "Base tasks"."""
+    """Return the Markdown of by_base_task.md, the index "Tasks by base task"."""
     files = sorted(phase.files.values(), key=lambda f: f["name"].casefold())
     game_names = phase.terms.game_names
     parts = [
-        "# Base tasks\n\n",
+        "# Tasks by base task\n\n",
         f"The {len(files)} base tasks of the catalog in name order. Each name links to the page of the\n"
         "task, which gives its base form and then each of its variations in a section of its own.\n"
         "The game links to the page of that game, and each phase to its definition in the\n"
@@ -819,7 +819,7 @@ def _catalog(phase: PhasePages) -> str:
         "list of phases: for each phase the game information (the game and its rules) and the\n"
         "additional information (what is presented, what the player responds with, how the phase\n"
         "is run).\n\n",
-        "- [Base tasks](by_base_task.md) lists every task with its base phases.\n",
+        "- [Tasks by base task](by_base_task.md) lists every task with its base phases.\n",
         "- The page of a game, linked in the table below, lists its tasks and the variations that\n"
         "  depart from their base form.\n",
         f'- The <a href="vocabulary.html#{WORKING_SECTION}">working names of the phase form</a> are defined\n'

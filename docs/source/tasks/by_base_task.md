@@ -1,4 +1,4 @@
-# Base tasks
+# Tasks by base task
 
 The 101 base tasks of the catalog in name order. Each name links to the page of the
 task, which gives its base form and then each of its variations in a section of its own.

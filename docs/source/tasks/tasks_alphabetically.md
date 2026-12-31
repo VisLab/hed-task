@@ -1,7 +1,7 @@
 # Tasks alphabetically
 
 All 101 tasks and 569 variations in name order, one sentence each. A
-variation links to its section on the page of its base task. [Base tasks](by_base_task.md)
+variation links to its section on the page of its base task. [Tasks by base task](by_base_task.md)
 is the index of the base tasks alone, and [Tasks by family](tasks_by_family.md) groups the
 tasks by family.
 

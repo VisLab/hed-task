@@ -7,7 +7,7 @@ list of phases: for each phase the game information (the game and its rules) and
 additional information (what is presented, what the player responds with, how the phase
 is run).
 
-- [Base tasks](by_base_task.md) lists every task with its base phases.
+- [Tasks by base task](by_base_task.md) lists every task with its base phases.
 - The page of a game, linked in the table below, lists its tasks and the variations that
   depart from their base form.
 - The <a href="vocabulary.html#working-names-of-the-phase-form">working names of the phase form</a> are defined
