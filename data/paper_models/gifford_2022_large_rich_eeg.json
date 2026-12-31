@@ -294,7 +294,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "answer_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -304,7 +304,7 @@
                 "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
               }
             ],
-            "reasoning": "The stream is the item that is answered, as in the catalog's Rapid Serial Visual Presentation Task."
+            "reasoning": "The answer is given once after each stream of 20 images has ended; an item is one image, so the answer is given later."
           },
           "told": {
             "value": "told_in_advance",

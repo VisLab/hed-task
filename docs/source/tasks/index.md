@@ -74,7 +74,6 @@ Tasks by base task <by_base_task>
 Tasks by family <tasks_by_family>
 Tasks alphabetically <tasks_alphabetically>
 Tasks by facet <by_facet>
-Game vocabulary <vocabulary>
 Catalog in phase form <phase_form>
 What is not written <not_written>
 ```

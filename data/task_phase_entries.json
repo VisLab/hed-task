@@ -44,7 +44,25 @@
       }
     },
     "hedtsk_recognition_memory": {
-      "base_phases": []
+      "base_phases": [
+        {
+          "phase": "perform_game",
+          "rules": {}
+        },
+        {
+          "phase": "hold_in_memory",
+          "rules": {}
+        },
+        {
+          "phase": "take_test",
+          "rules": {}
+        }
+      ],
+      "goals": {
+        "perform_game_1": "study the items, or meet them while judging something else",
+        "hold_in_memory_1": "keep the items in mind until the test",
+        "take_test_1": "say which items were studied"
+      }
     },
     "hedtsk_paired_associates_learning": {
       "base_phases": [
@@ -95,8 +113,7 @@
           "rules": {}
         },
         {
-          "phase": null,
-          "label": "recall or suppress on cue",
+          "phase": "perform_game",
           "rules": {}
         },
         {
@@ -106,8 +123,14 @@
       ],
       "goals": {
         "perform_game_1": "learn the pairs",
-        "unnamed_1": "recall the partner of each cue, or keep it from coming to mind",
+        "perform_game_2": "recall the partner of each cue, or keep it from coming to mind",
         "take_test_1": "give the other member of each pair when shown one"
+      },
+      "uses": {
+        "perform_game_2": {
+          "what": "the pairs learned",
+          "from": "perform_game_1"
+        }
       }
     },
     "hedtsk_prospective_memory": {
@@ -213,7 +236,9 @@
       }
     },
     "hedtsk_motor_imagery": {
-      "base_phases": []
+      "goals": {
+        "perform_game_1": "imagine making the cued movement while keeping still"
+      }
     },
     "hedtsk_instrumental_conditioning": {
       "goals": {
@@ -700,8 +725,9 @@
       },
       "phases": [
         {
-          "phase": null,
-          "label": "task meant to prime self-control",
+          "phase": "perform_game",
+          "rules": {},
+          "facets": "none",
           "answers": "not_written",
           "run": false
         },
@@ -712,23 +738,19 @@
       ],
       "gaps": [
         {
-          "kind": "phase_without_a_name",
-          "text": "The task done before the pictures is not a stored phase and has no phase name. The description does not say which task it is, what is presented in it or how the player responds. It may be a second game that is not stored as one."
+          "kind": "not_said_by_the_description",
+          "text": "The description does not say which task comes before the pictures, what is presented in it or how the player responds, so the first phase has no goal and nothing else is written in it. It may be a second game that is not stored as one.",
+          "no_goal": [
+            "perform_game_1"
+          ]
         },
         {
           "kind": "format_cannot_say",
           "text": "The description gives the task before the pictures and a recovery period after each picture as alternatives ('or'). Only the first is a stretch of its own; the phase is written although some versions do not have it."
-        },
-        {
-          "kind": "not_said_by_the_description",
-          "text": "The description does not say which task comes before the pictures, so the first phase has no goal.",
-          "no_goal": [
-            "unnamed_1"
-          ]
         }
       ],
       "goals": {
-        "perform_game_1": "rate how each item made one feel, or how pleasant it is"
+        "perform_game_2": "rate how each item made one feel, or how pleasant it is"
       }
     },
     "hedvar_anti_saccade__original_form": {
@@ -1047,8 +1069,9 @@
     "hedvar_dictator_game__earned_vs_windfall_endowment": {
       "phases": [
         {
-          "phase": null,
-          "label": "earning of the sum in a prior task",
+          "phase": "perform_game",
+          "rules": {},
+          "facets": "none",
           "answers": "not_written",
           "run": false
         },
@@ -1059,8 +1082,8 @@
       ],
       "gaps": [
         {
-          "kind": "phase_without_a_name",
-          "text": "The earning of the sum is not a stored phase and has no phase name. The description does not say what the prior task is."
+          "kind": "not_said_by_the_description",
+          "text": "The description does not say what the task of the first phase is, what is presented in it or how the player responds; the phase is written with its goal and nothing else."
         },
         {
           "kind": "format_cannot_say",
@@ -1068,8 +1091,14 @@
         }
       ],
       "goals": {
-        "unnamed_1": "earn a sum of money in another task",
-        "perform_game_1": "decide how much of a sum of money to give away"
+        "perform_game_1": "earn a sum of money to use in another game",
+        "perform_game_2": "decide how much of a sum of money to give away"
+      },
+      "uses": {
+        "perform_game_2": {
+          "what": "the sum earned",
+          "from": "perform_game_1"
+        }
       }
     },
     "hedvar_memory_span__sequential_vs_simultaneous_presentation": {
@@ -1521,6 +1550,12 @@
       "acts": {
         "perform_game_1": "taps in time with the metronome",
         "perform_game_2": "keeps tapping at the same rate"
+      },
+      "uses": {
+        "perform_game_2": {
+          "what": "the rate tapped in time with the signal",
+          "from": "perform_game_1"
+        }
       }
     },
     "hedvar_free_recall__final_free_recall": {
@@ -4068,9 +4103,11 @@
           "cycles": true
         },
         {
-          "phase": null,
-          "label": "recall or suppress on cue",
-          "material": "The cue words one at a time, each marked to recall its partner or to keep its partner from coming to mind, over several repetitions."
+          "phase": "perform_game",
+          "rules": {},
+          "material": "The cue words one at a time, each marked to recall its partner or to keep its partner from coming to mind, over several repetitions.",
+          "facets": "none",
+          "answers": []
         },
         {
           "phase": "take_test",
@@ -4086,10 +4123,6 @@
       ],
       "gaps": [
         {
-          "kind": "phase_without_a_name",
-          "text": "The second phase has no phase name: on each cue the participant recalls what was learned or keeps it from coming to mind. The phase is written with no name and a label."
-        },
-        {
           "kind": "stored_answer_not_shown",
           "text": "The stored interval (`retention_interval: minutes`, `interval_filler: nothing`) is the stretch between the learning and the final test, which the second phase fills. No hold phase is written; the two stored answers are kept and not shown as rules."
         },
@@ -4100,8 +4133,14 @@
       ],
       "goals": {
         "perform_game_1": "learn the pairs",
-        "unnamed_1": "recall the partner of each cue, or keep it from coming to mind",
+        "perform_game_2": "recall the partner of each cue, or keep it from coming to mind",
         "take_test_1": "give the other member of each pair when shown one"
+      },
+      "uses": {
+        "perform_game_2": {
+          "what": "the pairs learned",
+          "from": "perform_game_1"
+        }
       }
     },
     "hedvar_think_no_think__tnt_with_intrusion_reporting": {
@@ -4113,12 +4152,13 @@
           "cycles": true
         },
         {
-          "phase": null,
-          "label": "recall or suppress on cue",
+          "phase": "perform_game",
+          "rules": {},
           "material": "The cues one at a time, each marked to recall the partner or to suppress the partner.",
           "answers": [
             1
-          ]
+          ],
+          "facets": "none"
         },
         {
           "phase": "take_test",
@@ -4134,10 +4174,6 @@
       ],
       "gaps": [
         {
-          "kind": "phase_without_a_name",
-          "text": "The second phase has no phase name: on each cue the participant recalls what was learned or keeps it from coming to mind. The phase is written with no name and a label."
-        },
-        {
           "kind": "stored_answer_not_shown",
           "text": "The stored interval (`retention_interval: minutes`, `interval_filler: nothing`) is the stretch between the learning and the final test, which the second phase fills. No hold phase is written; the two stored answers are kept and not shown as rules."
         },
@@ -4148,8 +4184,14 @@
       ],
       "goals": {
         "perform_game_1": "learn the pairs",
-        "unnamed_1": "recall the partner or keep it out, and report when it came anyway",
+        "perform_game_2": "recall the partner or keep it out, and report when it came anyway",
         "take_test_1": "give the other member of each pair when shown one"
+      },
+      "uses": {
+        "perform_game_2": {
+          "what": "the pairs learned",
+          "from": "perform_game_1"
+        }
       }
     },
     "hedvar_think_no_think__emotional_tnt": {
@@ -4160,9 +4202,11 @@
           "cycles": true
         },
         {
-          "phase": null,
-          "label": "recall or suppress on cue",
-          "material": "The cues one at a time, each marked to recall the partner or to suppress the partner."
+          "phase": "perform_game",
+          "rules": {},
+          "material": "The cues one at a time, each marked to recall the partner or to suppress the partner.",
+          "facets": "none",
+          "answers": []
         },
         {
           "phase": "take_test",
@@ -4178,10 +4222,6 @@
       ],
       "gaps": [
         {
-          "kind": "phase_without_a_name",
-          "text": "The second phase has no phase name: on each cue the participant recalls what was learned or keeps it from coming to mind. The phase is written with no name and a label."
-        },
-        {
           "kind": "stored_answer_not_shown",
           "text": "The stored interval (`retention_interval: minutes`, `interval_filler: nothing`) is the stretch between the learning and the final test, which the second phase fills. No hold phase is written; the two stored answers are kept and not shown as rules."
         },
@@ -4192,8 +4232,14 @@
       ],
       "goals": {
         "perform_game_1": "learn the pairs",
-        "unnamed_1": "recall the partner of each cue, or keep it from coming to mind",
+        "perform_game_2": "recall the partner of each cue, or keep it from coming to mind",
         "take_test_1": "give the other member of each pair when shown one"
+      },
+      "uses": {
+        "perform_game_2": {
+          "what": "the pairs learned",
+          "from": "perform_game_1"
+        }
       }
     },
     "hedvar_trail_making__original_form": {
@@ -4272,8 +4318,9 @@
     "hedvar_ultimatum_game__ultimatum_with_earned_vs_windfall_endowment": {
       "phases": [
         {
-          "phase": null,
-          "label": "earning of the sum in a prior task",
+          "phase": "perform_game",
+          "rules": {},
+          "facets": "none",
           "answers": "not_written",
           "run": false
         },
@@ -4284,8 +4331,8 @@
       ],
       "gaps": [
         {
-          "kind": "phase_without_a_name",
-          "text": "The earning of the sum is not a stored phase and has no phase name. The description does not say what the prior task is."
+          "kind": "not_said_by_the_description",
+          "text": "The description does not say what the task of the first phase is, what is presented in it or how the player responds; the phase is written with its goal and nothing else."
         },
         {
           "kind": "format_cannot_say",
@@ -4293,8 +4340,14 @@
         }
       ],
       "goals": {
-        "unnamed_1": "earn a sum of money in another task",
-        "perform_game_1": "propose a split of a sum of money, or accept or reject one"
+        "perform_game_1": "earn a sum of money to use in another game",
+        "perform_game_2": "propose a split of a sum of money, or accept or reject one"
+      },
+      "uses": {
+        "perform_game_2": {
+          "what": "the sum earned",
+          "from": "perform_game_1"
+        }
       }
     },
     "hedvar_useful_field_of_view__original_form": {
@@ -4538,6 +4591,12 @@
       "goals": {
         "perform_game_1": "memorize the set of possible targets",
         "perform_game_2": "search each display and say whether or where the target is"
+      },
+      "uses": {
+        "perform_game_2": {
+          "what": "the targets memorized",
+          "from": "perform_game_1"
+        }
       }
     },
     "hedvar_weapons_identification__original_form": {
@@ -4728,6 +4787,12 @@
       "goals": {
         "perform_game_1": "try each level of the task to find out how hard it is",
         "perform_game_2": "choose between less work for less reward and more work for more"
+      },
+      "uses": {
+        "perform_game_2": {
+          "what": "how hard each level was found to be",
+          "from": "perform_game_1"
+        }
       }
     },
     "hedvar_metamemory_judgment__original_form": {
@@ -5015,6 +5080,12 @@
       },
       "acts": {
         "perform_game_2": "chooses which pairs to study again, or how long to spend on each"
+      },
+      "uses": {
+        "perform_game_2": {
+          "what": "the pairs studied and rated",
+          "from": "perform_game_1"
+        }
       }
     },
     "hedvar_self_referential_encoding__original_form": {
@@ -5127,48 +5198,10 @@
       "words": {
         "rule_asks": "whether each picture, morphed between the two faces, is the player's own face or the other person's"
       },
-      "phases": [
-        {
-          "phase": null,
-          "label": "stroking of the face",
-          "facets": {
-            "sensory_presentation": [
-              "visual_presentation",
-              "tactile_presentation"
-            ],
-            "presented_material": [
-              "video",
-              "pressure"
-            ]
-          },
-          "material": "The player's face is stroked while a video shows another person's face being stroked, in time or out of time.",
-          "run": false
-        },
-        {
-          "phase": "perform_game",
-          "facets": {
-            "sensory_presentation": [
-              "visual_presentation"
-            ],
-            "presented_material": [
-              "faces"
-            ]
-          },
-          "material": "Pictures morphed between the player's face and the other person's face."
-        }
-      ],
-      "gaps": [
-        {
-          "kind": "phase_without_a_name",
-          "text": "The stroking before the judging is not a stored phase and no phase name chosen so far fits it; it is written as a phase with no name."
-        },
-        {
-          "kind": "stored_once_placed_by_reading",
-          "text": "One line of facets is stored for the form. That `tactile`, `video` and `pressure` belong to the stroking and `faces` to the judging is read from the description. How the stroking is run (device, trial structure) is not written."
-        }
-      ],
+      "presented": {
+        "perform_game_1": "The player's face is stroked while a video shows another person's face being stroked, in time or out of time; then pictures morphed between the player's face and the other person's face are shown."
+      },
       "goals": {
-        "unnamed_1": "watch another face being stroked while one's own face is stroked",
         "perform_game_1": "judge each morphed face as self or other"
       }
     },
@@ -5192,43 +5225,17 @@
       "words": {
         "rule_asks": "how much the rubber hand feels like the player's own"
       },
-      "phases": [
-        {
-          "phase": "perform_game",
-          "facets": {
-            "sensory_presentation": [
-              "visual_presentation",
-              "tactile_presentation"
-            ],
-            "presented_material": [
-              "pressure"
-            ]
-          },
-          "material": "A rubber hand that is stroked in time or out of time with the hidden hand."
-        },
-        {
-          "phase": null,
-          "label": "threat to the rubber hand",
-          "facets": {
-            "sensory_presentation": [
-              "visual_presentation"
-            ],
-            "presented_material": [
-              "real_objects"
-            ]
-          },
-          "material": "The experimenter threatens the rubber hand, for example with a needle or a knife.",
-          "run": false
-        }
-      ],
+      "presented": {
+        "perform_game_1": "A rubber hand that is stroked in time or out of time with the hidden hand; then the experimenter threatens the rubber hand, for example with a needle or a knife."
+      },
       "gaps": [
         {
-          "kind": "phase_without_a_name",
-          "text": "The threat is one event after the illusion, not a stretch with many trials, and no phase name chosen so far fits it; it is written as a phase with no name."
+          "kind": "not_said_by_the_description",
+          "text": "The description names no rating; the one stored answer line is written as stored. What is measured after the threat is a recording (skin conductance or a brain response), not an answer of the player, so nothing is written as a response to the threat."
         },
         {
-          "kind": "stored_once_placed_by_reading",
-          "text": "The description names no rating. The one stored answer line is placed in the first phase, where the illusion is brought on as in the base form; what is measured in the second phase is a recording, so nothing is written as its response."
+          "kind": "one_trial_not_settled",
+          "text": "The threat is one event after the stroking, not a stretch with many trials, so it is not written as a phase of its own; the sentence of what is presented names it."
         },
         {
           "kind": "game_differs_from_task",
@@ -5236,8 +5243,7 @@
         }
       ],
       "goals": {
-        "perform_game_1": "watch the rubber hand while it and the hidden hand are stroked",
-        "unnamed_1": "watch the rubber hand being threatened; nothing is asked"
+        "perform_game_1": "watch the rubber hand while it and the hidden hand are stroked, and then while it is threatened"
       }
     },
     "hedvar_imitation_inhibition__original_form": {
@@ -6589,6 +6595,15 @@
     "hedvar_sternberg_item_recognition__recent_probes_sternberg": {
       "goals": {
         "perform_game_1": "remember the set and say whether the probe was in it"
+      }
+    },
+    "hedvar_rapid_serial_visual_presentation__target_detection_rsvp": {
+      "words": {
+        "rule_asks": "that a picture is of the target kind",
+        "response_demand": "a press for each target as it appears, and nothing for any other picture"
+      },
+      "goals": {
+        "perform_game_1": "press each time a target appears in a rapid stream of pictures"
       }
     }
   }

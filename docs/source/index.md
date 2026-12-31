@@ -16,7 +16,7 @@ Two models work together.
   is described by five things: its **game type**, its **game rules**, its **game
   motivators**, its **game phases** and its **game facets**. Two tasks described this
   way can be compared part by part, whatever they are called. See
-  [The task model](task_model.md).
+  [The task game model](task_model.md).
 - **The cognitive process model** is a list of standard mental processes, each
   hypothesized to be engaged by one or more tasks, with the links between tasks and
   processes. See [The cognitive process model](process_model.md).
@@ -60,6 +60,7 @@ Catalog, with two earlier resources: the
 
 introduction
 task_model
+Game vocabulary <tasks/vocabulary>
 process_model
 modeling_process
 tasks_papers_and_datasets

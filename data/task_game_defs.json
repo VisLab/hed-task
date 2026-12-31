@@ -110,7 +110,7 @@
             },
             {
               "value": "withhold_on_some",
-              "definition": "The player makes no response on some trials (no-go trials)."
+              "definition": "The player responds to some items and makes no response to the others: go and no-go trials, or a press at each target of a stream."
             },
             {
               "value": "cancel_on_signal",
@@ -1855,11 +1855,11 @@
         "values": [
           {
             "value": "answer_each_item",
-            "definition": "The answer is asked on each item, as the item is presented or straight after: each trial, each stimulus, each questionnaire statement, each studied pair. An answer about an answer just given, such as a confidence rating, is asked on each item when the rating follows each answer."
+            "definition": "The answer is asked on each item, as the item is presented or straight after: each trial, each stimulus, each questionnaire statement, each studied pair. An answer about an answer just given, such as a confidence rating, is asked on each item when the rating follows each answer. An item is one presented stimulus, not a whole stream or list: an answer given after a stream or a list has ended is `answer_later`."
           },
           {
             "value": "answer_later",
-            "definition": "The answer is asked after the material or the stretch of activity that the answer is about has ended: after a studied list, a story or a film, or at the end of a block, a run or the session. The test of Study, then be tested is answered later, however short the delay and however many questions the test has."
+            "definition": "The answer is asked after the material or the stretch of activity that the answer is about has ended: after a studied list, a rapid stream, a story or a film, or at the end of a block, a run or the session. The test of Study, then be tested is answered later, however short the delay and however many questions the test has."
           },
           {
             "value": "answer_when_probed",

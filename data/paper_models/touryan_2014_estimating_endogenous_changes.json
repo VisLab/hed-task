@@ -2233,10 +2233,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_variant",
+        "relation": "variant",
         "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
-        "hedvar_id": "",
-        "note": "The nearest variants are Rapid Scene Categorization (scenes, detect a target category) and RSVP Image Triage (BCI) (no button press). This is image triage with a button press on every target, in long 10-minute blocks with a different target class and target probability in each block, run to produce time-on-task decrements. Not an attentional-blink stream: there is no second target."
+        "hedvar_id": "hedvar_rapid_serial_visual_presentation__target_detection_rsvp",
+        "note": "The catalog variation Target Detection RSVP: a rapid stream of pictures with a button press on every target as it appears and no report afterwards. Here the stream runs in long 10-minute blocks with a different target class and target probability in each block, to produce time-on-task decrements, and ratings of sleepiness and fatigue are asked after each block. Not an attentional-blink stream: there is no second target."
       },
       "processes": [
         {

@@ -920,8 +920,8 @@
       "catalog_match": {
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
-        "hedvar_id": "",
-        "note": "Detection of a target in fast symbol streams as in RSVP, but with four concurrent streams of which two are attended by block, a target defined as a simultaneous pair, and frequency-tagged flicker behind each stream for the SSVEP; no existing variant has several stream locations."
+        "hedvar_id": "hedvar_rapid_serial_visual_presentation__target_detection_rsvp",
+        "note": "Detection of a target in fast symbol streams with a press at each target, as in the catalog variation Target Detection RSVP, but with four concurrent streams of which two are attended by block, a target defined as a simultaneous pair, and frequency-tagged flicker behind each stream for the SSVEP; no existing variant has several stream locations."
       },
       "processes": [
         {

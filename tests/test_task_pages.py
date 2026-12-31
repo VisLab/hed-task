@@ -183,8 +183,11 @@ class TestTerms(TaskPagesTestCase):
 
     def test_a_working_name_stands_beside_the_stored_name(self):
         page = vocabulary_pages._vocabulary(self.game_defs, self.facets, self.phase)
+        phases = page.split("## Game phases\n")[1].split("### Phase names of the stored records\n")[0]
+        row = next(line for line in phases.splitlines() if 'id="working-phase-update-expectation"' in line)
+        self.assertIn("| Phase | Stored as | Definition | In use |", phases)
         section = page.split("## Working names of the phase form\n")[1]
-        row = next(line for line in section.splitlines() if 'id="working-phase-update-expectation"' in line)
+        self.assertNotIn('working-phase-update-expectation"></span>', section)
         self.assertIn('<a href="#phase-extinction">`extinction`</a>', row)
         self.assertIn("3 tasks, 11 variations; e.g. <a href=", row)
         row = next(line for line in section.splitlines() if 'id="working-study-strategy-carry-out-item"' in line)
@@ -229,6 +232,17 @@ class TestListings(TaskPagesTestCase):
     def test_a_to_z_links_a_variation_to_its_section_by_name(self):
         self.assertIn(f'href="{STROOP}.html#variation-counting-stroop"', self.a_to_z)
 
+    def test_the_index_of_base_tasks_counts_the_variations_with_other_phases(self):
+        base = {"phases": [{"phase": "perform_game"}]}
+        same = {"id": "a", "phases": [{"phase": "perform_game"}]}
+        more = {"id": "b", "phases": [{"phase": "perform_game"}, {"phase": "take_test"}]}
+        other = {"id": "c", "phases": [{"phase": "take_test"}]}
+        count = phase_form_pages.other_phases
+        self.assertEqual(count({"base_form": base, "variations": [same, more, other]}), 2)
+        self.assertEqual(count({"base_form": base, "variations": [same]}), 0)
+        self.assertEqual(count({"base_form": {"phases": []}, "variations": [same, more]}), 2)
+        self.assertIn("| Task | Game | Base phases | Variations | Other phases | With gaps |", self.base_tasks)
+
     def test_the_index_of_base_tasks_has_one_row_per_task_under_its_letter(self):
         rows = [line for line in self.base_tasks.splitlines() if line.startswith("| [")]
         self.assertEqual(len(rows), len(self.tasks))
@@ -236,7 +250,7 @@ class TestListings(TaskPagesTestCase):
         self.assertEqual(letters, sorted(set(letters)))
         row = next(line for line in rows if line.startswith("| [Pavlovian Conditioning]("))
         self.assertIn(f"]({PAVLOVIAN}.md) | [Undergo conditioning](games/undergo_conditioning.md) | ", row)
-        self.assertTrue(row.endswith(">perform_game</a> | 10 | 7 |"), row)
+        self.assertTrue(row.endswith(">perform_game</a> | 10 | 10 | 7 |"), row)
         self.assertNotIn("Base game `", self.base_tasks)
 
     def test_first_sentence_skips_abbreviations(self):
@@ -280,7 +294,10 @@ class TestTheCatalogInTheLarge(TaskPagesTestCase):
         sentences = sum(len(v.get("gaps", [])) for f in self.files for v in f["variations"])
         self.assertEqual(sum(int(r.split("|")[3]) for r in rows), sentences)
         for row in rows:
-            self.assertIn(".html#variation-", row)
+            if int(row.split("|")[3]):
+                self.assertIn(".html#variation-", row)
+            else:  # a kind that no form has: no sentence, no form and no example
+                self.assertTrue(row.endswith(" | 0 | 0 | - |"), row)
 
 
 class TestGoalLine(TaskPagesTestCase):
@@ -310,6 +327,17 @@ class TestGoalLine(TaskPagesTestCase):
 
     def test_a_phase_with_no_goal_entry_has_no_line(self):
         self.assertEqual(self.tables.goal_line({"phase": "perform_game"}), "")
+
+    def test_what_a_phase_uses_is_a_line_with_the_number_of_the_earlier_phase(self):
+        uses = {"what": "the sum earned", "from": "perform_game_1", "number": 1}
+        line = self.tables.uses_line({"uses": uses})
+        self.assertEqual(
+            line, '<div class="kv"><a href="vocabulary.html#working-uses">uses</a>: the sum earned in phase 1</div>'
+        )
+        self.assertIn('class="kv phase-same"', self.tables.uses_line({"uses": uses}, "the sum earned"))
+
+    def test_a_phase_that_uses_nothing_has_no_line(self):
+        self.assertEqual(self.tables.uses_line({"phase": "perform_game"}), "")
 
     def test_the_goal_is_the_first_line_of_the_game_information_after_the_game(self):
         phases = [{"phase": "perform_game", "goal": "g", "rules": {}}, {"phase": "take_test", "goal": "h", "rules": {}}]
@@ -341,6 +369,16 @@ class TestGoalLine(TaskPagesTestCase):
         self.assertIn("<div><b>Responds:</b> nothing</div>", self.tables.additional(wait, {}, {}))
         acted = self.tables.additional({**wait, "act": "carries on"}, {}, {})
         self.assertIn("<div><b>Presented:</b> nothing</div><div><b>Responds:</b> carries on</div>", acted)
+
+    def test_several_phases_are_bullet_points_and_one_phase_is_its_name(self):
+        one = self.phase.phase_links([{"phase": "perform_game"}], "study_then_test")
+        self.assertEqual(one, '<a href="vocabulary.html#working-phase-perform-game">perform_game</a>')
+        three = self.phase.phase_links(
+            [{"phase": "perform_game"}, {"phase": None, "label": "a rest"}, {"phase": "take_test"}], "study_then_test"
+        )
+        self.assertTrue(three.startswith(f'<ul class="phase-list"><li>{one}</li><li>a rest (no phase name)</li><li>'))
+        self.assertEqual(three.count("<li>"), 3)
+        self.assertEqual(self.phase.phase_links([], "study_then_test"), "none stated")
 
     def test_the_vocabulary_page_defines_the_goal(self):
         self.assertEqual(self.phase.terms.target("respond_to_rule", "goal"), ("working-goal", True))

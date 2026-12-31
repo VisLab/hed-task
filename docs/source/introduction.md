@@ -56,7 +56,7 @@ HED tags.
 
 A model also names the settings a study chooses (a retention interval, a set size),
 describes the material in a sentence, and records any second game played with the
-first, such as an equation verified between the items of a memory list. [The task model](task_model.md) gives all of
+first, such as an equation verified between the items of a memory list. [The task game model](task_model.md) gives all of
 this in full, with worked examples.
 
 ## The cognitive process model in brief
@@ -150,7 +150,7 @@ when they stabilize, renames will become aliases.
 ::::{grid} 2
 :gutter: 3
 
-:::{grid-item-card} The task model
+:::{grid-item-card} The task game model
 :link: task_model
 :link-type: doc
 

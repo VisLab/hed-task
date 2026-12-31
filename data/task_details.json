@@ -52522,13 +52522,13 @@
         "answers": [
           {
             "game_answer": "categories",
-            "when": "answer_each_item",
+            "when": "answer_later",
             "told": "told_in_advance",
             "note": "Which letter the first target was."
           },
           {
             "game_answer": "categories",
-            "when": "answer_each_item",
+            "when": "answer_later",
             "told": "told_in_advance",
             "note": "Which letter the second target was, in the streams that hold two."
           }
@@ -52575,7 +52575,7 @@
         "answers": [
           {
             "game_answer": "categories",
-            "when": "answer_each_item",
+            "when": "answer_later",
             "told": "told_in_advance"
           }
         ],
@@ -52628,7 +52628,7 @@
           {
             "game_answer": "categories",
             "options": 2,
-            "when": "answer_each_item",
+            "when": "answer_later",
             "told": "told_in_advance"
           }
         ],
@@ -52705,6 +52705,54 @@
         ]
       },
       {
+        "variant_id": "hedvar_rapid_serial_visual_presentation__target_detection_rsvp",
+        "name": "Target Detection RSVP",
+        "description": "Pictures follow one another rapidly in a stream that may run for minutes. The participant presses a button each time a picture of the target kind appears and does nothing for the other pictures; nothing is reported after the stream.",
+        "comparison": "Targets that are answered with a press against targets that are missed, and against presses to pictures that are not targets.",
+        "rules": {
+          "competitor": "none",
+          "cue": "none",
+          "reference": "none",
+          "response_demand": "withhold_on_some",
+          "rule_asks": "detect",
+          "rule_source": "instructed",
+          "rule_stability": "fixed",
+          "temporal_structure": "rapid_stream",
+          "target_stimulus_rate": "rare"
+        },
+        "answers": [
+          {
+            "game_answer": "categories",
+            "options": 2,
+            "when": "answer_each_item",
+            "told": "told_in_advance",
+            "note": "A press for a target as it appears; no press for any other picture."
+          }
+        ],
+        "motivators": {
+          "incentive": [
+            "instructions_only"
+          ]
+        },
+        "task_facets": {
+          "stimulus_modality": [
+            "visual"
+          ],
+          "stimulus_type": [
+            "pictures",
+            "scenes"
+          ],
+          "task_io_device": [
+            "keys_or_buttons",
+            "computer_screen"
+          ],
+          "trial_structure": [
+            "fixed_time_trials"
+          ]
+        },
+        "material": "A rapid stream of pictures, a few of them of the target kind."
+      },
+      {
         "variant_id": "hedvar_rapid_serial_visual_presentation__whole_report_rsvp",
         "name": "Whole-Report RSVP",
         "description": "A short stream of four to eight items is shown and the participant reports all of them, so that no item is a designated target.",
@@ -52723,7 +52771,7 @@
         "answers": [
           {
             "game_answer": "free_response",
-            "when": "answer_each_item",
+            "when": "answer_later",
             "told": "told_in_advance",
             "note": "All items of the stream are reported."
           }
@@ -52773,14 +52821,14 @@
         "answers": [
           {
             "game_answer": "categories",
-            "when": "answer_each_item",
+            "when": "answer_later",
             "told": "told_in_advance",
             "note": "The name of the first target."
           },
           {
             "game_answer": "categories",
             "options": 2,
-            "when": "answer_each_item",
+            "when": "answer_later",
             "told": "told_in_advance",
             "note": "Whether the second target was present."
           }
@@ -52830,7 +52878,7 @@
         "answers": [
           {
             "game_answer": "categories",
-            "when": "answer_each_item",
+            "when": "answer_later",
             "told": "told_in_advance",
             "note": "The second target is reported as present or absent, or is named, depending on the condition."
           }
@@ -52877,13 +52925,13 @@
         "answers": [
           {
             "game_answer": "categories",
-            "when": "answer_each_item",
+            "when": "answer_later",
             "told": "told_in_advance",
             "note": "The first target, in one sense."
           },
           {
             "game_answer": "categories",
-            "when": "answer_each_item",
+            "when": "answer_later",
             "told": "told_in_advance",
             "note": "The second target, in the other sense."
           }
@@ -52935,13 +52983,13 @@
         "answers": [
           {
             "game_answer": "free_response",
-            "when": "answer_each_item",
+            "when": "answer_later",
             "told": "told_in_advance",
             "note": "The first target, a word or a face."
           },
           {
             "game_answer": "free_response",
-            "when": "answer_each_item",
+            "when": "answer_later",
             "told": "told_in_advance",
             "note": "The second target, a word or a face."
           }

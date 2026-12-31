@@ -499,7 +499,7 @@ Müller, M. M., Malinowski, P., Gruber, T., & Hillyard, S. A. (2003). Sustained 
 **Divided spatial attention to two of four symbol streams (SSVEP)**
 
 - Game type: Respond under a rule
-- Catalog: new variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md)
+- Catalog: new variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), variant *Target Detection RSVP*
 - Rules: competitor: neighbouring items; cue: none; reference: none; response demand: withhold on some; rule asks: detect; rule source: instructed; rule stability: fixed; temporal structure: rapid stream; target stimulus rate: rare
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: flickering pattern, symbols, numbers; task io device: computer screen, keys or buttons; trial structure: fixed time trials, blocked trials, deadline trials

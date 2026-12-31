@@ -17,6 +17,7 @@ PAVLOVIAN = "hedtsk_pavlovian_conditioning"
 PAIRED = "hedtsk_paired_associates_learning"
 FLANKER = "hedtsk_eriksen_flanker"
 RECOGNITION = "hedtsk_recognition_memory"
+MOTOR_IMAGERY = "hedtsk_motor_imagery"
 FLANKER_FORM = "hedvar_eriksen_flanker__original_form"
 
 
@@ -170,16 +171,29 @@ class TestTaskFiles(PhaseFormTestCase):
         self.assertEqual(sum(counts.values()), sum(len(t["variants"]) for t in self.tasks))
         self.assertLessEqual(set(counts), {"exactly", "more", "other", "no_base_phases"})
 
-    def test_a_base_form_states_no_phases_where_no_phase_is_in_every_variation(self):
-        task_file = self.by_id[RECOGNITION]
+    def test_a_base_form_may_state_no_phases_and_no_base_form_of_the_catalog_does(self):
+        self.assertTrue(all(f["base_form"]["phases"] for f in self.files))
+        entries = load_json(DATA_DIR / "task_phase_entries.json")
+        entries["tasks"][MOTOR_IMAGERY] = {"base_phases": []}
+        converter = phase_form.PhaseForm(load_json(DATA_DIR / "task_phase_defs.json"), entries, self.games)
+        self.assertEqual(converter.problems(self.tasks), [])
+        task_file = converter.task_file(next(t for t in self.tasks if t["hedtsk_id"] == MOTOR_IMAGERY))
         self.assertEqual(task_file["base_form"]["phases"], [])
         self.assertEqual(set(phase_form.base_fit(task_file).values()), {"no_base_phases"})
-        # every form starts with `perform_game`, but that phase is the study alone in some forms
-        # and the study and the test on every trial in others, so no phase is the same in all
-        firsts = {v["phases"][0]["phase"] for v in task_file["variations"]}
-        self.assertEqual(firsts, {"perform_game"})
-        lengths = {len(v["phases"]) for v in task_file["variations"]}
-        self.assertTrue({1, 3} <= lengths, lengths)
+
+    def test_a_form_that_lacks_a_base_phase_is_counted_as_other(self):
+        # Motor Imagery: one form is calibration and then control, and one is control alone
+        fit = Counter(phase_form.base_fit(self.by_id[MOTOR_IMAGERY]).values())
+        self.assertEqual(fit, {"exactly": 5, "other": 2})
+
+    def test_a_base_form_states_the_phases_of_most_variations_and_the_others_are_counted(self):
+        # Recognition Memory: study, hold and test; two forms have three tests, and in two the
+        # study and the test are on every trial, so those four are not the base phases exactly
+        task_file = self.by_id[RECOGNITION]
+        names = [p["phase"] for p in task_file["base_form"]["phases"]]
+        self.assertEqual(names, ["perform_game", "hold_in_memory", "take_test"])
+        fit = Counter(phase_form.base_fit(task_file).values())
+        self.assertEqual(fit, {"exactly": 9, "more": 2, "other": 2})
 
     def test_no_phase_is_named_learn_something(self):
         names = {p["phase"] for f in self.files for v in f["variations"] for p in v["phases"]}
@@ -353,6 +367,51 @@ class TestGoals(PhaseFormTestCase):
         self.assertTrue(any("is not a line of words" in p for p in converter.problems(self.tasks)))
         converter, _ = self.converted(None, {"goals": {"perform_game_1": None}}, build=False)
         self.assertTrue(any("is said by a gap" in p for p in converter.problems(self.tasks)))
+
+
+class TestUses(PhaseFormTestCase):
+    """What a phase takes from an earlier phase of the form."""
+
+    HYBRID = "hedvar_visual_search__hybrid_search_visual_memory"
+
+    def with_uses(self, form: str, uses: dict) -> phase_form.PhaseForm:
+        """Return a converter whose hand entry for one variation has the given lines `uses`."""
+        entries = load_json(DATA_DIR / "task_phase_entries.json")
+        entries["variations"].setdefault(form, {})["uses"] = uses
+        return phase_form.PhaseForm(load_json(DATA_DIR / "task_phase_defs.json"), entries, self.games)
+
+    def test_what_a_phase_uses_is_carried_to_the_phase_with_the_number_of_the_earlier_phase(self):
+        task_file = next(f for f in self.files if f["id"] == "hedtsk_visual_search")
+        var = next(v for v in task_file["variations"] if v["id"] == self.HYBRID)
+        self.assertNotIn("uses", var["phases"][0])
+        self.assertEqual(var["phases"][1]["uses"], {"what": "the targets memorized", "from": "perform_game_1", "number": 1})
+
+    def test_a_base_form_carries_the_line_too(self):
+        base = next(f for f in self.files if f["id"] == "hedtsk_think_no_think")["base_form"]
+        self.assertEqual(base["phases"][1]["uses"], {"what": "the pairs learned", "from": "perform_game_1", "number": 1})
+
+    def test_every_line_names_an_earlier_phase_of_its_form(self):
+        count = 0
+        for task_file in self.files:
+            for var in task_file["variations"]:
+                ids = [p["id"] for p in var["phases"]]
+                for number, phase in enumerate(var["phases"], 1):
+                    if "uses" in phase:
+                        count += 1
+                        self.assertLess(phase["uses"]["number"], number, var["id"])
+                        self.assertEqual(ids[phase["uses"]["number"] - 1], phase["uses"]["from"], var["id"])
+        self.assertGreater(count, 0)
+
+    def test_a_line_that_names_the_phase_itself_or_a_phase_the_form_does_not_have_is_a_problem(self):
+        for named in ("perform_game_2", "take_test_1"):
+            uses = {"perform_game_2": {"what": "the targets memorized", "from": named}}
+            problems = self.with_uses(self.HYBRID, uses).problems(self.tasks)
+            self.assertTrue(any("which is not an earlier phase of the form" in p for p in problems), problems)
+
+    def test_a_line_with_no_words_is_a_problem(self):
+        uses = {"perform_game_2": {"what": " ", "from": "perform_game_1"}}
+        problems = self.with_uses(self.HYBRID, uses).problems(self.tasks)
+        self.assertTrue(any("what 'perform_game_2' uses is not a line of words" in p for p in problems), problems)
 
 
 class TestActs(PhaseFormTestCase):

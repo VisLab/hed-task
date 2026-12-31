@@ -869,10 +869,10 @@
         }
       ],
       "catalog_match": {
-        "relation": "new_variant",
+        "relation": "variant",
         "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
-        "hedvar_id": "hedvar_rapid_serial_visual_presentation__rapid_scene_categorization",
-        "note": "The procedure is that of the catalog task: a rapid stream at one place with targets to detect. None of its named variations is this form. The nearest, Rapid Scene Categorization, asks after each stream whether a scene from a category was there; here a button is pressed for each target as it comes, and the comparisons are among the objects that are not targets. RSVP Image Triage (BCI) is as near: a stream of pictures with a few targets, but nothing is pressed. Visual Oddball of hedtsk_oddball asks for the same press for a rare shape but is not a rapid stream."
+        "hedvar_id": "hedvar_rapid_serial_visual_presentation__target_detection_rsvp",
+        "note": "The catalog variation Target Detection RSVP: a rapid stream at one place with a button press for each target as it comes. Here the targets are shapes (a square or a triangle) among object pictures, and the comparisons are among the objects that are not targets. Visual Oddball of hedtsk_oddball asks for the same press for a rare shape but is not a rapid stream."
       },
       "processes": [
         {

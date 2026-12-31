@@ -1,6 +1,6 @@
 # Tasks alphabetically
 
-All 101 tasks and 569 variations in name order, one sentence each. A
+All 101 tasks and 570 variations in name order, one sentence each. A
 variation links to its section on the page of its base task. [Tasks by base task](by_base_task.md)
 is the index of the base tasks alone, and [Tasks by family](tasks_by_family.md) groups the
 tasks by family.
@@ -657,6 +657,7 @@ tasks by family.
 ## T
 
 - [Take Questionnaire Task](hedtsk_take_questionnaire.md): The participant reads or hears a series of questionnaire items and records a response to each; which instrument is given is a parameter of the block, not a form.
+- <a href="hedtsk_rapid_serial_visual_presentation.html#variation-target-detection-rsvp">Target Detection RSVP</a>, variation of [Rapid Serial Visual Presentation Task](hedtsk_rapid_serial_visual_presentation.md): Pictures follow one another rapidly in a stream that may run for minutes.
 - <a href="hedtsk_oddball.html#variation-target-detection-oddball">Target-Detection Oddball</a>, variation of [Oddball Task](hedtsk_oddball.md): Items of one kind appear on most trials and items of another kind, differing in one feature such as pitch or shape, on a minority.
 - [Task Switching Task](hedtsk_task_switching.md): Classifying stimuli by a rule that changes from trial to trial; the costs of switching and of mixing rules index task-set reconfiguration.
 - <a href="hedtsk_task_switching.html#variation-task-switching-with-conflict">Task Switching with Conflict</a>, variation of [Task Switching Task](hedtsk_task_switching.md): The stimuli are built like Stroop or flanker items, so that a part of the stimulus that is irrelevant to the current task calls for the other response, and a cue says which task to do.

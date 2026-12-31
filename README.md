@@ -13,7 +13,7 @@ The site is published at **<https://www.hedtags.org/hed-task/>**.
 | Section                                                                                     | Description                                                                               |
 | ------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- |
 | [Introduction](https://www.hedtags.org/hed-task/introduction.html)                          | Why tasks are modeled, the two models in brief, the task catalog, identifiers             |
-| [The task model](https://www.hedtags.org/hed-task/task_model.html)                          | A task as a game: game type, rules, motivators, phases and facets, with worked examples   |
+| [The task game model](https://www.hedtags.org/hed-task/task_model.html)                     | A task as a game: game type, rules, motivators, phases and facets, with worked examples   |
 | [The cognitive process model](https://www.hedtags.org/hed-task/process_model.html)          | What a process is, categories, and what a task-process link claims                        |
 | [The modeling process](https://www.hedtags.org/hed-task/modeling_process.html)              | How a task is modeled step by step, and the template for a paper                          |
 | [How to use the task catalog](https://www.hedtags.org/hed-task/how_to_use_the_catalog.html) | Finding and reading a task page, comparing tasks, tagging a dataset, proposing a change   |
