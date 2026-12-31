@@ -168,6 +168,19 @@
             }
           ],
           "reasoning": "The paper does not give the instruction about the tones. It says they played in the background of a silent video and calls the task passive, and it says the paradigm copies Kappenman et al. (2021), where participants were told to ignore the tones. Either reading - told to ignore them or told nothing about them - is the value none."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "sequential standard tones (80 dBA, with p = 0.8) or deviant tones (70 dBA, with p = 0.2) were presented in pseudorandom order for 100 ms, with a jittered SOA of 450\u2013550 ms (rectangular distribution, average of 500 ms)."
+            }
+          ],
+          "reasoning": "Each tone is one item with its own onset, and a silent gap follows it."
         }
       },
       "answers": [],

@@ -237,6 +237,19 @@
             }
           ],
           "reasoning": "Nothing is asked of the participant during the block; ratings of the block come in a questionnaire afterwards."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
+            }
+          ],
+          "reasoning": "The meditation runs on through the 20-min session, and nothing in it marks a trial."
         }
       },
       "answers": [
@@ -576,24 +589,11 @@
           "reasoning": "No response is made, so no response device is used. The intercom carries spoken instructions from the experimenter; it is not a task device in the vocabulary's sense, and how the sound was played in the recording room is not stated."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Procedure",
-              "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Data processing and artifact rejection",
-              "quote": "For each subject and each of the 2 conditions meditation practice (MED) and instructed mind wandering (IMW), we applied a spectral decomposition to the continuous data of each channel."
-            }
-          ],
-          "reasoning": "Each block is one unbroken 20-minute recording with no trials, analysed as continuous data."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -1027,6 +1027,19 @@
             }
           ],
           "reasoning": "The participant is told to remember events over a period of life, with examples such as daily childhood life and travels, and not one event at a particular time and place; any memory of the right kind is accepted."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
+            }
+          ],
+          "reasoning": "The remembering runs on through the 20-min session, and nothing in it marks a trial."
         }
       },
       "answers": [
@@ -1302,24 +1315,11 @@
           "reasoning": "No response is made, so no response device is used. The intercom carries spoken instructions from the experimenter; it is not a task device in the vocabulary's sense, and how the sound was played in the recording room is not stated."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Procedure",
-              "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Data processing and artifact rejection",
-              "quote": "For each subject and each of the 2 conditions meditation practice (MED) and instructed mind wandering (IMW), we applied a spectral decomposition to the continuous data of each channel."
-            }
-          ],
-          "reasoning": "Each block is one unbroken 20-minute recording with no trials, analysed as continuous data."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

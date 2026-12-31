@@ -52,6 +52,7 @@ if str(_HERE) not in sys.path:
     sys.path.insert(0, str(_HERE))
 
 import dataset_records  # noqa: E402
+from game_defs import load_game_defs  # noqa: E402
 from generators.utils import load_json  # noqa: E402
 
 DATA_DIR = _HERE.parent / "data"
@@ -106,7 +107,7 @@ class Vocabulary:
     """
 
     def __init__(self, data_dir: Path) -> None:
-        games = load_json(data_dir / "task_game_defs.json")
+        games = load_game_defs(data_dir / "task_game_defs.json")
         self.game_types = {g["game_type"]: g for g in games["game_types"]}
         self.rules = {
             g["game_type"]: {r["rule"]: (r["default"], {v["value"] for v in r["values"]}) for r in g["rules"]}

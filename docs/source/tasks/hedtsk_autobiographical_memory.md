@@ -98,9 +98,9 @@ A smell, in a jar or on a strip, is presented, and the participant describes the
 
 ## Studies compared with this task
 
-- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 7 differences (draft model)
+- [Braboszcz et al. (2017)](../papers/braboszcz_2017_increased_gamma_brainwave.md), Instructed mind wandering block (IMW): new variant; 8 differences (draft model)
 - [Corriveau et al. (2023)](../papers/corriveau_2023_sustained_neural_representations.md), Cued recall of personally familiar people and places: new task, compared with the variant "Cue-Word Autobiographical Memory"; 5 differences (draft model)
-- [Wang et al. (2022)](../papers/wang_2022_test_retest_resting.md), Memory task: recalling the events of the day (dataset label memory): new variant of the variant "Cue-Word Autobiographical Memory"; 6 differences (draft model)
+- [Wang et al. (2022)](../papers/wang_2022_test_retest_resting.md), Memory task: recalling the events of the day (dataset label memory): new variant of the variant "Cue-Word Autobiographical Memory"; 7 differences (draft model)
 
 ## Key references
 

@@ -200,6 +200,24 @@
             }
           ],
           "reasoning": "Wins are always the same amount and the probabilities are fixed, so the job is to learn which arm pays most often. The paper fits a temperature parameter it reads as exploration, but the values do not have to be tracked as they change, which is what explore_vs_exploit means."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 1.2 Apparatus and procedure",
+              "quote": "Each trial began with the appearance of a white fixation cross presented against a black background (Fig. 1)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 1.2 Apparatus and procedure",
+              "quote": "Finally, another fixation cross appeared for 400–600 ms, followed by the feedback stimulus for 1000 ms."
+            }
+          ],
+          "reasoning": "Each pull of a slot machine is one trial, from its fixation cross to its feedback."
         }
       },
       "answers": [

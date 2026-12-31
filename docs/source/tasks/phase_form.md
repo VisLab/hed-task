@@ -2,7 +2,7 @@
 
 *The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
 
-The catalog holds 101 tasks and 569 variations. Each form is written as a
+The catalog holds 102 tasks and 570 variations. Each form is written as a
 list of phases: for each phase the game information (the game and its rules) and the
 additional information (what is presented, what the player responds with, how the phase
 is run).
@@ -18,8 +18,8 @@ is run).
 
 | Game | Tasks | Variations | One phase | Several phases | With gaps |
 |---|---|---|---|---|---|
-| [Respond under a rule](games/respond_to_rule.md) | 42 | 268 | 262 | 6 | 9 |
-| [Study, then be tested](games/study_then_test.md) | 19 | 110 | 51 | 59 | 41 |
+| [Respond under a rule](games/respond_to_rule.md) | 43 | 271 | 267 | 4 | 8 |
+| [Study, then be tested](games/study_then_test.md) | 19 | 108 | 49 | 59 | 37 |
 | [Recall from life](games/recall_from_life.md) | 1 | 5 | 5 | 0 | 0 |
 | [Choose for a payoff](games/choose_for_payoff.md) | 11 | 57 | 47 | 10 | 9 |
 | [Play an economic game](games/play_economic_game.md) | 4 | 28 | 26 | 2 | 2 |
@@ -38,7 +38,7 @@ is run).
 | [Hold a state](games/hold_state.md) | 1 | 2 | 2 | 0 | 0 |
 | [Monitor yourself](games/monitor_self.md) | 2 | 11 | 11 | 0 | 0 |
 | Be observed | 0 | 0 | 0 | 0 | 0 |
-| All games | 101 | 569 | 479 | 90 | 71 |
+| All games | 102 | 570 | 482 | 88 | 66 |
 
 ```{toctree}
 :hidden:

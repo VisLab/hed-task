@@ -189,6 +189,19 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "Nothing is sent from one player to the other; the outcome follows from the two moves alone. As in the catalog's Prisoner's Dilemma, which also sends nothing, the default none is taken."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment",
+              "quote": "Each game consisted of three phases: Decision (2s), Response (2s) and Feedback (1s)"
+            }
+          ],
+          "reasoning": "Each game is one trial of 5 s, from the decision to its feedback."
         }
       },
       "answers": [

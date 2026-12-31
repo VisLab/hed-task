@@ -2932,7 +2932,21 @@
         ],
         "reasoning": "The participant is asked to look at the fixation cross and has nothing to answer or report; keeping the eyes on the cross is the whole job, which is Hold a state."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1: Resting-state",
+              "quote": "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."
+            }
+          ],
+          "reasoning": "The paper divides the rest into trials of a 7-s cross and a 1-s blank screen, and the blank marks the end of each one."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {

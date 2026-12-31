@@ -129,7 +129,21 @@
         ],
         "reasoning": "The recording is clinical bedside monitoring in which the patient sleeps; the study gave no task before or after sleep, delivered no stimulus and gave no instruction to keep a state, and the slow-wave sleep epoch was picked from the record afterwards by visual inspection. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Extraoperative video-iEEG",
+              "quote": "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz"
+            }
+          ],
+          "reasoning": "The patient sleeps while the recording runs on, and nothing marks a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -227,24 +241,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Extraoperative video-iEEG",
-              "quote": "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Identification of slow-wave sleep",
-              "quote": "and analyzed the earliest available, artifact-free, 20 min slow-wave sleep iEEG epochs that were at least 2 ho apart from ictal events"
-            }
-          ],
-          "reasoning": "The iEEG is recorded without break for days and the analysed 20 minutes are one continuous epoch with no trials; the 30-second epochs are units of the sleep check, not trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

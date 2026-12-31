@@ -183,6 +183,19 @@
             }
           ],
           "reasoning": "The gesture to make is shown as a movement in the video and copied, with verbal instructions from the research assistant; it is not named by a symbol or chosen by the participant."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
+            }
+          ],
+          "reasoning": "The participant follows a video of movements through a stage of about a minute, and nothing marks where one gesture ends and the next starts."
         }
       },
       "answers": [],
@@ -331,7 +344,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "inferred",
@@ -899,6 +911,19 @@
             }
           ],
           "reasoning": "The movements are freeform and unprompted: the participant chooses them."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "Stages lasted 45 to 60s, while freeform stages lasted 60 to 120s."
+            }
+          ],
+          "reasoning": "The participant moves the hands freely for 60 to 120 s, and nothing marks a trial."
         }
       },
       "answers": [],
@@ -1041,7 +1066,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "inferred",

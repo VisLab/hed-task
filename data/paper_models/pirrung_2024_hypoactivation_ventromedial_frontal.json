@@ -258,6 +258,24 @@
             }
           ],
           "reasoning": "The options differ only in how often they are followed by correct feedback; the feedback has no amounts and nothing else is traded."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "All training trials began with a fixation cross displayed for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "2.2 Procedure",
+              "quote": "The stimuli then appeared for a maximum of 4000 ms, and disappeared immediately after the choice was made."
+            }
+          ],
+          "reasoning": "Each pair of characters is one trial that ends with the choice and its feedback; the test phase runs in trials as well, without the feedback."
         }
       },
       "answers": [

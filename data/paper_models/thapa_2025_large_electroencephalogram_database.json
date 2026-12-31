@@ -167,6 +167,24 @@
             }
           ],
           "reasoning": "The participant freely picks one of the four cups, with no cue and no payoff."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "Each trial starts with a 'start' audio cue and ends with an 'end' audio cue, and lasts a total of 12 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm",
+              "quote": "A 7-second break starts with the 'end' cue and ends with the next 'start' cue for the next trial, and the sequence continues until the run ends."
+            }
+          ],
+          "reasoning": "Each reach is one trial, which opens with a start sound and closes with an end sound."
         }
       },
       "answers": [],

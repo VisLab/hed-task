@@ -123,7 +123,21 @@
         ],
         "reasoning": "The patients undergo the standard monitoring of an epilepsy monitoring unit, a ward recording; the paper describes no instruction to keep a state and no stimulus, and the events of interest, the seizures, take their own course and are labelled afterwards by clinicians from the video and the scalp EEG. That is Be observed, the reading agreed for a ward recording with no instruction, rather than Hold a state, which needs an instructed state."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Dataset Content",
+              "quote": "with a total of 2850 recordings with an average duration of 4 hours per recording (most recordings are sequential from 24 hour recording sessions)."
+            }
+          ],
+          "reasoning": "The monitoring runs on for hours with nothing presented, so nothing marks a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -246,19 +260,11 @@
           "reasoning": "The patient makes no responses. Two devices record what the patient does: the accelerometers and gyroscopes in the wearable modules, which record body movement (motion_capture), and the video camera of video-EEG, whose film is what the clinicians label the seizures from. No value names a camera that films the participant for later scoring, so the facet is nearest; the proposed value is in not_in_vocabulary. The EEG, ECG and EMG electrodes are the recording, not devices of the task."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Dataset Content",
-              "quote": "with a total of 2850 recordings with an average duration of 4 hours per recording (most recordings are sequential from 24 hour recording sessions)."
-            }
-          ],
-          "reasoning": "There are no trials: the recording runs continuously for hours, cut into files of about 4 hours."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

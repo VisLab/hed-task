@@ -914,6 +914,24 @@
             }
           ],
           "reasoning": "Cued by a shape, the participant picks the first, second and third picture of its path, each from four alternatives drawn from the same position of the other paths."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "In each structure learning trial, after a planning period, participants made a choice between two shape options (shown randomly on the left and right of the screen). After this selection, the three following states in the path associated with that shape were presented sequentially."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Structure Learning Session 1",
+              "quote": "On a memory test trial, a single shape was presented on the left or right side of the screen. After the participant selected the shape, they were presented with four potential stimuli from the first state of each of the four paths. Participants selected the stimulus that came next using the 1 to 4 buttons. After framing the selected stimulus in blue for 0.25 s, this probe structure was repeated for the second and third states in the path."
+            }
+          ],
+          "reasoning": "Each choice of a shape with the three pictures of its path is one trial, and each test of a path is one trial as well."
         }
       },
       "answers": [
@@ -1781,6 +1799,24 @@
             }
           ],
           "reasoning": "The points of each path drift, so the player must keep tracking them and weigh trying the other path against staying with the better known one."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Session 1 Behavioral Procedure, Instructions",
+              "quote": "the real experiment would have two independent worlds, each with the same structure. Trials would start with a pair of shapes from one of the two worlds at random."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "After the disappearance of a central cross, participants entered their response. Participants then sequentially viewed the state images corresponding to the chosen path. Finally, participants received reward feedback (0 to 9 points), the amount of which drifted across trials."
+            }
+          ],
+          "reasoning": "Each choice of a shape, with the pictures of its path and its reward points, is one trial."
         }
       },
       "answers": [

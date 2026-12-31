@@ -15,6 +15,7 @@
 | [Causal Learning Task](../tasks/hedtsk_causal_learning.md) | `none` | - | No causal or contingency learning entry |
 | [Change Detection Task](../tasks/hedtsk_change_detection.md) | `exact` | [Change Detection Task](https://www.cognitiveatlas.org/task/id/trm_5154906cbead5) | - |
 | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | `exact` | [contextual cueing task](https://www.cognitiveatlas.org/task/id/trm_4f24492504ca0) | - |
+| [Continuous Recognition Task](../tasks/hedtsk_continuous_recognition.md) | `exact` | [continuous recognition paradigm](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499c7) | Was a variation of the Recognition Memory Task until 2026-12-31 |
 | [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md) | `exact` | [Iowa Gambling Task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949ae5) | - |
 | [Delay Discounting Task](../tasks/hedtsk_delay_discounting.md) | `exact` | [temporal discounting task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949e98) | Atlas name is temporal discounting task, alias delay discounting |
 | [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md) | `exact` | [delayed match to sample task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499e3) | - |

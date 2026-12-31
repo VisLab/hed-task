@@ -20,8 +20,8 @@ them as an example; "one task only" marks a term that the page of a single task 
 
 | Game type | Name | What the player does | Boundary | In use |
 |---|---|---|---|---|
-| <span id="game-respond-to-rule"></span>`respond_to_rule` | Respond under a rule | A stimulus appears; the player applies a rule they were given and responds. | The answer depends only on the stimulus in front of the player and the rule, not on material studied earlier. | 47 tasks, 278 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
-| <span id="game-study-then-test"></span>`study_then_test` | Study, then be tested | The player takes material in, holds it over an interval, then shows what they kept. | There is material to keep and a later test of it, even when the interval is a second. | 20 tasks, 111 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
+| <span id="game-respond-to-rule"></span>`respond_to_rule` | Respond under a rule | A stimulus appears; the player applies a rule they were given and responds. | The answer depends only on the stimulus in front of the player and the rule, not on material studied earlier. | 48 tasks, 281 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
+| <span id="game-study-then-test"></span>`study_then_test` | Study, then be tested | The player takes material in, holds it over an interval, then shows what they kept. | There is material to keep and a later test of it, even when the interval is a second. | 20 tasks, 109 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
 | <span id="game-recall-from-life"></span>`recall_from_life` | Recall from life | The player is given a cue and asked to remember an event or a fact from their own life; what they recall is described and scored, or held in mind while the recording runs. | The player remembers something from their own life, not something the experimenter gave them to learn. If the experimenter presented the material, even days earlier, the game is Study, then be tested. The answer is about the past; if the player is asked how they are right now, the game is Assess your own state. The player is asked to remember, not to imagine; if the player is asked to picture a future event or a fictitious one, the game is Imagine performing an action. | 1 task, 5 variations; one task only; e.g. <a href="hedtsk_autobiographical_memory.html#variation-cue-word-autobiographical-memory">Cue-Word Autobiographical Memory</a> |
 | <span id="game-choose-for-payoff"></span>`choose_for_payoff` | Choose for a payoff | The player picks an option, sees what it pays or whether it was right, and picks again. | No option is correct by instruction; the options differ in what they pay. | 12 tasks, 58 variations; e.g. <a href="hedtsk_balloon_analog_risk.html#variation-standard-bart">Standard BART</a> |
 | <span id="game-play-economic-game"></span>`play_economic_game` | Play an economic game | Each player makes a move, and the moves set what each player gets. | The other player, real or said to be real, has an outcome of their own at stake; a player who cannot answer the move, as the receiver in the Dictator Game, still has one. What is at stake may be money, points or a bare win. If the players settle one shared result and no player has an outcome of their own, the game is Decide together. What is measured is the move a player chooses. A contest of skill, where the better performance wins, is its ordinary game with its motivators, not this game, even when the opponents act on each other. | 5 tasks, 29 variations; e.g. <a href="hedtsk_dictator_game.html#variation-anonymous-one-shot-dictator-game">Anonymous One-Shot Dictator Game</a> |
@@ -44,7 +44,7 @@ them as an example; "one task only" marks a term that the page of a single task 
 ## Game rules
 
 Each game type has its own rules. A rule a task does not state takes its default; a
-task states a rule only to give another answer. 4 game types have no rules: Find the way, Assess your own state, Hold a state, Be observed.
+task states a rule only to give another answer. 1 rule is asked of every game type and listed last, under "Every game type". 4 game types have no rules of their own: Find the way, Assess your own state, Hold a state, Be observed.
 
 ### Respond under a rule
 
@@ -81,14 +81,14 @@ Rules of the game type `respond_to_rule`.
 | Value | Definition | In use |
 |---|---|---|
 | <span id="rule-respond-to-rule-reference-none"></span>`none` | The response depends on the present stimulus alone. | not on a task page |
-| <span id="rule-respond-to-rule-reference-held-in-mind"></span>`held_in_mind` | The stimulus is compared with something the player keeps in memory, such as the item n steps back. | 8 tasks, 22 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-memory-guided-anti-saccade">Memory-Guided Anti-Saccade</a> |
+| <span id="rule-respond-to-rule-reference-held-in-mind"></span>`held_in_mind` | The stimulus is compared with something the player keeps in memory, such as the item n steps back. | 9 tasks, 24 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-memory-guided-anti-saccade">Memory-Guided Anti-Saccade</a> |
 
 <span id="rule-respond-to-rule-response-demand"></span>**Must the player ever hold back?** Rule `response_demand`, default `always_respond`.
 
 | Value | Definition | In use |
 |---|---|---|
 | <span id="rule-respond-to-rule-response-demand-always-respond"></span>`always_respond` | The player responds on every trial. | not on a task page |
-| <span id="rule-respond-to-rule-response-demand-withhold-on-some"></span>`withhold_on_some` | The player makes no response on some trials (no-go trials). | 8 tasks, 44 variations; e.g. <a href="hedtsk_eriksen_flanker.html#variation-combined-flanker-go-no-go">Combined Flanker + Go/No-Go</a> |
+| <span id="rule-respond-to-rule-response-demand-withhold-on-some"></span>`withhold_on_some` | The player responds to some items and makes no response to the others: go and no-go trials, or a press at each target of a stream. | 9 tasks, 45 variations; e.g. <a href="hedtsk_eriksen_flanker.html#variation-combined-flanker-go-no-go">Combined Flanker + Go/No-Go</a> |
 | <span id="rule-respond-to-rule-response-demand-cancel-on-signal"></span>`cancel_on_signal` | The player stops a response already under way when a signal comes. | 1 task, 6 variations; one task only; e.g. <a href="hedtsk_stop_signal.html#variation-staircase-stop-signal">Staircase Stop-Signal</a> |
 | <span id="rule-respond-to-rule-response-demand-covert-response"></span>`covert_response` | The player makes no overt response to any single item: the items are counted silently or only attended, and a report, if any, comes once after the stream or block. Withholding a press on no-go trials while pressing on go trials is `withhold_on_some`. | 2 tasks, 2 variations; e.g. <a href="hedtsk_oddball.html#variation-active-counting-vs-button-press-response">Active Counting vs. Button-Press Response</a> |
 | <span id="rule-respond-to-rule-response-demand-respond-opposite"></span>`respond_opposite` | The player responds away from the stimulus, such as looking to the side opposite it. | 1 task, 6 variations; one task only; e.g. <a href="hedtsk_anti_saccade.html#variation-dot-anti-saccade">Dot Anti-Saccade</a> |
@@ -98,8 +98,8 @@ Rules of the game type `respond_to_rule`.
 | Value | Definition | In use |
 |---|---|---|
 | <span id="rule-respond-to-rule-rule-asks-classify"></span>`classify` | Say which category or feature the stimulus has. | 23 tasks, 124 variations; e.g. <a href="hedtsk_attention_network.html#variation-arrow-ant">Arrow ANT</a> |
-| <span id="rule-respond-to-rule-rule-asks-detect"></span>`detect` | Say whether a target is there. | 11 tasks, 53 variations; e.g. <a href="hedtsk_biological_motion_perception.html#variation-detection-in-noise">Detection in Noise</a> |
-| <span id="rule-respond-to-rule-rule-asks-compare"></span>`compare` | Say whether the stimulus matches a reference or an earlier item. | 6 tasks, 18 variations; e.g. <a href="hedtsk_face_processing.html#variation-expression-matching">Expression Matching</a> |
+| <span id="rule-respond-to-rule-rule-asks-detect"></span>`detect` | Say whether a target is there. | 11 tasks, 54 variations; e.g. <a href="hedtsk_biological_motion_perception.html#variation-detection-in-noise">Detection in Noise</a> |
+| <span id="rule-respond-to-rule-rule-asks-compare"></span>`compare` | Say whether the stimulus matches a reference or an earlier item. | 7 tasks, 20 variations; e.g. <a href="hedtsk_face_processing.html#variation-expression-matching">Expression Matching</a> |
 | <span id="rule-respond-to-rule-rule-asks-localize"></span>`localize` | Say where the stimulus is. | 6 tasks, 20 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-dot-anti-saccade">Dot Anti-Saccade</a> |
 | <span id="rule-respond-to-rule-rule-asks-generate"></span>`generate` | Produce an associated item, such as a verb for a noun. | 3 tasks, 14 variations; e.g. <a href="hedtsk_symbol_substitution.html#variation-digit-to-symbol-substitution">Digit-to-Symbol Substitution</a> |
 | <span id="rule-respond-to-rule-rule-asks-identify"></span>`identify` | Say which one the stimulus is, by name. | 8 tasks, 18 variations; e.g. <a href="hedtsk_biological_motion_perception.html#variation-action-recognition">Action Recognition</a> |
@@ -125,21 +125,13 @@ Rules of the game type `respond_to_rule`.
 | <span id="rule-respond-to-rule-rule-stability-shifts-unsignalled"></span>`shifts_unsignalled` | The rule changes without warning and the player finds out from feedback. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_go_no_go.html#variation-reversal-go-no-go">Reversal Go/No-Go</a> |
 | <span id="rule-respond-to-rule-rule-stability-switches-on-cue"></span>`switches_on_cue` | The rule changes from one trial to the next, or within a trial, and the player knows which rule applies: from a cue, from a known order, or by the player's own choice. Out: a rule that is the same for a whole block, which is `changes_by_block`; a change the player must find out from feedback, which is `shifts_unsignalled`. | 6 tasks, 14 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-interleaved-pro-anti-saccade">Interleaved Pro/Anti-Saccade</a> |
 
-<span id="rule-respond-to-rule-temporal-structure"></span>**How is play laid out in time?** Rule `temporal_structure`, default `discrete_trials`.
-
-| Value | Definition | In use |
-|---|---|---|
-| <span id="rule-respond-to-rule-temporal-structure-discrete-trials"></span>`discrete_trials` | One trial at a time, each with its own start and end, whether or not there is a pause between them. | not on a task page |
-| <span id="rule-respond-to-rule-temporal-structure-continuous"></span>`continuous` | The stimulus runs continuously with no trial boundaries (tracking, drawing through a display). | 5 tasks, 11 variations; e.g. <a href="hedtsk_symbol_substitution.html#variation-digit-to-symbol-substitution">Digit-to-Symbol Substitution</a> |
-| <span id="rule-respond-to-rule-temporal-structure-rapid-stream"></span>`rapid_stream` | Items follow one another rapidly, at one place or several, faster than one response per item. | 1 task, 9 variations; one task only; e.g. <a href="hedtsk_rapid_serial_visual_presentation.html#variation-dual-target-rsvp">Dual-Target RSVP</a> |
-
 <span id="rule-respond-to-rule-target-stimulus-rate"></span>**How often does the target stimulus, the stimulus that calls for the main response, occur?** Rule `target_stimulus_rate`, default `frequent`.
 
 | Value | Definition | In use |
 |---|---|---|
 | <span id="rule-respond-to-rule-target-stimulus-rate-frequent"></span>`frequent` | The target stimulus occurs on most or all trials, or makes up most of a stream. | not on a task page |
 | <span id="rule-respond-to-rule-target-stimulus-rate-balanced"></span>`balanced` | The target stimulus occurs on roughly half of the trials or events: neither the usual case nor the exception. | not on a task page |
-| <span id="rule-respond-to-rule-target-stimulus-rate-rare"></span>`rare` | The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance). | 4 tasks, 33 variations; e.g. <a href="hedtsk_face_processing.html#variation-face-localizer">Face Localizer</a> |
+| <span id="rule-respond-to-rule-target-stimulus-rate-rare"></span>`rare` | The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance). | 4 tasks, 34 variations; e.g. <a href="hedtsk_face_processing.html#variation-face-localizer">Face Localizer</a> |
 
 ### Study, then be tested
 
@@ -149,7 +141,7 @@ Rules of the game type `study_then_test`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="rule-study-then-test-cycles-one"></span>`one` | Each set of material is studied once, however many sets there are. It may be tested more than once without being studied again, as in a final recall of all the lists of a session. | 12 tasks, 51 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-sequential-agl">Sequential AGL</a> |
+| <span id="rule-study-then-test-cycles-one"></span>`one` | Each set of material is studied once, however many sets there are. It may be tested more than once without being studied again, as in a final recall of all the lists of a session. | 11 tasks, 49 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-sequential-agl">Sequential AGL</a> |
 | <span id="rule-study-then-test-cycles-learn-to-criterion"></span>`learn_to_criterion` | Study and test repeat until the player reaches a set level of performance. | 2 tasks, 5 variations; e.g. <a href="hedtsk_memory_span.html#variation-supra-span-lists">Supra-Span Lists</a> |
 | <span id="rule-study-then-test-cycles-repeated-lists"></span>`repeated_lists` | The same material is studied and tested again over several rounds. | 2 tasks, 6 variations; e.g. <a href="hedtsk_free_recall.html#variation-ravlt">RAVLT</a> |
 
@@ -157,7 +149,7 @@ Rules of the game type `study_then_test`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="rule-study-then-test-interval-filler-nothing"></span>`nothing` | The interval between study and test is unfilled. | 18 tasks, 96 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
+| <span id="rule-study-then-test-interval-filler-nothing"></span>`nothing` | The interval between study and test is unfilled. | 18 tasks, 94 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
 | <span id="rule-study-then-test-interval-filler-distraction"></span>`distraction` | An unrelated job fills the interval. | 4 tasks, 8 variations; e.g. <a href="hedtsk_delayed_match_to_sample.html#variation-dmts-with-distraction-during-delay">DMTS with Distraction During Delay</a> |
 | <span id="rule-study-then-test-interval-filler-interference-list"></span>`interference_list` | Another list to learn fills the interval. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_sternberg_item_recognition.html#variation-sternberg-with-delay-distractors">Sternberg with Delay Distractors</a> |
 | <span id="rule-study-then-test-interval-filler-sleep"></span>`sleep` | The participant sleeps during the interval between study and test. | not on a task page |
@@ -167,14 +159,14 @@ Rules of the game type `study_then_test`.
 | Value | Definition | In use |
 |---|---|---|
 | <span id="rule-study-then-test-study-and-test-separate"></span>`separate` | Study comes first and the test follows. | 11 tasks, 55 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-sequential-agl">Sequential AGL</a> |
-| <span id="rule-study-then-test-study-and-test-merged"></span>`merged` | Each item is both a test of earlier items and new material to keep (continuous recognition). | 1 task, 2 variations; one task only; e.g. <a href="hedtsk_recognition_memory.html#variation-continuous-recognition">Continuous Recognition</a> |
+| <span id="rule-study-then-test-study-and-test-merged"></span>`merged` | Each item is both a test of earlier items and new material to keep (continuous recognition). | not on a task page |
 
 <span id="rule-study-then-test-retention-interval"></span>**How long is it held?** Rule `retention_interval`, default `minutes`.
 
 | Value | Definition | In use |
 |---|---|---|
 | <span id="rule-study-then-test-retention-interval-minutes"></span>`minutes` | The material is held for minutes. | 11 tasks, 57 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
-| <span id="rule-study-then-test-retention-interval-seconds"></span>`seconds` | The material is held for seconds. | 10 tasks, 51 variations; e.g. <a href="hedtsk_change_detection.html#variation-color-square-change-detection">Color Square Change Detection</a> |
+| <span id="rule-study-then-test-retention-interval-seconds"></span>`seconds` | The material is held for seconds. | 9 tasks, 49 variations; e.g. <a href="hedtsk_change_detection.html#variation-color-square-change-detection">Color Square Change Detection</a> |
 | <span id="rule-study-then-test-retention-interval-hours-or-days"></span>`hours_or_days` | The material is held for hours or days. | 3 tasks, 4 variations; e.g. <a href="hedtsk_recognition_memory.html#variation-short-delay-vs-long-delay-mst">Short-Delay vs. Long-Delay MST</a> |
 
 <span id="rule-study-then-test-studied-material"></span>**What is studied?** Rule `studied_material`, default `items`.
@@ -192,7 +184,7 @@ Rules of the game type `study_then_test`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="rule-study-then-test-study-instruction-remember-all"></span>`remember_all` | The player is told to remember everything presented. | 19 tasks, 89 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-sequential-agl">Sequential AGL</a> |
+| <span id="rule-study-then-test-study-instruction-remember-all"></span>`remember_all` | The player is told to remember everything presented. | 19 tasks, 87 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-sequential-agl">Sequential AGL</a> |
 | <span id="rule-study-then-test-study-instruction-remember-or-forget-by-cue"></span>`remember_or_forget_by_cue` | A cue after each item or list says whether to remember it or forget it. | 1 task, 7 variations; one task only; e.g. <a href="hedtsk_directed_forgetting.html#variation-item-method-directed-forgetting">Item-Method Directed Forgetting</a> |
 | <span id="rule-study-then-test-study-instruction-remember-cued-subset"></span>`remember_cued_subset` | A cue given before or with the material says which part of the material to take in and remember - by place, by a feature or by source - and the rest is to be ignored. A cue after an item that says whether to remember or forget that item is `remember_or_forget_by_cue`. | 2 tasks, 2 variations; e.g. <a href="hedtsk_change_detection.html#variation-change-detection-with-filtering">Change Detection with Filtering</a> |
 
@@ -208,16 +200,17 @@ Rules of the game type `study_then_test`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="rule-study-then-test-test-form-cued-recall"></span>`cued_recall` | Recall given a cue, such as one member of a studied pair. | 9 tasks, 30 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
+| <span id="rule-study-then-test-test-form-cued-recall"></span>`cued_recall` | Recall given a cue, such as one member of a studied pair. | 8 tasks, 24 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-sequential-agl">Sequential AGL</a> |
 | <span id="rule-study-then-test-test-form-forced-choice"></span>`forced_choice` | Pick the studied item from a set of alternatives. | 4 tasks, 14 variations; e.g. <a href="hedtsk_delayed_match_to_sample.html#variation-picture-dmts">Picture DMTS</a> |
 | <span id="rule-study-then-test-test-form-free-recall"></span>`free_recall` | Recall as much as possible, in any order. | 3 tasks, 16 variations; e.g. <a href="hedtsk_directed_forgetting.html#variation-item-method-directed-forgetting">Item-Method Directed Forgetting</a> |
 | <span id="rule-study-then-test-test-form-serial-recall"></span>`serial_recall` | Recall in the order of presentation. | 2 tasks, 18 variations; e.g. <a href="hedtsk_memory_span.html#variation-spoken-digit-span">Spoken Digit Span</a> |
-| <span id="rule-study-then-test-test-form-old-new"></span>`old_new` | Say whether each item was studied. | 5 tasks, 20 variations; e.g. <a href="hedtsk_directed_forgetting.html#variation-recognition-vs-recall-test">Recognition vs. Recall Test</a> |
+| <span id="rule-study-then-test-test-form-old-new"></span>`old_new` | Say whether each item was studied. | 5 tasks, 18 variations; e.g. <a href="hedtsk_directed_forgetting.html#variation-recognition-vs-recall-test">Recognition vs. Recall Test</a> |
 | <span id="rule-study-then-test-test-form-old-new-remember-know"></span>`old_new_remember_know` | Say whether each item was studied and, if so, whether it is remembered or only known. | 1 task, 3 variations; one task only; e.g. <a href="hedtsk_remember_know.html#variation-word-remember-know">Word Remember/Know</a> |
 | <span id="rule-study-then-test-test-form-same-changed"></span>`same_changed` | Say whether a display is the same as the one studied or has changed. | 1 task, 3 variations; one task only; e.g. <a href="hedtsk_change_detection.html#variation-color-square-change-detection">Color Square Change Detection</a> |
 | <span id="rule-study-then-test-test-form-source-attribution"></span>`source_attribution` | Say where or how each item was studied. | 3 tasks, 8 variations; e.g. <a href="hedtsk_directed_forgetting.html#variation-directed-forgetting-with-source-memory">Directed Forgetting with Source Memory</a> |
 | <span id="rule-study-then-test-test-form-content-question"></span>`content_question` | Answer a question about the content of the material: what happened, what was said, who did what. The answer may be open, yes or no, or picked from alternatives. Picking the studied item from a set is `forced_choice`, and saying whether an item was studied is `old_new`. | 1 task, 5 variations; one task only; e.g. <a href="hedtsk_language_comprehension.html#variation-garden-path-reading">Garden-Path Reading</a> |
 | <span id="rule-study-then-test-test-form-externalized-free-recall"></span>`externalized_free_recall` | Free recall in which the player says every word that comes to mind, including words the player believes to be wrong. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_free_recall.html#variation-externalized-free-recall">Externalized Free Recall</a> |
+| <span id="rule-study-then-test-test-form-apply-learning"></span>`apply_learning` | The test asks for a judgment, a rating or a new item that follows from what was learned, not for the studied material itself. | 2 tasks, 6 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
 
 ### Recall from life
 
@@ -614,6 +607,18 @@ Rules of the game type `monitor_self`.
 | <span id="rule-monitor-self-answer-asked-compare-with-outside-signal"></span>`compare_with_outside_signal` | The player says whether an outside signal, such as a tone, is in time with the signal of their own body. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-discrimination-whitehead">Heartbeat Discrimination (Whitehead)</a> |
 | <span id="rule-monitor-self-answer-asked-detect-change"></span>`detect_change` | The player says whether a change in the signal took place, such as breathing made harder. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_interoceptive_detection.html#variation-respiratory-interoception-variant">Respiratory Interoception Variant</a> |
 
+### Every game type
+
+Rules that every game type has.
+
+<span id="rule-every-game-temporal-structure"></span>**How is play laid out in time?** Rule `temporal_structure`, default `discrete_trials`.
+
+| Value | Definition | In use |
+|---|---|---|
+| <span id="rule-every-game-temporal-structure-discrete-trials"></span>`discrete_trials` | Play is a series of trials. A trial is a unit that comes again and again, such as cue, stimulus, response, feedback and the rest that follows; the rest belongs to the trial before it. A trial may be long and may hold steady play: twenty seconds of clenching the hand followed by twenty seconds of rest is one trial. A stimulus followed by one long response is one trial as well, also when it is given only once: a letter is named and the player says words beginning with it for a minute. It makes no difference whether there is a pause between trials. | not on a task page |
+| <span id="rule-every-game-temporal-structure-continuous"></span>`continuous` | Play runs on, nothing marks the start or the end of a trial, and nothing is given to be answered at a set moment: one rest recording, one film, one drive, a display that never stops in which events come to respond to. A block of steady play that alternates with rest is `discrete_trials`, and so is one stimulus with one long response. | 7 tasks, 18 variations; e.g. <a href="hedtsk_go_no_go.html#variation-gradual-onset-cpt-gradcpt">Gradual-Onset CPT (gradCPT)</a> |
+| <span id="rule-every-game-temporal-structure-rapid-stream"></span>`rapid_stream` | Items follow one another rapidly, at one place or several, faster than one response per item. | 1 task, 10 variations; one task only; e.g. <a href="hedtsk_rapid_serial_visual_presentation.html#variation-dual-target-rsvp">Dual-Target RSVP</a> |
+
 ## Game motivators
 
 Why the player tries. Every task answers the first question; the others are answered where they apply.
@@ -622,7 +627,7 @@ Why the player tries. Every task answers the first question; the others are answ
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="motivator-incentive-instructions-only"></span>`instructions_only` | The player tries because they were asked to; nothing is won or lost. Being told whether a response was right is feedback, not an outcome to play for. | 81 tasks, 448 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+| <span id="motivator-incentive-instructions-only"></span>`instructions_only` | The player tries because they were asked to; nothing is won or lost. Being told whether a response was right is feedback, not an outcome to play for. | 82 tasks, 449 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
 | <span id="motivator-incentive-outcome"></span>`outcome` | Something is gained, lost or delivered in the game. The other motivator answers say how it is earned, what it is and whether it is real. | 20 tasks, 95 variations; e.g. <a href="hedtsk_balloon_analog_risk.html#variation-standard-bart">Standard BART</a> |
 | <span id="motivator-incentive-instructed-emphasis"></span>`instructed_emphasis` | The instruction puts one of speed or accuracy first. The ordinary 'as fast and as accurately as you can' is `instructions_only`. | 5 tasks, 24 variations; e.g. <a href="hedtsk_symbol_substitution.html#variation-digit-to-symbol-substitution">Digit-to-Symbol Substitution</a> |
 | <span id="motivator-incentive-nothing-asked"></span>`nothing_asked` | Nothing is asked of the player, so there is nothing to try for: a patient monitored on a ward, a sleeper, a person who receives stimulation with no task. Being told to lie still or to go to sleep does not make it `instructions_only`. | 1 task, 3 variations; one task only; e.g. <a href="hedtsk_unexpected_event.html#variation-object-persistence">Object Persistence</a> |
@@ -665,10 +670,28 @@ Why the player tries. Every task answers the first question; the others are answ
 
 ## Game phases
 
-Named parts of a game beyond the structure its game type already has, which a study
-reports separately. A task with no such part names no phase.
+The task pages write each form of a task as a list of phases, in order. The names and the
+definitions are provisional (2026-12-30) and may change. The column "Stored as" gives the
+older names under which the stored records hold a phase.
 
-| Phase | Definition | In use |
+<span id="working-phase"></span>**Which stretch of the session is this? A phase is a stretch of a session that has many trials in it or extends for some time. A short rest between trials is not a phase.** Key `phase`.
+
+| Phase | Stored as | Definition | In use |
+|---|---|---|---|
+| <span id="working-phase-perform-game"></span>`perform_game` | <a href="#phase-acquisition">`acquisition`</a> | A phase in which the player plays the game of the task, or learns what a later phase calls on: studies material, practices, or is shown how things go together. The goal of the phase says which. The only phase of most tasks. | 102 tasks, 567 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+| <span id="working-phase-update-expectation"></span>`update_expectation` | <a href="#phase-extinction">`extinction`</a>, <a href="#phase-devaluation">`devaluation`</a> | After a relationship has been learned, something about it is made different, and the player comes to expect something else. | 3 tasks, 11 variations; e.g. <a href="hedtsk_instrumental_conditioning.html#variation-devaluation-paradigm">Devaluation Paradigm</a> |
+| <span id="working-phase-hold-in-memory"></span>`hold_in_memory` | - | In any game: the player keeps what was learned in an earlier phase until a later phase asks for it. The stretch may be empty or filled with something else to do, and it need not have trials. | 11 tasks, 55 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
+| <span id="working-phase-take-test"></span>`take_test` | <a href="#phase-test">`test`</a>, <a href="#phase-transfer">`transfer`</a> | What was learned or kept in an earlier phase, or what the player knew before the session, is called on, and nothing new is to be learned: the player answers from it, or the player's reaction to it is recorded. | 20 tasks, 75 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
+| <span id="working-phase-perform-for-calibration"></span>`perform_for_calibration` | <a href="#phase-calibration">`calibration`</a> | A phase played without the system acting on the player's recorded signals; the recording is used to set up a decoder or other system for the phase that follows. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_motor_imagery.html#variation-with-neurofeedback">With Neurofeedback</a> |
+| <span id="working-phase-control-by-own-signals"></span>`control_by_own_signals` | <a href="#phase-closed-loop-use">`closed_loop_use`</a> | A phase in which a system acts on the player's recorded signals as they are produced and shows the player the result. | 1 task, 2 variations; one task only; e.g. <a href="hedtsk_motor_imagery.html#variation-with-neurofeedback">With Neurofeedback</a> |
+
+### Phase names of the stored records
+
+The stored records and the task models of papers name a phase by an older name: a named
+part of a game beyond the structure its game type already has, which a study reports
+separately. A task page shows each under the phase named beside it.
+
+| Stored name | Definition | In use |
 |---|---|---|
 | <span id="phase-acquisition"></span>`acquisition` | The phase in which a relation is first learned. | shown as <a href="#working-phase-perform-game">perform_game</a> |
 | <span id="phase-extinction"></span>`extinction` | The learned relation is no longer in force: the cue comes without its outcome. | shown as <a href="#working-phase-update-expectation">update_expectation</a> |
@@ -692,7 +715,7 @@ Which sense the stimulus reaches. One value per sense. A task that presents in t
 
 | Value | Definition | HED tags | In use |
 |---|---|---|---|
-| <span id="facet-stimulus-modality-visual"></span>`visual` | Seen with the eyes. | `Visual-presentation` Exact tag. | 99 tasks, 495 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+| <span id="facet-stimulus-modality-visual"></span>`visual` | Seen with the eyes. | `Visual-presentation` Exact tag. | 100 tasks, 496 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
 | <span id="facet-stimulus-modality-auditory"></span>`auditory` | Heard with the ears. | `Auditory-presentation` Exact tag. | 41 tasks, 100 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-film-clip-rating">Film Clip Rating</a> |
 | <span id="facet-stimulus-modality-tactile"></span>`tactile` | Felt through the skin by touch. | `Tactile-presentation` Exact tag. | 5 tasks, 10 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-cross-modal-agl">Cross-Modal AGL</a> |
 | <span id="facet-stimulus-modality-somatic"></span>`somatic` | Felt through the body's nervous system other than by touch: pain, heat, electrical stimulation, and signals from inside the body such as the heartbeat. | `Somatic-presentation` Exact tag; HED's definition is 'the nervous system is used in the presentation'. | 4 tasks, 16 variations; e.g. <a href="hedtsk_instrumental_conditioning.html#variation-avoidance-learning">Avoidance Learning</a> |
@@ -709,7 +732,7 @@ What kind of thing is shown, played or delivered: words, faces, tones, pictures,
 
 | Value | Definition | HED tags | In use |
 |---|---|---|---|
-| <span id="facet-stimulus-type-words"></span>`words` | Real words, printed or spoken. | `Word` Exact tag. | 34 tasks, 122 variations; e.g. <a href="hedtsk_delay_discounting.html#variation-cross-commodity-discounting">Cross-Commodity Discounting</a> |
+| <span id="facet-stimulus-type-words"></span>`words` | Real words, printed or spoken. | `Word` Exact tag. | 35 tasks, 122 variations; e.g. <a href="hedtsk_delay_discounting.html#variation-cross-commodity-discounting">Cross-Commodity Discounting</a> |
 | <span id="facet-stimulus-type-letters"></span>`letters` | Single letters of an alphabet. | `Character` Nearest tag; HED's Letter means a piece of correspondence. | 21 tasks, 68 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
 | <span id="facet-stimulus-type-numbers"></span>`numbers` | Digits and numbers, written or spoken: a single digit, a number of several digits, a count on a display. | `Character` Nearest tag; HED has no item for a number. | 18 tasks, 53 variations; e.g. <a href="hedtsk_memory_span.html#variation-spoken-digit-span">Spoken Digit Span</a> |
 | <span id="facet-stimulus-type-math-expressions"></span>`math_expressions` | Numbers, letters that stand for quantities, and operation signs set out as an expression, an equation or a problem: 47 - 18, (2 x 3) + 1 = 8, 3x + 2 = 11. | No standard tag; catalog only. | 2 tasks, 6 variations; e.g. <a href="hedtsk_operation_span.html#variation-equation-letter-span">Equation-Letter Span</a> |
@@ -721,8 +744,8 @@ What kind of thing is shown, played or delivered: words, faces, tones, pictures,
 | <span id="facet-stimulus-type-symbols"></span>`symbols` | Signs such as arrows, plus signs, asterisks. | `Glyph`, `Arrow` Glyph in general; Arrow for arrows (exact). | 14 tasks, 46 variations; e.g. <a href="hedtsk_attention_network.html#variation-arrow-ant">Arrow ANT</a> |
 | <span id="facet-stimulus-type-shapes"></span>`shapes` | Simple geometric forms, drawn or rendered: circles, squares, triangles, spheres, cylinders. | `2D-shape` Exact tag for a flat shape, and its children name the shapes; a rendered solid is HED's 3D-shape. | 31 tasks, 93 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-dot-anti-saccade">Dot Anti-Saccade</a> |
 | <span id="facet-stimulus-type-abstract-patterns"></span>`abstract_patterns` | Patterns with no meaning, simple or complex: gratings, Gabor patches, textures, fractals, kaleidoscope figures, images scrambled so that nothing can be recognized. | `Pattern` Exact tag. | 7 tasks, 13 variations; e.g. <a href="hedtsk_delayed_match_to_sample.html#variation-picture-dmts">Picture DMTS</a> |
-| <span id="facet-stimulus-type-pictures"></span>`pictures` | Drawings, paintings, photographs or renderings of things. | `Image` Exact tag; Photograph, Drawing, Painting and Cartoon are its children. | 33 tasks, 74 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
-| <span id="facet-stimulus-type-scenes"></span>`scenes` | Photographs or renderings of a place. | `Photograph` Nearest tag; HED has no scene item. | 11 tasks, 19 variations; e.g. <a href="hedtsk_contextual_cueing.html#variation-semantic-contextual-cueing">Semantic Contextual Cueing</a> |
+| <span id="facet-stimulus-type-pictures"></span>`pictures` | Drawings, paintings, photographs or renderings of things. | `Image` Exact tag; Photograph, Drawing, Painting and Cartoon are its children. | 34 tasks, 75 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+| <span id="facet-stimulus-type-scenes"></span>`scenes` | Photographs or renderings of a place. | `Photograph` Nearest tag; HED has no scene item. | 11 tasks, 20 variations; e.g. <a href="hedtsk_contextual_cueing.html#variation-semantic-contextual-cueing">Semantic Contextual Cueing</a> |
 | <span id="facet-stimulus-type-faces"></span>`faces` | Human faces. | `Face` Exact tag. | 22 tasks, 45 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-emotional-anti-saccade">Emotional Anti-Saccade</a> |
 | <span id="facet-stimulus-type-video"></span>`video` | Moving images of any length, recorded, animated or live from a camera: a video clip, a film, an animation. The changing view of a computer-generated world is said by `scenes` or `game_objects` and the environment value `virtual_world`. | `Video-clip`, `Movie`, `Animation` The tag is the one for what was shown. | 8 tasks, 12 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-film-clip-rating">Film Clip Rating</a> |
 | <span id="facet-stimulus-type-real-objects"></span>`real_objects` | Real objects given to the participant to hold or handle. | `3D-shape` Nearest tag; HED means a geometric solid. | 4 tasks, 11 variations; e.g. <a href="hedtsk_directed_forgetting.html#variation-directed-forgetting-of-actions-spt">Directed Forgetting of Actions (SPT)</a> |
@@ -799,7 +822,7 @@ The equipment the task is delivered on and the response is collected through: th
 
 | Value | Definition | HED tags | In use |
 |---|---|---|---|
-| <span id="facet-task-io-device-keys-or-buttons"></span>`keys_or_buttons` | Keys or buttons pressed with the fingers to respond: a computer keyboard, a keypad, a response box, buttons held in the hand. The buttons of a mouse or a controller belong to those devices, and a foot pedal is `pedal`. | `Keyboard`, `Keypad`, `Push-button` The tag is the one for the device that was used. | 81 tasks, 398 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+| <span id="facet-task-io-device-keys-or-buttons"></span>`keys_or_buttons` | Keys or buttons pressed with the fingers to respond: a computer keyboard, a keypad, a response box, buttons held in the hand. The buttons of a mouse or a controller belong to those devices, and a foot pedal is `pedal`. | `Keyboard`, `Keypad`, `Push-button` The tag is the one for the device that was used. | 82 tasks, 399 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
 | <span id="facet-task-io-device-mouse"></span>`mouse` | A computer mouse, a trackball or a trackpad: a pointer moved by the hand, and the buttons on the device. It is the value also when the device is used only for its buttons, as when a left or right click is the response. | `Computer-mouse` Exact tag for a mouse; nearest tag for a trackball or a trackpad, for which HED has no tag. | 10 tasks, 21 variations; e.g. <a href="hedtsk_change_detection.html#variation-continuous-report-precision">Continuous Report / Precision</a> |
 | <span id="facet-task-io-device-touch-surface"></span>`touch_surface` | A surface or a set of targets that registers where it is touched: a touch-sensitive screen, including phones and tablets, or a panel of touch-sensitive targets set out within reach. A trackpad that moves a pointer is `mouse`. | `Touchscreen` Exact tag for a touchscreen; nearest tag for touch-sensitive targets that are not a screen, for which HED has no tag. | 6 tasks, 6 variations; e.g. <a href="hedtsk_memory_span.html#variation-computerized-ecorsi">Computerized (eCorsi)</a> |
 | <span id="facet-task-io-device-joystick"></span>`joystick` | A joystick or similar handle. | `Joystick` Exact tag. | 4 tasks, 9 variations; e.g. <a href="hedtsk_mental_rotation.html#variation-embodied-motor-assisted-rotation">Embodied/Motor-Assisted Rotation</a> |
@@ -810,7 +833,7 @@ The equipment the task is delivered on and the response is collected through: th
 | <span id="facet-task-io-device-microphone"></span>`microphone` | Records spoken answers. | `Microphone` Exact tag. | 17 tasks, 43 variations; e.g. <a href="hedtsk_memory_span.html#variation-auditory-vs-visual-presentation">Auditory vs. Visual Presentation</a> |
 | <span id="facet-task-io-device-eye-tracker"></span>`eye_tracker` | Records gaze position. | `Eye-tracker` Proposed for HED 8.6.0 under Recording-device. | 6 tasks, 14 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-dot-anti-saccade">Dot Anti-Saccade</a> |
 | <span id="facet-task-io-device-motion-capture"></span>`motion_capture` | Records limb or body movement. | `Motion-capture` Exact tag. | 3 tasks, 3 variations; e.g. <a href="hedtsk_virtual_radial_arm_maze.html#variation-virtual-reality-immersive-vr">Virtual Reality (Immersive VR)</a> |
-| <span id="facet-task-io-device-computer-screen"></span>`computer_screen` | The computer's flat image, however it reaches the eyes: a monitor, a laptop screen, a projector and screen seen directly or through a mirror, or goggles that show the same flat image and do not follow the head. | `Computer-screen` Exact tag for a monitor; nearest tag for a projected image or for goggles, for which HED has no tag. | 95 tasks, 455 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+| <span id="facet-task-io-device-computer-screen"></span>`computer_screen` | The computer's flat image, however it reaches the eyes: a monitor, a laptop screen, a projector and screen seen directly or through a mirror, or goggles that show the same flat image and do not follow the head. | `Computer-screen` Exact tag for a monitor; nearest tag for a projected image or for goggles, for which HED has no tag. | 96 tasks, 456 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
 | <span id="facet-task-io-device-immersive-display"></span>`immersive_display` | A display that puts the scene all around the participant, so that turning the head changes what is seen: a virtual-reality headset, a CAVE, a dome, the wrap-around screens of a vehicle simulator. | `Head-mounted-display` Exact tag for a headset; nearest tag for a room or simulator display, for which HED has no tag. | 4 tasks, 5 variations; e.g. <a href="hedtsk_mental_rotation.html#variation-virtual-reality-mental-rotation">Virtual Reality Mental Rotation</a> |
 | <span id="facet-task-io-device-headphones"></span>`headphones` | Sound through headphones. | `Headphones` Exact tag. | 29 tasks, 73 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-cross-modal-agl">Cross-Modal AGL</a> |
 | <span id="facet-task-io-device-loudspeaker"></span>`loudspeaker` | Sound through a speaker. | `Loudspeaker` Exact tag. | 5 tasks, 6 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-film-clip-rating">Film Clip Rating</a> |
@@ -829,14 +852,13 @@ The equipment the task is delivered on and the response is collected through: th
 
 <span id="facet-trial-structure"></span>**How is the run of trials delivered?** Facet `trial_structure`.
 
-How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant, or as an unbroken stream; whether a response must come within a set time; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports.
+How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant; whether a response must come within a set time; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports. Whether play is laid out in trials at all is the rule `temporal_structure`, not this facet.
 
 | Value | Definition | HED tags | In use |
 |---|---|---|---|
-| <span id="facet-trial-structure-continuous-recording"></span>`continuous_recording` | No trial boundaries: a stream of stimuli or a continuous task, with responses recorded throughout. | `Continuous` Temporal attribute. | 13 tasks, 43 variations; e.g. <a href="hedtsk_symbol_substitution.html#variation-digit-to-symbol-substitution">Digit-to-Symbol Substitution</a> |
-| <span id="facet-trial-structure-fixed-time-trials"></span>`fixed_time_trials` | The program sets the pace: each trial moves on at a set time or at a deadline, whether or not the participant responds. | `Discrete` Nearest tag; Discrete is a temporal attribute. | 70 tasks, 382 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+| <span id="facet-trial-structure-fixed-time-trials"></span>`fixed_time_trials` | The program sets the pace: each trial moves on at a set time or at a deadline, whether or not the participant responds. | `Discrete` Nearest tag; Discrete is a temporal attribute. | 71 tasks, 383 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
 | <span id="facet-trial-structure-self-paced-trials"></span>`self_paced_trials` | The run waits for the participant: a trial lasts until the participant responds, and the next starts then or when the participant is ready. | No standard tag; catalog only. | 35 tasks, 131 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
-| <span id="facet-trial-structure-deadline-trials"></span>`deadline_trials` | A response counts only if it comes within a set time; a later response is cut off, lost or marked as too slow. | No standard tag; catalog only. | 8 tasks, 31 variations; e.g. <a href="hedtsk_eriksen_flanker.html#variation-arrow-flanker">Arrow Flanker</a> |
+| <span id="facet-trial-structure-deadline-trials"></span>`deadline_trials` | A response counts only if it comes within a set time; a later response is cut off, lost or marked as too slow. | No standard tag; catalog only. | 9 tasks, 31 variations; e.g. <a href="hedtsk_eriksen_flanker.html#variation-arrow-flanker">Arrow Flanker</a> |
 | <span id="facet-trial-structure-blocked-trials"></span>`blocked_trials` | Each condition is run in its own block of trials. | No standard tag; catalog only (Time-block and Condition-variable mark runs in a dataset). | 22 tasks, 56 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-category-specific-selection">Category-Specific Selection</a> |
 | <span id="facet-trial-structure-interleaved-trials"></span>`interleaved_trials` | Conditions are mixed trial by trial within a block. | No standard tag; catalog only. | 14 tasks, 48 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-interleaved-pro-anti-saccade">Interleaved Pro/Anti-Saccade</a> |
 | <span id="facet-trial-structure-adaptive-trials"></span>`adaptive_trials` | What is presented on a trial is set from the participant's earlier responses: difficulty that follows performance, as in a staircase, or a stimulus adjusted so that two answers stay equally likely. | No standard tag; catalog only. | 13 tasks, 35 variations; e.g. <a href="hedtsk_delay_discounting.html#variation-adjusting-amount-discounting">Adjusting-Amount Discounting</a> |
@@ -926,10 +948,10 @@ the task in one paper gives their values.
 | <span id="setting-block-duration"></span>`block_duration` | Length of a block or run. | 9 tasks, 5 variations; e.g. <a href="hedtsk_face_processing.html#variation-face-localizer">Face Localizer</a> |
 | <span id="setting-set-size"></span>`set_size` | Number of items in a display, memory set or option set. | 11 tasks, 7 variations; e.g. <a href="hedtsk_recognition_memory.html#variation-cfmt-faces">CFMT-Faces</a> |
 | <span id="setting-number-of-actions"></span>`number_of_actions` | Number of different actions the task asks the player to make or to imagine, such as the two hands of a motor imagery task or the gestures of a movement task. For a game with a game answer, the number of options is in the list of answers. | 1 task, 0 variations; one task only; e.g. <a href="hedtsk_motor_imagery.html">Motor Imagery Task</a> |
-| <span id="setting-list-length"></span>`list_length` | Number of items in a studied list or sequence. | 6 tasks, 12 variations; e.g. <a href="hedtsk_free_recall.html#variation-ravlt">RAVLT</a> |
+| <span id="setting-list-length"></span>`list_length` | Number of items in a studied list or sequence. | 6 tasks, 11 variations; e.g. <a href="hedtsk_free_recall.html#variation-ravlt">RAVLT</a> |
 | <span id="setting-number-of-trials"></span>`number_of_trials` | Trials per block or in total. | 14 tasks, 9 variations; e.g. <a href="hedtsk_face_processing.html#variation-eye-region-photographs">Eye-Region Photographs</a> |
 | <span id="setting-target-probability"></span>`target_probability` | How often the target or rare item appears. | 10 tasks, 14 variations; e.g. <a href="hedtsk_go_no_go.html#variation-digit-sart">Digit SART</a> |
-| <span id="setting-stimulus-similarity"></span>`stimulus_similarity` | Target-distractor or lure-target similarity. | 7 tasks, 13 variations; e.g. <a href="hedtsk_recognition_memory.html#variation-object-mst">Object MST</a> |
+| <span id="setting-stimulus-similarity"></span>`stimulus_similarity` | Target-distractor or lure-target similarity. | 8 tasks, 13 variations; e.g. <a href="hedtsk_recognition_memory.html#variation-object-mst">Object MST</a> |
 | <span id="setting-number-of-repetitions"></span>`number_of_repetitions` | How many times a list or sequence is presented. | 6 tasks, 7 variations; e.g. <a href="hedtsk_free_recall.html#variation-ravlt">RAVLT</a> |
 | <span id="setting-number-of-targets"></span>`number_of_targets` | Targets per display or stream. | 7 tasks, 7 variations; e.g. <a href="hedtsk_go_no_go.html#variation-digit-sart">Digit SART</a> |
 | <span id="setting-reward-probability"></span>`reward_probability` | Chance an option pays off. | 6 tasks, 1 variation; e.g. <a href="hedtsk_intentional_binding.html#variation-outcome-valence-manipulation">Outcome Valence Manipulation</a> |
@@ -949,7 +971,7 @@ the task in one paper gives their values.
 | <span id="setting-display-update-interval"></span>`display_update_interval` | How often a display driven by the participant's recorded signal is updated. | not on a task page |
 | <span id="setting-stimulus-frequency"></span>`stimulus_frequency` | The frequency of a periodic stimulus: a flicker, a train of pulses, a vibration. | not on a task page |
 | <span id="setting-movement-rate"></span>`movement_rate` | The rate of a repeated movement the participant makes, instructed or paced by a signal: taps, clenches, steps. | not on a task page |
-| <span id="setting-lag"></span>`lag` | How many items or trials lie between two related events: an item and its repeat, an item and the one it is compared with (the n of n-back), two changes of the option set. | not on a task page |
+| <span id="setting-lag"></span>`lag` | How many items or trials lie between two related events: an item and its repeat, an item and the one it is compared with (the n of n-back), two changes of the option set. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_continuous_recognition.html#variation-continuous-mst">Continuous MST</a> |
 | <span id="setting-problem-size"></span>`problem_size` | How large the problem is: the digits of the operands, the step of a serial subtraction, the minimum number of moves of a puzzle. | not on a task page |
 | <span id="setting-performance-criterion"></span>`performance_criterion` | A level of performance the design acts on: learning runs until it is reached, a rule shifts after it, a participant is kept only above it. | not on a task page |
 | <span id="setting-number-of-changes"></span>`number_of_changes` | How many times something changes during a run: reversals of a contingency, rule shifts, new options brought in. | not on a task page |
@@ -971,7 +993,7 @@ The answers a task asks of the player, one line for each answer. A line starts w
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="answer-label-game-answer"></span>`game_answer` | The game's own answer: the answer that the game type and its rules describe, such as the category in Respond under a rule, the recalled items in Study, then be tested, or the option picked in Choose for a payoff. What kind of answer the game answer is, is read from the game type and its rules. Every other label is written only for an answer beyond the game's own. | 88 tasks, 502 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
+| <span id="answer-label-game-answer"></span>`game_answer` | The game's own answer: the answer that the game type and its rules describe, such as the category in Respond under a rule, the recalled items in Study, then be tested, or the option picked in Choose for a payoff. What kind of answer the game answer is, is read from the game type and its rules. Every other label is written only for an answer beyond the game's own. | 89 tasks, 503 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
 | <span id="answer-label-own-state"></span>`own_state` | How the player is right now: mood, pain, craving, sleepiness, how hard the task felt, what the player was thinking. In: a mood rating after each block of pictures. Out: how pleasant a picture is, which is `opinion_of_item`. | 5 tasks, 9 variations; e.g. <a href="hedtsk_emotion_regulation.html#variation-cognitive-reappraisal">Cognitive Reappraisal</a> |
 | <span id="answer-label-opinion-of-item"></span>`opinion_of_item` | What the player thinks of an item, with no correct answer: how much a picture is liked, how attractive a face is. In: a liking rating of each tune, asked after a memory test of the tunes. Out: how sad a tune made the player feel, which is `own_state`. | not on a task page |
 | <span id="answer-label-expectation"></span>`expectation` | What the player expects to come next: whether a shock will follow the cue, which outcome a choice will bring. In: a rating on each trial of how likely the shock is. Out: how well the player expects to remember a word later, which is `prediction_of_own_memory`. | not on a task page |
@@ -984,7 +1006,7 @@ The answers a task asks of the player, one line for each answer. A line starts w
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="answer-form-categories"></span>`categories` | The answer is one of a set of allowed answers that the player knows in full, however the answer is given - by key, by voice or by pointing: a key for each colour, a colour name said aloud, yes or no, old or new, one of four pictures, one of three options to bet on. Pressing for a target and not pressing otherwise is two categories; the rule `response_demand` says that one of the two is given by not pressing. A single key pressed to every stimulus, where only the time of the press is measured, is one category. | 76 tasks, 375 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-dot-anti-saccade">Dot Anti-Saccade</a> |
+| <span id="answer-form-categories"></span>`categories` | The answer is one of a set of allowed answers that the player knows in full, however the answer is given - by key, by voice or by pointing: a key for each colour, a colour name said aloud, yes or no, old or new, one of four pictures, one of three options to bet on. Pressing for a target and not pressing otherwise is two categories; the rule `response_demand` says that one of the two is given by not pressing. A single key pressed to every stimulus, where only the time of the press is measured, is one category. | 77 tasks, 376 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-dot-anti-saccade">Dot Anti-Saccade</a> |
 | <span id="answer-form-ordered-scale"></span>`ordered_scale` | The answer is one step on a scale of ordered steps, such as 1 to 9, or five faces from sad to happy. | 6 tasks, 26 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
 | <span id="answer-form-continuous"></span>`continuous` | The answer is a place on a line, a time or an amount with no fixed steps: a slider position, the clock position in Intentional Binding, a key held for as long as an interval is judged to have lasted. | 7 tasks, 11 variations; e.g. <a href="hedtsk_change_detection.html#variation-continuous-report-precision">Continuous Report / Precision</a> |
 | <span id="answer-form-number"></span>`number` | The answer is a count or a figure that the player types or says, with no fixed set of allowed values: a count of heartbeats, the result of a sum. A count given by pressing one of four keys marked 1 to 4 is `categories`. | 9 tasks, 30 variations; e.g. <a href="hedtsk_dictator_game.html#variation-anonymous-one-shot-dictator-game">Anonymous One-Shot Dictator Game</a> |
@@ -996,15 +1018,15 @@ The answers a task asks of the player, one line for each answer. A line starts w
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="answer-when-answer-each-item"></span>`answer_each_item` | The answer is asked on each item, as the item is presented or straight after: each trial, each stimulus, each questionnaire statement, each studied pair. An answer about an answer just given, such as a confidence rating, is asked on each item when the rating follows each answer. | 74 tasks, 402 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
-| <span id="answer-when-answer-later"></span>`answer_later` | The answer is asked after the material or the stretch of activity that the answer is about has ended: after a studied list, a story or a film, or at the end of a block, a run or the session. The test of Study, then be tested is answered later, however short the delay and however many questions the test has. | 12 tasks, 56 variations; e.g. <a href="hedtsk_change_detection.html#variation-color-square-change-detection">Color Square Change Detection</a> |
+| <span id="answer-when-answer-each-item"></span>`answer_each_item` | The answer is asked on each item, as the item is presented or straight after: each trial, each stimulus, each questionnaire statement, each studied pair. An answer about an answer just given, such as a confidence rating, is asked on each item when the rating follows each answer. An item is one presented stimulus, not a whole stream or list: an answer given after a stream or a list has ended is `answer_later`. | 75 tasks, 397 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
+| <span id="answer-when-answer-later"></span>`answer_later` | The answer is asked after the material or the stretch of activity that the answer is about has ended: after a studied list, a rapid stream, a story or a film, or at the end of a block, a run or the session. The test of Study, then be tested is answered later, however short the delay and however many questions the test has. | 12 tasks, 62 variations; e.g. <a href="hedtsk_change_detection.html#variation-color-square-change-detection">Color Square Change Detection</a> |
 | <span id="answer-when-answer-when-probed"></span>`answer_when_probed` | The answer is asked at moments during the run that the experimenter chooses, not on every item and not only at the end: a thought probe that stops the stream now and then. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_go_no_go.html#variation-sart-with-thought-probes">SART with Thought Probes</a> |
 
 <span id="answer-told"></span>**Was the player told beforehand that the answer would be asked?** Key `told`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="answer-told-told-in-advance"></span>`told_in_advance` | The instructions given before the items said that this answer would be asked. An answer given on each item by keys or a scale that the player has to be taught before the first item is `told_in_advance` when the source describes the task, even if the source does not quote the instructions; in a paper model the basis is then `inferred`. | 89 tasks, 490 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
+| <span id="answer-told-told-in-advance"></span>`told_in_advance` | The instructions given before the items said that this answer would be asked. An answer given on each item by keys or a scale that the player has to be taught before the first item is `told_in_advance` when the source describes the task, even if the source does not quote the instructions; in a paper model the basis is then `inferred`. | 90 tasks, 491 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
 | <span id="answer-told-not-told-in-advance"></span>`not_told_in_advance` | The answer was asked without the instructions having mentioned the answer beforehand: a surprise memory test, a rating the instructions never mentioned. A rating asked after every block and never mentioned in the instructions is `not_told_in_advance` each time. | 7 tasks, 15 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
 | <span id="answer-told-not-stated"></span>`not_stated` | The source does not say whether the player was told. Written in place of a guess, for an answer asked later or when probed. | 5 tasks, 8 variations; e.g. <a href="hedtsk_false_belief.html#variation-unexpected-transfer-story">Unexpected-Transfer Story</a> |
 
@@ -1029,28 +1051,17 @@ How a second game is played alongside the main one.
 ## Working names of the phase form
 
 Provisional (2026-12-30): every name and every definition here may change. The task pages
-write a form as a list of phases. They name some things that are not stored, and show some
+write a form as a list of phases; the phases are in the section [Game phases](#game-phases).
+In a phase they name some things that are not stored, and show some
 stored terms under a working name; each is listed here beside the stored name it stands
 for. The source file is `data/task_phase_defs.json`.
-
-### Phases
-
-<span id="working-phase"></span>**Which stretch of the session is this? A phase is a stretch of a session that has many trials in it or extends for some time. A short rest between trials is not a phase.** Key `phase`.
-
-| Working name | Stands for | Definition | In use |
-|---|---|---|---|
-| <span id="working-phase-perform-game"></span>`perform_game` | <a href="#phase-acquisition">`acquisition`</a> | A phase in which the player plays the game of the task, or learns what a later phase calls on: studies material, practices, or is shown how things go together. The goal of the phase says which. The only phase of most tasks. | 101 tasks, 566 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
-| <span id="working-phase-update-expectation"></span>`update_expectation` | <a href="#phase-extinction">`extinction`</a>, <a href="#phase-devaluation">`devaluation`</a> | After a relationship has been learned, something about it is made different, and the player comes to expect something else. | 3 tasks, 11 variations; e.g. <a href="hedtsk_instrumental_conditioning.html#variation-devaluation-paradigm">Devaluation Paradigm</a> |
-| <span id="working-phase-hold-in-memory"></span>`hold_in_memory` | - | In any game: the player keeps what was learned in an earlier phase until a later phase asks for it. The stretch may be empty or filled with something else to do, and it need not have trials. | 11 tasks, 55 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
-| <span id="working-phase-take-test"></span>`take_test` | <a href="#phase-test">`test`</a>, <a href="#phase-transfer">`transfer`</a> | What was learned or kept in an earlier phase, or what the player knew before the session, is called on, and nothing new is to be learned: the player answers from it, or the player's reaction to it is recorded. | 20 tasks, 75 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
-| <span id="working-phase-perform-for-calibration"></span>`perform_for_calibration` | <a href="#phase-calibration">`calibration`</a> | A phase played without the system acting on the player's recorded signals; the recording is used to set up a decoder or other system for the phase that follows. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_motor_imagery.html#variation-with-neurofeedback">With Neurofeedback</a> |
-| <span id="working-phase-control-by-own-signals"></span>`control_by_own_signals` | <a href="#phase-closed-loop-use">`closed_loop_use`</a> | A phase in which a system acts on the player's recorded signals as they are produced and shows the player the result. | 1 task, 2 variations; one task only; e.g. <a href="hedtsk_motor_imagery.html#variation-with-neurofeedback">With Neurofeedback</a> |
 
 ### Lines of a phase in plain words
 
 | Working name | Stands for | What it asks | In use |
 |---|---|---|---|
-| <span id="working-goal"></span>`goal` | - | What is the player trying to do in this phase? One line in plain words from the player's side, as the player would say it; where the player is misled or not told, it is what the player believes. Every phase has the line. The line is not a word from a list, and the name `goal` is a working word (provisional, 2026-12-30). | 101 tasks, 569 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+| <span id="working-goal"></span>`goal` | - | What is the player trying to do in this phase? One line in plain words from the player's side, as the player would say it; where the player is misled or not told, it is what the player believes. Every phase has the line. The line is not a word from a list, and the name `goal` is a working word (provisional, 2026-12-30). | 102 tasks, 570 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+| <span id="working-uses"></span>`uses` | - | What does this phase take from an earlier phase of the same form? Something the player learned, earned, produced or was given in the earlier phase, without which this phase could not be played as written: the sum earned, the targets memorized, the pairs learned. The line says what is taken, in plain words, and names the earlier phase by its number. A phase that takes nothing from an earlier phase has no line. For now the line is written on a phase `perform_game` only; the names of the other phases say what they work on (provisional, 2026-12-31). | 7 tasks, 9 variations; e.g. <a href="hedtsk_dictator_game.html#variation-earned-vs-windfall-endowment">Earned vs. Windfall Endowment</a> |
 
 ### Rules of a phase
 
@@ -1080,8 +1091,8 @@ for. The source file is `data/task_phase_defs.json`.
 
 | Working name | Stands for | Definition | In use |
 |---|---|---|---|
-| <span id="working-study-strategy-attend-to-item"></span>`attend_to_item` | <a href="#rule-study-then-test-study-job-view">`view`</a> | The player studies the material with no other job. | 18 tasks, 93 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
-| <span id="working-study-strategy-judge-item"></span>`judge_item` | <a href="#rule-study-then-test-study-job-incidental-judgment">`incidental_judgment`</a>, <a href="#rule-study-then-test-study-job-self-reference-judgment">`self_reference_judgment`</a> | The player makes a judgment about each item. | 4 tasks, 12 variations; e.g. <a href="hedtsk_recognition_memory.html#variation-object-mst">Object MST</a> |
+| <span id="working-study-strategy-attend-to-item"></span>`attend_to_item` | <a href="#rule-study-then-test-study-job-view">`view`</a> | The player studies the material with no other job. | 18 tasks, 92 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
+| <span id="working-study-strategy-judge-item"></span>`judge_item` | <a href="#rule-study-then-test-study-job-incidental-judgment">`incidental_judgment`</a>, <a href="#rule-study-then-test-study-job-self-reference-judgment">`self_reference_judgment`</a> | The player makes a judgment about each item. | 4 tasks, 11 variations; e.g. <a href="hedtsk_recognition_memory.html#variation-object-mst">Object MST</a> |
 | <span id="working-study-strategy-carry-out-item"></span>`carry_out_item` | - | The player acts each item out. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_directed_forgetting.html#variation-directed-forgetting-of-actions-spt">Directed Forgetting of Actions (SPT)</a> |
 | <span id="working-study-strategy-generate-item"></span>`generate_item` | - | The player produces each item instead of being given it, as by completing a word from a stem. | 2 tasks, 3 variations; e.g. <a href="hedtsk_operation_span.html#variation-counting-span">Counting Span</a> |
 
@@ -1097,7 +1108,7 @@ for. The source file is `data/task_phase_defs.json`.
 
 | Working name | Stands for | What it asks | In use |
 |---|---|---|---|
-| <span id="working-asks"></span>`asks` | <a href="#rule-respond-to-rule-rule-asks">`rule_asks`</a> | What does the rule ask about each stimulus? The label `asks` is a working word and is not settled (provisional, 2026-12-30). | 42 tasks, 268 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
+| <span id="working-asks"></span>`asks` | <a href="#rule-respond-to-rule-rule-asks">`rule_asks`</a> | What does the rule ask about each stimulus? The label `asks` is a working word and is not settled (provisional, 2026-12-30). | 43 tasks, 271 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
 | <span id="working-regulation-strategy"></span>`regulation_strategy` | <a href="#rule-regulate-own-state-method">`method`</a> | By what method is the player told to change the state? | 1 task, 5 variations; one task only; e.g. <a href="hedtsk_emotion_regulation.html#variation-cognitive-reappraisal">Cognitive Reappraisal</a> |
 
 ### Facets under a working name
@@ -1106,13 +1117,13 @@ for. The source file is `data/task_phase_defs.json`.
 
 | Working name | Stands for | Definition | In use |
 |---|---|---|---|
-| <span id="working-material-batch-single-items"></span>`single_items` | <a href="#rule-study-then-test-studied-material-items">`items`</a>, <a href="#rule-study-then-test-studied-material-sequence-order">`sequence_order`</a>, <a href="#rule-study-then-test-studied-material-items-with-context">`items_with_context`</a> | One item. | 14 tasks, 78 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
+| <span id="working-material-batch-single-items"></span>`single_items` | <a href="#rule-study-then-test-studied-material-items">`items`</a>, <a href="#rule-study-then-test-studied-material-sequence-order">`sequence_order`</a>, <a href="#rule-study-then-test-studied-material-items-with-context">`items_with_context`</a> | One item. | 14 tasks, 76 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
 | <span id="working-material-batch-paired-items"></span>`paired_items` | <a href="#rule-study-then-test-studied-material-pairs">`pairs`</a> | Two items that come together and are presented as a pair. | 6 tasks, 22 variations; e.g. <a href="hedtsk_recognition_memory.html#variation-associative-recognition">Associative Recognition</a> |
 | <span id="working-material-batch-several-items"></span>`several_items` | <a href="#rule-study-then-test-studied-material-sample-array">`sample_array`</a> | More than one item, in any layout. | 3 tasks, 10 variations; e.g. <a href="hedtsk_change_detection.html#variation-color-square-change-detection">Color Square Change Detection</a> |
 | <span id="working-material-batch-continuous-episode"></span>`continuous_episode` | <a href="#rule-study-then-test-studied-material-continuous-episode">`continuous_episode`</a> | A whole story, talk or film. | not on a task page |
 
 | Working name | Stands for | What it asks | In use |
 |---|---|---|---|
-| <span id="working-sensory-presentation"></span>`sensory_presentation` | <a href="#facet-stimulus-modality">`stimulus_modality`</a> | Which sense does the stimulus reach? Each answer is the stored value with `_presentation` added. | 101 tasks, 558 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
-| <span id="working-presented-material"></span>`presented_material` | <a href="#facet-stimulus-type">`stimulus_type`</a> | What is the stimulus made of? | 100 tasks, 554 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
-| <span id="working-io-device"></span>`io_device` | <a href="#facet-task-io-device">`task_io_device`</a> | What equipment delivers the task and collects the response? | 101 tasks, 545 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+| <span id="working-sensory-presentation"></span>`sensory_presentation` | <a href="#facet-stimulus-modality">`stimulus_modality`</a> | Which sense does the stimulus reach? Each answer is the stored value with `_presentation` added. | 102 tasks, 559 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+| <span id="working-presented-material"></span>`presented_material` | <a href="#facet-stimulus-type">`stimulus_type`</a> | What is the stimulus made of? | 101 tasks, 555 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+| <span id="working-io-device"></span>`io_device` | <a href="#facet-task-io-device">`task_io_device`</a> | What equipment delivers the task and collects the response? | 102 tasks, 546 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |

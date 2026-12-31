@@ -6,7 +6,7 @@
   "total_categories": 19,
   "total_processes": 172,
   "total_processes_used_by_tasks": 157,
-  "total_tasks": 101,
+  "total_tasks": 102,
   "categories": [
     {
       "category_id": "associative_learning_and_reinforcement",
@@ -7526,6 +7526,10 @@
       "definition": "Memory for specific events located in a particular place and time and accompanied by autonoetic consciousness.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_continuous_recognition",
+          "canonical_name": "Continuous Recognition Task"
+        },
+        {
           "hedtsk_id": "hedtsk_episodic_future_thinking",
           "canonical_name": "Episodic Future Thinking Task"
         },
@@ -7546,7 +7550,7 @@
           "canonical_name": "Remember/Know Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 6,
       "references": [
         {
           "title": null,
@@ -7647,6 +7651,10 @@
       "definition": "Sense that a stimulus has been encountered before, in the absence of retrieval of contextual detail.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_continuous_recognition",
+          "canonical_name": "Continuous Recognition Task"
+        },
+        {
           "hedtsk_id": "hedtsk_metamemory_judgment",
           "canonical_name": "Metamemory Judgment Task"
         },
@@ -7663,7 +7671,7 @@
           "canonical_name": "Source Memory Task"
         }
       ],
-      "task_count": 4,
+      "task_count": 5,
       "references": [
         {
           "title": "Recognizing: The judgment of previous occurrence.",
@@ -7780,11 +7788,15 @@
       "definition": "Retrieval of a complete memory from a partial or degraded cue; CA3 function.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_continuous_recognition",
+          "canonical_name": "Continuous Recognition Task"
+        },
+        {
           "hedtsk_id": "hedtsk_recognition_memory",
           "canonical_name": "Recognition Memory Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "Simple memory: a theory for archicortex",
@@ -7857,11 +7869,15 @@
       "definition": "Transformation of similar input patterns into distinct, non-overlapping memory representations; dentate gyrus function.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_continuous_recognition",
+          "canonical_name": "Continuous Recognition Task"
+        },
+        {
           "hedtsk_id": "hedtsk_recognition_memory",
           "canonical_name": "Recognition Memory Task"
         }
       ],
-      "task_count": 1,
+      "task_count": 2,
       "references": [
         {
           "title": "Pattern separation in the hippocampus",
@@ -8068,6 +8084,10 @@
       "definition": "Judgment that a test item has been previously encountered; supported by familiarity and recollection.",
       "tasks": [
         {
+          "hedtsk_id": "hedtsk_continuous_recognition",
+          "canonical_name": "Continuous Recognition Task"
+        },
+        {
           "hedtsk_id": "hedtsk_delayed_match_to_sample",
           "canonical_name": "Delayed Match-to-Sample Task"
         },
@@ -8092,7 +8112,7 @@
           "canonical_name": "Visual Search Task"
         }
       ],
-      "task_count": 6,
+      "task_count": 7,
       "references": [
         {
           "title": "Recognizing: The judgment of previous occurrence.",
@@ -8146,6 +8166,10 @@
           "canonical_name": "Autobiographical Memory Task"
         },
         {
+          "hedtsk_id": "hedtsk_continuous_recognition",
+          "canonical_name": "Continuous Recognition Task"
+        },
+        {
           "hedtsk_id": "hedtsk_recognition_memory",
           "canonical_name": "Recognition Memory Task"
         },
@@ -8162,7 +8186,7 @@
           "canonical_name": "Source Memory Task"
         }
       ],
-      "task_count": 5,
+      "task_count": 6,
       "references": [
         {
           "title": "A process dissociation framework: Separating automatic from intentional uses of memory",
@@ -8321,6 +8345,10 @@
           "canonical_name": "Autobiographical Memory Task"
         },
         {
+          "hedtsk_id": "hedtsk_continuous_recognition",
+          "canonical_name": "Continuous Recognition Task"
+        },
+        {
           "hedtsk_id": "hedtsk_directed_forgetting",
           "canonical_name": "Directed Forgetting Task"
         },
@@ -8377,7 +8405,7 @@
           "canonical_name": "Radial Arm Maze Task"
         }
       ],
-      "task_count": 15,
+      "task_count": 16,
       "references": [
         {
           "title": "Availability versus accessibility of information in memory for words",

@@ -101,8 +101,8 @@ The sentence is spoken in segments; each key press plays the next segment, and t
 
 ## Studies compared with this task
 
-- [Accou et al. (2024)](../papers/accou_2024_sparrkulee_speech_evoked.md), Listening to stories and podcasts with a question after each (dataset label listeningActive): new variant of the variant "Cross-Modal Self-Paced Listening"; 7 differences (draft model)
-- [Habersetzer et al. (2025)](../papers/habersetzer_2025_meg_scans_comprehensive.md), Listening to audiobooks with comprehension questions (task-audiobook): new variant of the variant "Cross-Modal Self-Paced Listening"; 5 differences (draft model)
+- [Accou et al. (2024)](../papers/accou_2024_sparrkulee_speech_evoked.md), Listening to stories and podcasts with a question after each (dataset label listeningActive): new variant of the variant "Cross-Modal Self-Paced Listening"; 8 differences (draft model)
+- [Habersetzer et al. (2025)](../papers/habersetzer_2025_meg_scans_comprehensive.md), Listening to audiobooks with comprehension questions (task-audiobook): new variant of the variant "Cross-Modal Self-Paced Listening"; 6 differences (draft model)
 
 ## Key references
 

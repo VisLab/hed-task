@@ -143,6 +143,24 @@
             }
           ],
           "reasoning": "The only instruction the paper reports is to keep the eyes open; nothing is said about attending to the light, looking at a point or doing anything with it. Keeping the eyes open is what lets the light reach the eyes, not an instruction about the material, so the participant is given no instruction about what is presented. If the clinical routine included a request to look at the lamp, attend would apply; the paper does not say."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.1 EEG Recordings",
+              "quote": "Each recording lasted approximately 4.86 min for the AD group (min = 1.30 min, max = 8.77 min), 4.42 min for the FTD group (min = 1.25 min,"
+            },
+            {
+              "source": "paper",
+              "where": "2.1 EEG Recordings",
+              "quote": "max = 10.05 min), and 6.43 min for the CN group (min = 3.17 min, max = 9.17 min)."
+            }
+          ],
+          "reasoning": "The light flashes on through the recording, and a change of its rate does not mark a trial."
         }
       },
       "answers": [],
@@ -293,7 +311,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "inferred",

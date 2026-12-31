@@ -345,6 +345,24 @@
             }
           ],
           "reasoning": "The onscreen instruction says which movement to make."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Participants were asked to blink, move their eyes, breathe deeply, clench their jaw, and swallow."
+            },
+            {
+              "source": "paper",
+              "where": "Table 5",
+              "quote": "Please blink your eyes."
+            }
+          ],
+          "reasoning": "Each instruction on the screen asks for one kind of movement and is one trial."
         }
       },
       "answers": [],
@@ -759,6 +777,19 @@
             }
           ],
           "reasoning": "The participant chooses one of two faces, the one whose emotion matches the target's. forced_choice is defined as picking the studied item back from alternatives; here the match is on the emotion, and the paper does not say whether either probe face is the target face itself, so the value is only the nearest. The proposed value is in not_in_vocabulary."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
+            }
+          ],
+          "reasoning": "Each target with its pair of probes is one trial."
         }
       },
       "answers": [
@@ -1395,6 +1426,24 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The version used here presents the series in its entirety, rather than sequentially, in order to reduce the time required to complete the task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "We present two conditions: four-letter strings and six-letter strings."
+            }
+          ],
+          "reasoning": "Each letter string with its probe is one trial."
         }
       },
       "answers": [
@@ -1858,6 +1907,24 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what the participant was told during the run. Attend is the default; it would be none if the participant was given no instruction about the touches."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "Following a brief break to set up stimulus delivery equipment, participants receive a somatosensory task. A brief tactile stimulus is delivered to the right index finger using pneumatic pressure on a thin flexible membrane."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "In order to measure both the response to the stimulus as well as the expectation of the stimulus, 15% of all stimuli are omitted."
+            }
+          ],
+          "reasoning": "Each touch, given or left out, is one item that the program delivers at its own time."
         }
       },
       "answers": [],
@@ -3249,6 +3316,19 @@
             }
           ],
           "reasoning": "The paper calls it a naturalistic viewing task but does not give the instruction; watching the film is the default, attend."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG recording",
+              "quote": "The film contains audio, but no dialogue, and is presented in its entirety (excluding the credits, which were distributed on paper to all participants after the session)."
+            }
+          ],
+          "reasoning": "The film plays through from start to end, and nothing in it marks a trial."
         }
       },
       "answers": [],
@@ -3544,7 +3624,21 @@
         ],
         "reasoning": "The only instruction is to close the eyes and remain still, and nothing is presented or answered; keeping that state is the whole job, which is Hold a state."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG task battery",
+              "quote": "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."
+            }
+          ],
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -3648,19 +3742,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, MEG task battery",
-              "quote": "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."
-            }
-          ],
-          "reasoning": "One unbroken 6-minute recording with no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

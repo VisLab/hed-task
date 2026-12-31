@@ -1083,6 +1083,19 @@
             }
           ],
           "reasoning": "A multiple-choice question about the content of the previous sentence, answered with a number key (the example has three answers). The alternatives are answers about the content, not studied items."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task 2: Normal reading (Wikipedia)",
+              "quote": "Please read the following sentences. After you read each sentence, press 1 to continue. Press 6 to start the task."
+            }
+          ],
+          "reasoning": "Each sentence is one trial, which ends when the participant presses the key for the next one."
         }
       },
       "answers": [

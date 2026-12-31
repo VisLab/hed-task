@@ -294,7 +294,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "answer_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -304,7 +304,7 @@
                 "quote": "After every rapid sequence there were up to 2 s during which we instructed participants to first blink (or make any other movement) and then report, with a keypress, whether the target image of Buzz Lightyear appeared in the sequence."
               }
             ],
-            "reasoning": "The stream is the item that is answered, as in the catalog's Rapid Serial Visual Presentation Task."
+            "reasoning": "The answer is given once after each stream of 20 images has ended; an item is one image, so the answer is given later."
           },
           "told": {
             "value": "told_in_advance",
@@ -915,7 +915,21 @@
         ],
         "reasoning": "The participants were instructed to fixate the target, blink little and not move, and had nothing to answer; keeping that state is the whole job, which is Hold a state."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 2.3 Experimental paradigm",
+              "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
+            }
+          ],
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -1037,19 +1051,11 @@
           "reasoning": "The target is presented on a gray background, which is taken to be the screen used for the image streams."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.3 Experimental paradigm",
-              "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
-            }
-          ],
-          "reasoning": "One unbroken five-minute recording with no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

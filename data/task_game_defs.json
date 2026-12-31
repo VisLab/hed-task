@@ -110,7 +110,7 @@
             },
             {
               "value": "withhold_on_some",
-              "definition": "The player makes no response on some trials (no-go trials)."
+              "definition": "The player responds to some items and makes no response to the others: go and no-go trials, or a press at each target of a stream."
             },
             {
               "value": "cancel_on_signal",
@@ -213,26 +213,6 @@
             {
               "value": "switches_on_cue",
               "definition": "The rule changes from one trial to the next, or within a trial, and the player knows which rule applies: from a cue, from a known order, or by the player's own choice. Out: a rule that is the same for a whole block, which is `changes_by_block`; a change the player must find out from feedback, which is `shifts_unsignalled`."
-            }
-          ]
-        },
-        {
-          "rule": "temporal_structure",
-          "question": "How is play laid out in time?",
-          "default": "discrete_trials",
-          "note": "`continuous` means there are no trial boundaries (tracking, drawing through a display). A run of trials with no pause between them, as in N-Back, is `discrete_trials`. How fast the items come is the setting `presentation_rate`, not an answer to this rule.",
-          "values": [
-            {
-              "value": "discrete_trials",
-              "definition": "One trial at a time, each with its own start and end, whether or not there is a pause between them."
-            },
-            {
-              "value": "continuous",
-              "definition": "The stimulus runs continuously with no trial boundaries (tracking, drawing through a display)."
-            },
-            {
-              "value": "rapid_stream",
-              "definition": "Items follow one another rapidly, at one place or several, faster than one response per item."
             }
           ]
         },
@@ -454,6 +434,10 @@
             {
               "value": "externalized_free_recall",
               "definition": "Free recall in which the player says every word that comes to mind, including words the player believes to be wrong."
+            },
+            {
+              "value": "apply_learning",
+              "definition": "The test asks for a judgment, a rating or a new item that follows from what was learned, not for the studied material itself."
             }
           ]
         }
@@ -1441,6 +1425,28 @@
       "rules": []
     }
   ],
+  "rules_of_every_game": [
+    {
+      "rule": "temporal_structure",
+      "question": "How is play laid out in time?",
+      "default": "discrete_trials",
+      "note": "Asked of every game. `continuous` means nothing marks the start or the end of a trial (a rest recording, a film, a drive). A run of trials with no pause between them, as in N-Back, is `discrete_trials`, and so is a block of tapping or clenching that alternates with rest. How fast the items come is the setting `presentation_rate`, and whether the program or the participant sets the pace is the facet `trial_structure`; neither is an answer to this rule.",
+      "values": [
+        {
+          "value": "discrete_trials",
+          "definition": "Play is a series of trials. A trial is a unit that comes again and again, such as cue, stimulus, response, feedback and the rest that follows; the rest belongs to the trial before it. A trial may be long and may hold steady play: twenty seconds of clenching the hand followed by twenty seconds of rest is one trial. A stimulus followed by one long response is one trial as well, also when it is given only once: a letter is named and the player says words beginning with it for a minute. It makes no difference whether there is a pause between trials."
+        },
+        {
+          "value": "continuous",
+          "definition": "Play runs on, nothing marks the start or the end of a trial, and nothing is given to be answered at a set moment: one rest recording, one film, one drive, a display that never stops in which events come to respond to. A block of steady play that alternates with rest is `discrete_trials`, and so is one stimulus with one long response."
+        },
+        {
+          "value": "rapid_stream",
+          "definition": "Items follow one another rapidly, at one place or several, faster than one response per item."
+        }
+      ]
+    }
+  ],
   "motivators": [
     {
       "key": "incentive",
@@ -1851,11 +1857,11 @@
         "values": [
           {
             "value": "answer_each_item",
-            "definition": "The answer is asked on each item, as the item is presented or straight after: each trial, each stimulus, each questionnaire statement, each studied pair. An answer about an answer just given, such as a confidence rating, is asked on each item when the rating follows each answer."
+            "definition": "The answer is asked on each item, as the item is presented or straight after: each trial, each stimulus, each questionnaire statement, each studied pair. An answer about an answer just given, such as a confidence rating, is asked on each item when the rating follows each answer. An item is one presented stimulus, not a whole stream or list: an answer given after a stream or a list has ended is `answer_later`."
           },
           {
             "value": "answer_later",
-            "definition": "The answer is asked after the material or the stretch of activity that the answer is about has ended: after a studied list, a story or a film, or at the end of a block, a run or the session. The test of Study, then be tested is answered later, however short the delay and however many questions the test has."
+            "definition": "The answer is asked after the material or the stretch of activity that the answer is about has ended: after a studied list, a rapid stream, a story or a film, or at the end of a block, a run or the session. The test of Study, then be tested is answered later, however short the delay and however many questions the test has."
           },
           {
             "value": "answer_when_probed",

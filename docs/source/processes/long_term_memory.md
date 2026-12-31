@@ -109,7 +109,7 @@ Processes by which perceptual input is transformed into a memory representation 
 
 Memory for specific events located in a particular place and time and accompanied by autonoetic consciousness.
 
-**Tasks that engage this process:** [Episodic Future Thinking Task](../tasks/hedtsk_episodic_future_thinking.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md)
+**Tasks that engage this process:** [Continuous Recognition Task](../tasks/hedtsk_continuous_recognition.md), [Episodic Future Thinking Task](../tasks/hedtsk_episodic_future_thinking.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md)
 
 **Fundamental references**
 
@@ -127,7 +127,7 @@ Memory for specific events located in a particular place and time and accompanie
 
 Sense that a stimulus has been encountered before, in the absence of retrieval of contextual detail.
 
-**Tasks that engage this process:** [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Source Memory Task](../tasks/hedtsk_source_memory.md)
+**Tasks that engage this process:** [Continuous Recognition Task](../tasks/hedtsk_continuous_recognition.md), [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Source Memory Task](../tasks/hedtsk_source_memory.md)
 
 **Fundamental references**
 
@@ -157,7 +157,7 @@ Loss of accessibility of previously encoded information, due to decay, interfere
 
 Retrieval of a complete memory from a partial or degraded cue; CA3 function.
 
-**Tasks that engage this process:** [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md)
+**Tasks that engage this process:** [Continuous Recognition Task](../tasks/hedtsk_continuous_recognition.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md)
 
 **Fundamental references**
 
@@ -174,7 +174,7 @@ Retrieval of a complete memory from a partial or degraded cue; CA3 function.
 
 Transformation of similar input patterns into distinct, non-overlapping memory representations; dentate gyrus function.
 
-**Tasks that engage this process:** [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md)
+**Tasks that engage this process:** [Continuous Recognition Task](../tasks/hedtsk_continuous_recognition.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md)
 
 **Fundamental references**
 
@@ -228,7 +228,7 @@ Retrieval of items without an external cue provided at test (free or cued recall
 
 Judgment that a test item has been previously encountered; supported by familiarity and recollection.
 
-**Tasks that engage this process:** [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Visual Search Task](../tasks/hedtsk_visual_search.md)
+**Tasks that engage this process:** [Continuous Recognition Task](../tasks/hedtsk_continuous_recognition.md), [Delayed Match-to-Sample Task](../tasks/hedtsk_delayed_match_to_sample.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Visual Search Task](../tasks/hedtsk_visual_search.md)
 
 **Fundamental references**
 
@@ -241,7 +241,7 @@ Judgment that a test item has been previously encountered; supported by familiar
 
 Retrieval of contextual detail about a prior event, including source information.
 
-**Tasks that engage this process:** [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md), [Source Memory Task](../tasks/hedtsk_source_memory.md)
+**Tasks that engage this process:** [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md), [Continuous Recognition Task](../tasks/hedtsk_continuous_recognition.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Remember/Know Task](../tasks/hedtsk_remember_know.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md), [Source Memory Task](../tasks/hedtsk_source_memory.md)
 
 **Fundamental references**
 
@@ -279,7 +279,7 @@ Destabilization and re-stabilization of a memory upon retrieval, creating a wind
 
 Reactivation of a stored memory representation; dissociable into cue-driven and strategic retrieval.
 
-**Tasks that engage this process:** [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md), [Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md), [Source Memory Task](../tasks/hedtsk_source_memory.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
+**Tasks that engage this process:** [Autobiographical Memory Task](../tasks/hedtsk_autobiographical_memory.md), [Continuous Recognition Task](../tasks/hedtsk_continuous_recognition.md), [Directed Forgetting Task](../tasks/hedtsk_directed_forgetting.md), [Free Recall Task](../tasks/hedtsk_free_recall.md), [Mental Arithmetic Task](../tasks/hedtsk_mental_arithmetic.md), [Metamemory Judgment Task](../tasks/hedtsk_metamemory_judgment.md), [Paired Associates Learning Task](../tasks/hedtsk_paired_associates_learning.md), [Place Navigation Task](../tasks/hedtsk_virtual_morris_water_maze.md), [Prospective Memory Task](../tasks/hedtsk_prospective_memory.md), [Radial Arm Maze Task](../tasks/hedtsk_virtual_radial_arm_maze.md), [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md), [Self-Referential Encoding Task](../tasks/hedtsk_self_referential_encoding.md), [Source Memory Task](../tasks/hedtsk_source_memory.md), [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), [Take Questionnaire Task](../tasks/hedtsk_take_questionnaire.md), [Think/No-Think Task](../tasks/hedtsk_think_no_think.md)
 
 **Fundamental references**
 

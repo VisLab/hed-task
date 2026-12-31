@@ -2614,9 +2614,9 @@
       "candidate_id": "cand_study_then_test__test_form__causal_judgment",
       "kind": "rule_value",
       "definition": "A rating of the strength of the relation between what was studied, scored against a normative value.",
-      "status": "candidate",
+      "status": "promoted",
       "issue": "single use",
-      "discussion": "",
+      "discussion": "Promoted on 2026-12-31 (provisional) as the `test_form` value `apply_learning`, which is wider: a judgment, a rating or a new item that follows from what was learned. Three forms of Causal Learning Task and three of Artificial Grammar Learning Task have it.",
       "seen_in": [
         "Causal Learning Task"
       ],

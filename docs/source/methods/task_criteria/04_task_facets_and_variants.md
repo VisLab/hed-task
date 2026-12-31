@@ -23,7 +23,7 @@ base form and its variations.
 A form of a task is described as a game, in five parts: the game type, the game rules,
 the game motivators, the game phases and the game facets. The record also names the
 settings studies choose, describes the material in a sentence, and lists any game the
-form is combined with. [The task model](../../task_model.md) defines each part and
+form is combined with. [The task game model](../../task_model.md) defines each part and
 works through examples.
 
 The base form gives these parts as far as every variation shares them. Every variation

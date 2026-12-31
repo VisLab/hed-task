@@ -118,7 +118,26 @@
         ],
         "reasoning": "The participant is instructed to rest with eyes open and keep the eyes on a central cross for five minutes, with nothing to respond to; an instructed rest is Hold a state. Following the batch rule, an eyes-open rest block with a fixation point is the Rest task, not Fixate, and keeping the eyes on the cross is said in the procedure rather than coded as a second game."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods and Materials",
+              "quote": "Five minutes of eyes open resting MEG data were collected in a magnetically shielded room."
+            },
+            {
+              "source": "paper",
+              "where": "Methods and Materials",
+              "quote": "phase-locking between rest-state signals that lack event-initiated epochs."
+            }
+          ],
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -246,24 +265,11 @@
           "reasoning": "The paper does not say how the cross was shown (a projected image, a monitor or a fixed mark), and there is no response, so no device is listed. If the cross was a projected image the device would be computer_screen."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods and Materials",
-              "quote": "Five minutes of eyes open resting MEG data were collected in a magnetically shielded room."
-            },
-            {
-              "source": "paper",
-              "where": "Methods and Materials",
-              "quote": "phase-locking between rest-state signals that lack event-initiated epochs."
-            }
-          ],
-          "reasoning": "Five minutes of continuous data with no trials or stimulus events; the analysis cuts it into 600-ms windows afterwards."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

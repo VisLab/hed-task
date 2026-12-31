@@ -247,6 +247,24 @@
             }
           ],
           "reasoning": "The participant learns which character of each pair is followed by correct feedback more often; amounts do not differ and nothing else is traded."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "All training trials began with a jittered intertrial interval (ITI) between 300 and 700 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Material and methods, Task",
+              "quote": "Trials in the test phase began with an ITI of 500 ms."
+            }
+          ],
+          "reasoning": "Each pair of characters is one trial that ends with the choice and its feedback; the test phase runs in trials as well, without the feedback."
         }
       },
       "answers": [
@@ -1013,7 +1031,21 @@
         ],
         "reasoning": "The participant is told to keep the eyes open or closed for each one-minute span and is given nothing else to do or answer; keeping the instructed state is the whole job, which is Hold a state. There is an instruction, so it is not Be observed. The source is the dataset README only."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003478",
+              "where": "README.md, line 3",
+              "quote": "Task included in DMDX programming language, with instructions for eyes open & eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC"
+            }
+          ],
+          "reasoning": "The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -1105,19 +1137,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "dataset_readme_on003478",
-              "where": "README.md, line 3",
-              "quote": "Task included in DMDX programming language, with instructions for eyes open & eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC"
-            }
-          ],
-          "reasoning": "Each recording is one unbroken 6-minute run with no trials; the one-minute spans change the eye state, not a trial."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

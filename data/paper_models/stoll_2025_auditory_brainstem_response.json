@@ -321,6 +321,24 @@
             }
           ],
           "reasoning": "Two multiple-choice comprehension questions follow each trial. The alternatives are answers about the story, not studied items."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "Subjects pressed a key to start each trial so that they could take breaks between trials whenever they felt it necessary."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 1, Experimental design",
+              "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
+            }
+          ],
+          "reasoning": "Each 64-s stretch of the stories is one trial, which the participant starts with a key press and which ends with questions; within it the speech runs without a break."
         }
       },
       "answers": [
@@ -1102,6 +1120,24 @@
             }
           ],
           "reasoning": "Three questions about the story follow each trial. The paper does not give the form of the three questions of this experiment; the paper says the design was the same as in Experiment 1, where the questions were multiple-choice comprehension questions."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Stimuli",
+              "quote": "The stimuli were again split into 64 s epochs with 1 s cosine fade-in and fade-out, and the last 4 s of each trial was repeated as the first 4 s of the next trial and presented ordered so subjects could more easily follow along."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 2, Experimental design",
+              "quote": "Subjects also responded to three questions instead of two."
+            }
+          ],
+          "reasoning": "Each 64-s stretch of the stories is one trial, which the participant starts with a key press and which ends with questions; within it the speech runs without a break."
         }
       },
       "answers": [
@@ -1752,6 +1788,24 @@
             }
           ],
           "reasoning": "The participant is told to ignore all the sounds, which is the value none."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Experimental design",
+              "quote": "On each trial, subjects were presented with two audiobooks simultaneously, one read by a male narrator and the other by a female narrator."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experiment 3, Stimuli",
+              "quote": "Stimuli varied in length and were zero-padded for equal trial length, totaling just over 90 min of audio presented to subjects over 32 trials."
+            }
+          ],
+          "reasoning": "Each pair of story segments is one trial, and all trials have the same length."
         }
       },
       "answers": [],

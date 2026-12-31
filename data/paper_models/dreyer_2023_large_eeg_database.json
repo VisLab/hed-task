@@ -217,7 +217,21 @@
         ],
         "reasoning": "The participant is told to relax and not to move while the recording runs; nothing calls for a response."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."
+            }
+          ],
+          "reasoning": "Each eye state is one unbroken stretch of rest, and nothing in it marks a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -335,7 +349,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "stated",
@@ -589,6 +602,24 @@
             }
           ],
           "reasoning": "The imagined action is a movement of the left or the right hand; the kind of hand movement is left to the participant."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "During each run, participants performed 40 trials (20 per MI-task, presented in a random order) each trial lasting 8 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Run procedure",
+              "quote": "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."
+            }
+          ],
+          "reasoning": "Each cued imagery period is one trial of 8 s, from the green cross to the black screen."
         }
       },
       "answers": [],

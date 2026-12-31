@@ -413,19 +413,11 @@
           "reasoning": "The images are shown on a screen with a 120 Hz refresh rate. How the color changes of the fixation cross were reported (a button, a key, or not at all) is not stated, so no response device is listed."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "Participants viewed continuous sequences of natural images of objects presented at a fast rate of 6 Hz"
-            }
-          ],
-          "reasoning": "Each 70-s sequence is an unbroken stream with no trial boundaries; faces and objects are mixed within it by a fixed periodic schedule, not by trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

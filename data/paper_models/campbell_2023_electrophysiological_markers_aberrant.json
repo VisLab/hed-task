@@ -211,6 +211,19 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "Each trial comprised i) a jittered duration fixation cross (600–800 ms)"
+            }
+          ],
+          "reasoning": "Each choice is one trial, from its fixation cross to its feedback."
         }
       },
       "answers": [

@@ -146,7 +146,7 @@ trm_4f24492504ca0	contextual cueing task	287	2	paradigm	exact	task	hedtsk_contex
 trm_553e73e29cf7d	contextual semantic priming task	1040	1	paradigm	close	task	hedtsk_priming	Priming Task			Primary match from hed_task_to_atlas.tsv
 trm_57c0c34e61fdf	Continuous Performance Task	4		paradigm	close	task	hedtsk_oddball	Oddball Task			The Catalog's continuous performance tests are variations of the Oddball Task
 trm_551f0c294ce23	Continuous Performance Test - AX version	558	1	paradigm	exact	task	hedtsk_ax_continuous_performance	AX Continuous Performance Task			
-tsk_4a57abb9499c7	continuous recognition paradigm	525	3	paradigm	exact	variant	hedtsk_recognition_memory	Recognition Memory Task	hedvar_recognition_memory__continuous_recognition	Continuous Recognition	
+tsk_4a57abb9499c7	continuous recognition paradigm	525	3	paradigm	exact	task	hedtsk_continuous_recognition	Continuous Recognition Task			Primary match from hed_task_to_atlas.tsv
 tsk_zaClbCwuCeWt2	Continuous Tapping Task	228		paradigm	close	task	hedtsk_rhythmic_movement	Rhythmic Movement Task			Continuous tapping
 trm_5519c85ed1e8d	contour integration task	142	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog
 trm_551b0bb59173d	contour interpolation task	105	1	paradigm	none						Experimental paradigm with no counterpart in the 103-task catalog

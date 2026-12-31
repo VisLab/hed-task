@@ -179,6 +179,19 @@
             }
           ],
           "reasoning": "The prompted text says which keys to press."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 4, Data Collection Setup",
+              "quote": "During each session, the participant is prompted with a sequence of text that they type on an Apple Magic Keyboard (US English)."
+            }
+          ],
+          "reasoning": "Each prompted text, a run of words or a sentence, is one trial, typed before the next one; the paper does not say how one prompt gives way to the next."
         }
       },
       "answers": [],

@@ -249,6 +249,24 @@
             }
           ],
           "reasoning": "The probe is always a letter of the set, shown with a digit for a serial position, and the participant says whether the letter is at that position. old_new does not fit, because every probe letter was studied; serial_recall and same_changed do not describe a single item-and-position probe. The value is left empty and the proposed one is in not_in_vocabulary."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli",
+              "quote": "A trial always began with an exclamation mark presented for 200 ms, which was followed by a fixation cross for 3000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli",
+              "quote": "The next trial started after a blank interval that varied between 5000 and 5500 ms."
+            }
+          ],
+          "reasoning": "Each row of letters with its delay and its probe is one trial, and a blank interval separates it from the next."
         }
       },
       "answers": [
@@ -1037,6 +1055,24 @@
             }
           ],
           "reasoning": "The probe is always a letter of the set, shown with a digit for a serial position, and the participant says whether the letter is at that position. old_new does not fit, because every probe letter was studied; serial_recall and same_changed do not describe a single item-and-position probe. The value is left empty and the proposed one is in not_in_vocabulary."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli",
+              "quote": "A trial always began with an exclamation mark presented for 200 ms, which was followed by a fixation cross for 3000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli",
+              "quote": "The next trial started after a blank interval that varied between 5000 and 5500 ms."
+            }
+          ],
+          "reasoning": "Each row of letters with its delay and its probe is one trial, and a blank interval separates it from the next."
         }
       },
       "answers": [

@@ -201,6 +201,24 @@
             }
           ],
           "reasoning": "The other player is the second participant of the pair, in the same room."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "First, participants saw all 16 images presented on the screen. They were asked to work together to sort the images into four groups of 4 stimuli, by dragging and dropping them to the parts of the screen labeled"
+            },
+            {
+              "source": "paper",
+              "where": "Methods 4.3.1, Categorization task",
+              "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
+            }
+          ],
+          "reasoning": "The sorting is done once, so the whole of it is one trial, which starts when the images appear and ends when both partners approve the groups."
         }
       },
       "answers": [

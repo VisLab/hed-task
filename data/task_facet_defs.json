@@ -694,16 +694,8 @@
     {
       "facet": "trial_structure",
       "question": "How is the run of trials delivered?",
-      "description": "How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant, or as an unbroken stream; whether a response must come within a set time; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports.",
+      "description": "How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant; whether a response must come within a set time; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports. Whether play is laid out in trials at all is the rule `temporal_structure`, not this facet.",
       "values": [
-        {
-          "value": "continuous_recording",
-          "definition": "No trial boundaries: a stream of stimuli or a continuous task, with responses recorded throughout.",
-          "hed_tags": [
-            "Continuous"
-          ],
-          "hed_note": "Temporal attribute."
-        },
         {
           "value": "fixed_time_trials",
           "definition": "The program sets the pace: each trial moves on at a set time or at a deadline, whether or not the participant responds.",

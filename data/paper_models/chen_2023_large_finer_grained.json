@@ -981,6 +981,19 @@
             }
           ],
           "reasoning": "Arithmetic problems: the result of operations the participant already knows."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Stimuli and experiment procedure",
+              "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
+            }
+          ],
+          "reasoning": "Each arithmetic problem is one trial, which ends with the answer or after 4 s."
         }
       },
       "answers": [

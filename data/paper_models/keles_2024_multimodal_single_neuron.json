@@ -302,6 +302,19 @@
             }
           ],
           "reasoning": "An old/new judgment given with confidence on a single six-point scale; confidence is a manipulation and a measure the catalog task already lists."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "In the movie watching phase, participants were instructed to watch the audio-visual movie."
+            }
+          ],
+          "reasoning": "The movie plays through without a break, and nothing in it marks a trial; the recognition test after it is laid out differently, one picture at a time."
         }
       },
       "answers": [
@@ -503,7 +516,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "interleaved_trials"
           ],
           "basis": "inferred",
@@ -1055,6 +1067,13 @@
             }
           ],
           "reasoning": "Each of seven questions about events in the movie has four answers to choose from. The alternatives are answers about the events, not studied items."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The movie plays through without a break, and nothing in it marks a trial; the seven questions come after it."
         }
       },
       "answers": [
@@ -1253,13 +1272,11 @@
           "reasoning": "A back-projection screen seen in a mirror, which computer_screen covers. The device used to answer the questions and the sound system are not stated."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
+          "value": [],
+          "basis": "",
+          "fit": "",
           "evidence": [],
-          "reasoning": "The movie plays through with no trials; the seven questions follow it."
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

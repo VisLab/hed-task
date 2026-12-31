@@ -292,6 +292,24 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": "Each list is one trial with its own words, arithmetic and recall."
         }
       },
       "answers": [
@@ -1048,6 +1066,24 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
+            }
+          ],
+          "reasoning": "Each list is one trial with its own words, arithmetic and recall."
         }
       },
       "answers": [

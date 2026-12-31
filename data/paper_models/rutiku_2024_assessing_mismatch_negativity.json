@@ -207,6 +207,19 @@
             }
           ],
           "reasoning": "The participant is told to ignore the sounds."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2.1 Optimum-1 (for MMN)",
+              "quote": "All sounds were separated by a fixed ISI of 500 ms."
+            }
+          ],
+          "reasoning": "Each chord is one item with its own onset, and a silent gap of 500 ms follows it."
         }
       },
       "answers": [],

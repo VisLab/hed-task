@@ -310,6 +310,24 @@
             }
           ],
           "reasoning": "The participant is told to disregard the sounds; the vocabulary's `none` covers material the player is told to ignore."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "In this task, the frequent (standard) tone appeared in 80% of trials, presented at 80 dB for 100 milliseconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG tasks, Passive auditory oddball",
+              "quote": "Interstimulus intervals jittered between 450–550 milliseconds."
+            }
+          ],
+          "reasoning": "Each tone is one item with its own onset, and a silent gap follows it."
         }
       },
       "answers": [],

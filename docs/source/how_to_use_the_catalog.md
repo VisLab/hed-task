@@ -6,7 +6,7 @@
 
 This page is for a reader who wants to do something with the task catalog: find the
 task in an experiment, read its model, compare two tasks, tag a dataset, or propose a
-change. [The task model](task_model.md) explains the terms used here.
+change. [The task game model](task_model.md) explains the terms used here.
 
 ## Finding a task
 

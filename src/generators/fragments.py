@@ -18,6 +18,7 @@ from __future__ import annotations
 import collections
 from pathlib import Path
 
+from game_defs import EVERY_GAME, SHARED_KEY, load_game_defs, own_rules
 from generators.utils import cell, facet_label, load_json, read_tsv, table, vocab_anchor, write_page
 
 KINDS = ("exact", "close", "related", "none")
@@ -60,7 +61,7 @@ def _game_model_fragments(games: dict, facets: list[dict], tasks: list[dict]) ->
                     _vocab(g["name"], vocab_anchor("game", g["game_type"])),
                     cell(g["what_the_player_does"]),
                     cell(g.get("boundary")),
-                    len(g["rules"]) or "-",
+                    len(own_rules(g)) or "-",
                     by_type[g["game_type"]],
                 ]
                 for g in games["game_types"]
@@ -76,7 +77,16 @@ def _game_model_fragments(games: dict, facets: list[dict], tasks: list[dict]) ->
                     ", ".join(f"`{v['value']}`" for v in r["values"] if v["value"] != r["default"]),
                 ]
                 for g in games["game_types"]
-                for r in g["rules"]
+                for r in own_rules(g)
+            ]
+            + [
+                [
+                    "Every game type",
+                    _vocab(r["question"], vocab_anchor("rule", EVERY_GAME, r["rule"])),
+                    f"`{r['default']}`",
+                    ", ".join(f"`{v['value']}`" for v in r["values"] if v["value"] != r["default"]),
+                ]
+                for r in games.get(SHARED_KEY, [])
             ],
         ),
         "game_motivators_table.md": table(
@@ -129,7 +139,7 @@ def generate(
     concept_reverse = read_tsv(maps / "atlas_concept_to_hed.tsv")
 
     linked = {pid for t in tasks for pid in t.get("hed_process_ids", [])}
-    games = load_json(working_dir / "task_game_defs.json")
+    games = load_game_defs(working_dir / "task_game_defs.json")
     facets = load_json(working_dir / "task_facet_defs.json")["facets"]
     fragments = {
         **_game_model_fragments(games, facets, tasks),
@@ -142,7 +152,7 @@ def generate(
                 ["Game types", len(games["game_types"]), "[Game vocabulary](tasks/vocabulary.md)"],
                 [
                     "Game rules, over the game types that have them",
-                    sum(len(g["rules"]) for g in games["game_types"]),
+                    sum(len(own_rules(g)) for g in games["game_types"]) + len(games.get(SHARED_KEY, [])),
                     "[Game vocabulary](tasks/vocabulary.md)",
                 ],
                 [

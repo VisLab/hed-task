@@ -216,6 +216,24 @@
             }
           ],
           "reasoning": "The participant is told to ignore the sounds; the vocabulary's `none` covers material the player is told to ignore."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Oddball tasks, Passive auditory oddball",
+              "quote": "A frequent tone was presented at 80 dB for 100 ms in 80% of trials."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Oddball tasks, Passive auditory oddball",
+              "quote": "Interstimulus intervals jittered between 450–550 ms."
+            }
+          ],
+          "reasoning": "Each tone is one item with its own onset, and a silent gap follows it."
         }
       },
       "answers": [],

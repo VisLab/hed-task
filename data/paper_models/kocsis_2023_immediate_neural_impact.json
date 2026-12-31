@@ -1022,6 +1022,19 @@
             }
           ],
           "reasoning": "The paper does not say what the patient was told, so the usual instruction to listen is taken. The passages say only that the patient listened and that the experimenter made sure of engagement with the task, which speaks against sounds to be ignored. Whether the patient was told to go on judging the words silently is not said either."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Speech stimuli and behavioral task",
+              "quote": "Four different word pairs were used with three different preceding sentences (12 different sentences altogether) that biased listeners to expect one endpoint (/b/ or /p/) over the other, totaling 288 experimental trials."
+            }
+          ],
+          "reasoning": "Each sentence with its target word is one trial."
         }
       },
       "answers": [],

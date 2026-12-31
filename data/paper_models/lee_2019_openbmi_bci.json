@@ -143,6 +143,24 @@
             }
           ],
           "reasoning": "What is imagined is a movement of the hand."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "For all blocks, the first 3 s of each trial began with a black fixation cross that appeared at the center of the monitor to prepare subjects for the MI task."
+            },
+            {
+              "source": "paper",
+              "where": "Experimental procedure, MI paradigm",
+              "quote": "After each task, the screen remained blank for 6 s (± 1.5 s)."
+            }
+          ],
+          "reasoning": "Each cued imagery period is one trial, from its fixation cross to the blank screen."
         }
       },
       "answers": [

@@ -180,7 +180,21 @@
         ],
         "reasoning": "The participant is told to relax and let the thoughts wander, with the eyes open or closed as instructed; nothing calls for a response and nothing is reported, so keeping the instructed state is the whole job (Hold a state). The fixation cross of the eyes-open periods is something to look at during rest, which makes this the Rest task, not Fixate."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "README.md line 20, Dataset description",
+              "quote": "All participants started with a resting state (RS) of approximately eight minutes, where periods of open and closed eyes were included (each period was 63seconds, leading to 4.2 minutes of open eyes and 4.2 minutes of closed eyes resting state)."
+            }
+          ],
+          "reasoning": "The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -315,7 +329,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "inferred",

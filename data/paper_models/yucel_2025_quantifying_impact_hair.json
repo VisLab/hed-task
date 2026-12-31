@@ -158,7 +158,21 @@
         ],
         "reasoning": "The participant is told to keep still and mentally idle; nothing is presented and nothing is reported, so the whole job is to hold an instructed state."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Participants completed the following tasks: two runs of 3-min resting state and one run of a 6-min ball-squeezing task."
+            }
+          ],
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -256,19 +270,11 @@
           "reasoning": "No device is used by the participant; nothing is shown or played and no response is made. The fNIRS cap is the recording, not a task device."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental paradigms",
-              "quote": "Participants completed the following tasks: two runs of 3-min resting state and one run of a 6-min ball-squeezing task."
-            }
-          ],
-          "reasoning": "Each rest run is a single 3-min recording with no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -616,6 +622,24 @@
             }
           ],
           "reasoning": "The cue of each trial names the hand, left or right, in random order."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Each stimulus lasted 5 s, with rest intervals varying randomly between 5 and 15 s."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigms",
+              "quote": "Each run consisted of 15 trials for both the left-hand and right-hand ball-squeezing conditions, presented in a fully randomized order."
+            }
+          ],
+          "reasoning": "Each cued squeezing period is one trial of 5 s, with a rest before the next."
         }
       },
       "answers": [],

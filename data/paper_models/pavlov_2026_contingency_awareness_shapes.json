@@ -188,6 +188,24 @@
             }
           ],
           "reasoning": "The participants were not told to learn the associations and were told nothing about which combination goes with the loud noise."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "presentation of a word followed by tactile stimulation followed by an auditory stimulus. The word + tactile stimulus compounds served as CS, and the auditory stimulus served as US."
+            },
+            {
+              "source": "paper",
+              "where": "Stimuli and procedure Task",
+              "quote": "In the test phase, a total of 220 trials were presented."
+            }
+          ],
+          "reasoning": "Each word with the vibration and the sound that follow it is one trial."
         }
       },
       "answers": [],

@@ -256,6 +256,19 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "It is always the right hand and the same clench."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+            }
+          ],
+          "reasoning": "Each 20-s block of clenching, with the 20 s of rest that goes with it, is one trial."
         }
       },
       "answers": [],
@@ -379,7 +392,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "stated",
@@ -738,6 +750,19 @@
             }
           ],
           "reasoning": "A kinaesthetic imagery of a right-hand movement; the participant chooses the movement but must avoid movements of both hands."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."
+            }
+          ],
+          "reasoning": "Each 20-s block of imagery with feedback, with the 20 s of rest that goes with it, is one trial."
         }
       },
       "answers": [],
@@ -893,7 +918,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "stated",
@@ -1443,6 +1467,19 @@
             }
           ],
           "reasoning": "Kinaesthetic imagery of a hand movement. The paper says left hand here but right-hand imagery elsewhere (left motor cortex target, C3); see notes. Either way the imagined action is a movement."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme_xp2",
+              "where": "EXPERIMENTAL PARADIGM",
+              "quote": "The experimental protocol consisted of 5 EEG-fMRI runs with a 20s block design alternating rest and task."
+            }
+          ],
+          "reasoning": "Each 20-s block of imagery with feedback, with the 20 s of rest that goes with it, is one trial."
         }
       },
       "answers": [],
@@ -1614,7 +1651,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "inferred",

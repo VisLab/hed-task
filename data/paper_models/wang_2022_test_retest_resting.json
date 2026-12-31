@@ -425,7 +425,21 @@
         ],
         "reasoning": "The participant keeps still, relaxed and awake while looking at a point or with the eyes closed. Nothing is said about where to keep attention and nothing is answered during the recording."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG resting state",
+              "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
+            }
+          ],
+          "reasoning": "Each eye state is one unbroken stretch of rest, and nothing in it marks a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -556,19 +570,11 @@
           "reasoning": "The participants sat in front of the computer, so the fixation point is taken to have been on its screen; the paper does not say so. It holds for the eyes-open part only."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Released EEG recordings, EEG resting state",
-              "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
-            }
-          ],
-          "reasoning": "Each eye state is one unbroken recording of five minutes."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -870,6 +876,19 @@
             }
           ],
           "reasoning": "No one event at one time and place is asked for, but neither is any memory accepted: the events must come from one set stretch of the day. The value is only the nearest; the missing one is proposed in not_in_vocabulary."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            }
+          ],
+          "reasoning": "The remembering goes on for five minutes, and nothing in it marks a trial."
         }
       },
       "answers": [],
@@ -987,24 +1006,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Released EEG recordings, EEG cognitive state",
-              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Segmentation of EEG data",
-              "quote": "The recorded EEG data of each experimental session was further segmented into five parts according to the markers of the onset time of the state, which is corresponding to the five states (eyes-closed, eyes-open, memory, music, and subtraction)."
-            }
-          ],
-          "reasoning": "One stretch of recording for the state, with no trials described."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -1292,6 +1298,19 @@
             }
           ],
           "reasoning": "The authors speak of singing the lyrics, so words are imagined as said. The value does not cover the melody, which is what makes it singing; the missing value is proposed in not_in_vocabulary."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            }
+          ],
+          "reasoning": "The silent singing goes on for five minutes, and nothing in it marks a trial."
         }
       },
       "answers": [],
@@ -1409,24 +1428,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Released EEG recordings, EEG cognitive state",
-              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Segmentation of EEG data",
-              "quote": "The recorded EEG data of each experimental session was further segmented into five parts according to the markers of the onset time of the state, which is corresponding to the five states (eyes-closed, eyes-open, memory, music, and subtraction)."
-            }
-          ],
-          "reasoning": "One stretch of recording for the state, with no trials described."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -1729,6 +1735,19 @@
             }
           ],
           "reasoning": "Repeated subtraction, an operation the participant already knows."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            }
+          ],
+          "reasoning": "The start number is given once and the participant counts down from it for five minutes: one stimulus with one long response, which is one trial; a question can interrupt it."
         }
       },
       "answers": [
@@ -1900,24 +1919,11 @@
           "reasoning": "Someone stops the count and hears the number; the paper does not say who asks or whether a microphone or an intercom is between them."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Released EEG recordings, EEG cognitive state",
-              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Segmentation of EEG data",
-              "quote": "The recorded EEG data of each experimental session was further segmented into five parts according to the markers of the onset time of the state, which is corresponding to the five states (eyes-closed, eyes-open, memory, music, and subtraction)."
-            }
-          ],
-          "reasoning": "One run of counting with no trials; a probe can pause it."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

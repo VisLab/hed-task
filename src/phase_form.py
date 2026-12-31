@@ -10,7 +10,9 @@ A task file has the keys `id`, `name`, `short_definition`, `description`, `base_
 `variations`. The base form states the phases of the game and what the task record itself stores;
 every variation is written in full, as a list of phases. A phase has a `goal`: one line in plain
 words that says what the participant is trying to do in it, written by hand; `"goal": null` says
-that none is written, and a gap of the form says why.
+that none is written, and a gap of the form says why. A phase may have `uses`: what the phase
+takes from an earlier phase of the form, in plain words (`what`), the id of that phase (`from`)
+and its number in the form (`number`).
 
 Usage (from the repository root, with the virtual environment active):
     python src/phase_form.py check             validate the two files and print counts
@@ -24,6 +26,8 @@ import json
 import sys
 from collections import Counter
 from pathlib import Path
+
+from game_defs import SHARED_KEY, load_game_defs
 
 STUDY_GAME = "study_then_test"
 RULE_GAME = "respond_to_rule"
@@ -73,8 +77,9 @@ ENTRY_KEYS = {
     "gaps",
     "goals",
     "acts",
+    "uses",
 }
-TASK_ENTRY_KEYS = {"base_phases", "goals"}
+TASK_ENTRY_KEYS = {"base_phases", "goals", "uses"}
 SPEC_KEYS = {
     "phase",
     "learns",
@@ -92,6 +97,16 @@ SPEC_KEYS = {
     "answers",
     "run",
 }
+
+
+def used(use: dict, ids: list[str]) -> dict:
+    """Return the `uses` of a phase for a task file.
+
+    Parameters:
+        use: The hand entry: `what` is taken, in plain words, and the id of the phase it is taken `from`.
+        ids: The ids of the phases of the form, in order.
+    """
+    return {"what": use["what"], "from": use["from"], "number": ids.index(use["from"]) + 1}
 
 
 class _State:
@@ -127,6 +142,8 @@ class PhaseForm:
         self.defaults = {
             g["game_type"]: {r["rule"]: r.get("default") for r in g.get("rules", [])} for g in game_defs["game_types"]
         }
+        # the rules that every game has: rule -> default
+        self.every_game = {r["rule"]: r["default"] for r in game_defs.get(SHARED_KEY, [])}
         self.strategy = self._stored_values("study_strategy")
         self.judged = self._stored_values("judged_property")
         self.batch = self._stored_values("material_batch")
@@ -159,6 +176,8 @@ class PhaseForm:
         hand = self.variation_entries.get(var["variant_id"], {})
         rules = var.get("rules") or {}
         state = _State()
+        # a rule of every game at its default is shown in no phase
+        state.at_default = {k: v for k, v in self.every_game.items() if rules.get(k) == v}
 
         plan = self._plan(game, var, hand)
         for spec, phase_id in zip(plan, phase_ids(plan), strict=True):
@@ -168,6 +187,8 @@ class PhaseForm:
             by_id[phase_id]["goal"] = goal
         for phase_id, sentence in hand.get("acts", {}).items():
             by_id[phase_id]["act"] = sentence
+        for phase_id, use in hand.get("uses", {}).items():
+            by_id[phase_id]["uses"] = used(use, [spec["id"] for spec in plan])
         for phase_id, sentence in hand.get("presented", {}).items():
             by_id[phase_id]["material"] = sentence
         for phase_id, wanted in hand.get("answers", {}).items():
@@ -212,7 +233,7 @@ class PhaseForm:
                 # the test form on the page says that the order or the source is kept
                 said["studied_material"] = kept.pop("studied_material")
             for name in rules:
-                if name in state.used or name in said:
+                if name in state.used or name in said or name in state.at_default:
                     continue
                 kept[name] = rules[name]
                 if name not in hand.get("kept", []):
@@ -303,6 +324,8 @@ class PhaseForm:
             phase["label"] = spec["label"]
         if "goal" in spec:
             phase["goal"] = spec["goal"]
+        if "uses" in spec:
+            phase["uses"] = spec["uses"]
         phase["rules"] = self._rules(spec, game, var, hand, state)
         names = self.renamed.get(game, {})
         words = {names.get(k, k): text for k, text in hand.get("words", {}).items()}
@@ -360,6 +383,7 @@ class PhaseForm:
         The study game: the stored rules, the two about taking the material in under their working
         names. Respond under a rule: what the rule asks, then every other stored rule that is not
         at its default; the rules at their default are kept apart. Any other game: the stored rules.
+        In every game a rule that every game has is left out where it is at its default.
         """
         rules = var.get("rules") or {}
         if game == STUDY_GAME:
@@ -372,6 +396,7 @@ class PhaseForm:
                     out.update({k: v for k, v in taken.items() if k == "study_instruction"})
                 else:
                     out[name] = rules[name]
+            out.update(self._of_every_game(rules))
             return out
         names = self.renamed.get(game, {})
         if game == RULE_GAME:
@@ -379,7 +404,11 @@ class PhaseForm:
             state.at_default = {k: v for k, v in rules.items() if k != RULE_LINE and v == defaults[k]}
             shown = [RULE_LINE, *(k for k in rules if k != RULE_LINE and k not in state.at_default)]
             return {names.get(k, k): rules[k] for k in shown}
-        return {names.get(k, k): v for k, v in rules.items()}
+        return {names.get(k, k): v for k, v in rules.items() if k not in state.at_default}
+
+    def _of_every_game(self, rules: dict) -> dict:
+        """Return the stored answers to the rules of every game that are not at their default."""
+        return {k: rules[k] for k, default in self.every_game.items() if k in rules and rules[k] != default}
 
     def _rules(self, spec: dict, game: str, var: dict, hand: dict, state: _State) -> dict:
         """Return the rules of one phase.
@@ -398,6 +427,7 @@ class PhaseForm:
         elif name == PERFORM:
             if study:
                 out.update(self._study_rules(var, hand, state))
+                out.update(self._of_every_game(rules))
             if spec.get("cycles"):
                 out["cycles"] = rules["cycles"]
                 state.used.add("cycles")
@@ -515,13 +545,16 @@ class PhaseForm:
         hand = self.task_entries.get(task["hedtsk_id"], {})
         stated = hand.get("base_phases", [{"phase": PERFORM, "rules": {}}])
         goals = hand.get("goals", {})
+        ids = phase_ids(stated)
         phases = []
-        for entry, phase_id in zip(stated, phase_ids(stated), strict=True):
+        for entry, phase_id in zip(stated, ids, strict=True):
             phase = {"phase": entry["phase"]}
             if entry["phase"] is None:
                 phase["label"] = entry["label"]
             if phase_id in goals:
                 phase["goal"] = goals[phase_id]
+            if phase_id in hand.get("uses", {}):
+                phase["uses"] = used(hand["uses"][phase_id], ids)
             phase["rules"] = dict(entry["rules"])
             phases.append(phase)
         names = [p["phase"] for p in phases]
@@ -601,6 +634,19 @@ class PhaseForm:
                 elif goal is not None and (not isinstance(goal, str) or not goal.strip()):
                     out.append(f"{where}: the goal of {phase_id!r} is not a line of words")
 
+        def check_uses(where: str, uses: dict, ids: list[str]) -> None:
+            for phase_id, use in uses.items():
+                if phase_id not in ids:
+                    out.append(f"{where}: a line `uses` for {phase_id!r}, which is not a phase of the form {ids}")
+                elif not isinstance(use, dict) or set(use) != {"what", "from"}:
+                    out.append(f"{where}: the line `uses` of {phase_id!r} has `what` and `from` and nothing else")
+                elif not isinstance(use["what"], str) or not use["what"].strip():
+                    out.append(f"{where}: what {phase_id!r} uses is not a line of words")
+                elif use["from"] not in ids[: ids.index(phase_id)]:
+                    out.append(
+                        f"{where}: {phase_id!r} uses something from {use['from']!r}, which is not an earlier phase of the form"
+                    )
+
         for task_id, entry in self.task_entries.items():
             if task_id not in by_task:
                 out.append(f"tasks/{task_id}: no such task")
@@ -611,6 +657,7 @@ class PhaseForm:
             for spec in entry.get("base_phases", []):
                 check_phase(f"tasks/{task_id}", spec)
             check_goals(f"tasks/{task_id}", entry.get("goals", {}), phase_ids(stated), none_allowed=True)
+            check_uses(f"tasks/{task_id}", entry.get("uses", {}), phase_ids(stated))
             if entry.get("base_phases") == [] and (by_task.get(task_id) or {}).get("rules"):
                 out.append(f"tasks/{task_id}: a base form with no phases has no place for the rules the task states")
         for variant_id, entry in self.variation_entries.items():
@@ -633,6 +680,7 @@ class PhaseForm:
                     out.append(f"{where}: unknown keys of a phase {sorted(set(spec) - SPEC_KEYS)}")
             ids = phase_ids(self._plan(task["game_type"], var, entry))
             check_goals(where, entry.get("goals", {}), ids, none_allowed=False)
+            check_uses(where, entry.get("uses", {}), ids)
             for phase_id, act in entry.get("acts", {}).items():
                 if phase_id not in ids:
                     out.append(f"{where}: an act for {phase_id!r}, which is not a phase of the form {ids}")
@@ -703,7 +751,7 @@ def load(data_dir: Path, phase_dir: Path | None = None) -> PhaseForm:
     phase_dir = phase_dir or data_dir
     phase_defs = json.loads((phase_dir / "task_phase_defs.json").read_text(encoding="utf-8"))
     entries = json.loads((phase_dir / "task_phase_entries.json").read_text(encoding="utf-8"))
-    game_defs = json.loads((data_dir / "task_game_defs.json").read_text(encoding="utf-8"))
+    game_defs = load_game_defs(data_dir / "task_game_defs.json")
     return PhaseForm(phase_defs, entries, game_defs)
 
 

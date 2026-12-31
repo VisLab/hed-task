@@ -717,6 +717,24 @@
             }
           ],
           "reasoning": "The paper says only that the subjects were informed about all aspects of the experiment; it does not say that they were told which colour goes with the shock. The default, not told, was taken."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 3 (design)",
+              "quote": "These trials were interspersed randomly with 60 trials in which a light of the alternate colour was presented for 3 s without noxious stimulation (CS-)."
+            },
+            {
+              "source": "paper",
+              "where": "Main text, paragraph 3 (design)",
+              "quote": "The intertrial interval was 4 s."
+            }
+          ],
+          "reasoning": "Each 3-s light is one trial, with 4 s before the next."
         }
       },
       "answers": [

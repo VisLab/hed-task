@@ -55,6 +55,11 @@
       "question": "What is the player trying to do in this phase? One line in plain words from the player's side, as the player would say it; where the player is misled or not told, it is what the player believes. Every phase has the line. The line is not a word from a list, and the name `goal` is a working word (provisional, 2026-12-30)."
     },
     {
+      "key": "uses",
+      "kind": "phase_line",
+      "question": "What does this phase take from an earlier phase of the same form? Something the player learned, earned, produced or was given in the earlier phase, without which this phase could not be played as written: the sum earned, the targets memorized, the pairs learned. The line says what is taken, in plain words, and names the earlier phase by its number. A phase that takes nothing from an earlier phase has no line. For now the line is written on a phase `perform_game` only; the names of the other phases say what they work on (provisional, 2026-12-31)."
+    },
+    {
       "key": "what_is_changed",
       "kind": "phase_rule",
       "of_phase": "update_expectation",

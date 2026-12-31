@@ -155,6 +155,19 @@
             }
           ],
           "reasoning": "A large card can win more but can lose more; the authors call the large decks risky. Expected value is the same for both kinds of deck, so the choice is between a bigger possible win and a bigger possible loss, as for the Iowa decks."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Again, this information remained on the screen for 1000 msec and was followed by an intertrial interval of 500 msec."
+            }
+          ],
+          "reasoning": "Each choice between two cards is one trial that ends with the outcomes of both."
         }
       },
       "answers": [

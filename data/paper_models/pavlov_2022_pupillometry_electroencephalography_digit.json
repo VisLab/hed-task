@@ -296,6 +296,24 @@
             }
           ],
           "reasoning": "The digits are recalled aloud in the order of presentation."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "The retrieval was followed by an inter-trial interval (ITI) of 5 s."
+            }
+          ],
+          "reasoning": "Each run of digits with its recall is one trial, and an interval of 5 s separates it from the next."
         }
       },
       "answers": [
@@ -1105,6 +1123,24 @@
             }
           ],
           "reasoning": "The participant is told to just listen to the digits; listening is covered by attend."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "In the control condition (passive listening), presentation of the digits and the delay period was followed immediately by an ITI of the same duration."
+            }
+          ],
+          "reasoning": "Each run of digits is one trial, and an interval separates it from the next."
         }
       },
       "answers": [],
@@ -1626,7 +1662,21 @@
         ],
         "reasoning": "The participant is told to close the eyes and sit still; nothing is presented and nothing is answered. Keeping that instructed state is the whole job, which is Hold a state."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Before the WM task, we recorded 4 minutes of resting state EEG."
+            }
+          ],
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -1736,19 +1786,11 @@
           "reasoning": "Nothing is presented and no response is collected."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Before the WM task, we recorded 4 minutes of resting state EEG."
-            }
-          ],
-          "reasoning": "One 4-minute recording with no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

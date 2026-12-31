@@ -256,7 +256,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "answer_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -266,7 +266,7 @@
                 "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
               }
             ],
-            "reasoning": "Both answers are given at the end of every trial."
+            "reasoning": "The answer is given after the stream has ended, at the question mark that closes the trial; an item is one string of the stream, so the answer is given later."
           },
           "told": {
             "value": "told_in_advance",
@@ -316,7 +316,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "answer_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -326,7 +326,7 @@
                 "quote": "At the end of the trial, a question mark appeared, signalling the subject to make two button-press responses."
               }
             ],
-            "reasoning": "Both answers are given at the end of every trial."
+            "reasoning": "The answer is given after the stream has ended, at the question mark that closes the trial; an item is one string of the stream, so the answer is given later."
           },
           "told": {
             "value": "told_in_advance",
@@ -1273,7 +1273,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "answer_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1288,7 +1288,7 @@
                 "quote": "Each subject received six 60-trial blocks in the experimental condition (in which both targets required a response) and six 60-trial blocks in the control condition (in which only the probe word required a response) in counterbalanced order."
               }
             ],
-            "reasoning": "One answer is asked on every trial."
+            "reasoning": "The answer is given after the stream has ended, at the question mark that closes the trial; an item is one string of the stream, so the answer is given later."
           },
           "told": {
             "value": "told_in_advance",

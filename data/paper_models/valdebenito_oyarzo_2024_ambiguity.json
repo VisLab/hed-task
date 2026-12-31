@@ -223,6 +223,24 @@
             }
           ],
           "reasoning": "The risk is of winning nothing, not of losing money."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "participants completed 240 trials in 10-trial blocks"
+            },
+            {
+              "source": "paper",
+              "where": "Fig 1 caption",
+              "quote": "After a decision was made with a variable waiting time, feedback was provided."
+            }
+          ],
+          "reasoning": "Each choice between two options is one trial that ends with its feedback."
         }
       },
       "answers": [

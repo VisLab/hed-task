@@ -229,6 +229,24 @@
             }
           ],
           "reasoning": "The outcome is set in advance for the trial, so it does not depend on the door chosen and nothing is traded."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the doors remained on the screen until subjects responded; the feedback appeared 500 ms following response, and remained on the screen for 1000 ms."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "The interval between offset of the feedback stimulus and the onset of the following set of doors was 1000 ms."
+            }
+          ],
+          "reasoning": "Each choice of a door is one trial that ends with its outcome."
         }
       },
       "answers": [
@@ -1050,6 +1068,19 @@
             }
           ],
           "reasoning": "The outcome is set in advance for the trial, so it does not depend on the door chosen and nothing is traded."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task and procedure",
+              "quote": "Thus, Experiment 2 was identical to Experiment 1 except that there were five doors to choose from on each trial, breaking even (‘0’ feedback) was a potential outcome, each feedback was presented on exactly 20% of the trials, and there were six blocks of 40 trials (240 total)."
+            }
+          ],
+          "reasoning": "Each choice of a door is one trial that ends with its outcome."
         }
       },
       "answers": [

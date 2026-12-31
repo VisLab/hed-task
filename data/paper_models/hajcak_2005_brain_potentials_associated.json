@@ -235,6 +235,24 @@
             }
           ],
           "reasoning": "The outcome is set in advance for the trial, so it does not depend on the door chosen and nothing is traded."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "the cue remained on the screen for 1000 ms; the doors appeared immediately following cue offset, and remained on the screen until participants responded."
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 1, Method, Task",
+              "quote": "The interval between offset of the feedback stimulus and the following cue was 1000 ms."
+            }
+          ],
+          "reasoning": "Each guess is one trial, from its cue to its feedback."
         }
       },
       "answers": [
@@ -1082,6 +1100,24 @@
             }
           ],
           "reasoning": "The outcome is random at the rate the design sets for the block, so it does not depend on the balloon chosen and nothing is traded."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "On each trial of the task, participants saw an imperative stimulus (0.61 high, 5.01 wide, blue color against a black background) consisting of four circles in a row"
+            },
+            {
+              "source": "paper",
+              "where": "Experiment 2, Method, Task",
+              "quote": "The interstimulus interval (ISI) between the offset of the feedback stimulus and the onset of the imperative stimulus was 0.5 s."
+            }
+          ],
+          "reasoning": "Each choice of a balloon is one trial that ends with its feedback."
         }
       },
       "answers": [

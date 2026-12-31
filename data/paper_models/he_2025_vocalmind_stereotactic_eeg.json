@@ -177,6 +177,19 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The text shown on each trial says what to say."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            }
+          ],
+          "reasoning": "Each word or sentence is one trial with its own time window."
         }
       },
       "answers": [],
@@ -780,6 +793,19 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The text shown on each trial says what to mouth."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            }
+          ],
+          "reasoning": "Each word or sentence is one trial with its own time window."
         }
       },
       "answers": [],
@@ -1348,6 +1374,19 @@
             }
           ],
           "reasoning": "The participant imagines saying the displayed word or sentence; the authors call it speech motor imagery."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Fig. 2 caption",
+              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
+            }
+          ],
+          "reasoning": "Each word or sentence is one trial with its own time window."
         }
       },
       "answers": [],

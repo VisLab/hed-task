@@ -114,7 +114,21 @@
         ],
         "reasoning": "The participant only keeps the eyes open or closed while the EEG is recorded; nothing calls for a response."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Baseline EEG assessment",
+              "quote": "Eight 1-min intervals of EEG were recorded as participants sat in a comfortable chair."
+            }
+          ],
+          "reasoning": "Each 1-min interval is one unbroken stretch of rest, and nothing in it marks a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -237,7 +251,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "stated",

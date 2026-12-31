@@ -26,6 +26,7 @@
 | [Change Detection Task](https://www.cognitiveatlas.org/task/id/trm_5154906cbead5) | `exact` | [Change Detection Task](../tasks/hedtsk_change_detection.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Regularity and Change Detection](https://www.cognitiveatlas.org/task/id/trm_5519c329eb334) | `related` | [Change Detection Task](../tasks/hedtsk_change_detection.md) | - | Regularity and change detection |
 | [contextual cueing task](https://www.cognitiveatlas.org/task/id/trm_4f24492504ca0) | `exact` | [Contextual Cueing Task](../tasks/hedtsk_contextual_cueing.md) | - | Primary match from hed_task_to_atlas.tsv |
+| [continuous recognition paradigm](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499c7) | `exact` | [Continuous Recognition Task](../tasks/hedtsk_continuous_recognition.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Iowa Gambling Task](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949ae5) | `exact` | [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [gambling fMRI task paradigm](https://www.cognitiveatlas.org/task/id/trm_550b5c1a7f4db) | `related` | [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md) | - | Generic gambling fMRI paradigm |
 | [gambling task](https://www.cognitiveatlas.org/task/id/trm_4f24496a80587) | `related` | [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md) | - | Generic gambling task |
@@ -136,7 +137,6 @@
 | [attentional blink paradigm](https://www.cognitiveatlas.org/task/id/trm_551f06a08dcc4) | `close` | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | - | Attentional blink is an RSVP paradigm |
 | [target detection task](https://www.cognitiveatlas.org/task/id/trm_4f242499b8952) | `related` | [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md) | - | Generic target detection |
 | [Cambridge Face Memory Test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949912) | `exact` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | CFMT-Faces | The CFMT-Faces variation of the Recognition Memory Task |
-| [continuous recognition paradigm](https://www.cognitiveatlas.org/task/id/tsk_4a57abb9499c7) | `exact` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | Continuous Recognition | - |
 | [recognition memory test](https://www.cognitiveatlas.org/task/id/tsk_4a57abb949d40) | `exact` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | - | Primary match from hed_task_to_atlas.tsv |
 | [Mnemonic similarity task](https://www.cognitiveatlas.org/task/id/tsk_RXmB56vrYW66T) | `close` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | - | The Mnemonic Similarity forms of the Recognition Memory Task |
 | [Penn Face Memory Test](https://www.cognitiveatlas.org/task/id/trm_50f99e56117fe) | `close` | [Recognition Memory Task](../tasks/hedtsk_recognition_memory.md) | - | Penn face memory instrument |

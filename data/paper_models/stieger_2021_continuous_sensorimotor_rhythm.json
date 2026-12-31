@@ -208,6 +208,24 @@
             }
           ],
           "reasoning": "The participant imagines the left or the right hand opening and closing."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings",
+              "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
+            }
+          ],
+          "reasoning": "Each target is one trial, which ends when the ball touches an edge or after 6 s."
         }
       },
       "answers": [],
@@ -846,6 +864,24 @@
             }
           ],
           "reasoning": "The participant imagines both hands opening and closing; for the down direction the participant rests, which is the absence of imagery."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings",
+              "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
+            }
+          ],
+          "reasoning": "Each target is one trial, which ends when the ball touches an edge or after 6 s."
         }
       },
       "answers": [],
@@ -1484,6 +1520,24 @@
             }
           ],
           "reasoning": "The participant imagines the left hand, the right hand or both hands opening and closing; for the down direction the participant rests, which is the absence of imagery."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Data Records",
+              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, BCI recordings",
+              "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
+            }
+          ],
+          "reasoning": "Each target is one trial, which ends when the ball touches an edge or after 6 s."
         }
       },
       "answers": [],

@@ -178,6 +178,19 @@
             }
           ],
           "reasoning": "The participant learns which character of each pair is followed by positive feedback more often; amounts do not differ and nothing else is traded."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Experimental Procedures, Task Procedures",
+              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
+            }
+          ],
+          "reasoning": "Each pair of characters is one trial that ends with the choice and its feedback; the test phase runs in trials as well, without the feedback."
         }
       },
       "answers": [

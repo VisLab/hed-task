@@ -949,6 +949,19 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
+              "quote": "afer each 10-second trial, par\\cipants were explicitly asked to judge whether 22 they thought the tones played in synchrony with or delayed rela\\ve to their heartbeats."
+            }
+          ],
+          "reasoning": "Each 10-s train of tones with the judgment that follows it is one trial."
         }
       },
       "answers": [

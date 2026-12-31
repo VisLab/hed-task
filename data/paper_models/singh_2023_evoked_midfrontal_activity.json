@@ -2201,7 +2201,21 @@
         ],
         "reasoning": "Sitting at rest with eyes open, nothing presented and nothing to respond to, is Hold a state. The source is the dataset README only."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme_rest",
+              "where": "README.md, lines 4-6",
+              "quote": "Resting-state EEG was collected from patients sitting in a quiet room with their eyes open for two minutes."
+            }
+          ],
+          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -2293,19 +2307,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "dataset_readme_rest",
-              "where": "README.md, lines 4-6",
-              "quote": "Resting-state EEG was collected from patients sitting in a quiet room with their eyes open for two minutes."
-            }
-          ],
-          "reasoning": "One unbroken two-minute recording."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

@@ -195,6 +195,19 @@
             }
           ],
           "reasoning": "Balance is disturbed by a pull at the waist or by a rotation of the view, and the participant corrects."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Experiment design",
+              "quote": "Both perturbation types were presented using predefined pseudorandom sequences. Subjects were exposed to each perturbation for 10 min conditions of 150 perturbations each (75 per side)."
+            }
+          ],
+          "reasoning": "The participant stands or walks for 10 min at a stretch, and the perturbations come inside it."
         }
       },
       "answers": [],
@@ -344,7 +357,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "inferred",

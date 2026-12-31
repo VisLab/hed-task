@@ -2017,6 +2017,19 @@
             }
           ],
           "reasoning": "The vocabulary's `none` covers being told to ignore the stimuli."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "supplement",
+              "where": "Stimuli and Tasks, Passive auditory oddball MMN",
+              "quote": "The stimuli were 1000 Hz pure auditory tones, 100 ms in duration (including 5 ms rise and fall times), separated by a silent ISI of 450-550 ms."
+            }
+          ],
+          "reasoning": "Each tone is one item with its own onset, and a silent gap follows it."
         }
       },
       "answers": [],

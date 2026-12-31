@@ -12,7 +12,7 @@ The site holds four kinds of record: the tasks of the catalog, the forms of each
 that studies run, the task models of individual papers, and the datasets those papers
 recorded. This page says what each one is, how they are linked, and what changed in the
 catalog in December 2026. The game model that all of them share is described in
-[The task model](task_model.md); how a model is made is in
+[The task game model](task_model.md); how a model is made is in
 [The modeling process](modeling_process.md).
 
 ## Four kinds of record
@@ -68,7 +68,7 @@ but it makes the Stroop comparison.
 ## Games
 
 A game is described by its game type, its rules, its motivators, its phases and its
-facets ([The task model](task_model.md)). Every variation of a catalog task is a
+facets ([The task game model](task_model.md)). Every variation of a catalog task is a
 complete game, and so is every task of a paper model. Games are how forms are compared,
 within a task and across tasks: two forms play the same game when they agree on the
 game type, on every rule, on the phases and on any second game combined with it. The

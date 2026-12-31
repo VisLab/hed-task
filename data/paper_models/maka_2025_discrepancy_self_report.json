@@ -238,6 +238,24 @@
             }
           ],
           "reasoning": "The method named is cognitive reappraisal: to think about the picture in a different way, for example that the people in a sinking ship reach the lifeboats."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, Emotion processing and regulation task",
+              "quote": "Each trial began with a 1-s cue instructing participants to either WATCH or REAPPRAISE the upcoming stimulus, followed by a 5-s presentation of the image."
+            },
+            {
+              "source": "paper",
+              "where": "Materials and methods, Emotion processing and regulation task",
+              "quote": "A fixation cross was presented for 1–2 s as the intertrial interval following each trial."
+            }
+          ],
+          "reasoning": "Each picture is one trial, from its instruction word to its two ratings."
         }
       },
       "answers": [

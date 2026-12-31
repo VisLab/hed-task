@@ -1089,6 +1089,19 @@
             }
           ],
           "reasoning": "The participant is told to ignore the tones."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Materials",
+              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
+            }
+          ],
+          "reasoning": "Each tone is one item with its own onset, and a silent gap follows it."
         }
       },
       "answers": [],

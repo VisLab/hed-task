@@ -282,7 +282,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "answer_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -297,7 +297,7 @@
                 "quote": "Each trial ended with a question on the visibility of T2 (Q2: visibility scale) using a cursor (small rectangle on the scale) and, in the dual-task condition, a question on T1 (Q1)."
               }
             ],
-            "reasoning": "One answer is asked on every trial."
+            "reasoning": "The answer is given after the flashed and masked sequence has ended; an item is one display of the sequence, so the answer is given later."
           },
           "told": {
             "value": "told_in_advance",
@@ -351,7 +351,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "answer_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -361,7 +361,7 @@
                 "quote": "Each trial ended with a question on the visibility of T2 (Q2: visibility scale) using a cursor (small rectangle on the scale) and, in the dual-task condition, a question on T1 (Q1)."
               }
             ],
-            "reasoning": "The rating is given on every trial."
+            "reasoning": "The answer is given after the flashed and masked sequence has ended; an item is one display of the sequence, so the answer is given later."
           },
           "told": {
             "value": "told_in_advance",
@@ -1279,7 +1279,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "answer_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1299,7 +1299,7 @@
                 "quote": "The cursor, a vertical rectangle (1.21 Â 21), could take 21 contiguous positions on the scale by steps of 5% visibility."
               }
             ],
-            "reasoning": "One answer is asked on every trial."
+            "reasoning": "The answer is given after the flashed and masked sequence has ended; an item is one display of the sequence, so the answer is given later."
           },
           "told": {
             "value": "told_in_advance",

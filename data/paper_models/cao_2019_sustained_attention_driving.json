@@ -168,6 +168,24 @@
             }
           ],
           "reasoning": "The car is pushed out of its lane at random intervals and the driver corrects; nothing else in the scene has to be dealt with."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigm",
+              "quote": "The paradigm was designed to quantitatively measure the subject’s reaction time to perturbations during a continuous driving task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigm",
+              "quote": "The driving task continued for 90 minutes without breaks."
+            }
+          ],
+          "reasoning": "The drive runs for 90 minutes without a break, and the drifts of the car come inside it."
         }
       },
       "answers": [],
@@ -343,7 +361,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "interleaved_trials"
           ],
           "basis": "inferred",

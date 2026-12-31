@@ -134,6 +134,24 @@
             }
           ],
           "reasoning": "The paper does not say what the patients were told. The stimulation was a clinical procedure on the monitoring ward and nothing in the paper asks the patient to attend to it, so the value for no instruction about what is presented is taken."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Acquisition",
+              "quote": "Ten monophasic stimuli with a pulse width of 1 ms were applied at a frequency of 0.2 Hz to two adjacent electrodes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, N1 latency calculation",
+              "quote": "For each electrode, ten epochs with a time window of 2 s prestimulus to 3 s poststimulus, time-locked to the stimulus, are corrected for baseline"
+            }
+          ],
+          "reasoning": "Each pulse is one event with its own onset, and 5 s pass before the next."
         }
       },
       "answers": [],

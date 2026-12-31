@@ -201,6 +201,19 @@
             }
           ],
           "reasoning": "No particular occasion is asked for. The authors allow that different details came to mind on different trials and say that the instructions could have been more detailed, so any memory of the named person or place was accepted."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.5. Memory recall task",
+              "quote": "Participants were instructed to visualize the speciﬁc person or place cued as vividly as possible for 4000 msec, until the words “Get Ready” were presented on the screen, which indicated that the next trial was about to begin."
+            }
+          ],
+          "reasoning": "Each pair of names with the recall that follows is one trial, and the words Get Ready announce the next one."
         }
       },
       "answers": [],

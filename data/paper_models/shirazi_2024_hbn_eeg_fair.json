@@ -395,7 +395,26 @@
         ],
         "reasoning": "The participant keeps an instructed eye state and gaze while the recording runs; the voice prompts say only which state to hold and call for no response, which is Hold a state. An eyes-open block with a fixation cross is rest, not a separate fixation game."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes open for 20 s"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes closed for 40 s"
+            }
+          ],
+          "reasoning": "The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -535,7 +554,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "stated",
@@ -898,6 +916,24 @@
             }
           ],
           "reasoning": "The only instruction given (Langer 2017) is to keep fixation; nothing is said about the disks. Shirazi 2024 says only that participants observed the sequence."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "Each trial began with the presentation of the fixation spot for 500 ms, after which the foreground and surround stimuli were simultaneously presented for 2,400 ms."
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #2, Stimuli & Experimental Design",
+              "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
+            }
+          ],
+          "reasoning": "Each showing of the grating disks is one trial with its own fixation period, and an interval separates it from the next."
         }
       },
       "answers": [],
@@ -1637,6 +1673,19 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Movie Watching",
+              "quote": "The recorded event markers for each movie presentation include only the start and stop times."
+            }
+          ],
+          "reasoning": "Each film plays through without a break, and only its start and its end are marked."
         }
       },
       "answers": [],
@@ -1790,19 +1839,11 @@
           "reasoning": "The loudspeaker is stated only by the dataset sidecar's HED; neither paper says how the sound was played."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Movie Watching",
-              "quote": "The recorded event markers for each movie presentation include only the start and stop times."
-            }
-          ],
-          "reasoning": "Each film plays through; there are no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -2437,39 +2478,11 @@
           "reasoning": "The device that played the warning voice is not stated."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #4, Task Overview",
-              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks"
-            },
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "The changes in contrast from 50 to 100% occurred linearly over 1,600 ms, with an immediate 800 ms linear return to 50%."
-            },
-            {
-              "source": "dataset_sidecar_ccd",
-              "where": "value, HED, right_target",
-              "quote": "((Def/right-target), Duration/1600 ms), (Delay/1600 ms, (Def/right-comeback), Duration/800 ms)"
-            },
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "for the first 400 ms of the inter-target interval"
-            },
-            {
-              "source": "dataset_sidecar_ccd",
-              "where": "feedback, Levels",
-              "quote": "\"smiley_face\": \"A green smiley face would show at the middle of the screen for 400 ms\""
-            }
-          ],
-          "reasoning": "One unbroken stream per block with responses recorded throughout; the two kinds of change come in random order."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [
@@ -3044,6 +3057,24 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "participants were asked to repeat the sequence using a"
+            },
+            {
+              "source": "paper",
+              "where": "Sequence Learning",
+              "quote": "sequence was repeated five times"
+            }
+          ],
+          "reasoning": "Each showing of the sequence, with the participant's reproduction of it, is one trial, done five times."
         }
       },
       "answers": [

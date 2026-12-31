@@ -208,6 +208,24 @@
             }
           ],
           "reasoning": "The imagined action is a grasp with the whole hand."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."
+            }
+          ],
+          "reasoning": "Each cue is one trial, from its fixation cross to the rest period that follows it."
         }
       },
       "answers": [],
@@ -818,6 +836,24 @@
             }
           ],
           "reasoning": "The side on which the rectangle appears says which hand to use on each trial."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Paradigm #1: Motor Imagery",
+              "quote": "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."
+            }
+          ],
+          "reasoning": "Each cue is one trial, from its fixation cross to the rest period that follows it."
         }
       },
       "answers": [],

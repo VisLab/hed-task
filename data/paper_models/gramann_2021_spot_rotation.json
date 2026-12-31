@@ -258,6 +258,24 @@
             }
           ],
           "reasoning": "The blue sphere is the cue and the participant turns back to the start heading. The answer is a turn scored by its angular error, not a recalled item; `cued_recall` is the nearest value. See not_in_vocabulary."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and task",
+              "quote": "A trial started with the onset of a red pole, which participants had to face and align with."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design and task",
+              "quote": "The experiment was self-paced and participants advanced the experiment by starting and ending each trial"
+            }
+          ],
+          "reasoning": "Each turn away and back is one trial, which the participant starts and ends with a button press."
         }
       },
       "answers": [

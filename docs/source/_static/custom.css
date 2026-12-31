@@ -450,6 +450,16 @@ details.phase-stored .kv code {
     padding: 0;
 }
 
+/* The phases of a form in a cell of a listing, one on a line: a tight list of bullet points. */
+ul.phase-list {
+    margin: 0;
+    padding-left: 1.2em;
+}
+
+ul.phase-list li {
+    margin: 0;
+}
+
 /* The lines under a title ("Presented:", a named rule) are indented. */
 .phase-sub {
     padding-left: 2ch;
