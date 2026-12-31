@@ -1202,6 +1202,13 @@
             }
           ],
           "reasoning": "For each probe the participant says whether it was in the string."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -1846,7 +1853,26 @@
         ],
         "reasoning": "The participants were instructed to remain still and quiet with the eyes open or closed, and no task was given; keeping the instructed state is the whole job, which is Hold a state."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the EEG session, subjects were instructed to remain still and quiet, firstly with the eyes open (for 4 minutes) and then with the eyes closed (for 6 minutes)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Resting-state session",
+              "quote": "During the fMRI session, a closed-eye condition was used that lasted for 12 minutes."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each eye condition is one unbroken recording with no trials."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -1950,24 +1976,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Resting-state session",
-              "quote": "During the EEG session, subjects were instructed to remain still and quiet, firstly with the eyes open (for 4 minutes) and then with the eyes closed (for 6 minutes)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Resting-state session",
-              "quote": "During the fMRI session, a closed-eye condition was used that lasted for 12 minutes."
-            }
-          ],
-          "reasoning": "Each eye condition is one unbroken recording with no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

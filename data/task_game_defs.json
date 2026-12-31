@@ -217,26 +217,6 @@
           ]
         },
         {
-          "rule": "temporal_structure",
-          "question": "How is play laid out in time?",
-          "default": "discrete_trials",
-          "note": "`continuous` means there are no trial boundaries (tracking, drawing through a display). A run of trials with no pause between them, as in N-Back, is `discrete_trials`. How fast the items come is the setting `presentation_rate`, not an answer to this rule.",
-          "values": [
-            {
-              "value": "discrete_trials",
-              "definition": "One trial at a time, each with its own start and end, whether or not there is a pause between them."
-            },
-            {
-              "value": "continuous",
-              "definition": "The stimulus runs continuously with no trial boundaries (tracking, drawing through a display)."
-            },
-            {
-              "value": "rapid_stream",
-              "definition": "Items follow one another rapidly, at one place or several, faster than one response per item."
-            }
-          ]
-        },
-        {
           "rule": "target_stimulus_rate",
           "question": "How often does the target stimulus, the stimulus that calls for the main response, occur?",
           "default": "frequent",
@@ -1443,6 +1423,28 @@
       "what_the_player_does": "The player is given nothing to do and nothing is presented; their state takes its own course while the recording runs, and what happened is labelled afterwards by an observer or from the record.",
       "boundary": "No instruction to keep a state (that is Hold a state) and no stimulus delivered (that is Experience passively). Sleep, seizure monitoring, intensive care, anesthesia without stimulation, and recordings of daily life fall here.",
       "rules": []
+    }
+  ],
+  "rules_of_every_game": [
+    {
+      "rule": "temporal_structure",
+      "question": "How is play laid out in time?",
+      "default": "discrete_trials",
+      "note": "Asked of every game. `continuous` means nothing marks the start or the end of a trial (tracking, tapping, rest, drawing through a display). A run of trials with no pause between them, as in N-Back, is `discrete_trials`. How fast the items come is the setting `presentation_rate`, and whether the program or the participant sets the pace is the facet `trial_structure`; neither is an answer to this rule.",
+      "values": [
+        {
+          "value": "discrete_trials",
+          "definition": "One trial at a time, each with its own start and end, whether or not there is a pause between them."
+        },
+        {
+          "value": "continuous",
+          "definition": "Play runs without a break and nothing marks the start or the end of a trial: tracking a moving target, tapping at a steady rate, resting with eyes closed, a display that never stops with events to respond to."
+        },
+        {
+          "value": "rapid_stream",
+          "definition": "Items follow one another rapidly, at one place or several, faster than one response per item."
+        }
+      ]
     }
   ],
   "motivators": [

@@ -335,6 +335,13 @@
             }
           ],
           "reasoning": "One face among the 18 candidates, found by ruling faces out with clues that each describe a feature."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -1023,7 +1030,15 @@
         ],
         "reasoning": "The participant moves through a virtual space to reach a goal, the exit. It is not keep_control: there is no course to hold and no disturbance; the goal is a place."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -1691,6 +1706,13 @@
             }
           ],
           "reasoning": "The participant says where each face was, by dragging it to one of the 18 places."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -2155,7 +2177,15 @@
         ],
         "reasoning": "The participant moves through the maze to reach a goal, and the measure is how far along the path the participant got. study_then_test was considered, because the layout was learned two days earlier, but none of its test forms is a way-finding test, and the catalog places way-finding memory tests (the probe of the virtual water maze) under navigate."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -2550,7 +2580,21 @@
         ],
         "reasoning": "The only instruction is to try to fall asleep; nothing is presented and nothing is reported, and what happened (wake and sleep stages) is labelled afterwards by scorers from the record. The definition of Hold a state puts sleep, a state that takes its own course, under Be observed, and the definition of nothing_asked says that being told to go to sleep does not make the task an instructed one. The session also holds wakefulness before sleep onset, but no instructed rest separate from the sleep instruction, so there is one entry."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental design",
+              "quote": "All participants performed this session in one block except two participants, who needed a small break in the middle of the sleep session to readjust their position in the scanner."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One unbroken recording with no trials; the 20-s scoring windows are units of analysis, not trials."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -2666,19 +2710,11 @@
           "reasoning": "The button box was only for telling the experimenters about discomfort, not part of the task, so it gets no value."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "All participants performed this session in one block except two participants, who needed a small break in the middle of the sleep session to readjust their position in the scanner."
-            }
-          ],
-          "reasoning": "One unbroken recording with no trials; the 20-s scoring windows are units of analysis, not trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

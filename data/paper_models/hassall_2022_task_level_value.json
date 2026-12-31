@@ -200,6 +200,13 @@
             }
           ],
           "reasoning": "Wins are always the same amount and the probabilities are fixed, so the job is to learn which arm pays most often. The paper fits a temperature parameter it reads as exploration, but the values do not have to be tracked as they change, which is what explore_vs_exploit means."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

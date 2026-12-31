@@ -111,7 +111,21 @@
         ],
         "reasoning": "The recordings are clinical sleep studies: the patient sleeps, no stimulus is delivered and no task or instruction to keep a state is described, and what happened (stages, arousals, breathing events) is labelled afterwards by a scorer from the record. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Table 1",
+              "quote": "Recording time (h) 7.7 (0.7) 7.7 (0.7) 7.7 (0.7)"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The night is recorded without break and has no trials; the 30-second epochs are units of the later scoring, not trials."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -203,19 +217,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Table 1",
-              "quote": "Recording time (h) 7.7 (0.7) 7.7 (0.7) 7.7 (0.7)"
-            }
-          ],
-          "reasoning": "The night is recorded without break and has no trials; the 30-second epochs are units of the later scoring, not trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

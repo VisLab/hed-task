@@ -1083,6 +1083,13 @@
             }
           ],
           "reasoning": "A multiple-choice question about the content of the previous sentence, answered with a number key (the example has three answers). The alternatives are answers about the content, not studied items."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

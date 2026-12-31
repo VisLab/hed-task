@@ -495,19 +495,11 @@
           "reasoning": "The device that played the sounds is not stated (Fig. 1 names an auditory stimulation system). The participant sits in the driving simulator but does not use its controls."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Building fourteen types of highly automated driving scenarios",
-              "quote": "A total of twelve VTD segments are prepared, each segment is approximately 13 minutes."
-            }
-          ],
-          "reasoning": "Each segment is one unbroken drive recorded throughout."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

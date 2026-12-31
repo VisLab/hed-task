@@ -123,7 +123,26 @@
         ],
         "reasoning": "The patients are comatose and are recorded during routine intensive care; the paper names no intervention, stimulus, task or instruction. Their state takes its own course and what happened (epileptiform activity, background continuity, outcome) is labelled afterwards from the record. That is Be observed: not Hold a state, which needs an instruction, and not Experience passively, since nothing is presented."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Clinical Data",
+              "quote": "The EEG monitoring is typically started within hours of cardiac arrest and continues for several hours to days depending on the patients’ condition"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG data",
+              "quote": "Patients may need to have brain monitoring interrupted transiently while in the ICU, so gaps in the data can be present."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The EEG runs without trials for hours to days, with gaps only where monitoring was interrupted; the 10-second epochs and hourly summaries are units of the later analysis, not trials."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -221,24 +240,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Clinical Data",
-              "quote": "The EEG monitoring is typically started within hours of cardiac arrest and continues for several hours to days depending on the patients’ condition"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG data",
-              "quote": "Patients may need to have brain monitoring interrupted transiently while in the ICU, so gaps in the data can be present."
-            }
-          ],
-          "reasoning": "The EEG runs without trials for hours to days, with gaps only where monitoring was interrupted; the 10-second epochs and hourly summaries are units of the later analysis, not trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

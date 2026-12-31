@@ -192,7 +192,31 @@
         ],
         "reasoning": "The participant is told to close the eyes and stay seated with them closed for four minutes, and that nothing will be seen or heard and no button pressed. Keeping that state is the whole job, which is Hold a state; it is instructed rest, not Be observed, and no fixation mark is involved, so it is not Fixate."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "README.md, Introduction (lines 13-14)",
+              "quote": "Each datafile comprises four minutes of uninterrupted EEG acquired while the subjects were resting with their eyes closed."
+            },
+            {
+              "source": "dataset_readme",
+              "where": "README.md, Raw data files (lines 33-34)",
+              "quote": "The files contain no events; the whole continuous segment is resting-state data."
+            },
+            {
+              "source": "paper",
+              "where": "1.2. Subject directories and raw data",
+              "quote": "all raw EEG ﬁles are of equal length and sample frequency"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One continuous four-minute recording with no trials or events."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -330,29 +354,11 @@
           "reasoning": "The 24-inch LCD screen shows only the instruction before the segment; during the segment no device presents anything or takes a response, and no button is pressed."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "dataset_readme",
-              "where": "README.md, Introduction (lines 13-14)",
-              "quote": "Each datafile comprises four minutes of uninterrupted EEG acquired while the subjects were resting with their eyes closed."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README.md, Raw data files (lines 33-34)",
-              "quote": "The files contain no events; the whole continuous segment is resting-state data."
-            },
-            {
-              "source": "paper",
-              "where": "1.2. Subject directories and raw data",
-              "quote": "all raw EEG ﬁles are of equal length and sample frequency"
-            }
-          ],
-          "reasoning": "One continuous four-minute recording with no trials or events."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

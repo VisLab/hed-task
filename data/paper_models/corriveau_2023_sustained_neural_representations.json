@@ -201,6 +201,13 @@
             }
           ],
           "reasoning": "No particular occasion is asked for. The authors allow that different details came to mind on different trials and say that the instructions could have been more detailed, so any memory of the named person or place was accepted."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],

@@ -156,6 +156,24 @@
             }
           ],
           "reasoning": "No instruction is reported. Infants of 6 months cannot be instructed, and the screensaver serves to keep the child looking and still rather than to set a job. The 36-month-olds may have been told to watch, which would be attend, but the paper does not say so; the inference holds for the infant cohort only, and for the toddler cohort the answer is an assumption from the paper's silence."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG data collection and processing",
+              "quote": "The filtered data were then segmented into 1-s epochs"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One unbroken 2-minute recording; the 1-s epochs are cut in the analysis, not trials."
         }
       },
       "answers": [],
@@ -287,24 +305,11 @@
           "reasoning": "A screensaver runs on a computer display. The device that played the sounds is not stated, so none is listed."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG data collection and processing",
-              "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG data collection and processing",
-              "quote": "The filtered data were then segmented into 1-s epochs"
-            }
-          ],
-          "reasoning": "One unbroken 2-minute recording; the 1-s epochs are cut in the analysis, not trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

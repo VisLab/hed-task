@@ -396,6 +396,13 @@
             }
           ],
           "reasoning": "Recall in any order, spoken. The externalized instructions given to a subset in Experiment 3 are a manipulation."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -1328,6 +1335,13 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -1965,6 +1979,13 @@
             }
           ],
           "reasoning": "Yes or no to each word, spoken as pess or po."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -2715,6 +2736,13 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -3548,6 +3576,13 @@
             }
           ],
           "reasoning": "The single word is said without a cue; with one item, free recall and serial recall coincide, and the paper calls the trials immediate recall."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -4299,6 +4334,13 @@
             }
           ],
           "reasoning": "Recall in any order, under externalized instructions: subjects also say any other word that comes to mind."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

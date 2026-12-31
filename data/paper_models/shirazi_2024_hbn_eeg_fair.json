@@ -395,7 +395,31 @@
         ],
         "reasoning": "The participant keeps an instructed eye state and gaze while the recording runs; the voice prompts say only which state to hold and call for no response, which is Hold a state. An eyes-open block with a fixation cross is rest, not a separate fixation game."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes open for 20 s"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes closed for 40 s"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "this procedure was repeated 5 times, alternating between eyes opened and eyes closed"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). From Langer 2017: one continuous recording divided into alternating eyes-open and eyes-closed blocks. Shirazi 2024 gives no block lengths."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -535,7 +559,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "stated",
@@ -898,6 +921,13 @@
             }
           ],
           "reasoning": "The only instruction given (Langer 2017) is to keep fixation; nothing is said about the disks. Shirazi 2024 says only that participants observed the sequence."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -1637,6 +1667,19 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Movie Watching",
+              "quote": "The recorded event markers for each movie presentation include only the start and stop times."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each film plays through; there are no trials."
         }
       },
       "answers": [],
@@ -1790,19 +1833,11 @@
           "reasoning": "The loudspeaker is stated only by the dataset sidecar's HED; neither paper says how the sound was played."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Movie Watching",
-              "quote": "The recorded event markers for each movie presentation include only the start and stop times."
-            }
-          ],
-          "reasoning": "Each film plays through; there are no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -2437,39 +2472,11 @@
           "reasoning": "The device that played the warning voice is not stated."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #4, Task Overview",
-              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks"
-            },
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "The changes in contrast from 50 to 100% occurred linearly over 1,600 ms, with an immediate 800 ms linear return to 50%."
-            },
-            {
-              "source": "dataset_sidecar_ccd",
-              "where": "value, HED, right_target",
-              "quote": "((Def/right-target), Duration/1600 ms), (Delay/1600 ms, (Def/right-comeback), Duration/800 ms)"
-            },
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "for the first 400 ms of the inter-target interval"
-            },
-            {
-              "source": "dataset_sidecar_ccd",
-              "where": "feedback, Levels",
-              "quote": "\"smiley_face\": \"A green smiley face would show at the middle of the screen for 400 ms\""
-            }
-          ],
-          "reasoning": "One unbroken stream per block with responses recorded throughout; the two kinds of change come in random order."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [
@@ -3044,6 +3051,13 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

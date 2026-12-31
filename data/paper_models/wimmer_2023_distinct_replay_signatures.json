@@ -914,6 +914,13 @@
             }
           ],
           "reasoning": "Cued by a shape, the participant picks the first, second and third picture of its path, each from four alternatives drawn from the same position of the other paths."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -1781,6 +1788,13 @@
             }
           ],
           "reasoning": "The points of each path drift, so the player must keep tracking them and weigh trying the other path against staying with the better known one."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

@@ -279,7 +279,31 @@
         ],
         "reasoning": "Nothing calls for a response."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes open for 20 s"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "rest with eyes closed for 40 s"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #1, Stimuli & Experimental Design",
+              "quote": "this procedure was repeated 5 times"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). "
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -415,7 +439,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "stated",
@@ -698,6 +721,13 @@
             }
           ],
           "reasoning": "The only instruction is about fixation. Nothing is said about the disks."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -1176,6 +1206,13 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each clip plays through; there are no trials."
         }
       },
       "answers": [],
@@ -1322,13 +1359,11 @@
           "reasoning": "The loudspeaker comes from the HED annotation of the later dataset release; the paper does not say how the sound was played (speaker or headphones)."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
+          "value": [],
+          "basis": "",
+          "fit": "",
           "evidence": [],
-          "reasoning": "Each clip plays through; there are no trials."
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -1900,39 +1935,11 @@
           "reasoning": "The left and right buttons are taken to be those of the mouse named in the instructions. The device that played the voice is not stated."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "Twelve of each of these two target types were presented in each 3.1-minute block, in random order."
-            },
-            {
-              "source": "paper",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "the 50% contrast baseline stimulus was presented for an inter-target interval of 2.8, 4.4 or 6 s"
-            },
-            {
-              "source": "paper",
-              "where": "Paradigm #4, Task Overview",
-              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks with infrequent and unpredictable target onsets"
-            },
-            {
-              "source": "paper",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "subjects continuously viewed an annular pattern"
-            },
-            {
-              "source": "paper",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "The changes in contrast from 50 to 100% occurred linearly over 1,600 ms, with an immediate 800 ms linear return to 50%."
-            }
-          ],
-          "reasoning": "One unbroken stream in each block, with responses recorded throughout. The two kinds of change (left-tilted or right-tilted pattern getting stronger) come in mixed order within the stream."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [
@@ -2402,6 +2409,13 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

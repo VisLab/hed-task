@@ -238,7 +238,21 @@
         ],
         "reasoning": "The participant is told to stay awake with the eyes closed or open; nothing calls for a response and nothing is reported, so keeping that state is the whole job, which is Hold a state. The cross of the eyes-open blocks only gives the eyes a place to rest; an eyes-open rest block with a fixation point is the Rest task, not Fixate, and nothing says that gaze was monitored."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG, Resting-state EEG",
+              "quote": "A 16-min rs-EEG was recorded"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One continuous 16-minute recording with no trials; the eye-state blocks are conditions of a continuous recording."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -362,19 +376,11 @@
           "reasoning": "A computer screen shows the cross of the eyes-open blocks. No response device is used; the EEG cap is the recording, not the task's equipment. The dataset README speaks of an LED instead; the paper is followed (see notes)."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG, Resting-state EEG",
-              "quote": "A 16-min rs-EEG was recorded"
-            }
-          ],
-          "reasoning": "One continuous 16-minute recording with no trials; the eye-state blocks are conditions of a continuous recording."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

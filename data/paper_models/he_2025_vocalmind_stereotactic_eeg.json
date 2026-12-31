@@ -177,6 +177,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The text shown on each trial says what to say."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -780,6 +787,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The text shown on each trial says what to mouth."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -1348,6 +1362,13 @@
             }
           ],
           "reasoning": "The participant imagines saying the displayed word or sentence; the authors call it speech motor imagery."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],

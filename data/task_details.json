@@ -46,7 +46,8 @@
         "description": "The participant looks at color photographs from a validated set such as the International Affective Picture System, each shown for a few seconds with no response needed. Pleasant, unpleasant and neutral pictures are mixed.",
         "comparison": "Pleasant or unpleasant pictures against neutral pictures, in physiological and neural responses.",
         "rules": {
-          "instruction": "attend"
+          "instruction": "attend",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -81,7 +82,8 @@
         "description": "Pictures are chosen to evoke one discrete emotion at a time, such as fear or disgust, and are shown in blocks of a single emotion instead of a mixed set that varies in pleasantness and arousal.",
         "comparison": "Pictures of one discrete emotion against neutral pictures or pictures of another emotion.",
         "rules": {
-          "instruction": "attend"
+          "instruction": "attend",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -1295,7 +1297,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "apply_learning"
+          "test_form": "apply_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -1340,7 +1343,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "apply_learning"
+          "test_form": "apply_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -1388,7 +1392,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -1435,7 +1440,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "apply_learning"
+          "test_form": "apply_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -2175,7 +2181,8 @@
           "contingency_stability": "fixed",
           "option_set": "one_option_with_stop",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_risk"
+          "tradeoff": "amount_vs_risk",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -2230,7 +2237,8 @@
           "contingency_stability": "fixed",
           "option_set": "one_option_with_stop",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_risk"
+          "tradeoff": "amount_vs_risk",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -2289,7 +2297,8 @@
           "contingency_stability": "fixed",
           "option_set": "one_option_with_stop",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_risk"
+          "tradeoff": "amount_vs_risk",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -2347,7 +2356,8 @@
           "contingency_stability": "fixed",
           "option_set": "one_option_with_stop",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_risk"
+          "tradeoff": "amount_vs_risk",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -2405,7 +2415,8 @@
           "contingency_stability": "fixed",
           "option_set": "one_option_with_stop",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_risk"
+          "tradeoff": "amount_vs_risk",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -3348,7 +3359,8 @@
           "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "same_changed"
+          "test_form": "same_changed",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -3393,7 +3405,8 @@
           "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "same_changed"
+          "test_form": "same_changed",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -3441,7 +3454,8 @@
           "studied_material": "sample_array",
           "study_instruction": "remember_cued_subset",
           "study_job": "view",
-          "test_form": "same_changed"
+          "test_form": "same_changed",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -3486,7 +3500,8 @@
           "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -4499,7 +4514,8 @@
           "contingency_stability": "fixed",
           "option_set": "two_described",
           "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_delay"
+          "tradeoff": "amount_vs_delay",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -4551,7 +4567,8 @@
           "contingency_stability": "fixed",
           "option_set": "two_described",
           "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_delay"
+          "tradeoff": "amount_vs_delay",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -4602,7 +4619,8 @@
           "contingency_stability": "fixed",
           "option_set": "two_described",
           "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_delay"
+          "tradeoff": "amount_vs_delay",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -4655,7 +4673,8 @@
           "contingency_stability": "fixed",
           "option_set": "two_described",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_delay"
+          "tradeoff": "amount_vs_delay",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -4710,7 +4729,8 @@
           "contingency_stability": "fixed",
           "option_set": "two_described",
           "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_delay"
+          "tradeoff": "amount_vs_delay",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -4762,7 +4782,8 @@
           "contingency_stability": "fixed",
           "option_set": "two_described",
           "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_delay"
+          "tradeoff": "amount_vs_delay",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -5023,7 +5044,8 @@
           "contingency_stability": "fixed",
           "option_set": "two_described",
           "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_risk"
+          "tradeoff": "amount_vs_risk",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -5166,7 +5188,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "forced_choice",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -5211,7 +5234,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "forced_choice",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -5256,7 +5280,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "forced_choice",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -5308,7 +5333,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "forced_choice",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -5620,7 +5646,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -5675,7 +5702,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -5730,7 +5758,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -5788,7 +5817,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -5844,7 +5874,8 @@
           "partner": "group",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -5900,7 +5931,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -5958,7 +5990,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6241,7 +6274,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6289,7 +6323,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6338,7 +6373,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6389,7 +6425,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6437,7 +6474,8 @@
           "studied_material": "items_with_context",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6495,7 +6533,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6547,7 +6586,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6599,7 +6639,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6647,7 +6688,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6696,7 +6738,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6746,7 +6789,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6794,7 +6838,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -6845,7 +6890,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -7185,9 +7231,7 @@
           "task_io_device": [
             "writing_device"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "A printed key of the digits 1-9 with their symbols, and rows of digits with an empty box under each."
       },
@@ -7231,9 +7275,7 @@
           "task_io_device": [
             "writing_device"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "A printed key of symbols with their digits, and rows of symbols with an empty box under each."
       },
@@ -7277,9 +7319,7 @@
           "task_io_device": [
             "microphone"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "A key of symbols with their digits and rows of symbols to read out, with an examiner recording the answers.",
         "hed_process_ids": [
@@ -7374,9 +7414,7 @@
           "task_io_device": [
             "writing_device"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "combined_with": [
           {
@@ -7579,7 +7617,8 @@
           "studied_material": "items",
           "study_instruction": "remember_or_forget_by_cue",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -7625,7 +7664,8 @@
           "studied_material": "items",
           "study_instruction": "remember_or_forget_by_cue",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -7671,7 +7711,8 @@
           "studied_material": "items",
           "study_instruction": "remember_or_forget_by_cue",
           "study_job": "view",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -7721,7 +7762,8 @@
           "studied_material": "items",
           "study_instruction": "remember_or_forget_by_cue",
           "study_job": "view",
-          "test_form": "source_attribution"
+          "test_form": "source_attribution",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -7778,7 +7820,8 @@
           "studied_material": "items",
           "study_instruction": "remember_or_forget_by_cue",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -7828,7 +7871,8 @@
           "studied_material": "items",
           "study_instruction": "remember_or_forget_by_cue",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -7878,7 +7922,8 @@
           "studied_material": "items",
           "study_instruction": "remember_or_forget_by_cue",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -8584,7 +8629,8 @@
         "comparison": "Pictures viewed with reappraisal against pictures just looked at, in rated feeling and in physiological and brain responses.",
         "rules": {
           "direction": "weaker",
-          "method": "reinterpret"
+          "method": "reinterpret",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -8628,7 +8674,8 @@
         "comparison": "Pictures viewed during a distracting task against pictures viewed alone.",
         "rules": {
           "direction": "weaker",
-          "method": "distract"
+          "method": "distract",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -8682,7 +8729,8 @@
         "comparison": "Viewing with the expression held back against viewing freely.",
         "rules": {
           "direction": "hide",
-          "method": "keep_still"
+          "method": "keep_still",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -8727,7 +8775,8 @@
         "comparison": "Chosen exposure against assigned exposure to emotional material, in how it is chosen and how it feels.",
         "rules": {
           "direction": "weaker",
-          "method": "choose_exposure"
+          "method": "choose_exposure",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -8775,7 +8824,8 @@
         "comparison": "Viewing with the instruction to increase the feeling against just looking.",
         "rules": {
           "direction": "stronger",
-          "method": "not_named"
+          "method": "not_named",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -11162,7 +11212,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "mental_state"
+          "what_is_worked_out": "mental_state",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -11211,7 +11262,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "mental_state"
+          "what_is_worked_out": "mental_state",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -11259,7 +11311,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "mental_state"
+          "what_is_worked_out": "mental_state",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -11308,7 +11361,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "mental_state"
+          "what_is_worked_out": "mental_state",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -11780,6 +11834,9 @@
       "comparison": "Movement under one condition against movement under another, such as one hand against the other, self-paced against paced, or one pattern against another, or movement blocks against rest."
     },
     "game_type": "produce_movement",
+    "rules": {
+      "temporal_structure": "continuous"
+    },
     "motivators": {
       "incentive": [
         "instructed_emphasis"
@@ -11804,7 +11861,8 @@
         "rules": {
           "movement": "repeated_movement",
           "pacing": "self_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -11817,7 +11875,6 @@
             "keys_or_buttons"
           ],
           "trial_structure": [
-            "continuous_recording",
             "blocked_trials"
           ]
         },
@@ -11834,7 +11891,8 @@
         "rules": {
           "movement": "repeated_movement",
           "pacing": "externally_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -11854,7 +11912,6 @@
             "headphones"
           ],
           "trial_structure": [
-            "continuous_recording",
             "blocked_trials"
           ]
         },
@@ -11875,7 +11932,8 @@
         "rules": {
           "movement": "repeated_movement",
           "pacing": "externally_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -11895,7 +11953,6 @@
             "keys_or_buttons"
           ],
           "trial_structure": [
-            "continuous_recording",
             "blocked_trials"
           ]
         },
@@ -11916,7 +11973,8 @@
         "rules": {
           "movement": "repeated_movement",
           "pacing": "self_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -11929,7 +11987,6 @@
             "keys_or_buttons"
           ],
           "trial_structure": [
-            "continuous_recording",
             "blocked_trials"
           ]
         },
@@ -11949,7 +12006,8 @@
         "rules": {
           "movement": "sequence",
           "pacing": "self_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -11962,7 +12020,6 @@
             "keys_or_buttons"
           ],
           "trial_structure": [
-            "continuous_recording",
             "blocked_trials"
           ]
         },
@@ -11983,7 +12040,8 @@
         "rules": {
           "movement": "sequence",
           "pacing": "self_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -12003,7 +12061,6 @@
             "headphones"
           ],
           "trial_structure": [
-            "continuous_recording",
             "blocked_trials"
           ]
         },
@@ -12024,7 +12081,8 @@
         "rules": {
           "movement": "repeated_movement",
           "pacing": "self_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -12044,7 +12102,6 @@
             "headphones"
           ],
           "trial_structure": [
-            "continuous_recording",
             "blocked_trials"
           ]
         },
@@ -12262,7 +12319,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -12310,7 +12368,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -12358,7 +12417,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -12413,7 +12473,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "externalized_free_recall"
+          "test_form": "externalized_free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -12469,7 +12530,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -12528,7 +12590,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -12591,7 +12654,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -12642,7 +12706,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -13782,9 +13847,7 @@
             "keys_or_buttons",
             "computer_screen"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "settings": [
           "number_of_targets",
@@ -15043,7 +15106,8 @@
     },
     "game_type": "choose_for_payoff",
     "rules": {
-      "tradeoff": "amount_vs_effort"
+      "tradeoff": "amount_vs_effort",
+      "temporal_structure": "continuous"
     },
     "motivators": {
       "incentive": [
@@ -15067,7 +15131,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -15104,9 +15169,7 @@
             "keys_or_buttons",
             "computer_screen"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Choice options whose responses are followed, on a reinforcement schedule, by rewards (food, money, points) or losses."
       },
@@ -15120,7 +15183,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -15157,9 +15221,7 @@
             "keys_or_buttons",
             "computer_screen"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Two or more response options, each paying on its own reinforcement schedule.",
         "hed_process_ids": [
@@ -15176,7 +15238,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -15213,9 +15276,7 @@
             "keys_or_buttons",
             "computer_screen"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "phases": [
           "acquisition",
@@ -15234,7 +15295,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -15271,9 +15333,7 @@
             "keys_or_buttons",
             "computer_screen"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "phases": [
           "acquisition"
@@ -15293,7 +15353,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -15330,9 +15391,7 @@
             "keys_or_buttons",
             "computer_screen"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "phases": [
           "acquisition",
@@ -15353,7 +15412,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -15393,9 +15453,7 @@
             "headphones",
             "stimulator"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "A response that prevents an unpleasant outcome (a shock, a noise, a loss of money).",
         "hed_process_ids": [
@@ -15648,7 +15706,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_risk"
+          "tradeoff": "amount_vs_risk",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -15703,7 +15762,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_risk"
+          "tradeoff": "amount_vs_risk",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -15758,7 +15818,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_risk"
+          "tradeoff": "amount_vs_risk",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -15816,7 +15877,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_risk"
+          "tradeoff": "amount_vs_risk",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -17138,7 +17200,8 @@
         "rules": {
           "movement": "traced_path",
           "pacing": "self_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -17170,7 +17233,8 @@
         "rules": {
           "movement": "traced_path",
           "pacing": "self_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -17204,7 +17268,8 @@
         "rules": {
           "movement": "traced_path",
           "pacing": "self_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -17241,7 +17306,8 @@
         "rules": {
           "movement": "aimed_movement",
           "pacing": "self_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -17277,7 +17343,8 @@
         "rules": {
           "movement": "traced_path",
           "pacing": "self_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -17544,7 +17611,8 @@
         "description": "A tone is repeated, about 80 percent of the time, and is occasionally replaced by a deviant tone that differs in pitch, duration or loudness. The participant hears the tones through headphones while reading or watching a silent video, and does not respond. This form is also called the passive oddball.",
         "comparison": "Deviant tones against the repeated standard tone.",
         "rules": {
-          "instruction": "none"
+          "instruction": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -17581,7 +17649,8 @@
         "description": "A tone is repeated and is occasionally replaced by the same tone coming from a different direction. The participant ignores the sounds while reading or watching a silent video.",
         "comparison": "Tones from a deviant direction against tones from the standard direction.",
         "rules": {
-          "instruction": "none"
+          "instruction": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -17619,7 +17688,8 @@
         "description": "The repeated regularity is a pattern of several tones, such as an alternation or a rising pair, and the deviant breaks the pattern although every single tone is familiar. The participant ignores the sounds while reading or watching a silent video.",
         "comparison": "Patterns that break the regularity against patterns that keep it.",
         "rules": {
-          "instruction": "none"
+          "instruction": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -17659,7 +17729,8 @@
         "description": "Several kinds of deviant tone, such as a change of pitch, duration, loudness or direction, alternate with the standard tone in one sequence, so that all of them are collected in one short run. The participant ignores the sounds while reading or watching a silent video.",
         "comparison": "Each kind of deviant tone against the standard tone.",
         "rules": {
-          "instruction": "none"
+          "instruction": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -17697,7 +17768,8 @@
         "description": "A speech syllable is repeated and is occasionally replaced by a different syllable. The participant ignores the sounds while reading or watching a silent video.",
         "comparison": "Deviant syllables against the repeated standard syllable.",
         "rules": {
-          "instruction": "none"
+          "instruction": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -17737,7 +17809,8 @@
         "description": "A stream of shapes or faces is shown at the edge of the screen, with one standard that is occasionally replaced by a deviant. The participant does an unrelated task at the center of the screen and ignores the stream.",
         "comparison": "Deviant visual items against the repeated standard, while attention is on the central task.",
         "rules": {
-          "instruction": "none"
+          "instruction": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -18895,6 +18968,9 @@
       "comparison": "Later practice against earlier practice, and practiced patterns against new ones."
     },
     "game_type": "produce_movement",
+    "rules": {
+      "temporal_structure": "continuous"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -18919,7 +18995,8 @@
         "rules": {
           "movement": "sequence",
           "pacing": "fastest_possible",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -18940,7 +19017,6 @@
             "computer_screen"
           ],
           "trial_structure": [
-            "continuous_recording",
             "blocked_trials"
           ]
         },
@@ -18957,7 +19033,8 @@
         "rules": {
           "movement": "sequence",
           "pacing": "fastest_possible",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -18974,7 +19051,6 @@
             "symbols"
           ],
           "trial_structure": [
-            "continuous_recording",
             "blocked_trials"
           ]
         },
@@ -18991,7 +19067,8 @@
         "rules": {
           "movement": "sequence",
           "pacing": "fastest_possible",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -19012,7 +19089,6 @@
             "computer_screen"
           ],
           "trial_structure": [
-            "continuous_recording",
             "blocked_trials"
           ]
         },
@@ -19032,7 +19108,8 @@
         "rules": {
           "movement": "traced_path",
           "pacing": "externally_paced",
-          "selection": "fixed"
+          "selection": "fixed",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -19052,9 +19129,7 @@
             "joystick",
             "mouse"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "A moving target on a screen whose path contains a repeating segment.",
         "hed_process_ids": [
@@ -19312,7 +19387,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "explore_vs_exploit"
+          "tradeoff": "explore_vs_exploit",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -19366,7 +19442,8 @@
           "contingency_stability": "drifting",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "explore_vs_exploit"
+          "tradeoff": "explore_vs_exploit",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -19420,7 +19497,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "explore_vs_exploit"
+          "tradeoff": "explore_vs_exploit",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -19477,7 +19555,8 @@
           "contingency_stability": "reversal",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "explore_vs_exploit"
+          "tradeoff": "explore_vs_exploit",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -19535,7 +19614,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "explore_vs_exploit"
+          "tradeoff": "explore_vs_exploit",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -19595,7 +19675,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "explore_vs_exploit"
+          "tradeoff": "explore_vs_exploit",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -19871,7 +19952,8 @@
           "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "forced_choice",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -19916,7 +19998,8 @@
           "studied_material": "items_with_context",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -19962,7 +20045,8 @@
           "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "forced_choice",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -20009,7 +20093,8 @@
           "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -20054,7 +20139,8 @@
           "studied_material": "sample_array",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "forced_choice",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -22378,9 +22464,7 @@
             "keys_or_buttons",
             "computer_screen"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "settings": [
           "presentation_rate",
@@ -22868,7 +22952,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -22920,7 +23005,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -22972,7 +23058,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "forced_choice",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -23023,7 +23110,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -23075,7 +23163,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -23130,7 +23219,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "forced_choice",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -23186,7 +23276,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "forced_choice"
+          "test_form": "forced_choice",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -23240,7 +23331,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "incidental_judgment",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -23294,7 +23386,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "incidental_judgment",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -23348,7 +23441,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "incidental_judgment",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -23402,7 +23496,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "incidental_judgment",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -23460,7 +23555,8 @@
           "studied_material": "items_with_context",
           "study_instruction": "remember_all",
           "study_job": "incidental_judgment",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -23515,7 +23611,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "incidental_judgment",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -24213,7 +24310,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -24266,7 +24364,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -24322,7 +24421,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -24378,7 +24478,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -24433,7 +24534,8 @@
           "studied_material": "sequence_order",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "serial_recall"
+          "test_form": "serial_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -24724,7 +24826,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -24768,7 +24871,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -24820,7 +24924,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -24868,7 +24973,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -24911,7 +25017,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -24962,7 +25069,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -25006,7 +25114,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -25054,7 +25163,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "incidental_judgment",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -25311,7 +25421,8 @@
         "comparison": "Responses to the CS+ against the CS- during acquisition, and to the CS+ early against late in extinction.",
         "rules": {
           "what_is_paired": "cue_against_control",
-          "link_told": "not_told"
+          "link_told": "not_told",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -25360,7 +25471,8 @@
         "comparison": "Fear in the setting where the shock can occur against the setting where it cannot.",
         "rules": {
           "what_is_paired": "setting",
-          "link_told": "not_told"
+          "link_told": "not_told",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -25409,7 +25521,8 @@
         "comparison": "Fear to the extinguished cue at the later test against fear at the end of extinction.",
         "rules": {
           "what_is_paired": "cue_against_control",
-          "link_told": "not_told"
+          "link_told": "not_told",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -25462,7 +25575,8 @@
         "comparison": "Fear to the extinguished cue in the original or a new setting against in the setting where it was extinguished.",
         "rules": {
           "what_is_paired": "cue_against_control",
-          "link_told": "not_told"
+          "link_told": "not_told",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -25515,7 +25629,8 @@
         "comparison": "Fear to the cue after the unsignalled shocks against before them.",
         "rules": {
           "what_is_paired": "cue_against_control",
-          "link_told": "not_told"
+          "link_told": "not_told",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -25568,7 +25683,8 @@
         "comparison": "Fear after extinction that begins within the window after the reminder against extinction at other times.",
         "rules": {
           "what_is_paired": "cue_against_control",
-          "link_told": "not_told"
+          "link_told": "not_told",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -25624,7 +25740,8 @@
         "comparison": "Fear to cues that differ from the paired cue by increasing amounts.",
         "rules": {
           "what_is_paired": "cue_against_control",
-          "link_told": "not_told"
+          "link_told": "not_told",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -25676,7 +25793,8 @@
         "comparison": "Fear to the cue in participants told the pairing against participants who learn it by experience.",
         "rules": {
           "what_is_paired": "cue_against_control",
-          "link_told": "told"
+          "link_told": "told",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -25728,7 +25846,8 @@
         "comparison": "Fear to each cue alone against fear to the two together.",
         "rules": {
           "what_is_paired": "compound",
-          "link_told": "not_told"
+          "link_told": "not_told",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -25786,7 +25905,8 @@
         "comparison": "Responses to the cue that is followed by the pleasant event against the cue that is not.",
         "rules": {
           "what_is_paired": "cue_against_control",
-          "link_told": "not_told"
+          "link_told": "not_told",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -27880,7 +28000,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -27936,7 +28057,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "iterated",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -27995,7 +28117,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -28059,7 +28182,8 @@
           "partner": "group",
           "players_acting": "several",
           "repetition": "one_shot",
-          "transfer_transformation": "multiplied"
+          "transfer_transformation": "multiplied",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -28117,7 +28241,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -28183,7 +28308,8 @@
           "partner": "computer",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -28239,7 +28365,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -28298,7 +28425,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -28356,7 +28484,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -28651,7 +28780,8 @@
           "contingency_stability": "fixed",
           "option_set": "stimulus_dependent",
           "outcome_knowledge": "experienced",
-          "tradeoff": "probability_learning"
+          "tradeoff": "probability_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -28696,7 +28826,8 @@
           "contingency_stability": "fixed",
           "option_set": "stimulus_dependent",
           "outcome_knowledge": "experienced",
-          "tradeoff": "rule_learning"
+          "tradeoff": "rule_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -28743,7 +28874,8 @@
           "contingency_stability": "fixed",
           "option_set": "stimulus_dependent",
           "outcome_knowledge": "experienced",
-          "tradeoff": "rule_learning"
+          "tradeoff": "rule_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -28793,7 +28925,8 @@
           "contingency_stability": "fixed",
           "option_set": "stimulus_dependent",
           "outcome_knowledge": "experienced",
-          "tradeoff": "probability_learning"
+          "tradeoff": "probability_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -28843,7 +28976,8 @@
           "contingency_stability": "fixed",
           "option_set": "stimulus_dependent",
           "outcome_knowledge": "experienced",
-          "tradeoff": "probability_learning"
+          "tradeoff": "probability_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -28892,7 +29026,8 @@
           "contingency_stability": "fixed",
           "option_set": "stimulus_dependent",
           "outcome_knowledge": "experienced",
-          "tradeoff": "probability_learning"
+          "tradeoff": "probability_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -29223,7 +29358,8 @@
           "contingency_stability": "fixed",
           "option_set": "stimulus_pairs",
           "outcome_knowledge": "experienced",
-          "tradeoff": "probability_learning"
+          "tradeoff": "probability_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -29277,7 +29413,8 @@
           "contingency_stability": "fixed",
           "option_set": "stimulus_pairs",
           "outcome_knowledge": "experienced",
-          "tradeoff": "probability_learning"
+          "tradeoff": "probability_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -30641,6 +30778,9 @@
         "name": "Eight-Arm Baited Maze",
         "description": "Participants steer through a virtual maze of eight arms around a central platform on a computer screen, collect rewards from the baited arms, and try not to enter an arm twice or an arm that is never baited.",
         "comparison": "Entries into arms already visited and into never-baited arms against entries into baited arms not yet visited.",
+        "rules": {
+          "temporal_structure": "discrete_trials"
+        },
         "answers": [],
         "motivators": {
           "incentive": [
@@ -30681,6 +30821,9 @@
         "name": "Partially Baited Maze (4 of 8)",
         "description": "Only the same four arms are ever baited, so the participant must learn across trials which arms are worth entering as well as remember which arms were already visited in the trial.",
         "comparison": "Entries into never-baited arms against entries into the four baited arms.",
+        "rules": {
+          "temporal_structure": "discrete_trials"
+        },
         "answers": [],
         "motivators": {
           "incentive": [
@@ -30724,6 +30867,9 @@
         "name": "Virtual Reality (Immersive VR)",
         "description": "The maze is shown in a head-mounted display that tracks head and body movement, instead of on a monitor steered with a joystick.",
         "comparison": "Entries into arms already visited and into never-baited arms against entries into baited arms not yet visited.",
+        "rules": {
+          "temporal_structure": "discrete_trials"
+        },
         "answers": [],
         "motivators": {
           "incentive": [
@@ -30763,6 +30909,9 @@
         "name": "Maze with Landmarks",
         "description": "Distinctive objects are placed on the walls of the room (far) or inside the arms (near), so that the arms can be told apart by distant and by close cues.",
         "comparison": "Entries into arms already visited when the cues are far against when they are near.",
+        "rules": {
+          "temporal_structure": "discrete_trials"
+        },
         "answers": [],
         "motivators": {
           "incentive": [
@@ -30806,6 +30955,9 @@
         "name": "Probabilistic Reward Maze",
         "description": "Each arm pays off only some of the time, so the participant learns across trials which arms are most often rewarded and does not simply avoid arms already emptied.",
         "comparison": "Visits to arms that pay often against visits to arms that pay rarely.",
+        "rules": {
+          "temporal_structure": "discrete_trials"
+        },
         "answers": [],
         "motivators": {
           "incentive": [
@@ -31531,7 +31683,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "hidden_rule"
+          "what_is_worked_out": "hidden_rule",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -31571,7 +31724,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "hidden_rule"
+          "what_is_worked_out": "hidden_rule",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -31616,7 +31770,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "hidden_rule"
+          "what_is_worked_out": "hidden_rule",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -31891,7 +32046,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new_remember_know"
+          "test_form": "old_new_remember_know",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -31936,7 +32092,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new_remember_know"
+          "test_form": "old_new_remember_know",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -31994,7 +32151,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new_remember_know"
+          "test_form": "old_new_remember_know",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -32273,7 +32431,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "linking_item"
+          "what_is_worked_out": "linking_item",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -32314,7 +32473,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "linking_item"
+          "what_is_worked_out": "linking_item",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -32358,7 +32518,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "linking_item"
+          "what_is_worked_out": "linking_item",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -33843,7 +34004,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "content_question"
+          "test_form": "content_question",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -33894,7 +34056,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "content_question"
+          "test_form": "content_question",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -33946,7 +34109,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "content_question"
+          "test_form": "content_question",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -33996,7 +34160,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "content_question"
+          "test_form": "content_question",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -34049,7 +34214,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "content_question"
+          "test_form": "content_question",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -35473,7 +35639,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -35518,7 +35685,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -35567,7 +35735,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -35618,7 +35787,8 @@
           "studied_material": "items",
           "study_instruction": "remember_cued_subset",
           "study_job": "view",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -35667,7 +35837,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -35716,7 +35887,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "old_new"
+          "test_form": "old_new",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -38445,7 +38617,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -38490,7 +38663,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -38547,7 +38721,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -38873,7 +39048,8 @@
           "what_is_produced": "move_sequence",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "plan_to_goal"
+          "what_is_worked_out": "plan_to_goal",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -38909,7 +39085,8 @@
           "what_is_produced": "move_sequence",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "plan_to_goal"
+          "what_is_worked_out": "plan_to_goal",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -38949,7 +39126,8 @@
           "what_is_produced": "move_sequence",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "plan_to_goal"
+          "what_is_worked_out": "plan_to_goal",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -38989,7 +39167,8 @@
           "what_is_produced": "move_sequence",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "plan_to_goal"
+          "what_is_worked_out": "plan_to_goal",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -39028,7 +39207,8 @@
           "what_is_produced": "move_sequence",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "plan_to_goal"
+          "what_is_worked_out": "plan_to_goal",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -39391,9 +39571,7 @@
           "task_io_device": [
             "writing_device"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Circles numbered from 1 (Part A), and numbered and lettered circles to connect alternately (Part B), on paper or a tablet."
       },
@@ -39430,9 +39608,7 @@
           "task_io_device": [
             "microphone"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "No page: the numbers and letters are said aloud, timed and scored by an examiner.",
         "hed_process_ids": [
@@ -39482,9 +39658,7 @@
           "task_io_device": [
             "writing_device"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Numbered circles in two colors, on paper."
       },
@@ -39529,9 +39703,7 @@
           "task_io_device": [
             "writing_device"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Circles marked with numbers, letters or number words, with distractor circles in some trails, on paper."
       }
@@ -39763,7 +39935,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "multiplied"
+          "transfer_transformation": "multiplied",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -39825,7 +39998,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "iterated",
-          "transfer_transformation": "multiplied"
+          "transfer_transformation": "multiplied",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -39883,7 +40057,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "multiplied"
+          "transfer_transformation": "multiplied",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -39948,7 +40123,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "multiplied"
+          "transfer_transformation": "multiplied",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -40011,7 +40187,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "multiplied"
+          "transfer_transformation": "multiplied",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -40336,7 +40513,8 @@
           "contingency_stability": "drifting",
           "option_set": "two_stage",
           "outcome_knowledge": "experienced",
-          "tradeoff": "explore_vs_exploit"
+          "tradeoff": "explore_vs_exploit",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -40398,7 +40576,8 @@
           "contingency_stability": "drifting",
           "option_set": "two_stage",
           "outcome_knowledge": "experienced",
-          "tradeoff": "explore_vs_exploit"
+          "tradeoff": "explore_vs_exploit",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -40464,7 +40643,8 @@
           "contingency_stability": "drifting",
           "option_set": "two_stage",
           "outcome_knowledge": "experienced",
-          "tradeoff": "explore_vs_exploit"
+          "tradeoff": "explore_vs_exploit",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -40534,7 +40714,8 @@
           "contingency_stability": "drifting",
           "option_set": "two_stage",
           "outcome_knowledge": "described_and_experienced",
-          "tradeoff": "explore_vs_exploit"
+          "tradeoff": "explore_vs_exploit",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -40869,7 +41050,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -40932,7 +41114,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -40989,7 +41172,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "iterated",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -41055,7 +41239,8 @@
           "partner": "human",
           "players_acting": "several",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -41114,7 +41299,8 @@
           "partner": "human",
           "players_acting": "several",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -41176,7 +41362,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -41240,7 +41427,8 @@
           "partner": "human",
           "players_acting": "both",
           "repetition": "one_shot",
-          "transfer_transformation": "none"
+          "transfer_transformation": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -42280,6 +42468,9 @@
         "name": "Hidden-Platform Water Maze",
         "description": "Participants navigate a virtual circular arena from different starting positions to find a hidden platform, using distant landmarks, and over trials learn where it is. On probe trials the platform is removed and the search is recorded.",
         "comparison": "Time and path length to the hidden platform on later trials against earlier trials, and search near the platform's location against elsewhere when it is removed.",
+        "rules": {
+          "temporal_structure": "discrete_trials"
+        },
         "answers": [],
         "motivators": {
           "incentive": [
@@ -42312,6 +42503,9 @@
         "name": "Path Integration Tasks",
         "description": "After moving along a path, the landmarks vanish or the scene goes dark, and the participant must return to, or point to, the start using only their own movement.",
         "comparison": "Return or pointing errors when only self-motion is available against when landmarks are available.",
+        "rules": {
+          "temporal_structure": "discrete_trials"
+        },
         "answers": [],
         "motivators": {
           "incentive": [
@@ -42348,6 +42542,9 @@
         "name": "Boundary-Based vs. Landmark-Based Navigation",
         "description": "The environment offers the shape of its enclosure, separate landmark objects, or both, and at test the two are moved independently to see which guides the participant to the goal.",
         "comparison": "Search guided by the enclosure's shape against search guided by the landmark objects.",
+        "rules": {
+          "temporal_structure": "discrete_trials"
+        },
         "answers": [],
         "motivators": {
           "incentive": [
@@ -44417,7 +44614,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "test_of_rule"
+          "what_is_worked_out": "test_of_rule",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -44459,7 +44657,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "test_of_rule"
+          "what_is_worked_out": "test_of_rule",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -44732,7 +44931,8 @@
           "what_is_produced": "one_answer",
           "attempts": "try_and_feedback",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "hidden_rule"
+          "what_is_worked_out": "hidden_rule",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -45298,7 +45498,8 @@
           "contingency_stability": "rule_shift",
           "option_set": "stimulus_dependent",
           "outcome_knowledge": "experienced",
-          "tradeoff": "rule_learning"
+          "tradeoff": "rule_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -45345,7 +45546,8 @@
           "contingency_stability": "rule_shift",
           "option_set": "stimulus_dependent",
           "outcome_knowledge": "experienced",
-          "tradeoff": "rule_learning"
+          "tradeoff": "rule_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -45392,7 +45594,8 @@
           "contingency_stability": "rule_shift",
           "option_set": "stimulus_dependent",
           "outcome_knowledge": "experienced",
-          "tradeoff": "rule_learning"
+          "tradeoff": "rule_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -45442,7 +45645,8 @@
           "contingency_stability": "rule_shift",
           "option_set": "stimulus_pairs",
           "outcome_knowledge": "experienced",
-          "tradeoff": "rule_learning"
+          "tradeoff": "rule_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -45494,7 +45698,8 @@
           "contingency_stability": "rule_shift",
           "option_set": "stimulus_dependent",
           "outcome_knowledge": "experienced",
-          "tradeoff": "rule_learning"
+          "tradeoff": "rule_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -45541,7 +45746,8 @@
           "contingency_stability": "rule_shift",
           "option_set": "stimulus_dependent",
           "outcome_knowledge": "experienced",
-          "tradeoff": "rule_learning"
+          "tradeoff": "rule_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -45590,7 +45796,8 @@
           "contingency_stability": "reversal",
           "option_set": "stimulus_pairs",
           "outcome_knowledge": "experienced",
-          "tradeoff": "probability_learning"
+          "tradeoff": "probability_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -45655,7 +45862,8 @@
           "contingency_stability": "reversal",
           "option_set": "stimulus_pairs",
           "outcome_knowledge": "experienced",
-          "tradeoff": "rule_learning"
+          "tradeoff": "rule_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -45723,7 +45931,8 @@
           "contingency_stability": "reversal",
           "option_set": "stimulus_pairs",
           "outcome_knowledge": "experienced",
-          "tradeoff": "probability_learning"
+          "tradeoff": "probability_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -45790,7 +45999,8 @@
           "contingency_stability": "reversal",
           "option_set": "stimulus_pairs",
           "outcome_knowledge": "experienced",
-          "tradeoff": "probability_learning"
+          "tradeoff": "probability_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -46047,7 +46257,8 @@
     "game_type": "solve_problem",
     "rules": {
       "what_is_produced": "many_answers",
-      "what_is_worked_out": "items_meeting_constraint"
+      "what_is_worked_out": "items_meeting_constraint",
+      "temporal_structure": "continuous"
     },
     "motivators": {
       "incentive": [
@@ -46073,7 +46284,8 @@
           "what_is_produced": "many_answers",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "items_meeting_constraint"
+          "what_is_worked_out": "items_meeting_constraint",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -46097,9 +46309,7 @@
           "task_io_device": [
             "examiner"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "A starting letter (such as F, A or S) given by the examiner."
       },
@@ -46112,7 +46322,8 @@
           "what_is_produced": "many_answers",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "items_meeting_constraint"
+          "what_is_worked_out": "items_meeting_constraint",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -46136,9 +46347,7 @@
           "task_io_device": [
             "examiner"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "A semantic category (such as animals or tools) given by the examiner."
       },
@@ -46151,7 +46360,8 @@
           "what_is_produced": "many_answers",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "items_meeting_constraint"
+          "what_is_worked_out": "items_meeting_constraint",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -46175,9 +46385,7 @@
           "task_io_device": [
             "examiner"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "An instruction to name actions, given by the examiner."
       },
@@ -46190,7 +46398,8 @@
           "what_is_produced": "many_answers",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "items_meeting_constraint"
+          "what_is_worked_out": "items_meeting_constraint",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -46214,9 +46423,7 @@
           "task_io_device": [
             "examiner"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Two semantic categories given by the examiner, to be used in turn.",
         "hed_process_ids": [
@@ -46232,7 +46439,8 @@
           "what_is_produced": "many_answers",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "items_meeting_constraint"
+          "what_is_worked_out": "items_meeting_constraint",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -46256,9 +46464,7 @@
           "task_io_device": [
             "writing_device"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Grids of dots on paper, on which designs are drawn with a fixed number of lines.",
         "hed_process_ids": [
@@ -46519,7 +46725,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -46572,7 +46779,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -46590,9 +46798,7 @@
           "stimulus_modality": [
             "visual"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ],
+          "trial_structure": [],
           "experimental_environment": [
             "real_world",
             "virtual_world"
@@ -46849,7 +47055,8 @@
           "studied_material": "items_with_context",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "source_attribution"
+          "test_form": "source_attribution",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -46904,7 +47111,8 @@
           "studied_material": "items_with_context",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "source_attribution"
+          "test_form": "source_attribution",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -46951,7 +47159,8 @@
           "studied_material": "items_with_context",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "source_attribution"
+          "test_form": "source_attribution",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -46997,7 +47206,8 @@
           "studied_material": "items_with_context",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "source_attribution"
+          "test_form": "source_attribution",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -47047,7 +47257,8 @@
           "studied_material": "items_with_context",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "source_attribution"
+          "test_form": "source_attribution",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -47097,7 +47308,8 @@
           "studied_material": "items_with_context",
           "study_instruction": "remember_all",
           "study_job": "incidental_judgment",
-          "test_form": "source_attribution"
+          "test_form": "source_attribution",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -47417,7 +47629,8 @@
           "contingency_stability": "fixed",
           "option_set": "two_described",
           "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -47478,7 +47691,8 @@
           "contingency_stability": "fixed",
           "option_set": "two_described",
           "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -47543,7 +47757,8 @@
           "contingency_stability": "fixed",
           "option_set": "two_described",
           "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -47605,7 +47820,8 @@
           "contingency_stability": "fixed",
           "option_set": "two_described",
           "outcome_knowledge": "described",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -47667,7 +47883,8 @@
           "contingency_stability": "fixed",
           "option_set": "one_option_with_stop",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -47731,7 +47948,8 @@
           "contingency_stability": "fixed",
           "option_set": "k_hidden_outcome",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -47794,7 +48012,8 @@
           "contingency_stability": "fixed",
           "option_set": "one_option_with_stop",
           "outcome_knowledge": "experienced",
-          "tradeoff": "amount_vs_effort"
+          "tradeoff": "amount_vs_effort",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -48137,7 +48356,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -48199,7 +48419,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -48264,7 +48485,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -48342,7 +48564,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -48407,7 +48630,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -48465,7 +48689,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -48526,7 +48751,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "cued_recall"
+          "test_form": "cued_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -49039,7 +49265,8 @@
         "comparison": "Counted heartbeats against recorded heartbeats.",
         "rules": {
           "attention_on": "bodily_signal",
-          "answer_asked": "count"
+          "answer_asked": "count",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -49080,7 +49307,8 @@
         "comparison": "Tones in time with the heartbeat against delayed tones, in how often they are judged to be in time.",
         "rules": {
           "attention_on": "bodily_signal",
-          "answer_asked": "compare_with_outside_signal"
+          "answer_asked": "compare_with_outside_signal",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -49129,7 +49357,8 @@
         "comparison": "Confidence in each report against the accuracy of that report.",
         "rules": {
           "attention_on": "bodily_signal",
-          "answer_asked": "count"
+          "answer_asked": "count",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -49176,7 +49405,8 @@
         "comparison": "Heart and brain responses while attending to the heartbeat against while attending to an outside stimulus.",
         "rules": {
           "attention_on": "bodily_signal",
-          "answer_asked": "none"
+          "answer_asked": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -49216,7 +49446,8 @@
         "comparison": "Breaths with added resistance against breaths without, in the smallest detectable load.",
         "rules": {
           "attention_on": "bodily_signal",
-          "answer_asked": "detect_change"
+          "answer_asked": "detect_change",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -49492,7 +49723,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "self_reference_judgment",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -49540,7 +49772,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "self_reference_judgment",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -49591,7 +49824,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "self_reference_judgment",
-          "test_form": "free_recall"
+          "test_form": "free_recall",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -49639,7 +49873,8 @@
           "studied_material": "items",
           "study_instruction": "remember_all",
           "study_job": "self_reference_judgment",
-          "test_form": "source_attribution"
+          "test_form": "source_attribution",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -49960,7 +50195,8 @@
         "comparison": "Specific memories against general ones, and recent memories against remote ones.",
         "rules": {
           "what_is_recalled": "event",
-          "specific_event": "not_required"
+          "specific_event": "not_required",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -50006,7 +50242,8 @@
         "comparison": "Specific events against general or missing ones, for positive against negative cue words.",
         "rules": {
           "what_is_recalled": "event",
-          "specific_event": "required"
+          "specific_event": "required",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -50048,7 +50285,8 @@
         "comparison": "Memory for personal facts against memory for incidents, in each of the three life periods.",
         "rules": {
           "what_is_recalled": "event_or_fact",
-          "specific_event": "required"
+          "specific_event": "required",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -50089,7 +50327,8 @@
         "comparison": "Memories cued by stems that name one kind of event against stems that name another, in specificity and detail.",
         "rules": {
           "what_is_recalled": "event",
-          "specific_event": "not_required"
+          "specific_event": "not_required",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -50128,7 +50367,8 @@
         "comparison": "Memories cued by smells against memories cued by words.",
         "rules": {
           "what_is_recalled": "event",
-          "specific_event": "not_required"
+          "specific_event": "not_required",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -50427,7 +50667,8 @@
         "description": "A cue word is presented, and the participant imagines and describes a specific, plausible event in their own future.",
         "comparison": "Imagined future events against remembered past events, in specificity and detail.",
         "rules": {
-          "imagined_action": "thinking"
+          "imagined_action": "thinking",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -50579,7 +50820,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "apply_learning"
+          "test_form": "apply_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -50625,7 +50867,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "apply_learning"
+          "test_form": "apply_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -50674,7 +50917,8 @@
           "studied_material": "pairs",
           "study_instruction": "remember_all",
           "study_job": "view",
-          "test_form": "apply_learning"
+          "test_form": "apply_learning",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -51646,9 +51890,7 @@
           "task_io_device": [
             "motion_capture"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "combined_with": [
           {
@@ -53318,6 +53560,9 @@
       "comparison": "Rest blocks against task blocks, or one eye state against another (closed, open, on a fixation target)."
     },
     "game_type": "hold_state",
+    "rules": {
+      "temporal_structure": "continuous"
+    },
     "motivators": {
       "incentive": [
         "instructions_only"
@@ -53333,6 +53578,9 @@
         "name": "Resting-State Recording",
         "description": "The participant sits still and relaxed, awake, with eyes closed or open on a fixation cross, for three to ten minutes while spontaneous activity is recorded, with nothing to process and nothing to do.",
         "comparison": "Rest against task blocks, or eyes closed against eyes open.",
+        "rules": {
+          "temporal_structure": "continuous"
+        },
         "answers": [],
         "motivators": {
           "incentive": [
@@ -53340,9 +53588,7 @@
           ]
         },
         "task_facets": {
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Nothing is presented except, with the eyes open, a fixation cross.",
         "hed_process_ids": [
@@ -53356,6 +53602,9 @@
         "name": "Fixation Cross Block",
         "description": "A fixation cross or dot is shown at the center of a blank or static background for the whole block. The participant keeps looking at it and makes no response.",
         "comparison": "Looking at the fixation target during the block against the blocks of other tasks it serves as a baseline for.",
+        "rules": {
+          "temporal_structure": "continuous"
+        },
         "answers": [],
         "motivators": {
           "incentive": [
@@ -53372,9 +53621,7 @@
           "task_io_device": [
             "computer_screen"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "A fixation cross or dot at the center of the screen, on a blank or static background.",
         "hed_process_ids": [
@@ -53676,7 +53923,8 @@
         "description": "Each item appears on a screen with its response options, and the participant answers with a key press or a tap at their own pace; the time of each answer can be recorded.",
         "comparison": "Answers and scale scores across people or groups, or before against after a task block.",
         "rules": {
-          "about": "set_by_questionnaire"
+          "about": "set_by_questionnaire",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -53714,7 +53962,8 @@
         "description": "An interviewer reads each item aloud and the participant answers in speech, and the interviewer records the answers.",
         "comparison": "Answers given aloud to an interviewer against answers recorded on a screen, or across people or groups.",
         "rules": {
-          "about": "set_by_questionnaire"
+          "about": "set_by_questionnaire",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -53883,7 +54132,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "result_of_operations"
+          "what_is_worked_out": "result_of_operations",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -53919,7 +54169,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "held_in_mind",
-          "what_is_worked_out": "result_of_operations"
+          "what_is_worked_out": "result_of_operations",
+          "temporal_structure": "continuous"
         },
         "answers": [
           {
@@ -53944,9 +54195,7 @@
           "task_io_device": [
             "examiner"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "A starting number and a step size, given aloud; no problems are shown after the start."
       },
@@ -53959,7 +54208,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "result_of_operations"
+          "what_is_worked_out": "result_of_operations",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -54003,7 +54253,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "stays_in_view",
-          "what_is_worked_out": "result_of_operations"
+          "what_is_worked_out": "result_of_operations",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -54048,7 +54299,8 @@
           "what_is_produced": "one_answer",
           "attempts": "single_attempt",
           "problem_in_view": "held_in_mind",
-          "what_is_worked_out": "result_of_operations"
+          "what_is_worked_out": "result_of_operations",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [
           {
@@ -54163,7 +54415,8 @@
     },
     "game_type": "monitor_self",
     "rules": {
-      "answer_asked": "none"
+      "answer_asked": "none",
+      "temporal_structure": "continuous"
     },
     "motivators": {
       "incentive": [
@@ -54182,7 +54435,8 @@
         "comparison": "Meditation against rest, or against instructed mind wandering.",
         "rules": {
           "attention_on": "bodily_signal",
-          "answer_asked": "none"
+          "answer_asked": "none",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -54191,9 +54445,7 @@
           ]
         },
         "task_facets": {
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Nothing is presented; an instruction names the breath as the object of attention."
       },
@@ -54204,7 +54456,8 @@
         "comparison": "Open-monitoring meditation against focused attention, rest or instructed mind wandering.",
         "rules": {
           "attention_on": "whatever_arises",
-          "answer_asked": "none"
+          "answer_asked": "none",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -54213,9 +54466,7 @@
           ]
         },
         "task_facets": {
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Nothing is presented; an instruction to stay open to whatever arises."
       },
@@ -54226,7 +54477,8 @@
         "comparison": "Mantra meditation against rest or against attending to the breath.",
         "rules": {
           "attention_on": "repeated_phrase",
-          "answer_asked": "none"
+          "answer_asked": "none",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -54235,9 +54487,7 @@
           ]
         },
         "task_facets": {
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Nothing is presented; a word or phrase to repeat silently."
       },
@@ -54248,7 +54498,8 @@
         "comparison": "Loving-kindness meditation against rest or against attending to the breath.",
         "rules": {
           "attention_on": "feeling",
-          "answer_asked": "none"
+          "answer_asked": "none",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -54260,9 +54511,7 @@
           "emotional_aspect": [
             "emotion_induction"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Nothing is presented; an instruction to call up feelings of goodwill."
       },
@@ -54273,7 +54522,8 @@
         "comparison": "Practitioners doing their own practice against novices or against rest.",
         "rules": {
           "attention_on": "own_practice",
-          "answer_asked": "none"
+          "answer_asked": "none",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -54282,9 +54532,7 @@
           ]
         },
         "task_facets": {
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "Nothing is presented; each practitioner follows the practice of their own tradition."
       },
@@ -54295,7 +54543,8 @@
         "comparison": "Guided meditation against rest or against unguided meditation.",
         "rules": {
           "attention_on": "as_guided",
-          "answer_asked": "none"
+          "answer_asked": "none",
+          "temporal_structure": "continuous"
         },
         "answers": [],
         "motivators": {
@@ -54310,9 +54559,7 @@
           "task_io_device": [
             "headphones"
           ],
-          "trial_structure": [
-            "continuous_recording"
-          ]
+          "trial_structure": []
         },
         "material": "A recording of spoken instructions played through headphones."
       }
@@ -54418,7 +54665,8 @@
         "description": "A cue, such as an arrow pointing left or right, tells the participant which hand to imagine closing or grasping with; they imagine it for a few seconds without moving and then rest.",
         "comparison": "Imagery of one hand against imagery of the other hand, and against rest.",
         "rules": {
-          "imagined_action": "moving"
+          "imagined_action": "moving",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -54445,7 +54693,8 @@
         "description": "The imagined movement is of the feet, the tongue or another part of the body instead of a hand, or several body parts are cued in one run.",
         "comparison": "Imagery of one body part against imagery of another, and against rest.",
         "rules": {
-          "imagined_action": "moving"
+          "imagined_action": "moving",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -54472,7 +54721,8 @@
         "description": "The same movement is imagined over and over through a block of 20 seconds or more that alternates with rest blocks, instead of one cued movement per trial.",
         "comparison": "Imagery blocks against rest blocks.",
         "rules": {
-          "imagined_action": "moving"
+          "imagined_action": "moving",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -54499,7 +54749,8 @@
         "description": "A bar, a ball or another display moves with the recording while the participant imagines, so they can see how well the imagery is being picked up.",
         "comparison": "Imagery of one movement against imagery of another, with a display that responds to the recording.",
         "rules": {
-          "imagined_action": "moving"
+          "imagined_action": "moving",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -54537,7 +54788,8 @@
         "description": "A decoder turns the recording into the movement of a cursor, and on each trial the participant uses imagery to bring the cursor to a target on the screen, on one axis or two.",
         "comparison": "Imagery for one target against imagery for another, scored by whether the cursor reaches the target.",
         "rules": {
-          "imagined_action": "moving"
+          "imagined_action": "moving",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -54574,7 +54826,8 @@
         "description": "The participant imagines walking while an exoskeleton moves their legs through the steps, so the imagined movement is at the same time imposed on the limbs.",
         "comparison": "Imagined walking with the legs moved by the exoskeleton against rest.",
         "rules": {
-          "imagined_action": "moving"
+          "imagined_action": "moving",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -54606,7 +54859,8 @@
         "description": "The participant is told to picture the movement as it would look, instead of imagining the feeling of making it.",
         "comparison": "Imagery of the sight of the movement against imagery of its feel, and against rest.",
         "rules": {
-          "imagined_action": "moving"
+          "imagined_action": "moving",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -54690,7 +54944,8 @@
         "description": "An object is hidden behind a screen. The infant then sees an event that could happen only if the hidden object had stopped existing, such as a screen that rotates back through the space the object fills, or a matching event that respects the object, such as a screen that stops against it. How long the infant looks at each event is recorded.",
         "comparison": "Looking time at the impossible event against the possible one.",
         "rules": {
-          "instruction": "none"
+          "instruction": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -54727,7 +54982,8 @@
         "description": "Infants watch an actor who searches where the actor should believe the object is, or where it really is, and how long the infant looks is recorded; no question is asked.",
         "comparison": "Looking time when the actor searches where the object really is against where the actor should believe it is.",
         "rules": {
-          "instruction": "none"
+          "instruction": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {
@@ -54771,7 +55027,8 @@
         "description": "The participant watches a video of a character whose object is moved while the character is away, and an eye tracker records where the participant looks just before the character acts, instead of a spoken answer.",
         "comparison": "Looks to the place where the character believes the object is against looks to where it really is.",
         "rules": {
-          "instruction": "none"
+          "instruction": "none",
+          "temporal_structure": "discrete_trials"
         },
         "answers": [],
         "motivators": {

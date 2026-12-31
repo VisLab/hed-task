@@ -296,6 +296,13 @@
             }
           ],
           "reasoning": "The digits are recalled aloud in the order of presentation."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -1105,6 +1112,13 @@
             }
           ],
           "reasoning": "The participant is told to just listen to the digits; listening is covered by attend."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -1626,7 +1640,21 @@
         ],
         "reasoning": "The participant is told to close the eyes and sit still; nothing is presented and nothing is answered. Keeping that instructed state is the whole job, which is Hold a state."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Task and procedure",
+              "quote": "Before the WM task, we recorded 4 minutes of resting state EEG."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One 4-minute recording with no trials."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -1736,19 +1764,11 @@
           "reasoning": "Nothing is presented and no response is collected."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Before the WM task, we recorded 4 minutes of resting state EEG."
-            }
-          ],
-          "reasoning": "One 4-minute recording with no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

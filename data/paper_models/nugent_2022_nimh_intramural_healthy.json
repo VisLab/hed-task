@@ -345,6 +345,13 @@
             }
           ],
           "reasoning": "The onscreen instruction says which movement to make."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -759,6 +766,13 @@
             }
           ],
           "reasoning": "The participant chooses one of two faces, the one whose emotion matches the target's. forced_choice is defined as picking the studied item back from alternatives; here the match is on the emotion, and the paper does not say whether either probe face is the target face itself, so the value is only the nearest. The proposed value is in not_in_vocabulary."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -1395,6 +1409,13 @@
             }
           ],
           "reasoning": ""
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -1858,6 +1879,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what the participant was told during the run. Attend is the default; it would be none if the participant was given no instruction about the touches."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -3249,6 +3277,13 @@
             }
           ],
           "reasoning": "The paper calls it a naturalistic viewing task but does not give the instruction; watching the film is the default, attend."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -3544,7 +3579,21 @@
         ],
         "reasoning": "The only instruction is to close the eyes and remain still, and nothing is presented or answered; keeping that state is the whole job, which is Hold a state."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, MEG task battery",
+              "quote": "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One unbroken 6-minute recording with no trials."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -3648,19 +3697,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, MEG task battery",
-              "quote": "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."
-            }
-          ],
-          "reasoning": "One unbroken 6-minute recording with no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

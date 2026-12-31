@@ -183,6 +183,19 @@
             }
           ],
           "reasoning": "The gesture to make is shown as a movement in the video and copied, with verbal instructions from the research assistant; it is not named by a symbol or chosen by the participant."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.2, Dataset",
+              "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each stage is an unbroken recording of 45 to 60 s in which the gestures follow one another with no trials marked; one kind of gesture is held for a stage, so the stages are blocks."
         }
       },
       "answers": [],
@@ -331,7 +344,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "inferred",
@@ -899,6 +911,19 @@
             }
           ],
           "reasoning": "The movements are freeform and unprompted: the participant chooses them."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Appendix B.2.1, Data Collection Protocol",
+              "quote": "Stages lasted 45 to 60s, while freeform stages lasted 60 to 120s."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each freeform stage is an unbroken recording of 60 to 120 s with no trials; each stage is a block of its own."
         }
       },
       "answers": [],
@@ -1041,7 +1066,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "inferred",

@@ -118,7 +118,26 @@
         ],
         "reasoning": "The paper and the dataset call the recording resting state, and the README says eyes open with no task; nothing is presented and nothing is answered, so keeping the resting state is the whole job, which is Hold a state. The patients were outpatients recorded for a research protocol, so this is instructed rest and not Be observed. No fixation mark is mentioned, so it is not Fixate."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Abstract, Methods",
+              "quote": "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."
+            },
+            {
+              "source": "paper",
+              "where": "2.2. Study design",
+              "quote": "Truncation analysis was used to evaluate the robustness of the classifier under three levels of data length shortening (90 %, 66 %, or 50 %) at the end of the two minute data segments."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each patient gives one continuous recording, of which a two-minute segment was analysed; there are no trials."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -228,24 +247,11 @@
           "reasoning": "No device delivers anything or collects a response; the EEG system is the recording, not the task's equipment."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Abstract, Methods",
-              "quote": "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."
-            },
-            {
-              "source": "paper",
-              "where": "2.2. Study design",
-              "quote": "Truncation analysis was used to evaluate the robustness of the classifier under three levels of data length shortening (90 %, 66 %, or 50 %) at the end of the two minute data segments."
-            }
-          ],
-          "reasoning": "Each patient gives one continuous recording, of which a two-minute segment was analysed; there are no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

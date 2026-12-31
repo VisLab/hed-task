@@ -88,8 +88,9 @@ Amodio, D. M., Master, S. L., Yee, C. M., & Taylor, S. E. (2008). Neurocognitive
 
 - Game type: Hold a state
 - Catalog: base form of [Rest Task](../tasks/hedtsk_rest.md)
+- Rules: temporal structure: continuous
 - Motivators: incentive: instructions only
-- Facets: stimulus modality: auditory; stimulus type: text; task io device: loudspeaker; trial structure: continuous recording, blocked trials
+- Facets: stimulus modality: auditory; stimulus type: text; task io device: loudspeaker; trial structure: blocked trials
 - Game model limits: The whole task is Hold a state, which has no rule answers, so the model does not say that the eyes are open for four 1-minute intervals and closed for four, in a counterbalanced order, on the experimenter's instruction over the intercom; that is only in the procedure and the settings.
 
 **Go/No-Go task**
@@ -361,7 +362,7 @@ Hajcak, G., Holroyd, C. B., Moser, J. S., & Simons, R. F. (2005). Brain potentia
 
 - Game type: Choose for a payoff
 - Catalog: new task; the nearest catalog task is [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md)
-- Rules: contingency cue: per trial cue; contingency stability: fixed; option set: equivalent options; outcome knowledge: described; tradeoff: none
+- Rules: contingency cue: per trial cue; contingency stability: fixed; option set: equivalent options; outcome knowledge: described; tradeoff: none; temporal structure: discrete trials
 - Motivators: incentive: outcome; sign: gain; earned by: choice; what: money; real: paid
 - Facets: stimulus modality: visual; stimulus type: numbers, pictures, symbols; deception: result; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials; feedback: trial feedback, block feedback
 - Game model limits: The cue digit, which tells how many of the four doors hide a prize, is in the rule answers as a cue before each trial.
@@ -398,7 +399,7 @@ Hajcak, G., Moser, J. S., Holroyd, C. B., & Simons, R. F. (2006). The feedback-r
 
 - Game type: Choose for a payoff
 - Catalog: new task; the nearest catalog task is [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md)
-- Rules: contingency cue: none; contingency stability: fixed; option set: equivalent options; outcome knowledge: described; tradeoff: none
+- Rules: contingency cue: none; contingency stability: fixed; option set: equivalent options; outcome knowledge: described; tradeoff: none; temporal structure: discrete trials
 - Motivators: incentive: outcome; sign: both; earned by: choice; what: money; real: paid
 - Facets: stimulus modality: visual; stimulus type: pictures, symbols; deception: result; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials; feedback: trial feedback
 
@@ -426,7 +427,7 @@ Yeung, N., & Sanfey, A. G. (2004). Independent coding of reward magnitude and va
 
 - Game type: Choose for a payoff
 - Catalog: new variant of [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md)
-- Rules: contingency cue: none; contingency stability: fixed; option set: k hidden outcome; outcome knowledge: experienced (nearest value); tradeoff: amount vs risk
+- Rules: contingency cue: none; contingency stability: fixed; option set: k hidden outcome; outcome knowledge: experienced (nearest value); tradeoff: amount vs risk; temporal structure: discrete trials
 - Motivators: incentive: outcome; sign: both; earned by: choice; what: money; real: paid
 - Facets: stimulus modality: visual; stimulus type: game objects, value amounts; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials; feedback: trial feedback, block feedback
 - Not in the vocabulary (proposed): `experienced_with_foregone_outcome` (rule outcome_knowledge); `expected_value` (setting expected_value)
@@ -448,7 +449,7 @@ Frank, M. J., Woroch, B. S., & Curran, T. (2005). Error-related negativity predi
 
 - Game type: Choose for a payoff
 - Catalog: base form of [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md)
-- Rules: contingency cue: none; contingency stability: fixed; option set: stimulus pairs; outcome knowledge: experienced; tradeoff: probability learning
+- Rules: contingency cue: none; contingency stability: fixed; option set: stimulus pairs; outcome knowledge: experienced; tradeoff: probability learning; temporal structure: discrete trials
 - Motivators: incentive: instructions only
 - Phases: acquisition, transfer
 - Facets: stimulus modality: visual; stimulus type: asian characters, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, deadline trials; feedback: trial feedback
@@ -770,7 +771,7 @@ Vogel, E. K., & Machizawa, M. G. (2004). Neural activity predicts individual dif
 
 - Game type: Study, then be tested
 - Catalog: variant of [Change Detection Task](../tasks/hedtsk_change_detection.md), variant *Change Detection with Filtering*
-- Rules: cycles: one; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: sample array; study instruction: remember cued subset; study job: view; test form: same changed
+- Rules: cycles: one; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: sample array; study instruction: remember cued subset; study job: view; test form: same changed; temporal structure: discrete trials
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual; stimulus type: shapes, symbols; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials
 - Game model limits: One entry covers four experiments that differ only in the number of squares.
@@ -793,7 +794,7 @@ Onton, J., Delorme, A., & Makeig, S. (2005). Frontal midline EEG dynamics during
 
 - Game type: Study, then be tested
 - Catalog: variant of [Sternberg Item Recognition Task](../tasks/hedtsk_sternberg_item_recognition.md), variant *Sternberg with Ignored Items*
-- Rules: cycles: one; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: items; study instruction: remember cued subset; study job: view; test form: old new
+- Rules: cycles: one; interval filler: nothing; study and test: separate; retention interval: seconds; studied material: items; study instruction: remember cued subset; study job: view; test form: old new; temporal structure: discrete trials
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: visual, auditory; stimulus type: letters, tones; task io device: keys or buttons, computer screen; trial structure: self paced trials, blocked trials; feedback: trial feedback
 
@@ -828,7 +829,7 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherenc
 
 - Game type: Undergo conditioning
 - Catalog: new variant of [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md)
-- Rules: what is paired: cue against control; link told: not told
+- Rules: what is paired: cue against control; link told: not told; temporal structure: discrete trials
 - Motivators: incentive: outcome; sign: loss; earned by: nothing; what: aversive; real: paid
 - Phases: acquisition, extinction
 - Facets: stimulus modality: visual, somatic; stimulus type: lights, electrical, pain; emotional aspect: emotion induction; task io device: light source, stimulator; trial structure: fixed time trials, interleaved trials

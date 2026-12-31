@@ -841,6 +841,13 @@
             }
           ],
           "reasoning": "The paper gives no instruction for these sentences beyond looking at the fixation cross. That the participants were to listen is taken from the wording of the abstract; the other value, none, would be right if nothing was said about the sound."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -1304,6 +1311,13 @@
             }
           ],
           "reasoning": "The paper gives no instruction for the sweeps beyond looking at the fixation cross. That the participants were to listen is taken from the wording of the abstract; the other value, none, would be right if nothing was said about them."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -1814,6 +1828,19 @@
             }
           ],
           "reasoning": "Three comprehension questions about the story follow each part. The paper does not say whether the questions were open or offered alternatives."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Study Design, task-audiobook",
+              "quote": "The audiobooks were continuously triggered every second, aligned with the audio stream."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The story runs without trial boundaries; the triggers every second are for the recording and are not events for the participant."
         }
       },
       "answers": [
@@ -1998,19 +2025,11 @@
           "reasoning": "The sound reaches the ears through insert earphones, which is sound through headphones. The device for the questions and answers is not stated. The screen is mentioned only for the fixation cross."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Study Design, task-audiobook",
-              "quote": "The audiobooks were continuously triggered every second, aligned with the audio stream."
-            }
-          ],
-          "reasoning": "The story runs without trial boundaries; the triggers every second are for the recording and are not events for the participant."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

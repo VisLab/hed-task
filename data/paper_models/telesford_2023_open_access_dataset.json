@@ -509,6 +509,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper gives no instruction for this task. Being told only to look at the screen would be attend; being told nothing about the checkerboard would be none."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -984,7 +991,21 @@
         ],
         "reasoning": "The participant is told to rest with the eyes open and nothing is asked; the cross gives nothing to process."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Rest",
+              "quote": "Participants had one rest scan per session, and each scan had a duration of 10 minutes."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One ten-minute run with no trials."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -1115,19 +1136,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Rest",
-              "quote": "Participants had one rest scan per session, and each scan had a duration of 10 minutes."
-            }
-          ],
-          "reasoning": "One ten-minute run with no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -1366,6 +1379,24 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper gives no instruction for this run. Being told to watch would be attend; being told nothing about the animation would be none."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Inscapes is a computer-generated animation featuring abstract 3D shapes and moves in slow continuous transitions."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Inscapes",
+              "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The animation moves without a break for the whole run."
         }
       },
       "answers": [],
@@ -1501,24 +1532,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Inscapes",
-              "quote": "Inscapes is a computer-generated animation featuring abstract 3D shapes and moves in slow continuous transitions."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Inscapes",
-              "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
-            }
-          ],
-          "reasoning": "The animation moves without a break for the whole run."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -1795,6 +1813,19 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper says the participants viewed the videos but gives no instruction. Being told to watch would be attend; being told nothing about the videos would be none."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Naturalistic stimuli (Movies)",
+              "quote": "Videos varied between 258 s and 600 s."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each video plays through; there are no trials."
         }
       },
       "answers": [],
@@ -1932,19 +1963,11 @@
           "reasoning": "How any sound reached the participant is not stated."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Naturalistic stimuli (Movies)",
-              "quote": "Videos varied between 258 s and 600 s."
-            }
-          ],
-          "reasoning": "Each video plays through; there are no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

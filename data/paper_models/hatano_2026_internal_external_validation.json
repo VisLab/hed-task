@@ -164,7 +164,26 @@
         ],
         "reasoning": "The recording is clinical extraoperative video-iEEG monitoring in which the patient sleeps; the paper describes no task, stimulus or instruction, and the non-REM sleep segment is picked from the record afterwards by the investigators. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods 2.6, HFA characterization",
+              "quote": "We extracted the earliest, least artifactual iEEG segment obtained during non-REM sleep, including stage 2 and slow-wave sleep, from each participant (20 min at Detroit Medical Center and 5 min in"
+            },
+            {
+              "source": "paper",
+              "where": "Discussion 4.8, Methodological limitations related to iEEG data sampling",
+              "quote": "We analyzed only the first 5–20 min of non-REM sleep."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The analysed data are one continuous segment of 5 or 20 minutes of sleep per patient with no trials; HFA events are detected in it afterwards."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -262,24 +281,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.6, HFA characterization",
-              "quote": "We extracted the earliest, least artifactual iEEG segment obtained during non-REM sleep, including stage 2 and slow-wave sleep, from each participant (20 min at Detroit Medical Center and 5 min in"
-            },
-            {
-              "source": "paper",
-              "where": "Discussion 4.8, Methodological limitations related to iEEG data sampling",
-              "quote": "We analyzed only the first 5–20 min of non-REM sleep."
-            }
-          ],
-          "reasoning": "The analysed data are one continuous segment of 5 or 20 minutes of sleep per patient with no trials; HFA events are detected in it afterwards."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

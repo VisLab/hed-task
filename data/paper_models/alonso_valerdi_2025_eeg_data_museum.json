@@ -142,7 +142,21 @@
         ],
         "reasoning": "The paper calls the first recording the resting state and a one-minute baseline; nothing is presented and nothing is reported, so it is an instructed rest, which is Hold a state. The paper does not give the instruction itself; that the participant was asked to rest is inferred from the words resting state."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "4.7 Experimental procedure",
+              "quote": "Then, a one-minute baseline EEG recording"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One unbroken one-minute recording with no trials."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -234,19 +248,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "4.7 Experimental procedure",
-              "quote": "Then, a one-minute baseline EEG recording"
-            }
-          ],
-          "reasoning": "One unbroken one-minute recording with no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -447,6 +453,24 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper gives no instruction for the simulation; being exposed to an experience meant for aesthetic appreciation is taken as attend."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Figure 5 (the timings are printed in the figure; the extracted text holds only its caption)",
+              "quote": "Experimental procedure."
+            },
+            {
+              "source": "paper",
+              "where": "4.7 Experimental procedure",
+              "quote": "Note that the sequence of V and AV simulations were randomized for each participant."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each version is one unbroken six-minute video with no trials; the two versions are separate recordings."
         }
       },
       "answers": [
@@ -668,24 +692,11 @@
           "reasoning": "A VR headset and headphones are stated; Figure 2 shows the headset as MERGE 360 VR lenses, a viewer for 360-degree video, and stereo headphones. That turning the head changes the view is inferred from the 360 headset; the paper does not say it."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 5 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Experimental procedure."
-            },
-            {
-              "source": "paper",
-              "where": "4.7 Experimental procedure",
-              "quote": "Note that the sequence of V and AV simulations were randomized for each participant."
-            }
-          ],
-          "reasoning": "Each version is one unbroken six-minute video with no trials; the two versions are separate recordings."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

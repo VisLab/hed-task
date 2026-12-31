@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
 import phase_form  # noqa: E402
+from game_defs import load_game_defs  # noqa: E402
 from generators import phase_form_pages, task_pages, vocabulary_pages  # noqa: E402
 from generators.utils import load_json, variation_anchor  # noqa: E402
 
@@ -42,7 +43,7 @@ class TaskPagesTestCase(unittest.TestCase):
         stored = load_json(DATA_DIR / "task_details.json")
         cls.tasks = sorted(stored, key=lambda t: t["canonical_name"])
         cls.by_id = {t["hedtsk_id"]: t for t in cls.tasks}
-        cls.game_defs = load_json(DATA_DIR / "task_game_defs.json")
+        cls.game_defs = load_game_defs(DATA_DIR / "task_game_defs.json")
         cls.facets = load_json(DATA_DIR / "task_facet_defs.json")["facets"]
         converter = phase_form.load(DATA_DIR)
         cls.files = phase_form.task_files(converter, stored)

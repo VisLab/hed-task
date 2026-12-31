@@ -216,6 +216,24 @@
             }
           ],
           "reasoning": "The belts are split once, at a time the participant cannot predict, and stay split for 15 minutes: the gait is pushed off its usual symmetric pattern, the correction is a slow adaptation over hundreds of strides, and removing the split produces after-effects in the opposite direction. That is sustained_disturbance. disturbances describes pushes that come and go and are corrected each time; hold_steady fits the tied-belt walking before the split but not the condition the study is about."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment design",
+              "quote": "Participants completed a split-belt walking paradigm (Fig. 2), walking for 40 min with the following conditions: 15 min of pre-adaptation, 15 min of adaptation, and 10 min of post-adaptation."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Statistical analysis",
+              "quote": "We extracted the last 30 strides of pre-adaptation, the initial 10 strides of adaptation and post-adaptation"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Walking is continuous; the conditions follow one another as periods of walking, not as blocks of trials, and strides are counted only in the analysis. blocked_trials was weighed and not given, because there are no trials."
         }
       },
       "answers": [],
@@ -362,24 +380,11 @@
           "reasoning": "Leg movement was recorded with motion capture. The split-belt treadmill, with force plates under each belt, is both what presents the change and what records the steps; stationary_movement_device covers it."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment design",
-              "quote": "Participants completed a split-belt walking paradigm (Fig. 2), walking for 40 min with the following conditions: 15 min of pre-adaptation, 15 min of adaptation, and 10 min of post-adaptation."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Statistical analysis",
-              "quote": "We extracted the last 30 strides of pre-adaptation, the initial 10 strides of adaptation and post-adaptation"
-            }
-          ],
-          "reasoning": "Walking is continuous; the conditions follow one another as periods of walking, not as blocks of trials, and strides are counted only in the analysis. blocked_trials was weighed and not given, because there are no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

@@ -165,7 +165,26 @@
         ],
         "reasoning": "The paper describes the recording only as a routine EEG session of spontaneous brain activity run by a technician in the hospital's EEG room; it gives no instruction, no stimulus and no response. Adults were asked to sleep well the night before and only children of 2 years or less were recorded asleep, which implies the others were recorded awake. An awake patient recorded with nothing to do is taken to be at instructed rest, which is Hold a state; that the patient was told to rest, keep still or close the eyes is assumed. If the recordings included the usual activation procedures of a clinical EEG (eyes opening and closing, hyperventilation, flashing light), the paper does not mention them."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.2, Data Statistics",
+              "quote": "The average duration of each record is 15 min."
+            },
+            {
+              "source": "paper",
+              "where": "Section 1, Introduction",
+              "quote": "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). There are no trials: each recording is one continuous stretch of about 15 minutes of spontaneous activity."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -281,24 +300,11 @@
           "reasoning": "The patient makes no responses; the EEG system is the recording, not a device of the task."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Section 2.2, Data Statistics",
-              "quote": "The average duration of each record is 15 min."
-            },
-            {
-              "source": "paper",
-              "where": "Section 1, Introduction",
-              "quote": "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."
-            }
-          ],
-          "reasoning": "There are no trials: each recording is one continuous stretch of about 15 minutes of spontaneous activity."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -635,7 +641,21 @@
         ],
         "reasoning": "The paper says the recordings of children aged 2 years or less were made while they were asleep. A sleeping child is given nothing to do and nothing is presented; the recording is labelled afterwards by neurologists. That is Be observed."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.2, Data Statistics",
+              "quote": "The average duration of each record is 15 min."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). There are no trials: the recording is one continuous stretch of sleep."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -763,19 +783,11 @@
           "reasoning": "The child makes no responses; the EEG system is the recording, not a device of the task."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Section 2.2, Data Statistics",
-              "quote": "The average duration of each record is 15 min."
-            }
-          ],
-          "reasoning": "There are no trials: the recording is one continuous stretch of sleep."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

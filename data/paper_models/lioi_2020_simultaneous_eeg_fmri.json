@@ -256,6 +256,24 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "It is always the right hand and the same clench."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Within a 20 s block the movement goes on with no trials; task and rest blocks alternate at fixed times."
         }
       },
       "answers": [],
@@ -379,7 +397,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "stated",
@@ -738,6 +755,24 @@
             }
           ],
           "reasoning": "A kinaesthetic imagery of a right-hand movement; the participant chooses the movement but must avoid movements of both hands."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP1",
+              "quote": "Three NF blocks followed where the subject performed EEG-NF only (eegNF), fMRI-NF (fmriNF) and EEG-fMRI-NF (eegfmriNF) in random order across subjects."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Imagery goes on through each 20 s block with no trials; task and rest blocks alternate at fixed times, and each feedback condition has its own run."
         }
       },
       "answers": [],
@@ -893,7 +928,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "stated",
@@ -1443,6 +1477,39 @@
             }
           ],
           "reasoning": "Kinaesthetic imagery of a hand movement. The paper says left hand here but right-hand imagery elsewhere (left motor cortex target, C3); see notes. Either way the imagined action is a movement."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Firstly, a Mipre run (without feedback) was performed (5 min 20 s)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental Paradigm, XP2",
+              "quote": "Three NF runs followed, each of 5 min and 20 s and spaced by a 1 min break."
+            },
+            {
+              "source": "dataset_readme_xp2",
+              "where": "EXPERIMENTAL PARADIGM",
+              "quote": "The experimental protocol consisted of 5 EEG-fMRI runs with a 20s block design alternating rest and task."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Real-Time Data processing and NF computation, XP2",
+              "quote": "is divided by the corresponding signal averaged across the last 6 s of the previous rest block (to take into account the hemodynamic delay)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 5 caption",
+              "quote": "In the last column average (mean + std error) NF scores across 3 NF sessions are shown (rest blocks in white and NF task blocks in grey)."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The paper says XP2 runs alternate rest and task blocks but gives only run lengths; the 20 s rest and task blocks are from the dataset README and match the run lengths. Imagery goes on through each block with no trials."
         }
       },
       "answers": [],
@@ -1614,7 +1681,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "inferred",

@@ -217,7 +217,21 @@
         ],
         "reasoning": "The participant is told to relax and not to move while the recording runs; nothing calls for a response."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Protocol",
+              "quote": "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each eye state is one unbroken 3-min block."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -335,7 +349,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "stated",
@@ -589,6 +602,13 @@
             }
           ],
           "reasoning": "The imagined action is a movement of the left or the right hand; the kind of hand movement is left to the participant."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],

@@ -302,6 +302,24 @@
             }
           ],
           "reasoning": "An old/new judgment given with confidence on a single six-point scale; confidence is a manipulation and a measure the catalog task already lists."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Background & Summary",
+              "quote": "This task was intentionally designed as a classic trial-by-trial design to allow direct comparison of neural responses to continuous versus trial-by-trial protocols."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Task",
+              "quote": "The sequence of these images was randomized for each run"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The movie runs without trials; the test is a run of trials with novel and familiar frames in random order. How long each frame stays up and whether the next trial waits for the response is not stated; the trigger list has an inter-trial interval that starts at the key press."
         }
       },
       "answers": [
@@ -503,7 +521,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "interleaved_trials"
           ],
           "basis": "inferred",
@@ -1055,6 +1072,13 @@
             }
           ],
           "reasoning": "Each of seven questions about events in the movie has four answers to choose from. The alternatives are answers about the events, not studied items."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The movie plays through with no trials; the seven questions follow it."
         }
       },
       "answers": [
@@ -1253,13 +1277,11 @@
           "reasoning": "A back-projection screen seen in a mirror, which computer_screen covers. The device used to answer the questions and the sound system are not stated."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
+          "value": [],
+          "basis": "",
+          "fit": "",
           "evidence": [],
-          "reasoning": "The movie plays through with no trials; the seven questions follow it."
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

@@ -257,6 +257,29 @@
             }
           ],
           "reasoning": "Lateral perturbations at random intervals push the car off course and the participant corrects. There is no traffic or scenery, so nothing else has to be dealt with."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The calibration task consisted of a single 15 min block and was designed for the acquisition of EEG baseline activity."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One unbroken 15-minute drive with the vehicle state logged throughout. There are no trials, so interleaved_trials does not apply; left and right perturbations are mixed at random within the drive, which is recorded under manipulations."
         }
       },
       "answers": [],
@@ -398,29 +421,11 @@
           "reasoning": "The driver steers with a steering wheel, which vehicle_controls covers; the pedals were present but the speed was computer controlled, which the rule controlled_dimensions records. The kind of screen is not stated; the driving task's description mentions 'the screen', and computer_screen is inferred."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "The calibration task consisted of a single 15 min block and was designed for the acquisition of EEG baseline activity."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral measures",
-              "quote": "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."
-            }
-          ],
-          "reasoning": "One unbroken 15-minute drive with the vehicle state logged throughout. There are no trials, so interleaved_trials does not apply; left and right perturbations are mixed at random within the drive, which is recorded under manipulations."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [
@@ -787,6 +792,29 @@
             }
           ],
           "reasoning": "The task is the calibration task with speed control added, so the random lateral perturbations remain; there is no traffic or scenery. Keeping the posted speed is also a set value to hold (hold_steady), but the rule takes one value and the perturbations are what is arranged to push the car off course. That the participant also controls speed is said by the rule controlled_dimensions."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "The driving task consisted of 6 blocks of 10 min each with breaks of approximately one minute between blocks."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Behavioral measures",
+              "quote": "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each 10-minute block is an unbroken drive with the vehicle state logged throughout; there are no trials, so interleaved_trials does not apply; left and right perturbations and the two speed limits vary within the drive, which is recorded under manipulations. The blocks do not hold different conditions, so blocked_trials is not given."
         }
       },
       "answers": [
@@ -1058,29 +1086,11 @@
           "reasoning": "A steering wheel and accelerator and brake pedals are stated, which vehicle_controls covers; the paper says only 'the screen', so computer_screen is inferred."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Driving",
-              "quote": "The driving task consisted of 6 blocks of 10 min each with breaks of approximately one minute between blocks."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral measures",
-              "quote": "During the driving simulator task, various vehicle state measures were acquired at 100 Hz."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "At random intervals a lateral perturbation to the right or left was applied to the vehicle, causing it to begin to veer off course."
-            }
-          ],
-          "reasoning": "Each 10-minute block is an unbroken drive with the vehicle state logged throughout; there are no trials, so interleaved_trials does not apply; left and right perturbations and the two speed limits vary within the drive, which is recorded under manipulations. The blocks do not hold different conditions, so blocked_trials is not given."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [

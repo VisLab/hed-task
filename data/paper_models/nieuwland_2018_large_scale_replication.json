@@ -233,6 +233,13 @@
             }
           ],
           "reasoning": "A yes/no question about the content of the sentence just read; the question does not ask whether the sentence was presented."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -834,6 +841,13 @@
             }
           ],
           "reasoning": "The paper gives the instruction to read for comprehension once, in the procedure that covers the session, and says the control sentences were presented like those of the replication experiment; that the same reading instruction held is the coder's reading. No grammaticality judgment is mentioned."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],

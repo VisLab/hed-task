@@ -208,6 +208,13 @@
             }
           ],
           "reasoning": "The participant imagines the left or the right hand opening and closing."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -846,6 +853,13 @@
             }
           ],
           "reasoning": "The participant imagines both hands opening and closing; for the down direction the participant rests, which is the absence of imagery."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -1484,6 +1498,13 @@
             }
           ],
           "reasoning": "The participant imagines the left hand, the right hand or both hands opening and closing; for the down direction the participant rests, which is the absence of imagery."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],

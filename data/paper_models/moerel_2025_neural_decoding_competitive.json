@@ -189,6 +189,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "Nothing is sent from one player to the other; the outcome follows from the two moves alone. As in the catalog's Prisoner's Dilemma, which also sends nothing, the default none is taken."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

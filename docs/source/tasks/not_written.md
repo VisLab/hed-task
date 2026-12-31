@@ -39,6 +39,6 @@ Every term a task page shows has a definition in the [game vocabulary](vocabular
 
 ## Terms used by one task only
 
-110 terms of the 412 in use are shown on the page of one task only. In the
+110 terms of the 411 in use are shown on the page of one task only. In the
 [game vocabulary](vocabulary.md), the column "In use" marks each of them that has a row there with the
 words "one task only".

@@ -44,7 +44,7 @@ them as an example; "one task only" marks a term that the page of a single task 
 ## Game rules
 
 Each game type has its own rules. A rule a task does not state takes its default; a
-task states a rule only to give another answer. 4 game types have no rules: Find the way, Assess your own state, Hold a state, Be observed.
+task states a rule only to give another answer. 1 rule is asked of every game type and listed last, under "Every game type". 4 game types have no rules of their own: Find the way, Assess your own state, Hold a state, Be observed.
 
 ### Respond under a rule
 
@@ -124,14 +124,6 @@ Rules of the game type `respond_to_rule`.
 | <span id="rule-respond-to-rule-rule-stability-changes-by-block"></span>`changes_by_block` | The rule is the same within a block and changes between blocks; an instruction before the block says which rule applies. | 4 tasks, 12 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-blocked-pro-anti-saccade">Blocked Pro/Anti-Saccade</a> |
 | <span id="rule-respond-to-rule-rule-stability-shifts-unsignalled"></span>`shifts_unsignalled` | The rule changes without warning and the player finds out from feedback. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_go_no_go.html#variation-reversal-go-no-go">Reversal Go/No-Go</a> |
 | <span id="rule-respond-to-rule-rule-stability-switches-on-cue"></span>`switches_on_cue` | The rule changes from one trial to the next, or within a trial, and the player knows which rule applies: from a cue, from a known order, or by the player's own choice. Out: a rule that is the same for a whole block, which is `changes_by_block`; a change the player must find out from feedback, which is `shifts_unsignalled`. | 6 tasks, 14 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-interleaved-pro-anti-saccade">Interleaved Pro/Anti-Saccade</a> |
-
-<span id="rule-respond-to-rule-temporal-structure"></span>**How is play laid out in time?** Rule `temporal_structure`, default `discrete_trials`.
-
-| Value | Definition | In use |
-|---|---|---|
-| <span id="rule-respond-to-rule-temporal-structure-discrete-trials"></span>`discrete_trials` | One trial at a time, each with its own start and end, whether or not there is a pause between them. | not on a task page |
-| <span id="rule-respond-to-rule-temporal-structure-continuous"></span>`continuous` | The stimulus runs continuously with no trial boundaries (tracking, drawing through a display). | 5 tasks, 11 variations; e.g. <a href="hedtsk_symbol_substitution.html#variation-digit-to-symbol-substitution">Digit-to-Symbol Substitution</a> |
-| <span id="rule-respond-to-rule-temporal-structure-rapid-stream"></span>`rapid_stream` | Items follow one another rapidly, at one place or several, faster than one response per item. | 1 task, 10 variations; one task only; e.g. <a href="hedtsk_rapid_serial_visual_presentation.html#variation-dual-target-rsvp">Dual-Target RSVP</a> |
 
 <span id="rule-respond-to-rule-target-stimulus-rate"></span>**How often does the target stimulus, the stimulus that calls for the main response, occur?** Rule `target_stimulus_rate`, default `frequent`.
 
@@ -615,6 +607,18 @@ Rules of the game type `monitor_self`.
 | <span id="rule-monitor-self-answer-asked-compare-with-outside-signal"></span>`compare_with_outside_signal` | The player says whether an outside signal, such as a tone, is in time with the signal of their own body. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_interoceptive_detection.html#variation-heartbeat-discrimination-whitehead">Heartbeat Discrimination (Whitehead)</a> |
 | <span id="rule-monitor-self-answer-asked-detect-change"></span>`detect_change` | The player says whether a change in the signal took place, such as breathing made harder. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_interoceptive_detection.html#variation-respiratory-interoception-variant">Respiratory Interoception Variant</a> |
 
+### Every game type
+
+Rules that every game type has.
+
+<span id="rule-every-game-temporal-structure"></span>**How is play laid out in time?** Rule `temporal_structure`, default `discrete_trials`.
+
+| Value | Definition | In use |
+|---|---|---|
+| <span id="rule-every-game-temporal-structure-discrete-trials"></span>`discrete_trials` | One trial at a time, each with its own start and end, whether or not there is a pause between them. | not on a task page |
+| <span id="rule-every-game-temporal-structure-continuous"></span>`continuous` | Play runs without a break and nothing marks the start or the end of a trial: tracking a moving target, tapping at a steady rate, resting with eyes closed, a display that never stops with events to respond to. | 13 tasks, 43 variations; e.g. <a href="hedtsk_symbol_substitution.html#variation-digit-to-symbol-substitution">Digit-to-Symbol Substitution</a> |
+| <span id="rule-every-game-temporal-structure-rapid-stream"></span>`rapid_stream` | Items follow one another rapidly, at one place or several, faster than one response per item. | 1 task, 10 variations; one task only; e.g. <a href="hedtsk_rapid_serial_visual_presentation.html#variation-dual-target-rsvp">Dual-Target RSVP</a> |
+
 ## Game motivators
 
 Why the player tries. Every task answers the first question; the others are answered where they apply.
@@ -848,11 +852,10 @@ The equipment the task is delivered on and the response is collected through: th
 
 <span id="facet-trial-structure"></span>**How is the run of trials delivered?** Facet `trial_structure`.
 
-How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant, or as an unbroken stream; whether a response must come within a set time; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports.
+How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant; whether a response must come within a set time; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports. Whether play is laid out in trials at all is the rule `temporal_structure`, not this facet.
 
 | Value | Definition | HED tags | In use |
 |---|---|---|---|
-| <span id="facet-trial-structure-continuous-recording"></span>`continuous_recording` | No trial boundaries: a stream of stimuli or a continuous task, with responses recorded throughout. | `Continuous` Temporal attribute. | 13 tasks, 43 variations; e.g. <a href="hedtsk_symbol_substitution.html#variation-digit-to-symbol-substitution">Digit-to-Symbol Substitution</a> |
 | <span id="facet-trial-structure-fixed-time-trials"></span>`fixed_time_trials` | The program sets the pace: each trial moves on at a set time or at a deadline, whether or not the participant responds. | `Discrete` Nearest tag; Discrete is a temporal attribute. | 70 tasks, 383 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
 | <span id="facet-trial-structure-self-paced-trials"></span>`self_paced_trials` | The run waits for the participant: a trial lasts until the participant responds, and the next starts then or when the participant is ready. | No standard tag; catalog only. | 35 tasks, 131 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
 | <span id="facet-trial-structure-deadline-trials"></span>`deadline_trials` | A response counts only if it comes within a set time; a later response is cut off, lost or marked as too slow. | No standard tag; catalog only. | 8 tasks, 31 variations; e.g. <a href="hedtsk_eriksen_flanker.html#variation-arrow-flanker">Arrow Flanker</a> |

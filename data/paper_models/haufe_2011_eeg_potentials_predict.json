@@ -176,6 +176,24 @@
             }
           ],
           "reasoning": "The definition of moving_target names a lead vehicle kept at a fixed distance, which is this task. The sudden braking of the lead car is a change in the thing followed, not something that pushes the participant's own car off course, so disturbances was weighed and not chosen. The sharp curves and oncoming traffic make the drive demanding but are not a challenge that a value of the rule names."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 1.1 Experimental setup",
+              "quote": "While the participants were within the desired maximal distance of 20 m, the lead vehicle occasionally (20–40 s inter-stimulus-interval, randomized) decelerated abruptly"
+            },
+            {
+              "source": "paper",
+              "where": "Methods, 1.1 Experimental setup",
+              "quote": "Three blocks (45 min each) of driving were conducted"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Driving runs without a break for 45 minutes; the braking events fall into it at random times and are not trials the participant starts or that come at a set pace. All three blocks are the same condition, so blocked_trials does not apply."
         }
       },
       "answers": [],
@@ -332,24 +350,11 @@
           "reasoning": "A steering wheel with gas and brake pedals, which vehicle_controls covers, and three monitors; each value given means what the paper describes."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.1 Experimental setup",
-              "quote": "While the participants were within the desired maximal distance of 20 m, the lead vehicle occasionally (20–40 s inter-stimulus-interval, randomized) decelerated abruptly"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, 1.1 Experimental setup",
-              "quote": "Three blocks (45 min each) of driving were conducted"
-            }
-          ],
-          "reasoning": "Driving runs without a break for 45 minutes; the braking events fall into it at random times and are not trials the participant starts or that come at a set pace. All three blocks are the same condition, so blocked_trials does not apply."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [

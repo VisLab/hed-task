@@ -185,6 +185,24 @@
             }
           ],
           "reasoning": "Repeated subtraction: the result of operations the participant already knows."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 3.1, Experiment Design",
+              "quote": "in the rhythm they had determined."
+            },
+            {
+              "source": "paper",
+              "where": "Section 2.3, Characteristics of Participating Subjects",
+              "quote": "is the difference between the initial 4-digit number and the subtraction result, divided by the subtrahend."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each participant does one problem: the score is computed from one initial number and one final result. The subtractions run on at the participant's own pace for 4 min with no trial boundaries."
         }
       },
       "answers": [
@@ -375,24 +393,11 @@
           "reasoning": "The numbers are given orally and the result is reported, with no keys, screen or microphone mentioned. That a person spoke the numbers and took the answer is assumed; the paper does not say who did, or whether the result was spoken."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Section 3.1, Experiment Design",
-              "quote": "in the rhythm they had determined."
-            },
-            {
-              "source": "paper",
-              "where": "Section 2.3, Characteristics of Participating Subjects",
-              "quote": "is the difference between the initial 4-digit number and the subtraction result, divided by the subtrahend."
-            }
-          ],
-          "reasoning": "Each participant does one problem: the score is computed from one initial number and one final result. The subtractions run on at the participant's own pace for 4 min with no trial boundaries."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -715,7 +720,21 @@
         ],
         "reasoning": "Nothing is presented and nothing is reported; keeping still and relaxed with eyes closed is the whole job."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Section 2.2, EEG Selection",
+              "quote": "Every recording includes separate artifact-free EEG segments of 180 s for resting state and 60 s for mental counting."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Rest with eyes closed is one unbroken 180-s segment with nothing presented, so there are no trials."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -813,19 +832,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Section 2.2, EEG Selection",
-              "quote": "Every recording includes separate artifact-free EEG segments of 180 s for resting state and 60 s for mental counting."
-            }
-          ],
-          "reasoning": "Rest with eyes closed is one unbroken 180-s segment with nothing presented, so there are no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

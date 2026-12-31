@@ -61,6 +61,7 @@ if str(_HERE) not in sys.path:
 
 import dataset_records  # noqa: E402
 import phase_form  # noqa: E402
+from game_defs import load_game_defs, with_shared_rules  # noqa: E402
 from generators import (  # noqa: E402
     crossref_atlas_pages,
     crossref_brainmap_pages,
@@ -215,6 +216,10 @@ def load_vocabularies(data_dir: Path, problems: list[str]) -> dict:
 
     facets = {f["facet"]: {v["value"] for v in f["values"]} for f in raw["task_facet_defs"]["facets"]}
     games = raw["task_game_defs"]
+    try:
+        with_shared_rules(games)
+    except ValueError as error:
+        problems.append(f"task_game_defs.json: {error}")
     game_types: dict[str, dict[str, tuple[str, set[str]]]] = {}
     for g in games["game_types"]:
         rules = {}
@@ -646,7 +651,7 @@ def validate_datasets(data_dir: Path, tasks: list[dict]) -> tuple[dict, dict[str
         stems = {p.stem for p in (data_dir / "paper_models").glob("*.json") if p.name != "template.json"}
         problems += dataset_records.problems(
             data,
-            load_json(data_dir / "task_game_defs.json"),
+            load_game_defs(data_dir / "task_game_defs.json"),
             catalog_ids={t["hedtsk_id"] for t in tasks},
             model_stems=stems,
             claims=claims,
@@ -827,7 +832,7 @@ def main() -> None:
     problems = converter.problems(tasks)
     if problems:
         sys.exit("The hand entries of the phase form are inconsistent; nothing written.\n  " + "\n  ".join(problems))
-    game_defs = load_json(data_dir / "task_game_defs.json")
+    game_defs = load_game_defs(data_dir / "task_game_defs.json")
     facet_defs = load_json(data_dir / "task_facet_defs.json")["facets"]
     task_files = [converter.task_file(task) for task in tasks]
     phase = phase_form_pages.PhasePages(task_files, game_defs, facet_defs, converter.defs)

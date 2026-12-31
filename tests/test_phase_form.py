@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "src"))
 
 import phase_form  # noqa: E402
+from game_defs import load_game_defs  # noqa: E402
 from generators.utils import load_json  # noqa: E402
 
 DATA_DIR = ROOT / "data"
@@ -32,7 +33,7 @@ class PhaseFormTestCase(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.tasks = load_json(DATA_DIR / "task_details.json")
-        cls.games = load_json(DATA_DIR / "task_game_defs.json")
+        cls.games = load_game_defs(DATA_DIR / "task_game_defs.json")
         cls.converter = phase_form.load(DATA_DIR)
         cls.files = phase_form.task_files(cls.converter, cls.tasks)
         cls.by_id = {f["id"]: f for f in cls.files}

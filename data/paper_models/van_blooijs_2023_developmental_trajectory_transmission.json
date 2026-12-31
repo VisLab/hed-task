@@ -134,6 +134,13 @@
             }
           ],
           "reasoning": "The paper does not say what the patients were told. The stimulation was a clinical procedure on the monitoring ward and nothing in the paper asks the patient to attend to it, so the value for no instruction about what is presented is taken."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],

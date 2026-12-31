@@ -59,7 +59,7 @@ The participant sits in front of the screen, relaxes and keeps still for 3 min w
 
 **Base form of [Rest Task](../tasks/hedtsk_rest.md).** Two 3-min rest blocks, eyes open with a fixation cross and then eyes closed, as the catalog's base form with its eye-state manipulation. The instruction is to relax, not to hold gaze, so it is not the Fixate Task. The differences the checker finds come only from naming the screen and from the two eye states being run as separate blocks.
 
-The model differs from the base form on 1 answer; they are marked in the table below.
+The model does not differ from the base form on any answer.
 
 ### Game model
 
@@ -71,11 +71,12 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | stated | Methods, Protocol: "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."<br>Methods, Protocol: "During this task participants were instructed to relax and not to move."<br>The participant is told to relax and not to move while the recording runs; nothing calls for a response. |
+| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | stated | Methods, Protocol: "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."<br>Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each eye state is one unbroken 3-min block. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Nothing is won or lost; the participant rests as instructed. |
 | Phases | none | none | inferred | Two rest blocks; no learning, calibration or test phase. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | open (not compared) | stated | Methods, EEG data acquisition: "Participants sat comfortably in a chair in front of a computer screen"<br>Data Records, OV-Scenarios: "displays a fixation cross for a given duration (3 min in our experiment)"<br>The baseline scenario shows a fixation cross on the computer screen. |
-| Facet: Trial structure | **<a href="../tasks/vocabulary.html#facet-trial-structure-continuous-recording">continuous recording</a>, <a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a>** | continuous recording (differs) | stated | Methods, Protocol: "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."<br>Each eye state is one unbroken 3-min block. |
+| Facet: Trial structure | <a href="../tasks/vocabulary.html#facet-trial-structure-blocked-trials">blocked trials</a> | open (not compared) | stated | Methods, Protocol: "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."<br>Each eye state is one unbroken 3-min block. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a> | not a catalog facet | stated | Methods, Participants: "60 participants (Dataset A; 29 women; age 19–59, M = 29, SD = 9.32)"<br>Methods, Participants: "Recruitment was limited to volunteer participants aged 18–60 years old, with no history of neurological or psychiatric disorders, normal vision (or corrected) and naive MI-BCI user"<br>Healthy volunteers aged 19 to 59. |
 
 ### Settings and material
@@ -151,6 +152,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-imagine-action">Imagine performing an action</a> | Imagine performing an action | stated | Methods, Protocol: "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements."<br>Methods, Protocol: "encourage users to perform kinesthetic imagination"<br>Methods, Protocol: "explained the importance of not generating any muscular activity during the MI task"<br>The participant imagines a hand movement on a cue and must not move; nothing outward is produced and the decoder output only drives the bar, which is Imagine performing an action. |
 | Rule: *What kind of action does the player imagine?* | <a href="../tasks/vocabulary.html#rule-imagine-action-imagined-action-moving">moving</a> (default) | moving | stated | Methods, Protocol: "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements."<br>Methods, Protocol: "leave them free to choose their mental imagery strategy"<br>The imagined action is a movement of the left or the right hand; the kind of hand movement is left to the participant. |
+| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | assumed | The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | No payment or reward for performance is mentioned. The instruction to make the bar as long as possible is a goal shown through feedback, not an outcome that is won or lost; the trial-wise accuracy was shown only to the experimenters. |
 | Phases | <a href="../tasks/vocabulary.html#phase-calibration">calibration</a>, <a href="../tasks/vocabulary.html#phase-closed-loop-use">closed loop use</a> | calibration, closed loop use | stated | Methods, Protocol: "divided into two steps: (1) data acquisition, to train the system and (2) user-training, with real-time BCI feedback"<br>Methods, Protocol: "The first two runs were used as calibration to provide the system with examples of EEG patterns associated with each of the MI tasks."<br>Fig. 4 caption: "The classifier was trained after Run 2, on the data collected during the two first runs. Then the user training began with real online feedback."<br>Runs 1 and 2 record data on which the frequency band, the spatial filters and the classifier are trained, with a sham bar that does not follow the participant's signal: calibration. Runs 3 to 6 show a bar driven by the classifier as the EEG is recorded: closed_loop_use. |
@@ -228,8 +230,8 @@ Not stated in the paper: what the acoustic signal sounds like and how it is play
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Eyes-open and eyes-closed resting baselines: 1 differences from the base form of hedtsk_rest
-- Eyes-open and eyes-closed resting baselines:   facet trial_structure: ['blocked_trials', 'continuous_recording'], catalog ['continuous_recording']
+- Eyes-open and eyes-closed resting baselines: 0 differences from the base form of hedtsk_rest
+- Left and right hand motor imagery BCI training, Graz protocol (dataset label imagery): 1 answers are still `assumed`
 - Left and right hand motor imagery BCI training, Graz protocol (dataset label imagery): 3 differences from hedvar_motor_imagery__with_neurofeedback
 - Left and right hand motor imagery BCI training, Graz protocol (dataset label imagery):   facet stimulus_modality: ['auditory', 'visual'], catalog ['visual']
 - Left and right hand motor imagery BCI training, Graz protocol (dataset label imagery):   facet stimulus_type: ['shapes', 'symbols', 'tones'], catalog ['symbols']

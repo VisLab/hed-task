@@ -234,6 +234,34 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The prompt says which gesture to make each time."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Discrete-gesture corpus",
+              "quote": "These combinations usually included the full set of trained gestures but, in some stages, were restricted to specific subsets (for example, pinches only, thumb swipes only)."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Discrete-gesture corpus",
+              "quote": "In around 10% of stages, instead of prompting specific timing, the participants were asked to complete sequences of 3–5 gestures at their own pace."
+            },
+            {
+              "source": "paper",
+              "where": "Extended Data Fig. 4 caption, d",
+              "quote": "Gestures were separated by blank intervals in which no gesture was to be performed."
+            },
+            {
+              "source": "paper",
+              "where": "Results, Scalable sEMG recording platform",
+              "quote": "a prompter instructed participants to perform nine distinct gestures with a randomized order and intergesture interval."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). In most stages the prompts come as an unbroken scrolling stream, timed by the program, with no trials (continuous_recording). In about one stage in ten the participant makes short sequences at their own pace (self_paced_trials); this is inferred, since the paper does not say how the next sequence was started or whether the program waited for each to be done. Gesture subsets and postures are held for a stage (blocked_trials)."
         }
       },
       "answers": [],
@@ -370,7 +398,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "self_paced_trials",
             "blocked_trials"
           ],
@@ -788,6 +815,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The text shown says what to write."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -1329,6 +1363,13 @@
             }
           ],
           "reasoning": "The cursor-to-target task takes 300 trials and is the one whose acquisition times the paper reports, as the baseline for the decoder. The smooth pursuit task (four 1-min trials) has the challenge moving_target; it is described in the procedure."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],

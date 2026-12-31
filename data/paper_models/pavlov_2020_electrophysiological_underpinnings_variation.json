@@ -249,6 +249,13 @@
             }
           ],
           "reasoning": "The probe is always a letter of the set, shown with a digit for a serial position, and the participant says whether the letter is at that position. old_new does not fit, because every probe letter was studied; serial_recall and same_changed do not describe a single item-and-position probe. The value is left empty and the proposed one is in not_in_vocabulary."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -1037,6 +1044,13 @@
             }
           ],
           "reasoning": "The probe is always a letter of the set, shown with a digit for a serial position, and the participant says whether the letter is at that position. old_new does not fit, because every probe letter was studied; serial_recall and same_changed do not describe a single item-and-position probe. The value is left empty and the proposed one is in not_in_vocabulary."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

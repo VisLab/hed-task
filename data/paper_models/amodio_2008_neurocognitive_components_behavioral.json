@@ -114,7 +114,26 @@
         ],
         "reasoning": "The participant only keeps the eyes open or closed while the EEG is recorded; nothing calls for a response."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Method, Baseline EEG assessment",
+              "quote": "Eight 1-min intervals of EEG were recorded as participants sat in a comfortable chair."
+            },
+            {
+              "source": "paper",
+              "where": "Method, Baseline EEG assessment",
+              "quote": "Participants were instructed to keep their eyes open for four intervals and closed for four intervals, in an order that was counterbalanced across participants."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each 1-min interval is an unbroken recording; each interval has one eye state, so the conditions are run in blocks."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -237,7 +256,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "stated",

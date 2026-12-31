@@ -825,6 +825,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper gives no instruction for the time during which the stimuli are delivered. That the first stimuli and the repetitions had to be rated apart supposes that the participant attended to them, but no such instruction is reported."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

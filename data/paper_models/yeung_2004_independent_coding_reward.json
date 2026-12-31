@@ -155,6 +155,13 @@
             }
           ],
           "reasoning": "A large card can win more but can lose more; the authors call the large decks risky. Expected value is the same for both kinds of deck, so the choice is between a bigger possible win and a bigger possible loss, as for the Iowa decks."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

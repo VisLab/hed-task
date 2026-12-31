@@ -717,6 +717,13 @@
             }
           ],
           "reasoning": "The paper says only that the subjects were informed about all aspects of the experiment; it does not say that they were told which colour goes with the shock. The default, not told, was taken."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

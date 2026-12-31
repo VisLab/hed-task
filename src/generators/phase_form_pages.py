@@ -32,6 +32,7 @@ import html
 from collections import Counter
 from pathlib import Path
 
+from game_defs import EVERY_GAME, shared_rule_names
 from generators.utils import count_phrase, table, variation_anchor, vocab_anchor, write_page
 from phase_form import base_fit
 
@@ -142,6 +143,7 @@ class Terms:
     def __init__(self, game_defs: dict, facets: list[dict], phase_defs: dict, names: dict[str, str]) -> None:
         self.names = names
         self.game_names = {g["game_type"]: g["name"] for g in game_defs["game_types"]}
+        self.shared = shared_rule_names(game_defs)
         self.rules = {
             (g["game_type"], r["rule"]): {v["value"]: v["definition"] for v in r["values"]}
             for g in game_defs["game_types"]
@@ -197,16 +199,20 @@ class Terms:
             return self.facet_questions.get(stored, "")
         return self.questions.get((term.get("game"), stored), "")
 
+    def home(self, game: str, rule: str) -> str:
+        """Return where the vocabulary page lists a rule: under its game type, or under the rules of every game."""
+        return EVERY_GAME if rule in self.shared else game
+
     def stored_anchor(self, term: dict, stored: str) -> str | None:
         """Return the anchor of a stored name that one value of a working term stands for."""
         if term["kind"] == "phase":
             return vocab_anchor("phase", stored) if stored in self.stored_phases else None
         game, rule = term.get("game"), term.get("stored_as")
         if rule and stored in self.rules.get((game, rule), {}):
-            return vocab_anchor("rule", game, rule, stored)
+            return vocab_anchor("rule", self.home(game, rule), rule, stored)
         for (other_game, other_rule), values in self.rules.items():
             if other_game == game and stored in values:
-                return vocab_anchor("rule", game, other_rule, stored)
+                return vocab_anchor("rule", self.home(game, other_rule), other_rule, stored)
         return None
 
     def stored_key_anchor(self, term: dict) -> str | None:
@@ -216,7 +222,9 @@ class Terms:
             return None
         if term["kind"] == "facet" and term.get("stored_kind") != "rule":
             return vocab_anchor("facet", stored) if stored in self.facets else None
-        return vocab_anchor("rule", term["game"], stored) if (term.get("game"), stored) in self.rules else None
+        return (
+            vocab_anchor("rule", self.home(term["game"], stored), stored) if (term.get("game"), stored) in self.rules else None
+        )
 
     def _working(self, term: dict, value: str | None) -> tuple[str | None, bool]:
         key = term["key"]
@@ -232,7 +240,7 @@ class Terms:
             plain = value.removesuffix(term.get("value_suffix") or "")
             return (vocab_anchor("facet", stored, plain), True) if plain in self.facets.get(stored, {}) else (None, False)
         if value in self.rules.get((term.get("game"), stored), {}):
-            return vocab_anchor("rule", term["game"], stored, value), True
+            return vocab_anchor("rule", self.home(term["game"], stored), stored, value), True
         return None, False
 
     def target(self, game: str, key: str, value: str | None = None) -> tuple[str | None, bool]:
@@ -277,9 +285,13 @@ class Terms:
 
     def _rule(self, game: str, rule: str, value: str | None) -> tuple[str | None, bool]:
         if value is None:
-            return vocab_anchor("rule", game, rule), True
+            return vocab_anchor("rule", self.home(game, rule), rule), True
         values = self.rules[(game, rule)]
-        return (vocab_anchor("rule", game, rule, value), bool(values[value])) if value in values else (None, False)
+        return (
+            (vocab_anchor("rule", self.home(game, rule), rule, value), bool(values[value]))
+            if value in values
+            else (None, False)
+        )
 
     # ------------------------------------------------------------------ links and counts
 

@@ -27,6 +27,8 @@ import sys
 from collections import Counter
 from pathlib import Path
 
+from game_defs import SHARED_KEY, load_game_defs
+
 STUDY_GAME = "study_then_test"
 RULE_GAME = "respond_to_rule"
 PERFORM, HOLD, TEST, UPDATE = "perform_game", "hold_in_memory", "take_test", "update_expectation"
@@ -140,6 +142,8 @@ class PhaseForm:
         self.defaults = {
             g["game_type"]: {r["rule"]: r.get("default") for r in g.get("rules", [])} for g in game_defs["game_types"]
         }
+        # the rules that every game has: rule -> default
+        self.every_game = {r["rule"]: r["default"] for r in game_defs.get(SHARED_KEY, [])}
         self.strategy = self._stored_values("study_strategy")
         self.judged = self._stored_values("judged_property")
         self.batch = self._stored_values("material_batch")
@@ -172,6 +176,8 @@ class PhaseForm:
         hand = self.variation_entries.get(var["variant_id"], {})
         rules = var.get("rules") or {}
         state = _State()
+        # a rule of every game at its default is shown in no phase
+        state.at_default = {k: v for k, v in self.every_game.items() if rules.get(k) == v}
 
         plan = self._plan(game, var, hand)
         for spec, phase_id in zip(plan, phase_ids(plan), strict=True):
@@ -227,7 +233,7 @@ class PhaseForm:
                 # the test form on the page says that the order or the source is kept
                 said["studied_material"] = kept.pop("studied_material")
             for name in rules:
-                if name in state.used or name in said:
+                if name in state.used or name in said or name in state.at_default:
                     continue
                 kept[name] = rules[name]
                 if name not in hand.get("kept", []):
@@ -377,6 +383,7 @@ class PhaseForm:
         The study game: the stored rules, the two about taking the material in under their working
         names. Respond under a rule: what the rule asks, then every other stored rule that is not
         at its default; the rules at their default are kept apart. Any other game: the stored rules.
+        In every game a rule that every game has is left out where it is at its default.
         """
         rules = var.get("rules") or {}
         if game == STUDY_GAME:
@@ -389,6 +396,7 @@ class PhaseForm:
                     out.update({k: v for k, v in taken.items() if k == "study_instruction"})
                 else:
                     out[name] = rules[name]
+            out.update(self._of_every_game(rules))
             return out
         names = self.renamed.get(game, {})
         if game == RULE_GAME:
@@ -396,7 +404,11 @@ class PhaseForm:
             state.at_default = {k: v for k, v in rules.items() if k != RULE_LINE and v == defaults[k]}
             shown = [RULE_LINE, *(k for k in rules if k != RULE_LINE and k not in state.at_default)]
             return {names.get(k, k): rules[k] for k in shown}
-        return {names.get(k, k): v for k, v in rules.items()}
+        return {names.get(k, k): v for k, v in rules.items() if k not in state.at_default}
+
+    def _of_every_game(self, rules: dict) -> dict:
+        """Return the stored answers to the rules of every game that are not at their default."""
+        return {k: rules[k] for k, default in self.every_game.items() if k in rules and rules[k] != default}
 
     def _rules(self, spec: dict, game: str, var: dict, hand: dict, state: _State) -> dict:
         """Return the rules of one phase.
@@ -415,6 +427,7 @@ class PhaseForm:
         elif name == PERFORM:
             if study:
                 out.update(self._study_rules(var, hand, state))
+                out.update(self._of_every_game(rules))
             if spec.get("cycles"):
                 out["cycles"] = rules["cycles"]
                 state.used.add("cycles")
@@ -738,7 +751,7 @@ def load(data_dir: Path, phase_dir: Path | None = None) -> PhaseForm:
     phase_dir = phase_dir or data_dir
     phase_defs = json.loads((phase_dir / "task_phase_defs.json").read_text(encoding="utf-8"))
     entries = json.loads((phase_dir / "task_phase_entries.json").read_text(encoding="utf-8"))
-    game_defs = json.loads((data_dir / "task_game_defs.json").read_text(encoding="utf-8"))
+    game_defs = load_game_defs(data_dir / "task_game_defs.json")
     return PhaseForm(phase_defs, entries, game_defs)
 
 

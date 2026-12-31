@@ -180,7 +180,26 @@
         ],
         "reasoning": "The participant is told to relax and let the thoughts wander, with the eyes open or closed as instructed; nothing calls for a response and nothing is reported, so keeping the instructed state is the whole job (Hold a state). The fixation cross of the eyes-open periods is something to look at during rest, which makes this the Rest task, not Fixate."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure, EEG tasks",
+              "quote": "In regular intervals of 63 s, the participants were instructed via speakers to either open or close their eyes."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, EEG processing",
+              "quote": "RS data were segmented into eight segments of 63 s length, with half of the epochs reflecting the eyes-open condition (four epochs) and the other half the eyes-closed condition."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One continuous recording made of alternating 63-s periods of eyes open and eyes closed."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -315,7 +334,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "inferred",

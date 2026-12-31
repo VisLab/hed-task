@@ -193,6 +193,13 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what participants were told to do during the run. The default is taken; none (no instruction) is as likely."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],

@@ -258,6 +258,13 @@
             }
           ],
           "reasoning": "The options differ only in how often they are followed by correct feedback; the feedback has no amounts and nothing else is traded."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

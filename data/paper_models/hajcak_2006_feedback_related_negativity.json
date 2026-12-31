@@ -229,6 +229,13 @@
             }
           ],
           "reasoning": "The outcome is set in advance for the trial, so it does not depend on the door chosen and nothing is traded."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -1050,6 +1057,13 @@
             }
           ],
           "reasoning": "The outcome is set in advance for the trial, so it does not depend on the door chosen and nothing is traded."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

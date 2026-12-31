@@ -27,6 +27,7 @@ import re
 from pathlib import Path
 
 import dataset_records
+from game_defs import load_game_defs, rule_home
 from generators.utils import (
     cell,
     count_phrase,
@@ -148,7 +149,7 @@ def generate(docs_dir: Path, data_dir: Path, models: list[dict], processes_by_id
     Returns:
         The number of files written.
     """
-    games = load_json(data_dir / "task_game_defs.json")
+    games = load_game_defs(data_dir / "task_game_defs.json")
     papers_dir = docs_dir / "papers"
     for m in models:
         write_page(papers_dir / f"{m['stem']}.md", _paper_page(m, games, processes_by_id))
@@ -605,7 +606,7 @@ def _game_table(entry: dict, form: dict | None, games: dict, sources: dict[str, 
     for rule, answer in entry["rules"].items():
         question = rule_defs.get(rule, {}).get("question", vocab_label(rule))
         theirs = form["rules"].get(rule) if form is not None else None
-        ours = _links(answer["value"], lambda v, r=rule: vocab_anchor("rule", gt, r, v))
+        ours = _links(answer["value"], lambda v, r=rule: vocab_anchor("rule", rule_home(games, gt, r), r, v))
         if rule_defs.get(rule, {}).get("default") == answer["value"]:
             ours += " (default)"
         # an answer no value fits is not compared

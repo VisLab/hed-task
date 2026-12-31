@@ -142,7 +142,21 @@
         ],
         "reasoning": "The participant sits with the eyes open for 4 minutes while EEG is recorded, with nothing presented and nothing to answer; that is the instructed resting state of Hold a state. The paper does not give the instruction, but a resting-state recording is one in which the participant is asked to sit and rest, and the recording was made in the laboratory, not on a ward, so it is not Be observed."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG Acquisition and Preprocessing",
+              "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each condition is given as 4 min of one activity with nothing presented, so there are no trial boundaries."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -234,19 +248,11 @@
           "reasoning": "No device delivers anything or collects a response; the EEG system is the recording, not the task's equipment."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG Acquisition and Preprocessing",
-              "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
-            }
-          ],
-          "reasoning": "Each condition is given as 4 min of one activity with nothing presented, so there are no trial boundaries."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -527,6 +533,19 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The same walking throughout."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, EEG Acquisition and Preprocessing",
+              "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each condition is given as 4 min of one activity with nothing presented, so there are no trial boundaries."
         }
       },
       "answers": [],
@@ -633,19 +652,11 @@
           "reasoning": "A treadmill is a stationary movement device. The handrails are part of it."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG Acquisition and Preprocessing",
-              "quote": "EEG data were acquired from 64 scalp electrodes positioned according to the international 10–20 system, during two distinct conditions: 4 min of seated restingstate with eyes open and 4 min of walking on a treadmill."
-            }
-          ],
-          "reasoning": "Each condition is given as 4 min of one activity with nothing presented, so there are no trial boundaries."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

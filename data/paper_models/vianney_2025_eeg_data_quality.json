@@ -168,7 +168,21 @@
         ],
         "reasoning": "The participant is asked to sit quietly with the eyes closed or open for 3 minutes each, with nothing presented and nothing to answer; keeping that state is the whole job, which is Hold a state. The recording is instructed rest at a field site, not a ward recording without instruction, so it is not Be observed. No fixation mark is shown in the eyes-open part, so it is not Fixate either."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Field EEG protocol and data quality monitoring",
+              "quote": "Resting-state EEG was collected when participants were sitting quietly with their eyes closed (EC) for 3 min and eyes open (EO) for 3 min."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). Each eye state is one unbroken 3-minute recording with no trials."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -266,19 +280,11 @@
           "reasoning": "No device delivers anything or collects a response; the EEG headset is the recording, not the task's equipment."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Field EEG protocol and data quality monitoring",
-              "quote": "Resting-state EEG was collected when participants were sitting quietly with their eyes closed (EC) for 3 min and eyes open (EO) for 3 min."
-            }
-          ],
-          "reasoning": "Each eye state is one unbroken 3-minute recording with no trials."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],
@@ -630,6 +636,13 @@
             }
           ],
           "reasoning": "Each Raven's item is solved by finding the rules that change the pattern from cell to cell."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

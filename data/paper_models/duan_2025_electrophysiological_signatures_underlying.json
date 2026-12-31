@@ -291,6 +291,13 @@
             }
           ],
           "reasoning": "The object (with its sound) is the cue and the participant recalls its location by placing it; the answer is scored as the distance from the correct location, not chosen from a set."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

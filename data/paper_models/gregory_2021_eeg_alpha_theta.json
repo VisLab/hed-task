@@ -329,6 +329,13 @@
             }
           ],
           "reasoning": "Each trial has two tests. The first, a single greyscale item shown at its own or another item's former location, is a same-or-changed judgment about where the item was, which same_changed covers. The second, a written yes-or-no question about the state of one item (was the bowl full), is not covered by any value: it is not old_new (the item is not judged studied or not), not same_changed (no display is compared), and not cued_recall (nothing is recalled and produced). Nor is it source_attribution, which asks about the context an item was studied in (a list, a voice, a location), while the status question asks about a feature of the item itself. The value takes the first test; the gap is named in not_in_vocabulary."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -1346,6 +1353,13 @@
             }
           ],
           "reasoning": "The participant says whether the probe item was one of the five studied, which is a judgment of whether an item was studied."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

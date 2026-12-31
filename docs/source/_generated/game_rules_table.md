@@ -7,7 +7,6 @@
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-asks">What does the rule ask about each stimulus?</a> | `classify` | `detect`, `compare`, `localize`, `generate`, `identify`, `count`, `estimate`, `evaluate`, `describe` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-source">Where does the rule come from?</a> | `instructed` | `hidden_regularity`, `chosen_by_player` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-rule-stability">Does the rule change during play?</a> | `fixed` | `changes_by_block`, `shifts_unsignalled`, `switches_on_cue` |
-| Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-temporal-structure">How is play laid out in time?</a> | `discrete_trials` | `continuous`, `rapid_stream` |
 | Respond under a rule | <a href="tasks/vocabulary.html#rule-respond-to-rule-target-stimulus-rate">How often does the target stimulus, the stimulus that calls for the main response, occur?</a> | `frequent` | `balanced`, `rare` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-cycles">How many study-test rounds?</a> | `one` | `learn_to_criterion`, `repeated_lists` |
 | Study, then be tested | <a href="tasks/vocabulary.html#rule-study-then-test-interval-filler">What fills the interval?</a> | `nothing` | `distraction`, `interference_list`, `sleep` |
@@ -57,3 +56,4 @@
 | Answer a questionnaire | <a href="tasks/vocabulary.html#rule-answer-questionnaire-about">What is the questionnaire about?</a> | `set_by_questionnaire` | `self_now`, `self_in_general`, `another_person`, `task_or_material`, `opinions` |
 | Monitor yourself | <a href="tasks/vocabulary.html#rule-monitor-self-attention-on">What is the player told to keep attention on?</a> | `bodily_signal` | `repeated_phrase`, `feeling`, `whatever_arises`, `own_practice`, `as_guided` |
 | Monitor yourself | <a href="tasks/vocabulary.html#rule-monitor-self-answer-asked">What answer about the signal is the player asked for?</a> | `none` | `count`, `compare_with_outside_signal`, `detect_change` |
+| Every game type | <a href="tasks/vocabulary.html#rule-every-game-temporal-structure">How is play laid out in time?</a> | `discrete_trials` | `continuous`, `rapid_stream` |

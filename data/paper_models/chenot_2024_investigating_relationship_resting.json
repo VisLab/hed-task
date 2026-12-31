@@ -244,7 +244,26 @@
         ],
         "reasoning": "The participant is told to relax, keep still and stay awake while spontaneous activity is recorded; nothing is presented to be judged and no response is scored. Keeping that state is the whole job, which is Hold a state. The sound that announces each switch of eye state tells the participant what state to hold next, not something to answer. No fixation mark is mentioned, so it is not Fixate."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.3.1 Resting-state",
+              "quote": "The task alternated between 30 sec of eyes open and 30 sec of eyes closed, ﬁve times each."
+            },
+            {
+              "source": "paper",
+              "where": "2.4 Neurophysiological measures",
+              "quote": "The sampling rate was 512 Hz and the total duration of the RS acquisition lasted 5 min."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One continuous 5-min recording made of alternating 30-s blocks of eyes open and eyes closed."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -371,7 +390,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "blocked_trials"
           ],
           "basis": "stated",

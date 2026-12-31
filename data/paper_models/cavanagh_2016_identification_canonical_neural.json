@@ -828,6 +828,13 @@
             }
           ],
           "reasoning": "The outcome is drawn at random from one set of wins and losses, so it does not depend on the door chosen and nothing is traded."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [
@@ -1425,6 +1432,24 @@
             }
           ],
           "reasoning": "The scene holds walls and enemies to avoid or shoot and stars and ammo boxes to collect, and the player deals with them as they come. There is no other side to beat and no score against it, so defeat_opponent does not fit."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, Escape from Asteroid Axon",
+              "quote": "The video game was played for 30 consecutive minutes based on an external timer (one participant played for 45 min)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The participant navigates a Delton-class Starfighter through a continuous environment with hostile enemies and performance upgrades."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). "
         }
       },
       "answers": [],
@@ -1614,23 +1639,10 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Escape from Asteroid Axon",
-              "quote": "The video game was played for 30 consecutive minutes based on an external timer (one participant played for 45 min)."
-            },
-            {
-              "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "The participant navigates a Delton-class Starfighter through a continuous environment with hostile enemies and performance upgrades."
-            }
-          ],
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
           "reasoning": ""
         },
         "feedback": {

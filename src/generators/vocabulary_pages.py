@@ -26,6 +26,7 @@ from __future__ import annotations
 import html
 from pathlib import Path
 
+from game_defs import EVERY_GAME, SHARED_KEY, load_game_defs, own_rules
 from generators.phase_form_pages import WORKING_SECTION, PhasePages
 from generators.utils import (
     cell,
@@ -54,7 +55,7 @@ def generate(docs_dir: Path, data_dir: Path, tasks: list[dict], phase: PhasePage
     Returns:
         The number of files written.
     """
-    games = load_json(data_dir / "task_game_defs.json")
+    games = load_game_defs(data_dir / "task_game_defs.json")
     facets = load_json(data_dir / "task_facet_defs.json")["facets"]
     tasks_dir = docs_dir / "tasks"
     by_name = sorted(tasks, key=lambda t: t["canonical_name"])
@@ -125,23 +126,34 @@ def _vocabulary(games: dict, facets: list[dict], phase: PhasePages | None = None
     parts.append(_use_table(["Game type", "Name", "What the player does", "Boundary"], rows, anchors, phase) + "\n\n")
 
     parts.append("## Game rules\n\n")
-    no_rules = [g["name"] for g in games["game_types"] if not g.get("rules")]
+    no_rules = [g["name"] for g in games["game_types"] if not own_rules(g)]
+    shared = games.get(SHARED_KEY, [])
+    every = (
+        f"{count_phrase(len(shared), 'rule')} {'is' if len(shared) == 1 else 'are'} asked of every game type and listed "
+        'last, under "Every game type". '
+        if shared
+        else ""
+    )
     parts.append(
         "Each game type has its own rules. A rule a task does not state takes its default; a\n"
         "task states a rule only to give another answer. "
-        f"{count_phrase(len(no_rules), 'game type')} have no rules: {', '.join(no_rules)}.\n\n"
+        f"{every}{count_phrase(len(no_rules), 'game type')} have no rules of their own: {', '.join(no_rules)}.\n\n"
     )
-    for g in games["game_types"]:
-        if not g.get("rules"):
+    sections = [
+        (g["name"], f"Rules of the game type `{g['game_type']}`.", g["game_type"], own_rules(g)) for g in games["game_types"]
+    ]
+    sections.append(("Every game type", "Rules that every game type has.", EVERY_GAME, games.get(SHARED_KEY, [])))
+    for heading, intro, home, rules in sections:
+        if not rules:
             continue
-        parts.append(f"### {g['name']}\n\n")
-        parts.append(f"Rules of the game type `{g['game_type']}`.\n\n")
-        for r in g["rules"]:
+        parts.append(f"### {heading}\n\n")
+        parts.append(f"{intro}\n\n")
+        for r in rules:
             parts.append(
-                f'<span id="{vocab_anchor("rule", g["game_type"], r["rule"])}"></span>'
+                f'<span id="{vocab_anchor("rule", home, r["rule"])}"></span>'
                 f"**{r['question']}** Rule `{r['rule']}`, default `{r['default']}`.\n\n"
             )
-            anchors = [vocab_anchor("rule", g["game_type"], r["rule"], v["value"]) for v in r["values"]]
+            anchors = [vocab_anchor("rule", home, r["rule"], v["value"]) for v in r["values"]]
             rows = [
                 [_target(anchor, v["value"]), cell(v["definition"])] for anchor, v in zip(anchors, r["values"], strict=True)
             ]

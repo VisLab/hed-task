@@ -147,6 +147,19 @@
             }
           ],
           "reasoning": "The rule note puts 'listen' under attend. The paper does not give the wording of the instruction given to participants."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme",
+              "where": "README",
+              "quote": "was divided into 12 segments; a digital trigger was sent at the onset of each segment"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). One unbroken 12.4-minute story with no trials. The dataset README says the audio was divided into 12 segments with a trigger at the onset of each; whether there were pauses between segments is not stated."
         }
       },
       "answers": [
@@ -341,19 +354,11 @@
           "reasoning": "Insert earphones are counted as headphones. The device used to answer the questions was not stated."
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "dataset_readme",
-              "where": "README",
-              "quote": "was divided into 12 segments; a digital trigger was sent at the onset of each segment"
-            }
-          ],
-          "reasoning": "One unbroken 12.4-minute story with no trials. The dataset README says the audio was divided into 12 segments with a trigger at the onset of each; whether there were pauses between segments is not stated."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

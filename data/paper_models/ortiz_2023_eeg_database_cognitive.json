@@ -228,6 +228,13 @@
             }
           ],
           "reasoning": "The participant imagines a movement, so moving is the nearest value. Its definition assumes the movement is imagined without happening; here the exoskeleton moves the legs through the imagined steps at the same time, and the authors say explicitly that this is not motor imagery in the usual sense but a focus on the gait under way. The proposed value is in not_in_vocabulary."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
@@ -883,6 +890,13 @@
             }
           ],
           "reasoning": "The participant carries out a cumulative subtraction, the result of operations the participant already knows."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [

@@ -168,6 +168,34 @@
             }
           ],
           "reasoning": "The car is pushed out of its lane at random intervals and the driver corrects; nothing else in the scene has to be dealt with."
+        },
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigm",
+              "quote": "The paradigm was designed to quantitatively measure the subject’s reaction time to perturbations during a continuous driving task."
+            },
+            {
+              "source": "paper",
+              "where": "Data Records, EEG signals",
+              "quote": "The 33rd signal was used to describe the position of the simulated vehicle."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigm",
+              "quote": "The simulation was designed to mimic non-ideal road surface that caused the car to drift with equal probability to the right or left of the third lane."
+            },
+            {
+              "source": "paper",
+              "where": "Methods, Experimental paradigm",
+              "quote": "after finishing the current trial"
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). The car's lateral position is recorded throughout, so the recording is continuous. Interleaved: the two drift directions are mixed at random within the one drive. Not `fixed_time_trials`: the next drift comes 5-10 s after the current trial finishes, so the pace depends on the driver."
         }
       },
       "answers": [],
@@ -343,7 +371,6 @@
         },
         "trial_structure": {
           "value": [
-            "continuous_recording",
             "interleaved_trials"
           ],
           "basis": "inferred",

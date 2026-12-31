@@ -1066,7 +1066,21 @@
         ],
         "reasoning": "A rest recording in an EEG session is instructed rest, which is Hold a state. That an instruction was given, and whether eyes were open or closed, is not stated in the sources read."
       },
-      "rules": {},
+      "rules": {
+        "temporal_structure": {
+          "value": "continuous",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "dataset_readme_on003522",
+              "where": "README.md, line 3",
+              "quote": "Rest data is also included."
+            }
+          ],
+          "reasoning": "Moved from the facet value `continuous_recording`, which said the same (2026-12-31). A rest recording has no trials; the README gives no detail."
+        }
+      },
       "answers": [],
       "motivators": {
         "incentive": {
@@ -1158,19 +1172,11 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [
-            "continuous_recording"
-          ],
-          "basis": "assumed",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "dataset_readme_on003522",
-              "where": "README.md, line 3",
-              "quote": "Rest data is also included."
-            }
-          ],
-          "reasoning": "A rest recording has no trials; the README gives no detail."
+          "value": [],
+          "basis": "",
+          "fit": "",
+          "evidence": [],
+          "reasoning": ""
         },
         "feedback": {
           "value": [],

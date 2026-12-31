@@ -168,6 +168,13 @@
             }
           ],
           "reasoning": "The paper does not give the instruction about the tones. It says they played in the background of a silent video and calls the task passive, and it says the paradigm copies Kappenman et al. (2021), where participants were told to ignore the tones. Either reading - told to ignore them or told nothing about them - is the value none."
+        },
+        "temporal_structure": {
+          "value": "discrete_trials",
+          "basis": "assumed",
+          "fit": "exact",
+          "evidence": [],
+          "reasoning": "The default, written when the rule became a rule of every game (2026-12-31); not yet checked against the paper."
         }
       },
       "answers": [],
