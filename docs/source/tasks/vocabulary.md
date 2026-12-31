@@ -1039,23 +1039,20 @@ for. The source file is `data/task_phase_defs.json`.
 
 | Working name | Stands for | Definition | In use |
 |---|---|---|---|
-| <span id="working-phase-perform-game"></span>`perform_game` | <a href="#phase-acquisition">`acquisition`</a> | The phase in which the game of the task is played; the only phase of most tasks. | 93 tasks, 513 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
-| <span id="working-phase-learn-something"></span>`learn_something` | - | The phase in which the player comes to know something new or to be able to do something new. | 14 tasks, 58 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
+| <span id="working-phase-perform-game"></span>`perform_game` | <a href="#phase-acquisition">`acquisition`</a> | A phase in which the player plays the game of the task, or learns what a later phase calls on: studies material, practices, or is shown how things go together. The goal of the phase says which. The only phase of most tasks. | 101 tasks, 566 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
 | <span id="working-phase-update-expectation"></span>`update_expectation` | <a href="#phase-extinction">`extinction`</a>, <a href="#phase-devaluation">`devaluation`</a> | After a relationship has been learned, something about it is made different, and the player comes to expect something else. | 3 tasks, 11 variations; e.g. <a href="hedtsk_instrumental_conditioning.html#variation-devaluation-paradigm">Devaluation Paradigm</a> |
 | <span id="working-phase-hold-in-memory"></span>`hold_in_memory` | - | In any game: the player keeps what was learned in an earlier phase until a later phase asks for it. The stretch may be empty or filled with something else to do, and it need not have trials. | 11 tasks, 55 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
 | <span id="working-phase-take-test"></span>`take_test` | <a href="#phase-test">`test`</a>, <a href="#phase-transfer">`transfer`</a> | What was learned or kept in an earlier phase, or what the player knew before the session, is called on, and nothing new is to be learned: the player answers from it, or the player's reaction to it is recorded. | 20 tasks, 75 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
 | <span id="working-phase-perform-for-calibration"></span>`perform_for_calibration` | <a href="#phase-calibration">`calibration`</a> | A phase played without the system acting on the player's recorded signals; the recording is used to set up a decoder or other system for the phase that follows. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_motor_imagery.html#variation-with-neurofeedback">With Neurofeedback</a> |
 | <span id="working-phase-control-by-own-signals"></span>`control_by_own_signals` | <a href="#phase-closed-loop-use">`closed_loop_use`</a> | A phase in which a system acts on the player's recorded signals as they are produced and shows the player the result. | 1 task, 2 variations; one task only; e.g. <a href="hedtsk_motor_imagery.html#variation-with-neurofeedback">With Neurofeedback</a> |
 
-### Rules of a phase
+### Lines of a phase in plain words
 
-<span id="working-what-is-learned"></span>**What is the player to keep, find out or get better at?** Key `what_is_learned`, of the phase <a href="#working-phase-learn-something">`learn_something`</a>.
-
-| Working name | Stands for | Definition | In use |
+| Working name | Stands for | What it asks | In use |
 |---|---|---|---|
-| <span id="working-what-is-learned-material"></span>`material` | - | Items presented for the player to keep and to give back at a test: words, pictures, a story, pairs of words. | 11 tasks, 53 variations; e.g. <a href="hedtsk_directed_forgetting.html#variation-item-method-directed-forgetting">Item-Method Directed Forgetting</a> |
-| <span id="working-what-is-learned-relationship"></span>`relationship` | - | How two or more things stand to each other. The player learns it and uses it to expect, to choose, to sort or to find, and does not give it back at a test. | 3 tasks, 5 variations; e.g. <a href="hedtsk_artificial_grammar_learning.html#variation-letter-string-agl">Letter-String AGL</a> |
-| <span id="working-what-is-learned-skill"></span>`skill` | - | A movement or another action that the player gets better at by repeating it. | not on a task page |
+| <span id="working-goal"></span>`goal` | - | What is the player trying to do in this phase? One line in plain words from the player's side, as the player would say it; where the player is misled or not told, it is what the player believes. Every phase has the line. The line is not a word from a list, and the name `goal` is a working word (provisional, 2026-12-30). | 101 tasks, 569 variations; e.g. <a href="hedtsk_affective_picture_viewing.html#variation-iaps-picture-viewing">IAPS Picture Viewing</a> |
+
+### Rules of a phase
 
 <span id="working-what-is-changed"></span>**What about the learned relationship is made different?** Key `what_is_changed`, of the phase <a href="#working-phase-update-expectation">`update_expectation`</a>.
 

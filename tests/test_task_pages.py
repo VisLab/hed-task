@@ -283,5 +283,69 @@ class TestTheCatalogInTheLarge(TaskPagesTestCase):
             self.assertIn(".html#variation-", row)
 
 
+class TestGoalLine(TaskPagesTestCase):
+    """The line of a phase table that says, in plain words, what the player is trying to do in the phase."""
+
+    def setUp(self):
+        self.tables = phase_form_pages._Tables(self.phase.terms, "respond_to_rule", {})
+
+    def test_the_goal_is_a_line_of_words_after_a_term_that_links_to_the_vocabulary(self):
+        line = self.tables.goal_line({"goal": "name the color"})
+        self.assertEqual(line, '<div class="kv"><a href="vocabulary.html#working-goal">goal</a>: name the color</div>')
+
+    def test_a_goal_in_the_words_of_the_base_form_is_marked_as_the_same(self):
+        line = self.tables.goal_line({"goal": "name the color"}, "name the color")
+        self.assertIn('class="kv phase-same"', line)
+        self.assertEqual(self.tables.differs, [])
+
+    def test_a_goal_in_other_words_shows_the_goal_of_the_base_form(self):
+        line = self.tables.goal_line({"goal": "name the color"}, "say what is shown")
+        self.assertIn('name the color <span class="phase-was">(base form: say what is shown)</span>', line)
+        self.assertEqual(self.tables.differs, [("goal", "name the color", "say what is shown")])
+
+    def test_a_phase_whose_goal_a_gap_says_is_missing_reads_not_written(self):
+        line = self.tables.goal_line({"goal": None}, "say what is shown")
+        self.assertIn("</a>: not written</div>", line)
+        self.assertEqual(self.tables.differs, [])
+
+    def test_a_phase_with_no_goal_entry_has_no_line(self):
+        self.assertEqual(self.tables.goal_line({"phase": "perform_game"}), "")
+
+    def test_the_goal_is_the_first_line_of_the_game_information_after_the_game(self):
+        phases = [{"phase": "perform_game", "goal": "g", "rules": {}}, {"phase": "take_test", "goal": "h", "rules": {}}]
+        table = self.tables.base_table({"game": "respond_to_rule", "motivators": {}, "phases": phases})
+        goal = '<div class="kv"><a href="vocabulary.html#working-goal">goal</a>: '
+        self.assertIn(f"respond_to_rule</a></div>{goal}g</div>", table)
+        self.assertIn(f"take_test</a></td><td>{goal}h</div>", table)
+
+    def test_a_phase_stands_for_the_base_phase_of_its_name_with_the_same_goal(self):
+        base_names, base_goals = ["perform_game", "take_test"], ["find the target", "name the target"]
+        learn = {"phase": "perform_game", "goal": "memorize the targets"}
+        play = {"phase": "perform_game", "goal": "find the target"}
+        test = {"phase": "take_test", "goal": "say where the target was"}
+        stands_for = phase_form_pages.stands_for
+        self.assertEqual(stands_for(base_names, base_goals, [learn, play, test]), [None, 0, 1])
+        self.assertEqual(stands_for(base_names, base_goals, [play, play, test]), [0, None, 1])
+        self.assertEqual(stands_for(base_names, base_goals, [learn, test]), [0, 1])
+        self.assertEqual(stands_for([], [], [learn]), [None])
+
+    def test_a_phase_with_no_answer_reads_nothing_or_its_act(self):
+        phase = {"phase": "perform_game", "rules": {}, "presented": {"material": "A digit sequence."}}
+        self.assertIn("<div><b>Responds:</b> nothing</div>", self.tables.additional(phase, {}, {}))
+        acted = self.tables.additional({**phase, "act": "presses the keys <in order>"}, {}, {})
+        self.assertIn("<div><b>Responds:</b> presses the keys &lt;in order&gt;</div>", acted)
+        self.assertNotIn("nothing", acted)
+
+    def test_a_wait_that_nothing_fills_reads_nothing_or_its_act(self):
+        wait = {"phase": "hold_in_memory", "rules": {"interval_filler": "nothing"}}
+        self.assertIn("<div><b>Responds:</b> nothing</div>", self.tables.additional(wait, {}, {}))
+        acted = self.tables.additional({**wait, "act": "carries on"}, {}, {})
+        self.assertIn("<div><b>Presented:</b> nothing</div><div><b>Responds:</b> carries on</div>", acted)
+
+    def test_the_vocabulary_page_defines_the_goal(self):
+        self.assertEqual(self.phase.terms.target("respond_to_rule", "goal"), ("working-goal", True))
+        self.assertIn("### Lines of a phase in plain words", vocabulary_pages._working_section(self.phase))
+
+
 if __name__ == "__main__":
     unittest.main()

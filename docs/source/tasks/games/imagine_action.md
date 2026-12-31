@@ -8,7 +8,7 @@ On a cue, the player imagines performing an action - moving, speaking, or pictur
 
 For each task: the phases of its base form, and how many of its variations have exactly
 those phases, those phases and more, or other phases.
-Where no phase is in every variation of a task, its base form states none and the three counts are 0.
+Where no phase is the same in every variation of a task, its base form states none and the three counts are 0.
 
 | Task | Base phases | Variations | Exactly the base phases | More phases | Other phases | With gaps |
 |---|---|---|---|---|---|---|

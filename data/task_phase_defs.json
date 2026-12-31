@@ -11,11 +11,7 @@
           "stored_as": [
             "acquisition"
           ],
-          "definition": "The phase in which the game of the task is played; the only phase of most tasks."
-        },
-        {
-          "value": "learn_something",
-          "definition": "The phase in which the player comes to know something new or to be able to do something new."
+          "definition": "A phase in which the player plays the game of the task, or learns what a later phase calls on: studies material, practices, or is shown how things go together. The goal of the phase says which. The only phase of most tasks."
         },
         {
           "value": "update_expectation",
@@ -54,24 +50,9 @@
       ]
     },
     {
-      "key": "what_is_learned",
-      "kind": "phase_rule",
-      "of_phase": "learn_something",
-      "question": "What is the player to keep, find out or get better at?",
-      "values": [
-        {
-          "value": "material",
-          "definition": "Items presented for the player to keep and to give back at a test: words, pictures, a story, pairs of words."
-        },
-        {
-          "value": "relationship",
-          "definition": "How two or more things stand to each other. The player learns it and uses it to expect, to choose, to sort or to find, and does not give it back at a test."
-        },
-        {
-          "value": "skill",
-          "definition": "A movement or another action that the player gets better at by repeating it."
-        }
-      ]
+      "key": "goal",
+      "kind": "phase_line",
+      "question": "What is the player trying to do in this phase? One line in plain words from the player's side, as the player would say it; where the player is misled or not told, it is what the player believes. Every phase has the line. The line is not a word from a list, and the name `goal` is a working word (provisional, 2026-12-30)."
     },
     {
       "key": "what_is_changed",
@@ -307,7 +288,7 @@
     },
     {
       "kind": "not_said_by_the_description",
-      "definition": "The description does not say something that a phase needs - what is presented, what the player responds, what is judged - so that line is left out."
+      "definition": "The description does not say something that a phase needs - what is presented, what the player responds, what is judged, what the player is trying to do - so that line is left out."
     },
     {
       "kind": "one_trial_not_settled",

@@ -17,7 +17,7 @@ variations by name as well.
 | [Affective Stimulus Rating](hedtsk_affective_stimulus_rating.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 5 | 1 |
 | [Animated Shapes](hedtsk_animated_shapes.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 1 | - |
 | [Anti-Saccade](hedtsk_anti_saccade.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 7 | - |
-| [Artificial Grammar Learning](hedtsk_artificial_grammar_learning.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-learn-something">learn_something</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 4 | 4 |
+| [Artificial Grammar Learning](hedtsk_artificial_grammar_learning.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 4 | 4 |
 | [Attention Network](hedtsk_attention_network.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 4 | - |
 | [Autobiographical Memory](hedtsk_autobiographical_memory.md) | [Recall from life](games/recall_from_life.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 5 | - |
 | [AX Continuous Performance](hedtsk_ax_continuous_performance.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 1 | - |
@@ -46,7 +46,7 @@ variations by name as well.
 | [Delay Discounting](hedtsk_delay_discounting.md) | [Choose for a payoff](games/choose_for_payoff.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 6 | - |
 | [Delayed Match-to-Sample](hedtsk_delayed_match_to_sample.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 4 | - |
 | [Dictator Game](hedtsk_dictator_game.md) | [Play an economic game](games/play_economic_game.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 7 | 1 |
-| [Directed Forgetting](hedtsk_directed_forgetting.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-learn-something">learn_something</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 7 | 1 |
+| [Directed Forgetting](hedtsk_directed_forgetting.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 7 | 1 |
 | [Dot-Probe](hedtsk_dot_probe.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 4 | - |
 
 ## E
@@ -99,7 +99,7 @@ variations by name as well.
 | [Memory Span](hedtsk_memory_span.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 13 | - |
 | [Mental Arithmetic](hedtsk_mental_arithmetic.md) | [Solve a puzzle](games/solve_problem.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 5 | - |
 | [Mental Rotation](hedtsk_mental_rotation.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 7 | - |
-| [Metamemory Judgment](hedtsk_metamemory_judgment.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-learn-something">learn_something</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 7 | 7 |
+| [Metamemory Judgment](hedtsk_metamemory_judgment.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 7 | 7 |
 | [Mismatch Negativity](hedtsk_mismatch_negativity.md) | [Experience passively](games/experience_passively.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 6 | - |
 | [Motor Imagery](hedtsk_motor_imagery.md) | [Imagine performing an action](games/imagine_action.md) | none stated | 7 | 1 |
 | [Motor Sequence Learning](hedtsk_motor_sequence_learning.md) | [Make a movement](games/produce_movement.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 4 | 1 |
@@ -124,7 +124,7 @@ variations by name as well.
 
 | Task | Game | Base phases | Variations | With gaps |
 |---|---|---|---|---|
-| [Paired Associates Learning](hedtsk_paired_associates_learning.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-learn-something">learn_something</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 8 | 2 |
+| [Paired Associates Learning](hedtsk_paired_associates_learning.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 8 | 3 |
 | [Pavlovian Conditioning](hedtsk_pavlovian_conditioning.md) | [Undergo conditioning](games/undergo_conditioning.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 10 | 7 |
 | [Phonological Awareness](hedtsk_phonological_awareness.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 10 | - |
 | [Picture Naming](hedtsk_picture_naming.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 5 | - |
@@ -133,7 +133,7 @@ variations by name as well.
 | [Priming](hedtsk_priming.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 12 | - |
 | [Prisoner's Dilemma](hedtsk_prisoners_dilemma.md) | [Play an economic game](games/play_economic_game.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 9 | - |
 | [Probabilistic Reward Learning](hedtsk_probabilistic_reward_learning.md) | [Choose for a payoff](games/choose_for_payoff.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 2 | 1 |
-| [Prospective Memory](hedtsk_prospective_memory.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-learn-something">learn_something</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 2 | 2 |
+| [Prospective Memory](hedtsk_prospective_memory.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 2 | 2 |
 | [Psychological Refractory Period](hedtsk_psychological_refractory_period.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 4 | - |
 | [Psychomotor Vigilance](hedtsk_psychomotor_vigilance.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 3 | - |
 
@@ -145,7 +145,7 @@ variations by name as well.
 | [Random Dot Kinematogram](hedtsk_random_dot_kinematogram.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 3 | - |
 | [Rapid Serial Visual Presentation](hedtsk_rapid_serial_visual_presentation.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 9 | - |
 | [Recognition Memory](hedtsk_recognition_memory.md) | [Study, then be tested](games/study_then_test.md) | none stated | 13 | 8 |
-| [Remember/Know](hedtsk_remember_know.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-learn-something">learn_something</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 3 | - |
+| [Remember/Know](hedtsk_remember_know.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 3 | - |
 | [Remote Associates](hedtsk_remote_associates.md) | [Solve a puzzle](games/solve_problem.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 3 | - |
 | [Rest](hedtsk_rest.md) | [Hold a state](games/hold_state.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 2 | - |
 | [Rhythmic Movement](hedtsk_rhythmic_movement.md) | [Make a movement](games/produce_movement.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 7 | 1 |
@@ -157,12 +157,12 @@ variations by name as well.
 
 | Task | Game | Base phases | Variations | With gaps |
 |---|---|---|---|---|
-| [Self-Referential Encoding](hedtsk_self_referential_encoding.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-learn-something">learn_something</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 4 | 1 |
+| [Self-Referential Encoding](hedtsk_self_referential_encoding.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 4 | 3 |
 | [Sensory Masking](hedtsk_sensory_masking.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 11 | - |
 | [Sequential Risk-Taking](hedtsk_balloon_analog_risk.md) | [Choose for a payoff](games/choose_for_payoff.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 5 | - |
 | [Serial Reaction Time](hedtsk_serial_reaction_time.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 4 | - |
 | [Simon](hedtsk_simon.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 6 | - |
-| [Source Memory](hedtsk_source_memory.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-learn-something">learn_something</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 6 | 2 |
+| [Source Memory](hedtsk_source_memory.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a>, <a href="vocabulary.html#working-phase-hold-in-memory">hold_in_memory</a>, <a href="vocabulary.html#working-phase-take-test">take_test</a> | 6 | 2 |
 | [Sternberg Item Recognition](hedtsk_sternberg_item_recognition.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 6 | - |
 | [Stop-Signal](hedtsk_stop_signal.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 6 | - |
 | [Stroop](hedtsk_stroop.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 13 | - |
@@ -174,7 +174,7 @@ variations by name as well.
 |---|---|---|---|---|
 | [Take Questionnaire](hedtsk_take_questionnaire.md) | [Answer a questionnaire](games/answer_questionnaire.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 2 | - |
 | [Task Switching](hedtsk_task_switching.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 9 | 1 |
-| [Think/No-Think](hedtsk_think_no_think.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-learn-something">learn_something</a>, recall or suppress on cue (no phase name), <a href="vocabulary.html#working-phase-take-test">take_test</a> | 3 | 3 |
+| [Think/No-Think](hedtsk_think_no_think.md) | [Study, then be tested](games/study_then_test.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a>, recall or suppress on cue (no phase name), <a href="vocabulary.html#working-phase-take-test">take_test</a> | 3 | 3 |
 | [Tower](hedtsk_tower.md) | [Solve a puzzle](games/solve_problem.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 5 | - |
 | [Trail Making](hedtsk_trail_making.md) | [Respond under a rule](games/respond_to_rule.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 4 | 1 |
 | [Trust Game](hedtsk_trust_game.md) | [Play an economic game](games/play_economic_game.md) | <a href="vocabulary.html#working-phase-perform-game">perform_game</a> | 5 | - |

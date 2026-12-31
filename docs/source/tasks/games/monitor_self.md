@@ -16,4 +16,9 @@ those phases, those phases and more, or other phases.
 
 ## Variations that depart from their base form
 
-No variation departs from its base form.
+1 variation of 11: the phases are not exactly the phases of the base form,
+or a line gives another answer than the one the base form states.
+
+| Variation | Task | Its phases | What differs |
+|---|---|---|---|
+| <a href="../hedtsk_interoceptive_detection.html#variation-interoceptive-attention-manipulation">Interoceptive Attention Manipulation</a> | Interoceptive Detection | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: keep attention on the heartbeat, or on an outside tone or display (base form: notice one&#x27;s own heartbeat or breathing and report on it) |

@@ -17,11 +17,13 @@ those phases, those phases and more, or other phases.
 
 ## Variations that depart from their base form
 
-2 variations of 16: the phases are not exactly the phases of the base form,
+4 variations of 16: the phases are not exactly the phases of the base form,
 or a line gives another answer than the one the base form states.
 A phase marked "added" is a phase of the variation that the base form does not state.
 
 | Variation | Task | Its phases | What differs |
 |---|---|---|---|
 | <a href="../hedtsk_motor_sequence_learning.html#variation-transfer-tests">Transfer Tests</a> | Motor Sequence Learning | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a>, <a href="../vocabulary.html#working-phase-take-test">take_test</a> | 1 phase added; has gaps |
+| <a href="../hedtsk_motor_sequence_learning.html#variation-continuous-tracking-sequence">Continuous Tracking + Sequence</a> | Motor Sequence Learning | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: follow a moving target with the cursor (base form: repeat a movement pattern as fast and accurately as possible) |
+| <a href="../hedtsk_rhythmic_movement.html#variation-complex-rhythmic-patterns">Complex Rhythmic Patterns</a> | Rhythmic Movement | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | <a href="../vocabulary.html#working-goal">goal</a>: tap back a rhythm of long and short intervals (base form: repeat a movement at a chosen rate or in time with a signal) |
 | <a href="../hedtsk_rhythmic_movement.html#variation-continuation-paradigm">Continuation Paradigm</a> | Rhythmic Movement | <a href="../vocabulary.html#working-phase-perform-game">perform_game</a>, <a href="../vocabulary.html#working-phase-perform-game">perform_game</a> | 1 phase added; has gaps |

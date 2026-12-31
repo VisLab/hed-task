@@ -8,7 +8,9 @@ dropped and the generators stay.
 
 A task file has the keys `id`, `name`, `short_definition`, `description`, `base_form` and
 `variations`. The base form states the phases of the game and what the task record itself stores;
-every variation is written in full, as a list of phases.
+every variation is written in full, as a list of phases. A phase has a `goal`: one line in plain
+words that says what the participant is trying to do in it, written by hand; `"goal": null` says
+that none is written, and a gap of the form says why.
 
 Usage (from the repository root, with the virtual environment active):
     python src/phase_form.py check             validate the two files and print counts
@@ -25,7 +27,7 @@ from pathlib import Path
 
 STUDY_GAME = "study_then_test"
 RULE_GAME = "respond_to_rule"
-PERFORM, LEARN, HOLD, TEST, UPDATE = "perform_game", "learn_something", "hold_in_memory", "take_test", "update_expectation"
+PERFORM, HOLD, TEST, UPDATE = "perform_game", "hold_in_memory", "take_test", "update_expectation"
 # The stored rule of the game Respond under a rule that every form shows, at its default or not.
 RULE_LINE = "rule_asks"
 # The stored rules of that game that a form shows with words when they are not at their default;
@@ -47,17 +49,16 @@ STUDY_RULE_ORDER = (
 )
 # The base phase in which an answer that a task of the study game states is written.
 BASE_PLACE = {
-    "study_instruction": LEARN,
-    "study_job": LEARN,
-    "cycles": LEARN,
-    "studied_material": LEARN,
+    "study_instruction": PERFORM,
+    "study_job": PERFORM,
+    "cycles": PERFORM,
+    "studied_material": PERFORM,
     "retention_interval": HOLD,
     "interval_filler": HOLD,
     "test_form": TEST,
 }
 ENTRY_KEYS = {
     "words",
-    "what_is_learned",
     "study_strategy",
     "judged_property",
     "material_batch",
@@ -70,9 +71,13 @@ ENTRY_KEYS = {
     "said",
     "kept",
     "gaps",
+    "goals",
+    "acts",
 }
+TASK_ENTRY_KEYS = {"base_phases", "goals"}
 SPEC_KEYS = {
     "phase",
+    "learns",
     "label",
     "rules",
     "rules_first",
@@ -156,12 +161,13 @@ class PhaseForm:
         state = _State()
 
         plan = self._plan(game, var, hand)
-        counts: Counter = Counter()
-        for spec in plan:
-            stem = spec["phase"] or "unnamed"
-            counts[stem] += 1
-            spec["id"] = f"{stem}_{counts[stem]}"
+        for spec, phase_id in zip(plan, phase_ids(plan), strict=True):
+            spec["id"] = phase_id
         by_id = {spec["id"]: spec for spec in plan}
+        for phase_id, goal in self._goals(hand).items():
+            by_id[phase_id]["goal"] = goal
+        for phase_id, sentence in hand.get("acts", {}).items():
+            by_id[phase_id]["act"] = sentence
         for phase_id, sentence in hand.get("presented", {}).items():
             by_id[phase_id]["material"] = sentence
         for phase_id, wanted in hand.get("answers", {}).items():
@@ -249,12 +255,25 @@ class PhaseForm:
             out["material_as_stored"] = var["material"]
         return out
 
+    @staticmethod
+    def _goals(hand: dict) -> dict[str, str | None]:
+        """Return phase id -> goal for one hand entry; None where a gap says that no goal is written."""
+        out: dict[str, str | None] = dict(hand.get("goals", {}))
+        for gap in hand.get("gaps", []):
+            out.update(dict.fromkeys(gap.get("no_goal", [])))
+        return out
+
     def _plan(self, game: str, var: dict, hand: dict) -> list[dict]:
         """Return the phases of a variation as a list of phase entries, before anything is filled in.
 
         The hand entry gives them where they were read from the description. Otherwise the stored
         phases are taken; a form of the study game with none is a study, a hold and a test, or one
         phase where the study and the test are on every trial; any other form is one phase.
+
+        A phase entry with `learns` is a `perform_game` in which the player learns what a later
+        phase calls on, as the study of a study game is: the rules of the game and the stored
+        answer lines are not written in it unless the entry says so. What is learned is said by
+        the goal of the phase.
         """
         if "phases" in hand:
             return [dict(spec) for spec in hand["phases"]]
@@ -266,24 +285,35 @@ class PhaseForm:
         test = {"phase": TEST, "answers": list(range(len(var["answers"])))}
         if "test_material" in hand:
             test["material"] = hand["test_material"]
-        learn = {"phase": LEARN}
+        learn = {"phase": PERFORM, "learns": True}
         if "study_material" in hand:
             learn["material"] = hand["study_material"]
         return [learn, {"phase": HOLD}, test]
 
     def _phase(self, spec: dict, game: str, var: dict, hand: dict, state: _State) -> dict:
-        """Return one phase of a variation: its rules, what is presented, the responses and how it is run."""
+        """Return one phase of a variation: its rules, what is presented, the responses and how it is run.
+
+        A phase in which no answer is collected may have an `act`: the words that say what the
+        player does in it, such as the movement that is the game. An act beside an answer, or in
+        a wait that something fills, is an error.
+        """
         name = spec["phase"]
         phase = {"id": spec["id"], "phase": name}
         if name is None:
             phase["label"] = spec["label"]
+        if "goal" in spec:
+            phase["goal"] = spec["goal"]
         phase["rules"] = self._rules(spec, game, var, hand, state)
         names = self.renamed.get(game, {})
         words = {names.get(k, k): text for k, text in hand.get("words", {}).items()}
         words = {k: text for k, text in words.items() if k in phase["rules"]}
-        if words and (name == PERFORM or spec.get("rules") == "game"):
+        if words and ((name == PERFORM and not spec.get("learns")) or spec.get("rules") == "game"):
             phase["words"] = words
         if name == HOLD:
+            if "act" in spec:
+                if phase["rules"].get("interval_filler") != "nothing":
+                    raise ValueError(f"{var['variant_id']}: an act in {spec['id']}, a wait that something fills")
+                phase["act"] = spec["act"]
             return phase
         presented = self._presented(spec, game, var, hand, state)
         if presented:
@@ -291,6 +321,10 @@ class PhaseForm:
         answers = self._responses(spec, var, state)
         if answers is None or answers:
             phase["responses"] = answers
+        if "act" in spec:
+            if "responses" in phase:
+                raise ValueError(f"{var['variant_id']}: an act in {spec['id']}, a phase with an answer")
+            phase["act"] = spec["act"]
         if spec.get("run", True):
             facets = var["task_facets"]
             if facets.get("task_io_device"):
@@ -359,10 +393,9 @@ class PhaseForm:
         out: dict = {}
         if isinstance(given, dict):
             out = dict(given)
-        elif given == "game" or name == PERFORM:
+        elif given == "game" or (name == PERFORM and not spec.get("learns")):
             out = {**spec.get("rules_first", {}), **self._game_rules(game, var, hand, state)}
-        elif name == LEARN:
-            out["what_is_learned"] = spec.get("what") or hand.get("what_is_learned") or ("material" if study else None)
+        elif name == PERFORM:
             if study:
                 out.update(self._study_rules(var, hand, state))
             if spec.get("cycles"):
@@ -400,14 +433,14 @@ class PhaseForm:
 
         `facets` of the phase entry is "stored" (the stored facets of the form), "none" or a map
         written as it is. Absent, the stored facets are written in the phase in which the game is
-        played and in the learning phase of the study game. The sentence is the entry's `material`,
+        played and in the study of the study game. The sentence is the entry's `material`,
         or the stored sentence where the stored facets are written.
         """
         name, study = spec["phase"], game == STUDY_GAME
         facets = var["task_facets"]
         chosen = spec.get("facets")
         if chosen is None:
-            chosen = "stored" if name == PERFORM or (name == LEARN and study) else "none"
+            chosen = "stored" if name == PERFORM and (study or not spec.get("learns")) else "none"
         out: dict = {}
         if isinstance(chosen, dict):
             out.update(chosen)
@@ -441,7 +474,7 @@ class PhaseForm:
         if wanted == "not_written":
             return None
         if wanted is None:
-            wanted = "stored" if spec["phase"] == PERFORM else "none"
+            wanted = "stored" if spec["phase"] == PERFORM and not spec.get("learns") else "none"
         if wanted == "stored":
             wanted = list(range(len(var["answers"])))
         elif wanted == "none":
@@ -471,19 +504,24 @@ class PhaseForm:
 
         The task record stores no phases. The phases are from the hand entry of the task; where
         there is none the base form has the one phase `perform_game`. The hand entry states no
-        phases where no phase is in every variation. An answer the task states is
+        phases where no phase is the same in every variation. An answer the task states is
         written in the phase it belongs to, or in the first phase. For Respond under a rule the
         first phase states what the rule asks: the answer the task stores, or the answer that
-        every variation stores where the task stores none.
+        every variation stores where the task stores none. The goal of each phase is from the
+        hand entry of the task, in general words.
         """
         game = task["game_type"]
         test = task["inclusion_test"]
-        stated = self.task_entries.get(task["hedtsk_id"], {}).get("base_phases", [{"phase": PERFORM, "rules": {}}])
+        hand = self.task_entries.get(task["hedtsk_id"], {})
+        stated = hand.get("base_phases", [{"phase": PERFORM, "rules": {}}])
+        goals = hand.get("goals", {})
         phases = []
-        for entry in stated:
+        for entry, phase_id in zip(stated, phase_ids(stated), strict=True):
             phase = {"phase": entry["phase"]}
             if entry["phase"] is None:
                 phase["label"] = entry["label"]
+            if phase_id in goals:
+                phase["goal"] = goals[phase_id]
             phase["rules"] = dict(entry["rules"])
             phases.append(phase)
         names = [p["phase"] for p in phases]
@@ -545,6 +583,8 @@ class PhaseForm:
                     out.append(f"{where}: a phase with no name needs a label")
             elif spec["phase"] not in self.phase_names:
                 out.append(f"{where}: unknown phase {spec['phase']!r}")
+            if spec.get("learns") and spec.get("phase") != PERFORM:
+                out.append(f"{where}: `learns` is for a phase {PERFORM!r} only")
             given = spec.get("rules")
             tested_on = spec.get("tested_on") or (given.get("tested_on") if isinstance(given, dict) else None)
             if tested_on and spec.get("phase") != TEST:
@@ -552,11 +592,25 @@ class PhaseForm:
             elif tested_on and tested_on not in self.tested_on:
                 out.append(f"{where}: unknown answer of `tested_on` {tested_on!r}")
 
+        def check_goals(where: str, goals: dict, ids: list[str], none_allowed: bool) -> None:
+            for phase_id, goal in goals.items():
+                if phase_id not in ids:
+                    out.append(f"{where}: a goal for {phase_id!r}, which is not a phase of the form {ids}")
+                elif goal is None and not none_allowed:
+                    out.append(f"{where}: no goal for {phase_id!r} is said by a gap with `no_goal`, not by null")
+                elif goal is not None and (not isinstance(goal, str) or not goal.strip()):
+                    out.append(f"{where}: the goal of {phase_id!r} is not a line of words")
+
         for task_id, entry in self.task_entries.items():
             if task_id not in by_task:
                 out.append(f"tasks/{task_id}: no such task")
+                continue
+            if set(entry) - TASK_ENTRY_KEYS:
+                out.append(f"tasks/{task_id}: unknown keys {sorted(set(entry) - TASK_ENTRY_KEYS)}")
+            stated = entry.get("base_phases", [{"phase": PERFORM}])
             for spec in entry.get("base_phases", []):
                 check_phase(f"tasks/{task_id}", spec)
+            check_goals(f"tasks/{task_id}", entry.get("goals", {}), phase_ids(stated), none_allowed=True)
             if entry.get("base_phases") == [] and (by_task.get(task_id) or {}).get("rules"):
                 out.append(f"tasks/{task_id}: a base form with no phases has no place for the rules the task states")
         for variant_id, entry in self.variation_entries.items():
@@ -577,9 +631,21 @@ class PhaseForm:
                 check_phase(where, spec)
                 if set(spec) - SPEC_KEYS:
                     out.append(f"{where}: unknown keys of a phase {sorted(set(spec) - SPEC_KEYS)}")
+            ids = phase_ids(self._plan(task["game_type"], var, entry))
+            check_goals(where, entry.get("goals", {}), ids, none_allowed=False)
+            for phase_id, act in entry.get("acts", {}).items():
+                if phase_id not in ids:
+                    out.append(f"{where}: an act for {phase_id!r}, which is not a phase of the form {ids}")
+                elif not isinstance(act, str) or not act.strip():
+                    out.append(f"{where}: the act of {phase_id!r} is not a line of words")
             for gap in entry.get("gaps", []):
                 if gap.get("kind") not in self.gap_kinds:
                     out.append(f"{where}: unknown kind of gap {gap.get('kind')!r}")
+                for phase_id in gap.get("no_goal", []):
+                    if phase_id not in ids:
+                        out.append(f"{where}: a gap says no goal for {phase_id!r}, which is not a phase of the form {ids}")
+                    elif phase_id in entry.get("goals", {}):
+                        out.append(f"{where}: {phase_id!r} has a goal and a gap that says it has none")
             for name in entry.get("said", []) + entry.get("kept", []):
                 if name not in (var.get("rules") or {}):
                     out.append(f"{where}: {name!r} is not a stored rule of the form")
@@ -592,6 +658,39 @@ class PhaseForm:
                 if name not in words:
                     out.append(f"variations/{variant_id}: no words for the stored rule {name!r}")
         return out
+
+
+def phase_ids(phases: list[dict]) -> list[str]:
+    """Return the id of each phase of a form, in order: its name and its count among the phases of that name.
+
+    A phase with no name counts as `unnamed`. The hand entries name a phase by this id.
+
+    Parameters:
+        phases: The phases, each with the key `phase`.
+    """
+    counts: Counter = Counter()
+    out = []
+    for phase in phases:
+        stem = phase["phase"] or "unnamed"
+        counts[stem] += 1
+        out.append(f"{stem}_{counts[stem]}")
+    return out
+
+
+def without_goal(task_file: dict) -> list[str]:
+    """Return the phases of a task file that have neither a goal nor a gap that says why not.
+
+    Parameters:
+        task_file: One task file.
+    """
+    out = [
+        f"{task_file['id']}: base phase {phase_id}"
+        for phase, phase_id in zip(task_file["base_form"]["phases"], phase_ids(task_file["base_form"]["phases"]), strict=True)
+        if "goal" not in phase
+    ]
+    for var in task_file["variations"]:
+        out.extend(f"{var['id']}: {phase['id']}" for phase in var["phases"] if "goal" not in phase)
+    return out
 
 
 def load(data_dir: Path, phase_dir: Path | None = None) -> PhaseForm:
@@ -655,6 +754,11 @@ def main() -> None:
     print("variations by number of phases:", dict(sorted(Counter(len(v["phases"]) for v in forms).items())))
     for note in converter.notes:
         print("NOTE", note)
+    missing = [line for task_file in files for line in without_goal(task_file)]
+    phases = sum(len(f["base_form"]["phases"]) + sum(len(v["phases"]) for v in f["variations"]) for f in files)
+    print(f"{phases} phases, {len(missing)} with neither a goal nor a gap that says why not")
+    for line in missing[:10]:
+        print("NOTE no goal:", line)
     if args.command == "write":
         if args.out_dir is None:
             sys.exit("write needs OUT_DIR")

@@ -161,7 +161,7 @@ class TestTaskFiles(PhaseFormTestCase):
 
     def test_a_study_task_has_the_three_phases_of_its_game(self):
         base = self.by_id[PAIRED]["base_form"]
-        self.assertEqual([p["phase"] for p in base["phases"]], ["learn_something", "hold_in_memory", "take_test"])
+        self.assertEqual([p["phase"] for p in base["phases"]], ["perform_game", "hold_in_memory", "take_test"])
 
     def test_how_the_phases_of_a_variation_stand_to_the_base_form(self):
         fit = Counter(phase_form.base_fit(self.by_id[PAVLOVIAN]).values())
@@ -174,8 +174,29 @@ class TestTaskFiles(PhaseFormTestCase):
         task_file = self.by_id[RECOGNITION]
         self.assertEqual(task_file["base_form"]["phases"], [])
         self.assertEqual(set(phase_form.base_fit(task_file).values()), {"no_base_phases"})
+        # every form starts with `perform_game`, but that phase is the study alone in some forms
+        # and the study and the test on every trial in others, so no phase is the same in all
         firsts = {v["phases"][0]["phase"] for v in task_file["variations"]}
-        self.assertEqual(firsts, {"learn_something", "perform_game"})
+        self.assertEqual(firsts, {"perform_game"})
+        lengths = {len(v["phases"]) for v in task_file["variations"]}
+        self.assertTrue({1, 3} <= lengths, lengths)
+
+    def test_no_phase_is_named_learn_something(self):
+        names = {p["phase"] for f in self.files for v in f["variations"] for p in v["phases"]}
+        names |= {p["phase"] for f in self.files for p in f["base_form"]["phases"]}
+        self.assertNotIn("learn_something", names)
+        rules = {k for f in self.files for v in f["variations"] for p in v["phases"] for k in p["rules"]}
+        self.assertNotIn("what_is_learned", rules)
+
+    def test_the_study_of_a_study_form_has_the_rules_of_taking_the_material_in_and_no_answer(self):
+        form = next(
+            v for v in self.by_id[PAIRED]["variations"] if v["id"] == "hedvar_paired_associates_learning__original_form"
+        )
+        study = form["phases"][0]
+        self.assertEqual(study["phase"], "perform_game")
+        self.assertEqual(sorted(study["rules"]), ["study_instruction", "study_strategy"])
+        self.assertNotIn("responses", study)
+        self.assertIn("material", study["presented"])
 
 
 class TestNothingStoredIsDropped(PhaseFormTestCase):
@@ -258,6 +279,125 @@ class TestNothingStoredIsDropped(PhaseFormTestCase):
                 sentences = [p.get("presented", {}).get("material") for p in var["phases"]]
                 kept = var.get("material_as_stored") == record["material"]
                 self.assertTrue(record["material"] in sentences or kept, var["id"])
+
+
+class TestGoals(PhaseFormTestCase):
+    """The goal of a phase: one line of words, written by hand for the base form and for each variation."""
+
+    def converted(self, task_entry: dict | None, form_entry: dict, build: bool = True) -> tuple:
+        """Return a converter with the given hand entries for goals, and the task file of the flanker task.
+
+        The task file is None when `build` is false: a converter stops on entries that are wrong.
+        """
+        defs = load_json(DATA_DIR / "task_phase_defs.json")
+        entries = load_json(DATA_DIR / "task_phase_entries.json")
+        entries["tasks"].pop(FLANKER, None)
+        if task_entry is not None:
+            entries["tasks"][FLANKER] = task_entry
+        form = entries["variations"][FLANKER_FORM]
+        form.pop("goals", None)
+        form["gaps"] = [gap for gap in form.get("gaps", []) if "no_goal" not in gap]
+        for key, value in form_entry.items():
+            form[key] = form.get(key, []) + value if key == "gaps" else value
+        converter = phase_form.PhaseForm(defs, entries, self.games)
+        task = next(t for t in self.tasks if t["hedtsk_id"] == FLANKER)
+        return converter, converter.task_file(task) if build else None
+
+    def form(self, task_file: dict) -> dict:
+        return next(v for v in task_file["variations"] if v["id"] == FLANKER_FORM)
+
+    def test_the_ids_of_the_phases_count_each_name(self):
+        phases = [{"phase": "perform_game"}, {"phase": None}, {"phase": "perform_game"}, {"phase": "take_test"}]
+        self.assertEqual(phase_form.phase_ids(phases), ["perform_game_1", "unnamed_1", "perform_game_2", "take_test_1"])
+
+    def test_a_goal_is_carried_from_the_hand_entry_to_its_phase(self):
+        converter, task_file = self.converted(
+            {"goals": {"perform_game_1": "a goal of the base form"}}, {"goals": {"perform_game_1": "a goal of the form"}}
+        )
+        self.assertEqual(converter.problems(self.tasks), [])
+        self.assertEqual(task_file["base_form"]["phases"][0]["goal"], "a goal of the base form")
+        phase = self.form(task_file)["phases"][0]
+        self.assertEqual(phase["goal"], "a goal of the form")
+        self.assertEqual(list(phase)[:3], ["id", "phase", "goal"])
+
+    def test_a_gap_says_that_a_phase_has_no_goal(self):
+        gap = {"kind": "not_said_by_the_description", "text": "The phase has no goal.", "no_goal": ["perform_game_1"]}
+        converter, task_file = self.converted(None, {"gaps": [gap]})
+        self.assertEqual(converter.problems(self.tasks), [])
+        form = self.form(task_file)
+        self.assertIsNone(form["phases"][0]["goal"])
+        self.assertIn("The phase has no goal.", form["gaps"])
+        self.assertNotIn(f"{FLANKER_FORM}: perform_game_1", phase_form.without_goal(task_file))
+
+    def test_a_phase_with_neither_a_goal_nor_a_gap_is_listed(self):
+        _, task_file = self.converted(None, {})
+        self.assertNotIn("goal", self.form(task_file)["phases"][0])
+        missing = phase_form.without_goal(task_file)
+        self.assertIn(f"{FLANKER}: base phase perform_game_1", missing)
+        self.assertIn(f"{FLANKER_FORM}: perform_game_1", missing)
+
+    def test_a_goal_for_a_phase_the_form_does_not_have_is_a_problem(self):
+        converter, _ = self.converted({"goals": {"take_test_1": "a goal"}}, {"goals": {"take_test_1": "a goal"}}, build=False)
+        problems = converter.problems(self.tasks)
+        self.assertTrue(any(p.startswith(f"tasks/{FLANKER}: a goal for 'take_test_1'") for p in problems), problems)
+        self.assertTrue(any(p.startswith(f"variations/{FLANKER_FORM}: a goal for 'take_test_1'") for p in problems), problems)
+
+    def test_a_goal_and_a_gap_for_the_same_phase_is_a_problem(self):
+        gap = {"kind": "not_said_by_the_description", "text": "The phase has no goal.", "no_goal": ["perform_game_1"]}
+        converter, _ = self.converted(None, {"goals": {"perform_game_1": "a goal"}, "gaps": [gap]}, build=False)
+        problems = converter.problems(self.tasks)
+        self.assertTrue(any("has a goal and a gap that says it has none" in p for p in problems), problems)
+
+    def test_a_goal_that_is_not_a_line_of_words_is_a_problem(self):
+        converter, _ = self.converted(None, {"goals": {"perform_game_1": "  "}}, build=False)
+        self.assertTrue(any("is not a line of words" in p for p in converter.problems(self.tasks)))
+        converter, _ = self.converted(None, {"goals": {"perform_game_1": None}}, build=False)
+        self.assertTrue(any("is said by a gap" in p for p in converter.problems(self.tasks)))
+
+
+class TestActs(PhaseFormTestCase):
+    """The act of a phase: the words that say what the player does where no answer is collected."""
+
+    KEYS = "hedvar_motor_sequence_learning__original_form"
+
+    def with_acts(self, form: str, acts: dict) -> phase_form.PhaseForm:
+        """Return a converter whose hand entry for one variation has the given acts."""
+        entries = load_json(DATA_DIR / "task_phase_entries.json")
+        entries["variations"].setdefault(form, {})["acts"] = acts
+        return phase_form.PhaseForm(load_json(DATA_DIR / "task_phase_defs.json"), entries, self.games)
+
+    def variation(self, converter: phase_form.PhaseForm, form: str) -> dict:
+        task, var = next((t, v) for t in self.tasks for v in t["variants"] if v["variant_id"] == form)
+        return converter.variation(task, var)
+
+    def test_an_act_is_carried_from_the_hand_entry_to_its_phase(self):
+        converter = self.with_acts(self.KEYS, {"perform_game_1": "presses the keys"})
+        self.assertEqual(converter.problems(self.tasks), [])
+        phase = self.variation(converter, self.KEYS)["phases"][0]
+        self.assertEqual(phase["act"], "presses the keys")
+        self.assertNotIn("responses", phase)
+
+    def test_an_act_is_written_only_where_no_answer_is_collected(self):
+        for task_file in self.files:
+            for var in task_file["variations"]:
+                for phase in var["phases"]:
+                    if "act" in phase:
+                        self.assertNotIn("responses", phase, var["id"])
+                        if phase["phase"] == "hold_in_memory":
+                            self.assertEqual(phase["rules"]["interval_filler"], "nothing", var["id"])
+
+    def test_an_act_beside_an_answer_stops_the_conversion(self):
+        converter = self.with_acts(FLANKER_FORM, {"perform_game_1": "presses a key"})
+        with self.assertRaisesRegex(ValueError, "an act in perform_game_1, a phase with an answer"):
+            self.variation(converter, FLANKER_FORM)
+
+    def test_an_act_for_a_phase_the_form_does_not_have_is_a_problem(self):
+        problems = self.with_acts(self.KEYS, {"take_test_1": "presses the keys"}).problems(self.tasks)
+        self.assertTrue(any(p.startswith(f"variations/{self.KEYS}: an act for 'take_test_1'") for p in problems), problems)
+
+    def test_an_act_that_is_not_a_line_of_words_is_a_problem(self):
+        problems = self.with_acts(self.KEYS, {"perform_game_1": " "}).problems(self.tasks)
+        self.assertTrue(any("the act of 'perform_game_1' is not a line of words" in p for p in problems), problems)
 
 
 if __name__ == "__main__":

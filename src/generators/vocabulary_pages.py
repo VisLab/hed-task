@@ -224,6 +224,7 @@ def _vocabulary(games: dict, facets: list[dict], phase: PhasePages | None = None
 # The kinds of working term of data/task_phase_defs.json, in page order, with their headings.
 _WORKING_KINDS = (
     ("phase", "Phases"),
+    ("phase_line", "Lines of a phase in plain words"),
     ("phase_rule", "Rules of a phase"),
     ("rule", "Rules under a working name"),
     ("facet", "Facets under a working name"),

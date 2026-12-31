@@ -95,6 +95,34 @@ def lower_first(text: str) -> str:
     return text[0].lower() + text[1:]
 
 
+def stands_for(base_names: list, base_goals: list, phases: list[dict]) -> list[int | None]:
+    """Return, for each phase of a variation, the place of the base phase it stands for, or None.
+
+    A phase stands for a base phase of its own name: first for one with the same goal, in order;
+    then, among the phases and base phases still free, for the first of its name. So where a
+    stretch of learning comes before the game, as the memorizing before a search, the game and
+    not the learning stands for the one phase of the base form.
+
+    Parameters:
+        base_names: The names of the phases of the base form.
+        base_goals: Their goals, in the same order; None where none is written.
+        phases: The phases of the variation.
+    """
+    places: list[int | None] = [None] * len(phases)
+    free = list(range(len(base_names)))
+    for by_goal in (True, False):
+        for number, phase in enumerate(phases):
+            if places[number] is not None:
+                continue
+            for place in free:
+                same_goal = base_goals[place] is not None and base_goals[place] == phase.get("goal")
+                if base_names[place] == phase["phase"] and (same_goal or not by_goal):
+                    places[number] = place
+                    free.remove(place)
+                    break
+    return places
+
+
 def spoken(numbers: list[int]) -> str:
     """Return numbers as "1 and 3" or "1, 2 and 3"."""
     words = [str(n) for n in numbers]
@@ -388,11 +416,16 @@ class _Tables:
         return head + (f'<div class="phase-sub">{lines}</div>' if lines else "")
 
     def additional(self, phase: dict, common: dict, base: dict) -> str:
-        """Return the third column of a phase: what is presented, the response and how the phase is run."""
+        """Return the third column of a phase: what is presented, the response and how the phase is run.
+
+        Where no answer is collected the response reads "nothing", or the act of the phase where
+        one is written: what the player does, such as the movement that is the game.
+        """
+        act = esc(phase["act"]) if "act" in phase else "nothing"
         if phase["phase"] == "hold_in_memory":
             if phase["rules"].get("interval_filler") != "nothing":
                 return ""
-            return self.titled("Presented", "nothing", "") + self.titled("Responds", "nothing", "")
+            return self.titled("Presented", "nothing", "") + self.titled("Responds", act, "")
         presented = phase.get("presented", {})
         out = self.titled(
             "Presented",
@@ -404,7 +437,7 @@ class _Tables:
         elif "responses" in phase:
             out += self.titled("Responds", "not written", "")
         else:
-            out += self.titled("Responds", "nothing", "")
+            out += self.titled("Responds", act, "")
         run = "".join(self.kv(k, phase[k]) for k in _RUN_KEYS if k in phase and k not in common)
         if run:
             out += self.titled("Run", "", run)
@@ -425,6 +458,32 @@ class _Tables:
             if key in words:
                 out.append(f'<div class="phase-sub">{esc(words[key])}</div>')
         return "".join(out)
+
+    def goal_line(self, phase: dict, base_goal: str | None = None) -> str:
+        """Return the line that says what the player is trying to do in a phase, in plain words.
+
+        The line is the first of the column "Game information", after the game in the first
+        phase. A goal in the same words as the
+        goal of the phase of the base form is marked as every line that is the same; one in other
+        words has the goal of the base form after it. A phase whose goal a gap says is not written
+        reads "not written"; a phase with no goal entry has no line.
+
+        Parameters:
+            phase: The phase of a base form or of a variation.
+            base_goal: The goal of the phase of the base form that this phase stands for, if any.
+        """
+        if "goal" not in phase:
+            return ""
+        goal = phase["goal"]
+        if goal is None:
+            return f'<div class="kv">{self.link("goal")}: not written</div>'
+        same, after = "", ""
+        if base_goal == goal:
+            same = " phase-same"
+        elif base_goal:
+            self.differs.append(("goal", goal, base_goal))
+            after = f' <span class="phase-was">(base form: {esc(base_goal)})</span>'
+        return f'<div class="kv{same}">{self.link("goal")}: {esc(goal)}{after}</div>'
 
     def phase_name(self, phase: dict) -> str:
         """Return the name of a phase as a link, or the label of a phase that has no name."""
@@ -464,6 +523,7 @@ class _Tables:
             stated.update(phase["rules"])
             stated.update(phase.get("presented", {}))
         stated["phases"] = [phase["phase"] for phase in base["phases"]]
+        stated["goals"] = [phase.get("goal") for phase in base["phases"]]
         if base.get("settings"):
             stated["settings"] = base["settings"]
         return stated
@@ -474,7 +534,8 @@ class _Tables:
         """Return the base form as a table: a row for each phase of the game, and a row for the whole task."""
         rows = []
         for number, phase in enumerate(base["phases"], 1):
-            rules = (self.kv("game", base["game"]) if number == 1 else "") + self.rule_lines(phase["rules"], {})
+            rules = (self.kv("game", base["game"]) if number == 1 else "") + self.goal_line(phase)
+            rules += self.rule_lines(phase["rules"], {})
             more = ""
             if phase.get("presented"):
                 more = self.titled("Presented", "", "".join(self.kv(k, v) for k, v in phase["presented"].items()))
@@ -485,7 +546,9 @@ class _Tables:
             more += self.kv("settings", base["settings"])
         more += self.combined_lines(base.get("combined_with"))
         if not rows:
-            rows.append(f"<tr><td>No phase is in every variation</td><td>{self.kv('game', base['game'])}</td><td></td></tr>")
+            rows.append(
+                f"<tr><td>No phase is the same in every variation</td><td>{self.kv('game', base['game'])}</td><td></td></tr>"
+            )
         rows.append(f'<tr class="phase-all"><td>Whole task</td><td></td><td>{more}</td></tr>')
         return self._HEAD + "".join(rows) + "</table>"
 
@@ -502,18 +565,19 @@ class _Tables:
         order = var.get("experiment_orchestration", {}).get("order", [])
         ids = [p["id"] for p in var["phases"]]
         rows = []
-        left = list(base["phases"])
-        for number, phase in enumerate(var["phases"], 1):
-            added, same = ' <span class="phase-was">added</span>', ""
+        places = stands_for(base["phases"], base["goals"], var["phases"])
+        for number, (phase, place) in enumerate(zip(var["phases"], places, strict=True), 1):
+            added, same, base_goal = ' <span class="phase-was">added</span>', "", None
             if not base["phases"]:
                 added = ""  # the base form states no phases, so no phase is added to them
-            elif phase["phase"] in left:
-                left.remove(phase["phase"])
+            elif place is not None:
+                base_goal = base["goals"][place]
                 added, same = "", " phase-same"
             game = self.from_base("game", base["game"], base) if number == 1 else ""
             rows.append(
                 f'<tr><td class="kv{same}">{number}. {self.phase_name(phase)}{added}</td>'
-                f"<td>{game}{self.rule_lines(phase['rules'], base, phase.get('words'))}</td>"
+                f"<td>{game}{self.goal_line(phase, base_goal)}"
+                f"{self.rule_lines(phase['rules'], base, phase.get('words'))}</td>"
                 f"<td>{self.additional(phase, common, base)}</td></tr>"
             )
         for entry in order:
@@ -823,7 +887,7 @@ def _game_page(phase: PhasePages, game: dict) -> str:
         "For each task: the phases of its base form, and how many of its variations have exactly\n"
         "those phases, those phases and more, or other phases.\n"
         + (
-            "Where no phase is in every variation of a task, its base form states none and the three counts are 0.\n"
+            "Where no phase is the same in every variation of a task, its base form states none and the three counts are 0.\n"
             if any(not f["base_form"]["phases"] for f in files)
             else ""
         )
@@ -854,6 +918,9 @@ def _game_page(phase: PhasePages, game: dict) -> str:
             elif fit[var["id"]] == "other":
                 what.append("other phases")
             for key, values, was in phase.differs[var["id"]]:
+                if key == "goal":  # a goal is a line of words, not a term of the vocabulary
+                    what.append(f"{terms.link(gt, key, None, '../')}: {esc(values)} (base form: {esc(was)})")
+                    continue
                 shown = ", ".join(terms.link(gt, key, v, "../") for v in (values if isinstance(values, list) else [values]))
                 before = ", ".join(terms.link(gt, key, v, "../") for v in (was if isinstance(was, list) else [was]))
                 what.append(f"{terms.link(gt, key, None, '../')}: {shown} (base form: {before})")
@@ -923,6 +990,10 @@ def _not_written(phase: PhasePages) -> str:
             lambda v: sum(
                 1 for p in v["phases"] if p["phase"] != "hold_in_memory" and "responses" in p and not p["responses"]
             ),
+        ),
+        (
+            "Phases for which no goal is written",
+            lambda v: sum(1 for p in v["phases"] if "goal" in p and p["goal"] is None),
         ),
         ("Variations that name settings, none of them with a value", lambda v: 1 if v.get("settings") else 0),
     ]
