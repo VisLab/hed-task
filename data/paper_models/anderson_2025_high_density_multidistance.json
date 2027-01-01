@@ -147,7 +147,7 @@
       ],
       "summary": "Color words printed in colored letters appear on a black screen, in 18-s blocks of six 3-s trials. In congruent blocks two words appear and the participant presses the left or right arrow key for the word printed in the color it names. In incongruent blocks one word appears with three words above it, and the participant presses the left, up or right arrow key for the top word that names the print color of the lower word; every word is printed in a color other than the one it names.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -382,7 +382,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -901,7 +901,7 @@
           "part": "rule",
           "name": "rule_asks",
           "proposed": "choose_matching_option",
-          "description": "Several items are shown together and the player picks the one that meets the rule (names a given color, matches a sample, differs from the others), answering with the key or touch for its position, so the answer is not tied to a fixed key per category. Here the participant picks which of two words is printed in its own color, or which of three option words names the print color of a fourth. Another task in the class: a respond-under-a-rule match-to-sample with choices, or an odd-one-out display. No candidate in data/vocabulary_candidates.json is the same idea; cand_solve_problem__answer_form__choose_option is the nearest, but for puzzles.",
+          "description": "Several items are shown together and the player picks the one that meets the rule (names a given color, matches a sample, differs from the others), answering with the key or touch for its position, so the answer is not tied to a fixed key per category. Here the participant picks which of two words is printed in its own color, or which of three option words names the print color of a fourth. Another task in the class: a respond-under-a-rule match-to-sample with choices, or an odd-one-out display. No candidate in data/vocabulary_candidates.json is the same idea; cand_solve_puzzle__answer_form__choose_option is the nearest, but for puzzles.",
           "evidence": [
             {
               "source": "paper",

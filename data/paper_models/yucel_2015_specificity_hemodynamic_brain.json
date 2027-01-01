@@ -239,7 +239,7 @@
           "evidence": [],
           "reasoning": "The stimuli follow a random schedule, not anything the participant does."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "aversive"
           ],
@@ -651,7 +651,7 @@
       "dataset_tasks": [],
       "summary": "Electrical stimulation of the left thumb starts at 0.7 mA and is raised in 0.05 mA steps; the participant says when it reaches a pain level of 3 and then of 7 on a 0 to 10 scale. The two currents are used in the experiment.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -666,7 +666,7 @@
             "quote": "(innocuous) and 7 (noxious) on a 0 to 10 scale."
           }
         ],
-        "reasoning": "The current is raised step by step and the participant says when the stimulus reaches pain level 3 and then level 7 on a 0 to 10 scale. The stimulation is delivered by the experimenter and the instructed judgment is applied to the stimulation, so the game is Respond under a rule, and the judgment is of a magnitude, so the rule asks the participant to estimate. Provisional ruling of 2026-12-18: a rating of the sensation caused by a stimulus delivered on that trial (how painful, how loud, how bright, how visible) is an estimate; Assess your own state is for a state not tied to one delivered stimulus. The paper words the answer as a judgment of the stimulus (when the electrical stimulus reaches a pain level). From 2026-12-17 to 2026-12-18 the entry was coded Assess your own state."
+        "reasoning": "The current is raised step by step and the participant says when the stimulus reaches pain level 3 and then level 7 on a 0 to 10 scale. The stimulation is delivered by the experimenter and the instructed judgment is applied to the stimulation, so the game is Respond based on rules, and the judgment is of a magnitude, so the rule asks the participant to estimate. Provisional ruling of 2026-12-18: a rating of the sensation caused by a stimulus delivered on that trial (how painful, how loud, how bright, how visible) is an estimate; Assess own state is for a state not tied to one delivered stimulus. The paper words the answer as a judgment of the stimulus (when the electrical stimulus reaches a pain level). From 2026-12-17 to 2026-12-18 the entry was coded Assess own state."
       },
       "rules": {
         "competitor": {
@@ -899,7 +899,7 @@
           "evidence": [],
           "reasoning": "The current rises in fixed steps; the report does not bring on or avoid a stimulus."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "aversive"
           ],
@@ -1196,7 +1196,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "A pain-threshold procedure (ascending method of limits with pain ratings). The catalog has no task for setting stimulus intensity by self-report. Recoded 2026-12-17 from report_on_self to assess_own_state; the relation is still new_task. Recoded 2026-12-18 from assess_own_state to respond_to_rule with rule_asks estimate (provisional); the relation is still new_task."
+        "note": "A pain-threshold procedure (ascending method of limits with pain ratings). The catalog has no task for setting stimulus intensity by self-report. Recoded 2026-12-17 from report_on_self to assess_own_state; the relation is still new_task. Recoded 2026-12-18 from assess_own_state to respond_based_on_rules with rule_asks estimate (provisional); the relation is still new_task."
       },
       "processes": [
         {

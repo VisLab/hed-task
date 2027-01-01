@@ -125,7 +125,7 @@
       ],
       "summary": "The patient, a person with epilepsy and implanted electrodes, sees a grayscale picture of an object, such as a cat, on a monitor and names it aloud. The picture stays on the screen until the patient starts to answer.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -135,7 +135,7 @@
             "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
           }
         ],
-        "reasoning": "Each picture is a stimulus and the patient applies one instructed job to it, say its name, with no material studied earlier and nothing to work out over several steps; that is Respond under a rule, as the catalog models picture naming."
+        "reasoning": "Each picture is a stimulus and the patient applies one instructed job to it, say its name, with no material studied earlier and nothing to work out over several steps; that is Respond based on rules, as the catalog models picture naming."
       },
       "rules": {
         "competitor": {
@@ -345,7 +345,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -784,7 +784,7 @@
       "dataset_tasks": [],
       "summary": "The patient hears a short spoken question, such as 'What flies in the sky?', and answers aloud with a brief noun naming the thing described.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -794,7 +794,7 @@
             "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
           }
         ],
-        "reasoning": "Each spoken prompt is a stimulus and the patient applies one job to it, name what is described, with no material studied earlier; that is Respond under a rule, as for picture naming."
+        "reasoning": "Each spoken prompt is a stimulus and the patient applies one job to it, name what is described, with no material studied earlier; that is Respond based on rules, as for picture naming."
       },
       "rules": {
         "competitor": {
@@ -994,7 +994,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

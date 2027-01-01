@@ -56,7 +56,7 @@ class TestTemplate(PaperModelTestCase):
     def test_a_game_with_no_game_answer_starts_with_an_empty_list_of_answers(self):
         entry = paper_models.new_model(self.vocab, game_type="hold_state")["tasks"][0]
         self.assertEqual(entry["answers"], [])
-        entry = paper_models.new_model(self.vocab, game_type="respond_to_rule")["tasks"][0]
+        entry = paper_models.new_model(self.vocab, game_type="respond_based_on_rules")["tasks"][0]
         self.assertEqual(len(entry["answers"]), 1)
 
     def test_template_file_is_what_new_writes(self):
@@ -178,14 +178,14 @@ class TestGames(PaperModelTestCase):
         return paper_models.game_key(self.vocab, paper_models.catalog_game(self.vocab, hedtsk_id, hedvar_id))
 
     def test_key_names_the_game_type_and_its_non_default_rules_in_order(self):
-        self.assertEqual(self.key_of("hedtsk_eriksen_flanker"), "respond_to_rule[competitor=neighbouring_items]")
+        self.assertEqual(self.key_of("hedtsk_eriksen_flanker"), "respond_based_on_rules[competitor=neighbouring_items]")
         self.assertEqual(
             self.key_of("hedtsk_oddball"),
-            "respond_to_rule[response_demand=withhold_on_some,rule_asks=detect,target_stimulus_rate=rare]",
+            "respond_based_on_rules[response_demand=withhold_on_some,rule_asks=detect,target_stimulus_rate=rare]",
         )
 
     def test_key_of_a_game_type_with_no_rules_is_the_game_type(self):
-        self.assertEqual(self.key_of("hedtsk_virtual_morris_water_maze"), "navigate")
+        self.assertEqual(self.key_of("hedtsk_virtual_morris_water_maze"), "find_way")
 
     def test_an_entry_from_a_catalog_task_plays_its_base_game(self):
         found = paper_models.compare_game(self.vocab, self.entry_from("hedtsk_eriksen_flanker"))
@@ -337,7 +337,7 @@ class TestChecker(PaperModelTestCase):
             {
                 "part": "game_type",
                 "name": "",
-                "proposed": "imagine_action",
+                "proposed": "imagine_performing_action",
                 "description": "x",
                 "evidence": [],
                 "reasoning": "",

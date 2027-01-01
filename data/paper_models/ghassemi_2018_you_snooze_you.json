@@ -109,7 +109,7 @@
             "quote": "The Partners Institutional Review Board approved retrospective analysis of the MGH dataset without requiring additional consent."
           }
         ],
-        "reasoning": "The recordings are clinical sleep studies: the patient sleeps, no stimulus is delivered and no task or instruction to keep a state is described, and what happened (stages, arousals, breathing events) is labelled afterwards by a scorer from the record. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
+        "reasoning": "The recordings are clinical sleep studies: the patient sleeps, no stimulus is delivered and no task or instruction to keep a state is described, and what happened (stages, arousals, breathing events) is labelled afterwards by a scorer from the record. That is Be observed. It is not Hold state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
       "rules": {
         "temporal_structure": {
@@ -151,7 +151,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -475,7 +475,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task has the game type Be observed, so no task is named and no differences are computed. The nearest catalog task is hedtsk_rest (Hold a state): both record spontaneous activity with nothing presented, but the Rest Task asks the participant to stay awake, still and relaxed for a few minutes, while here the patient is given no instruction and sleeps through a whole night. Proposed new task: overnight sleep recording (polysomnography)."
+        "note": "No catalog task has the game type Be observed, so no task is named and no differences are computed. The nearest catalog task is hedtsk_rest (Hold state): both record spontaneous activity with nothing presented, but the Rest Task asks the participant to stay awake, still and relaxed for a few minutes, while here the patient is given no instruction and sleeps through a whole night. Proposed new task: overnight sleep recording (polysomnography)."
       },
       "processes": [
         {

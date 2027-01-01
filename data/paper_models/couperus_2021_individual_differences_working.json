@@ -129,7 +129,7 @@
       ],
       "summary": "Each display has 24 outlined squares with a gap in one side, 12 on each side of a fixation point: 22 black, one blue and one pink, on opposite sides. The participant presses one of two buttons on a game pad to say whether the gap in the square of the target color (pink or blue, switched halfway through) is at the top or the bottom.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -144,7 +144,7 @@
             "quote": "Participants were asked to ﬁnd either the pink or blue “U” and indicate the direction of the open side (up/down)."
           }
         ],
-        "reasoning": "The participant reports where the gap is in the square of the target color under an instructed rule, and the answer depends only on the display just shown, which is Respond under a rule."
+        "reasoning": "The participant reports where the gap is in the square of the target color under an instructed rule, and the answer depends only on the display just shown, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -376,7 +376,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

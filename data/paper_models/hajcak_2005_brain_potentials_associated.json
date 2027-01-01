@@ -384,7 +384,7 @@
           ],
           "reasoning": "As presented, the prize goes with the door chosen; in fact the outcome was set in advance (recorded under deception)."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],
@@ -1234,7 +1234,7 @@
           ],
           "reasoning": "As presented, the money is in the balloon chosen; in fact the feedback was random (recorded under deception)."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],
@@ -1837,7 +1837,7 @@
       "dataset_tasks": [],
       "summary": "The two feedback symbols of the balloon task are shown one at a time for 1 s each, half a second apart. One of them is the target and appears on 10% of the trials; the participant counts the targets.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1847,7 +1847,7 @@
             "quote": "task in which they counted the occurrence of a target stimulus that appeared on 10% of the trials"
           }
         ],
-        "reasoning": "Each symbol is judged against an instructed rule (is it the target?) from the symbol alone, so it is a game of responding under a rule."
+        "reasoning": "Each symbol is judged against an instructed rule (is it the target?) from the symbol alone, so it is a game of responding based on rules."
       },
       "rules": {
         "competitor": {
@@ -2041,7 +2041,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -146,7 +146,7 @@
       ],
       "summary": "The participant hears a run of two instrument notes through earphones, one frequent and one rare, and silently counts the rare notes, giving the count after each block. They do this sitting in a quiet room, walking around a sports field, and following a map along a route across the university campus.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -376,7 +376,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -678,16 +678,16 @@
       "material": "Two instrument notes, a French horn C6 and a piano C5, one frequent (standard) and one rare (deviant), heard through in-ear headphones.",
       "combined_with": [
         {
-          "game_type": "produce_movement",
+          "game_type": "make_movement",
           "task": "",
           "how": "throughout",
           "note": "Field condition (and the walking of the Campus condition): walk around a grass sports field at a comfortable, self-chosen pace for the whole run of blocks, carrying the laptop in a harness. Step time and its variability, from the amplifier's accelerometer, are analysed. In the Lab condition the participant sits still, so there is no second game there."
         },
         {
-          "game_type": "navigate",
+          "game_type": "find_way",
           "task": "",
           "how": "throughout",
-          "note": "Campus condition only: follow a pre-defined route across the campus with a map, from a start through several waypoints to a marked destination, outdoors and indoors, using stairs and doors and meeting other people. Find the way is what the participant does here: move through a space to reach a goal. As a second game it is not scored; the paper measures neither the path nor the time to finish it, only step time from the accelerometer."
+          "note": "Campus condition only: follow a pre-defined route across the campus with a map, from a start through several waypoints to a marked destination, outdoors and indoors, using stairs and doors and meeting other people. Find way is what the participant does here: move through a space to reach a goal. As a second game it is not scored; the paper measures neither the path nor the time to finish it, only step time from the accelerometer."
         }
       ],
       "procedure": [
@@ -1040,7 +1040,7 @@
         }
       ],
       "game_model_limits": "Walking around the field and following a map across the campus are only combined games with no rule answers, so how they are done is left to the procedure and the settings; one entry covers all three places.",
-      "notes": "The paper calls Count and Ignore the task manipulation; they are modeled as two entries because the participant's job differs (count the deviants, or ignore the tones), which changes the game type. The three environments are one manipulation within each entry, because the oddball job is the same in all three. The Lab condition is seated, not standing. Not stated: whether participants were told which tone was the deviant (the tones were familiarized beforehand and the assignment of standard and deviant was random, but whether per participant or per block is not said); how and to whom the count was reported; the instructions' wording; the length of a block and of the pauses; whether there was practice; the order of the 5 blocks within an environment; how long a walk or route took and whether a route was repeated across blocks; and any payment. The walking and navigating are modeled under combined_with; the vocabulary has no facet for the participant's posture or locomotion, and none is needed while combined_with says it. The Campus route is modeled as a navigate game although the paper does not measure the path. The Campus route required interacting with other people on the campus, but that interaction was not controlled or measured and passers-by are not a partner, so social_aspect has no value. Count estimates of the final block were lost for 21 participants (programming error); that a programming error could lose them suggests the counts were entered into the OpenSesame program, by the participant or an experimenter, which is a guess and the only clue to how the count was given. Where the dataset disagrees with the paper: (1) participants.tsv lines 33 and 43 (sub-32, sub-42) have neurological_psychiatric_diagnosis y and included 1, but the paper says all participants reported no history of neurological or psychological disorders. (2) The participants.tsv columns enviro_1_count to enviro_3_d_count give only three environment orders, the rotations Lab-Field-Campus, Campus-Lab-Field and Field-Campus-Lab, in 87 of the 88 Count and Ignore orders (the exception is the Count order of sub-44, line 45: Lab-Campus-Field); that is counterbalancing by rotation, where the paper says the order of environments was randomized. (3) participants.tsv has target_count_block_15 n/a for 23 participants (22 of them included), where the paper says the final block's count was missing for 21 participants. Not disagreements: the 41 included rows are 26 female and 15 male, aged 18-39, as in the paper; three included rows (lines 24, 38, 44) have handedness n/a, with Edinburgh scores of 11. Timing: stimulus duration 150 ms; between stimuli 350 ms."
+      "notes": "The paper calls Count and Ignore the task manipulation; they are modeled as two entries because the participant's job differs (count the deviants, or ignore the tones), which changes the game type. The three environments are one manipulation within each entry, because the oddball job is the same in all three. The Lab condition is seated, not standing. Not stated: whether participants were told which tone was the deviant (the tones were familiarized beforehand and the assignment of standard and deviant was random, but whether per participant or per block is not said); how and to whom the count was reported; the instructions' wording; the length of a block and of the pauses; whether there was practice; the order of the 5 blocks within an environment; how long a walk or route took and whether a route was repeated across blocks; and any payment. The walking and navigating are modeled under combined_with; the vocabulary has no facet for the participant's posture or locomotion, and none is needed while combined_with says it. The Campus route is modeled as a find_way game although the paper does not measure the path. The Campus route required interacting with other people on the campus, but that interaction was not controlled or measured and passers-by are not a partner, so social_aspect has no value. Count estimates of the final block were lost for 21 participants (programming error); that a programming error could lose them suggests the counts were entered into the OpenSesame program, by the participant or an experimenter, which is a guess and the only clue to how the count was given. Where the dataset disagrees with the paper: (1) participants.tsv lines 33 and 43 (sub-32, sub-42) have neurological_psychiatric_diagnosis y and included 1, but the paper says all participants reported no history of neurological or psychological disorders. (2) The participants.tsv columns enviro_1_count to enviro_3_d_count give only three environment orders, the rotations Lab-Field-Campus, Campus-Lab-Field and Field-Campus-Lab, in 87 of the 88 Count and Ignore orders (the exception is the Count order of sub-44, line 45: Lab-Campus-Field); that is counterbalancing by rotation, where the paper says the order of environments was randomized. (3) participants.tsv has target_count_block_15 n/a for 23 participants (22 of them included), where the paper says the final block's count was missing for 21 participants. Not disagreements: the 41 included rows are 26 female and 15 male, aged 18-39, as in the paper; three included rows (lines 24, 38, 44) have handedness n/a, with Edinburgh scores of 11. Timing: stimulus duration 150 ms; between stimuli 350 ms."
     },
     {
       "task_label": "Auditory oddball, Ignore task (tones ignored, in Lab, Field and Campus)",
@@ -1129,7 +1129,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1431,16 +1431,16 @@
       "material": "Two instrument notes, a French horn C6 and a piano C5, one frequent (standard) and one rare (deviant), heard through in-ear headphones.",
       "combined_with": [
         {
-          "game_type": "produce_movement",
+          "game_type": "make_movement",
           "task": "",
           "how": "throughout",
           "note": "Field condition (and the walking of the Campus condition): walk around a grass sports field at a comfortable, self-chosen pace for the whole run of blocks, carrying the laptop in a harness. Step time and its variability, from the amplifier's accelerometer, are analysed. In the Lab condition the participant sits still, so there is no second game there."
         },
         {
-          "game_type": "navigate",
+          "game_type": "find_way",
           "task": "",
           "how": "throughout",
-          "note": "Campus condition only: follow a pre-defined route across the campus with a map, from a start through several waypoints to a marked destination, outdoors and indoors, using stairs and doors and meeting other people. Find the way is what the participant does here: move through a space to reach a goal. As a second game it is not scored; the paper measures neither the path nor the time to finish it, only step time from the accelerometer."
+          "note": "Campus condition only: follow a pre-defined route across the campus with a map, from a start through several waypoints to a marked destination, outdoors and indoors, using stairs and doors and meeting other people. Find way is what the participant does here: move through a space to reach a goal. As a second game it is not scored; the paper measures neither the path nor the time to finish it, only step time from the accelerometer."
         }
       ],
       "procedure": [

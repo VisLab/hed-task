@@ -14,7 +14,7 @@
         "first_pass": [
           {
             "does": "Listens to the first audiobook, a story of about 20 minutes in two parts, and answers three comprehension questions after each part.",
-            "game_type": "study_then_test",
+            "game_type": "study_then_be_tested",
             "author_task_names": [
               "audiobook1"
             ],
@@ -27,13 +27,13 @@
               {
                 "date": "2026-12-21",
                 "was": "experience_passively",
-                "why": "after step 13 of the conversion, from the paper: habersetzer_2025_meg_scans_comprehensive.md:83, three comprehension questions follow every audiobook part, so the listener knows they are coming: study_then_test (hed-task MODEL.md:16, provisional); the 60 up-chirps that open each audiobook recording carry no question, so they are a part with another game and a task of their own (hed-task MODEL.md:29, provisional)."
+                "why": "after step 13 of the conversion, from the paper: habersetzer_2025_meg_scans_comprehensive.md:83, three comprehension questions follow every audiobook part, so the listener knows they are coming: study_then_be_tested (hed-task MODEL.md:16, provisional); the 60 up-chirps that open each audiobook recording carry no question, so they are a part with another game and a task of their own (hed-task MODEL.md:29, provisional)."
               }
             ]
           },
           {
             "does": "Listens to the second audiobook, a story of about 20 minutes in two parts, and answers three comprehension questions after each part.",
-            "game_type": "study_then_test",
+            "game_type": "study_then_be_tested",
             "author_task_names": [
               "audiobook2"
             ],
@@ -46,7 +46,7 @@
               {
                 "date": "2026-12-21",
                 "was": "experience_passively",
-                "why": "after step 13 of the conversion, from the paper: habersetzer_2025_meg_scans_comprehensive.md:83, three comprehension questions follow every audiobook part, so the listener knows they are coming: study_then_test (hed-task MODEL.md:16, provisional); the 60 up-chirps that open each audiobook recording carry no question, so they are a part with another game and a task of their own (hed-task MODEL.md:29, provisional)."
+                "why": "after step 13 of the conversion, from the paper: habersetzer_2025_meg_scans_comprehensive.md:83, three comprehension questions follow every audiobook part, so the listener knows they are coming: study_then_be_tested (hed-task MODEL.md:16, provisional); the 60 up-chirps that open each audiobook recording carry no question, so they are a part with another game and a task of their own (hed-task MODEL.md:29, provisional)."
               }
             ]
           },
@@ -67,7 +67,7 @@
               {
                 "date": "2026-12-21",
                 "was": "experience_passively",
-                "why": "after step 13 of the conversion, from the paper: habersetzer_2025_meg_scans_comprehensive.md:83, three comprehension questions follow every audiobook part, so the listener knows they are coming: study_then_test (hed-task MODEL.md:16, provisional); the 60 up-chirps that open each audiobook recording carry no question, so they are a part with another game and a task of their own (hed-task MODEL.md:29, provisional)."
+                "why": "after step 13 of the conversion, from the paper: habersetzer_2025_meg_scans_comprehensive.md:83, three comprehension questions follow every audiobook part, so the listener knows they are coming: study_then_be_tested (hed-task MODEL.md:16, provisional); the 60 up-chirps that open each audiobook recording carry no question, so they are a part with another game and a task of their own (hed-task MODEL.md:29, provisional)."
               }
             ]
           },
@@ -217,7 +217,7 @@
       "dataset_tasks": [],
       "summary": "The participant hears short German sentences in noise and after each one says aloud the words they understood. The level of the speech is adjusted from the answers until half of the words are understood.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -227,7 +227,7 @@
             "quote": "The subjects were instructed to repeat the words they understood from each sentence."
           }
         ],
-        "reasoning": "On every sentence the participant works out from the sound which words were said, by an instructed rule, and says them. The nearest other game is study_then_test, because the sentence is over when it is repeated; what limits the answer is hearing the words in the noise and not keeping them, and the catalog has the same job, the speech-in-noise form of the masking task, as respond_to_rule."
+        "reasoning": "On every sentence the participant works out from the sound which words were said, by an instructed rule, and says them. The nearest other game is study_then_be_tested, because the sentence is over when it is repeated; what limits the answer is hearing the words in the noise and not keeping them, and the catalog has the same job, the speech-in-noise form of the masking task, as respond_based_on_rules."
       },
       "rules": {
         "competitor": {
@@ -433,7 +433,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -787,7 +787,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "",
-      "notes": "No label of the dataset's recordings covers this procedure. The paper says that its results are stored as behavioral data under the label OlsaMatrixTest, which is not among the task labels of the dataset's record, so nothing is linked. Timing: the time between sentences in this procedure is not stated. Not stated in the paper: the rule by which the level changes, the starting level, how the answers were taken down and scored, whether participants saw or knew the word set, whether feedback was given, and what the noise was in this procedure as distinct from the presentation that follows. Repeating a sentence that is over could be read as study_then_test under the working rule on words that are gone when they are said (provisional, 2026-12-23); that rule was made for text shown on a screen."
+      "notes": "No label of the dataset's recordings covers this procedure. The paper says that its results are stored as behavioral data under the label OlsaMatrixTest, which is not among the task labels of the dataset's record, so nothing is linked. Timing: the time between sentences in this procedure is not stated. Not stated in the paper: the rule by which the level changes, the starting level, how the answers were taken down and scored, whether participants saw or knew the word set, whether feedback was given, and what the noise was in this procedure as distinct from the presentation that follows. Repeating a sentence that is over could be read as study_then_be_tested under the working rule on words that are gone when they are said (provisional, 2026-12-23); that rule was made for text shown on a screen."
     },
     {
       "task_label": "Listening to noisy OLSA sentences (task-olsa)",
@@ -826,7 +826,7 @@
             "quote": "A brief, non-exhaustive overview of exemplary MEG datasets for passive listening tasks is presented in Table 1."
           }
         ],
-        "reasoning": "The paper describes presentation, timing and triggers for these sentences and no answer to them. The instruction to repeat the words is given for the threshold procedure before them. The gap is given as at least 1 s and is not said to wait for an answer. The list of behavioral data has the thresholds of the training and test lists and the percentage of correct audiobook answers, and nothing for these 120 sentences. The paper also places its dataset among passive listening datasets. If the participants were asked to repeat or remember the words here too, the game would be respond_to_rule or study_then_test."
+        "reasoning": "The paper describes presentation, timing and triggers for these sentences and no answer to them. The instruction to repeat the words is given for the threshold procedure before them. The gap is given as at least 1 s and is not said to wait for an answer. The list of behavioral data has the thresholds of the training and test lists and the percentage of correct audiobook answers, and nothing for these 120 sentences. The paper also places its dataset among passive listening datasets. If the participants were asked to repeat or remember the words here too, the game would be respond_based_on_rules or study_then_be_tested."
       },
       "rules": {
         "instruction": {
@@ -887,7 +887,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1363,7 +1363,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1690,7 +1690,7 @@
       ],
       "summary": "The participant listens to two short stories by Edgar Allan Poe read in German, each about 20 minutes long and played in two parts, while looking at a fixation cross. After each part they answer three questions about what they heard.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1936,7 +1936,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

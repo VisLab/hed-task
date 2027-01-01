@@ -94,7 +94,7 @@
       ],
       "summary": "Eight letters appear one at a time. The black ones are to be remembered and the green ones ignored. After a few seconds a red letter appears and the participant presses one of two buttons to say whether it was among the black letters; a beep or a buzz says whether the answer was right.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -304,7 +304,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

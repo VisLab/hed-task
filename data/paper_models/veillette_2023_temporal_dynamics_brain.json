@@ -14,7 +14,7 @@
         "first_pass": [
           {
             "does": "Presses a button with the ring finger as fast as possible after a visual cue; in the stimulation block electrical muscle stimulation of the forearm moves the finger first, and after each trial the participant reports whether they or the stimulation caused the movement. Short pretest and post-test blocks have no stimulation and no report.",
-            "game_type": "respond_to_rule",
+            "game_type": "respond_based_on_rules",
             "basis": "first_pass",
             "confidence": "high",
             "read_from": "nemar_mirror_2026_10_13",
@@ -110,7 +110,7 @@
       ],
       "summary": "The participant starts a trial, waits 2 to 4 s with the ring finger on a button, and presses the button as quickly as possible when a visual signal to move appears. The same 30 trials are done before and after the stimulation block to measure the participant's own reaction time.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -125,7 +125,7 @@
             "quote": "Trials follow a typical cue-response reaction time paradigm, in which subjects are asked to press a button as quickly as possible following a cue to move."
           }
         ],
-        "reasoning": "A stimulus appears and the player answers the stimulus under an instructed rule: press when the signal appears. The press expresses that the signal was noticed, and its time is the measure, so the game is Respond under a rule and not Make a movement, where the movement itself is what is measured. The catalog codes the same kind of job this way in the Psychomotor Vigilance Task."
+        "reasoning": "A stimulus appears and the player answers the stimulus under an instructed rule: press when the signal appears. The press expresses that the signal was noticed, and its time is the measure, so the game is Respond based on rules and not Make movement, where the movement itself is what is measured. The catalog codes the same kind of job this way in the Psychomotor Vigilance Task."
       },
       "rules": {
         "competitor": {
@@ -358,7 +358,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -740,7 +740,7 @@
       ],
       "summary": "The participant waits for a visual signal and tries to press a button as quickly as possible, but a short electrical pulse to the forearm usually moves the finger onto the button first. After each trial the participant says whether they themselves or the muscle stimulation caused the press. The time of the pulse is adjusted after every answer so that about half of the presses feel self-caused.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -760,7 +760,7 @@
             "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
           }
         ],
-        "reasoning": "On every trial the participant does two things under instructed rules: presses at the signal, and then says which of two causes the movement had. The second is a judgment of an event that has just taken place on that trial, not a report of how the participant is at the moment, so it is an answer of this game and not Assess your own state. The movement is analysed as the event that is judged, not as a movement pattern, so the game is not Make a movement."
+        "reasoning": "On every trial the participant does two things under instructed rules: presses at the signal, and then says which of two causes the movement had. The second is a judgment of an event that has just taken place on that trial, not a report of how the participant is at the moment, so it is an answer of this game and not Assess own state. The movement is analysed as the event that is judged, not as a movement pattern, so the game is not Make movement."
       },
       "rules": {
         "competitor": {
@@ -1073,7 +1073,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

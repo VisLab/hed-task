@@ -294,7 +294,7 @@
           "type": "string",
           "pattern": "^[a-z][a-z0-9_]*$"
         },
-        "what": {
+        "outcome_type": {
           "$ref": "#/definitions/key_list"
         },
         "real": {

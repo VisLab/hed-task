@@ -348,7 +348,7 @@
               "quote": "Participants have to select one of the two stimuli, slowly integrating “correct” and “incorrect” feedback (each stimulus has a unique probabilistic chance of being correct) to maximize their accuracy."
             }
           ],
-          "reasoning": "The feedback is the word correct or incorrect, with nothing behind it; the paper mentions no money or points. Being told whether a response was right is feedback, not an outcome to play for (instructions_only); that the player chooses for that feedback is said by the game type, Choose for a payoff."
+          "reasoning": "The feedback is the word correct or incorrect, with nothing behind it; the paper mentions no money or points. Being told whether a response was right is feedback, not an outcome to play for (instructions_only); that the player chooses for that feedback is said by the game type, Choose for payoff."
         },
         "sign": {
           "value": "",
@@ -364,7 +364,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1029,7 +1029,7 @@
             "quote": "Task included in DMDX programming language, with instructions for eyes open & eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC"
           }
         ],
-        "reasoning": "The participant is told to keep the eyes open or closed for each one-minute span and is given nothing else to do or answer; keeping the instructed state is the whole job, which is Hold a state. There is an instruction, so it is not Be observed. The source is the dataset README only."
+        "reasoning": "The participant is told to keep the eyes open or closed for each one-minute span and is given nothing else to do or answer; keeping the instructed state is the whole job, which is Hold state. There is an instruction, so it is not Be observed. The source is the dataset README only."
       },
       "rules": {
         "temporal_structure": {
@@ -1071,7 +1071,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

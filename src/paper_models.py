@@ -739,9 +739,9 @@ def game_key(vocab: Vocabulary, game: dict) -> str:
     The game type, then its non-default rule answers in alphabetical order in brackets,
     then its phases in braces, then each combined game with how it is combined, then each
     answer beyond the game's own with when it is asked:
-    `respond_to_rule[response_demand=withhold_on_some]`,
+    `respond_based_on_rules[response_demand=withhold_on_some]`,
     `experience_passively[instruction=none] + experience_passively(throughout)`,
-    `monitor_self[answer_asked=count] & confidence_in_own_answer(answer_each_item)`.
+    `monitor_own_state[answer_asked=count] & confidence_in_own_answer(answer_each_item)`.
     Equal games have equal keys. The key of a base form that has no list of answers says
     nothing about extra answers.
 

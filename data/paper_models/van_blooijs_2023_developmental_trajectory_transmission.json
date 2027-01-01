@@ -119,7 +119,7 @@
             "quote": "No different experimental conditions were applied to the subjects and randomization was not possible."
           }
         ],
-        "reasoning": "Electrical pulses are delivered to the cortex and the measure is the brain's response to them; the patient is asked for no judgment, choice or report. Stimulation delivered with no task is Experience passively, also when nothing is perceived. It is not Be observed, because a stimulus is delivered, and not Hold a state, because no state is instructed."
+        "reasoning": "Electrical pulses are delivered to the cortex and the measure is the brain's response to them; the patient is asked for no judgment, choice or report. Stimulation delivered with no task is Experience passively, also when nothing is perceived. It is not Be observed, because a stimulus is delivered, and not Hold state, because no state is instructed."
       },
       "rules": {
         "instruction": {
@@ -190,7 +190,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

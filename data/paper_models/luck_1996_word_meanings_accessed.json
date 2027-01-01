@@ -71,7 +71,7 @@
       "dataset_tasks": [],
       "summary": "A word is shown, then a fast stream of letter strings at one place. Somewhere in it a digit string appears, and a little later a red word. At the end the participant presses one button to say whether the digit was odd or even and another to say whether the red word was related in meaning to the first word.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -373,7 +373,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1073,7 +1073,7 @@
       "dataset_tasks": [],
       "summary": "The same trials as the experimental condition: a word, then a fast stream of letter strings with a digit string and a red word in it. The participant ignores the digit string and at the end presses one button to say whether the red word was related in meaning to the first word.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1335,7 +1335,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

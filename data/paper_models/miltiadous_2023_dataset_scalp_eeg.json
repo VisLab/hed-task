@@ -116,7 +116,7 @@
             "quote": "Each recording was performed according to the clinical protocol with participants being in a sitting position having their eyes closed."
           }
         ],
-        "reasoning": "The participant sits at rest with the eyes closed throughout the recording, with nothing presented and nothing to answer; keeping that state is the whole job, which is Hold a state. The README says the recording followed the clinical protocol with the participant seated and eyes closed, which implies an instruction to close the eyes and rest, so this is instructed rest and not Be observed, even though it was recorded in a hospital. No fixation mark is involved, so it is not Fixate."
+        "reasoning": "The participant sits at rest with the eyes closed throughout the recording, with nothing presented and nothing to answer; keeping that state is the whole job, which is Hold state. The README says the recording followed the clinical protocol with the participant seated and eyes closed, which implies an instruction to close the eyes and rest, so this is instructed rest and not Be observed, even though it was recorded in a hospital. No fixation mark is involved, so it is not Fixate."
       },
       "rules": {
         "temporal_structure": {
@@ -158,7 +158,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

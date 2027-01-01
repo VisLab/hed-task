@@ -123,7 +123,7 @@
             "quote": "Subjects were instructed to fixate upon a central cross for the duration of the test."
           }
         ],
-        "reasoning": "The paper calls the recording resting-state, a task-negative state with no stimulus, and the participants are patients and controls tested in a laboratory system, so the rest was asked of them; an instructed rest is Hold a state. The paper never gives the instruction itself or the eye state, so the instruction is inferred, not stated. Nothing in the paper suggests sleep or an uninstructed clinical recording, which would be Be observed."
+        "reasoning": "The paper calls the recording resting-state, a task-negative state with no stimulus, and the participants are patients and controls tested in a laboratory system, so the rest was asked of them; an instructed rest is Hold state. The paper never gives the instruction itself or the eye state, so the instruction is inferred, not stated. Nothing in the paper suggests sleep or an uninstructed clinical recording, which would be Be observed."
       },
       "rules": {
         "temporal_structure": {
@@ -171,7 +171,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -617,7 +617,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Hold a state has no rule questions, so the model does not record that the eyes were open (taken from Phalen 2020, which describes the same recording); that is said only in the procedure (a rule for eye state is the vocabulary candidate cand_census__not_a_game__eye_state). The instruction to fixate a central cross is not coded either.",
+      "game_model_limits": "Hold state has no rule questions, so the model does not record that the eyes were open (taken from Phalen 2020, which describes the same recording); that is said only in the procedure (a rule for eye state is the vocabulary candidate cand_census__not_a_game__eye_state). The instruction to fixate a central cross is not coded either.",
       "notes": "Sources and the link to the dataset. This paper is a machine-learning reanalysis by other authors of the public EEG of OpenNeuro ds003944 (NEMAR on003944); it names the accession number and the dataset title in Materials and methods and in Data availability. The authors recorded nothing themselves, and the paper says nothing of the instructions given during the recording. The paper has no task figure: Figures 1 to 8 show independent components, artifact removal, cross-spectral matrices, spectra, confusion matrices and source power. How this account differs from the dataset's original paper (Phalen 2020, modeled in its own file), and what it adds: (1) Eye state: this paper does not mention eye state or a fixation cross; the procedure and summary take eyes open and the central cross from Phalen 2020 (source phalen_2020), which describes the same recording. (2) Duration: both give 5 minutes; this paper also says about 5 minutes, cut into 9 to 10 segments of 30 s. (3) Subjects and groups: Phalen 2020 analyses the MEG of 53 participants (31 first-episode schizophrenia-spectrum, 22 controls); this paper uses the EEG of 72 (44 first-episode psychosis, 28 controls), and says that MEG was recorded for 53 participants while EEG was collected for 72, which is an account of the difference that Phalen 2020 does not give. Its group label is first-episode psychosis, as in participants.json line 10, where Phalen 2020 says schizophrenia-spectrum. (4) Data dropped: this paper leaves out the ten subjects of the second sample (README.md line 7, ids ending in A), giving 72 of the 82 subjects of participants.tsv. Its Table 1 matches participants.tsv without those ten exactly: 28 Control (16 M, 12 F, mean age 21.33), 44 Psychosis (30 M, 14 F, mean age 22.36), and race counts 46 White, 17 Black, 5 Asian, 3 Mixed, 1 Undisclosed, which the paper labels ethnicity although participants.tsv holds them in its race column. Preprocessing removes ICA components (eye and heart) and filters at 0.5-35 Hz but drops no segments or subjects that the paper reports. (5) Added by this paper: the sampling rate (1000 Hz), the linked-mastoid online reference, the two EOG channels and one ECG channel in the data, and that no individual structural MRI is in the dataset (it uses the MNI152 template). It also lists the phenotype files of the dataset, which it does not use in the analysis apart from Table 1. (6) Attribution: the paper calls the MEG study 'the MEG study by Salisbury et al.' and cites it as reference 5, which is Phalen et al.; the dataset's authors (dataset_description.json lines 9-11) are the authors it names for the datasets. What the dataset files say differently from this paper: none found beyond the race/ethnicity label noted in (4); the README (lines 4-5) agrees on 5 minutes, the Vectorview system and the 60-channel 10-10 cap, and like the paper gives no eye state. Parts of the study not in the dataset: none of the analysis is a task; the clinical assessments in the dataset's phenotype files get no task entry. Not stated in the paper: the instruction given, eye state, posture, whether a fixation mark was shown, whether drowsiness was checked, and what else happened in the session."
     }
   ]

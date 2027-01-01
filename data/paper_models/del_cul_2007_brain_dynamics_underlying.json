@@ -70,7 +70,7 @@
       "dataset_tasks": [],
       "summary": "A digit (1, 4, 6 or 9) flashes for 16 ms at one of four places around a fixation cross and is followed, after a delay of 16 to 100 ms, by a mask of four letters (M, M, E, E) around its place; on some trials only the mask appears. After a short wait the participant presses a key to say whether the digit was smaller or larger than 5, then moves a cursor along a bar from 'not seen' to 'maximal visibility' to say how well the digit was seen.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -80,7 +80,7 @@
             "quote": "Following each such stimulus, subjects performed two consecutive tasks: (1) forced-choice comparison of the target numeral with the numeral 5 and (2) evaluation of subjective target visibility using a continuous scale labelled ‘‘not seen’’ at left and ‘‘maximal visibility’’ at right."
           }
         ],
-        "reasoning": "The objective task applies an instructed rule (smaller or larger than 5) to the stimulus just shown, and its answer can be scored, so it is Respond under a rule. The visibility rating that follows on the same trial is an extra answer of this game, not a second game; the rating is in the list of answers as clarity_of_own_perception."
+        "reasoning": "The objective task applies an instructed rule (smaller or larger than 5) to the stimulus just shown, and its answer can be scored, so it is Respond based on rules. The visibility rating that follows on the same trial is an extra answer of this game, not a second game; the rating is in the list of answers as clarity_of_own_perception."
       },
       "rules": {
         "competitor": {
@@ -366,7 +366,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

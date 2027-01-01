@@ -504,7 +504,7 @@ def where_of(note: str, game_type: str) -> str:
     """Return the part of the recording a note gives for one game, or "".
 
     Only the form "<part> (<game_type>" is read, such as "session 1 is watch then answer
-    multiple-choice questions (study_then_test)"; the part runs back to the previous comma,
+    multiple-choice questions (study_then_be_tested)"; the part runs back to the previous comma,
     semicolon or sentence end, and is taken only when it names a session, run, block, part or
     phase.
 

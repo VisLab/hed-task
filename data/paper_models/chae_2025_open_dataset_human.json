@@ -183,7 +183,7 @@
       ],
       "summary": "A photograph of a food appears for 2 s beside a fixation cross. Then a question appears - Healthy?, Tasty? or Like to eat? - with the keys that mean yes and no on this trial, and the participant presses the left or right key as quickly as possible to answer yes or no for that food.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -203,7 +203,7 @@
             "quote": "For each participant, we split the trials according to the participants’ responses during the food categorisation task on healthiness and tastiness trials (Healthy versus Not-Healthy, Tasty versus Not-Tasty)."
           }
         ],
-        "reasoning": "The participant is told, on every trial, to say yes or no to a prompt about the food just shown: healthy, tasty, or one they would like to eat. The participant applies an instructed judgment to each stimulus, which is Respond under a rule. The answer is the participant's own opinion of the food and no answer is scored as correct, so the rule asks the participant to evaluate. The yes/no form is a two-way opinion and not a point on a scale, which fits the value evaluate only roughly (reported in the recoding note, provisional). The earlier choice, report_on_self, has been removed."
+        "reasoning": "The participant is told, on every trial, to say yes or no to a prompt about the food just shown: healthy, tasty, or one they would like to eat. The participant applies an instructed judgment to each stimulus, which is Respond based on rules. The answer is the participant's own opinion of the food and no answer is scored as correct, so the rule asks the participant to evaluate. The yes/no form is a two-way opinion and not a point on a scale, which fits the value evaluate only roughly (reported in the recoding note, provisional). The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -436,7 +436,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -858,7 +858,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task asks for a yes/no judgment of one's own view of a pictured item on an attribute named by a prompt that follows the item. Take Questionnaire is the nearest catalog task of the same game type; Affective Picture Viewing shows pictures but asks no judgment of them. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks evaluate; the relation is still new_task."
+        "note": "No catalog task asks for a yes/no judgment of one's own view of a pictured item on an attribute named by a prompt that follows the item. Take Questionnaire is the nearest catalog task of the same game type; Affective Picture Viewing shows pictures but asks no judgment of them. Recoded 2026-12-17 from report_on_self to respond_based_on_rules with rule_asks evaluate; the relation is still new_task."
       },
       "processes": [
         {
@@ -927,7 +927,7 @@
       "dataset_tasks": [],
       "summary": "The participant sees each of the 120 food images again and, with the mouse, marks on a continuous scale from Not at all to Very much how healthy the food is, how tasty it is, and how much they would like to eat it.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -942,7 +942,7 @@
             "quote": "Participants were asked to use a computer mouse to indicate their response on a continuous rating scale ranging from"
           }
         ],
-        "reasoning": "The participant is shown each of the 120 food images in turn, as stimuli, and rates how healthy, how tasty and how much they would like to eat the food. The images are trials of the experiment, not items of a set questionnaire, so the game is Respond under a rule and not Answer a questionnaire. The rating is the participant's opinion of the item, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17)."
+        "reasoning": "The participant is shown each of the 120 food images in turn, as stimuli, and rates how healthy, how tasty and how much they would like to eat the food. The images are trials of the experiment, not items of a set questionnaire, so the game is Respond based on rules and not Answer questionnaire. The rating is the participant's opinion of the item, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17)."
       },
       "rules": {
         "competitor": {
@@ -1286,7 +1286,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1559,7 +1559,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Ratings of pictures, not items of a questionnaire; Take Questionnaire is the nearest catalog task. The same form as the food pre-rating in the Chen 2022 paper model. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks evaluate; the relation is still new_task."
+        "note": "Ratings of pictures, not items of a questionnaire; Take Questionnaire is the nearest catalog task. The same form as the food pre-rating in the Chen 2022 paper model. Recoded 2026-12-17 from report_on_self to respond_based_on_rules with rule_asks evaluate; the relation is still new_task."
       },
       "processes": [
         {
@@ -1590,7 +1590,7 @@
       ],
       "summary": "Food photographs appear one at a time. At the start of each block an instruction says which foods are go (for example the participant's most healthy foods) and which are no-go (their least healthy foods); the participant presses a key as fast as possible for a go food and holds back for a no-go food, and sees Correct or Incorrect after each trial.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1811,7 +1811,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2225,7 +2225,7 @@
       ],
       "summary": "Two food photographs appear side by side and the participant presses the left or right key to choose the one they would prefer to eat; a screen then shows the food they chose. Every pair of 25 foods they had said they were willing to eat is shown once.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -2245,7 +2245,7 @@
             "quote": "followed by a feedback screen showing the food image that they had selected."
           }
         ],
-        "reasoning": "On every trial the participant is shown two foods and presses a key for the one they would prefer to eat. The pair on the screen is the stimulus and the instructed choice is applied to it on each trial, so the game is Respond under a rule. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for a payoff was rejected because nothing pays: the paper describes no food given or anything won, and the screen after the choice only shows the chosen food again. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for a payoff. The earlier choice, report_on_self, has been removed. The Chen 2022 paper model codes its food choice task the same way."
+        "reasoning": "On every trial the participant is shown two foods and presses a key for the one they would prefer to eat. The pair on the screen is the stimulus and the instructed choice is applied to it on each trial, so the game is Respond based on rules. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for payoff was rejected because nothing pays: the paper describes no food given or anything won, and the screen after the choice only shows the chosen food again. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for payoff. The earlier choice, report_on_self, has been removed. The Chen 2022 paper model codes its food choice task the same way."
       },
       "rules": {
         "competitor": {
@@ -2467,7 +2467,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2741,7 +2741,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task is a report of which of two things the participant prefers. Take Questionnaire is the nearest catalog task of the same game type; the choice tasks with described options (Delay Discounting, Effort-Based Decision Making) state what each option pays, which this task does not. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks evaluate; the relation is still new_task. Take Questionnaire, named above, is no longer of the same game type."
+        "note": "No catalog task is a report of which of two things the participant prefers. Take Questionnaire is the nearest catalog task of the same game type; the choice tasks with described options (Delay Discounting, Effort-Based Decision Making) state what each option pays, which this task does not. Recoded 2026-12-17 from report_on_self to respond_based_on_rules with rule_asks evaluate; the relation is still new_task. Take Questionnaire, named above, is no longer of the same game type."
       },
       "processes": [
         {

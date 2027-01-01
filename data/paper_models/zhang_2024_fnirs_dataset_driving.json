@@ -168,7 +168,7 @@
       ],
       "summary": "The participant sits in a driving simulator as a passenger and watches a simulated car drive itself along a three-lane road for about 13 minutes, without touching the controls. Now and then a vehicle ahead or alongside cuts in, cuts out or brakes, or a pedestrian crosses or stands at the roadside; the participant presses the keyboard on sensing danger, and also whenever an occasional sound is heard.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -188,7 +188,7 @@
             "quote": "Ego vehicle is one highly autonomous vehicle, and it is controlled by an algorithm in the VTD software."
           }
         ],
-        "reasoning": "Keep control does not apply: its definition needs a player who acts all the time to keep the vehicle on course, and here the car is driven by the simulator software and the participant does not operate anything. Experience passively was considered, since the measure of interest is the prefrontal reaction to risk defined from the scenario data; but its boundary excludes any judgment about what is presented while it runs, and the participant is told to press a key whenever they sense danger. That is an instructed rule applied to what is on the screen, so the main game is Respond under a rule, with the danger as the target. The key press on hearing a sound is a second, unrelated detection job, entered under combined_with."
+        "reasoning": "Keep control does not apply: its definition needs a player who acts all the time to keep the vehicle on course, and here the car is driven by the simulator software and the participant does not operate anything. Experience passively was considered, since the measure of interest is the prefrontal reaction to risk defined from the scenario data; but its boundary excludes any judgment about what is presented while it runs, and the participant is told to press a key whenever they sense danger. That is an instructed rule applied to what is on the screen, so the main game is Respond based on rules, with the danger as the target. The key press on hearing a sound is a second, unrelated detection job, entered under combined_with."
       },
       "rules": {
         "competitor": {
@@ -382,7 +382,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -625,7 +625,7 @@
       "material": "A computer-rendered drive (VTD software) on a three-lane road seen from a self-driving car, shown on a monitor, with cut-in, cut-out, emergency-braking and pedestrian scenarios; occasional sounds of an unstated kind.",
       "combined_with": [
         {
-          "game_type": "respond_to_rule",
+          "game_type": "respond_based_on_rules",
           "task": "",
           "how": "throughout",
           "note": "The participant also presses the keyboard on hearing a sound played at random times in each segment. The authors use the delay of these presses to judge whether the participant was attending. The number, kind and timing of the sounds are not stated."
@@ -899,7 +899,7 @@
         }
       ],
       "game_model_limits": "The rule answers describe only the key press on sensing danger. The second job, a key press whenever a sound is heard, is a combined game of the same game type, so the model does not say that it is a separate detection of sounds that have nothing to do with the drive, or how the two jobs are linked. That the drive is a rendered scene of about 13 minutes in which the participant touches no controls is only in the procedure and the settings.",
-      "notes": "Paper and dataset agree: the paper names the dataset by its OpenNeuro DOI (ds004973 v1.0.1), the titles and author lists match, and participants.tsv matches the paper on ages, sex and the seven participants' years of driving experience. Not stated in the paper: the wording of the instructions; the kind, number, loudness and timing of the sounds and the device that played them; whether the danger presses were analysed or released; when and how the danger rating was taken and on what scale; the order of the twelve segments for each participant and the number of testing days; whether the rests were recorded; any practice beyond the event-free first 1000 m; payment. The paper says each segment is 25 scenarios chosen from fourteen types, but Fig. 1 lists a fifteenth, an empty scenario with no events, which Table 2 does not have. Table 1 is the same for every participant, so 'randomly chosen' describes how the twelve fixed segments were built. Unsure: whether the main game is better read as Experience passively with a danger report; it is coded as Respond under a rule because the participant is told to press on sensing danger while the drive runs. Dataset differences: README.md line 9 says 20 of the 240 tasks were removed because they were not recorded correctly, which the paper does not mention; README.md line 13 cites version 1.0.0 where the paper cites 1.0.1 (CHANGES says 1.0.1 only added the citation); participants.json line 21 describes the subjective evaluation per VTD segment (4 most dangerous, * for lost data), but participants.tsv lines 2-21 give one non-integer value per participant (for example 2.83), presumably a mean over segments, which the paper does not describe."
+      "notes": "Paper and dataset agree: the paper names the dataset by its OpenNeuro DOI (ds004973 v1.0.1), the titles and author lists match, and participants.tsv matches the paper on ages, sex and the seven participants' years of driving experience. Not stated in the paper: the wording of the instructions; the kind, number, loudness and timing of the sounds and the device that played them; whether the danger presses were analysed or released; when and how the danger rating was taken and on what scale; the order of the twelve segments for each participant and the number of testing days; whether the rests were recorded; any practice beyond the event-free first 1000 m; payment. The paper says each segment is 25 scenarios chosen from fourteen types, but Fig. 1 lists a fifteenth, an empty scenario with no events, which Table 2 does not have. Table 1 is the same for every participant, so 'randomly chosen' describes how the twelve fixed segments were built. Unsure: whether the main game is better read as Experience passively with a danger report; it is coded as Respond based on rules because the participant is told to press on sensing danger while the drive runs. Dataset differences: README.md line 9 says 20 of the 240 tasks were removed because they were not recorded correctly, which the paper does not mention; README.md line 13 cites version 1.0.0 where the paper cites 1.0.1 (CHANGES says 1.0.1 only added the citation); participants.json line 21 describes the subjective evaluation per VTD segment (4 most dangerous, * for lost data), but participants.tsv lines 2-21 give one non-integer value per participant (for example 2.83), presumably a mean over segments, which the paper does not describe."
     }
   ]
 }

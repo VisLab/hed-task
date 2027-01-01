@@ -117,7 +117,7 @@
       ],
       "summary": "The patient holds a button in each hand and wears earphones. Every 4 s a short low tone sounds in the left or the right ear, and the patient presses the button on that side as fast as possible. On one trial in three a higher tone sounds in both ears shortly after, and the patient tries to stop the press.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -127,7 +127,7 @@
             "quote": "participants were instructed to respond with the button that indicated the side to which the tone was presented."
           }
         ],
-        "reasoning": "Each tone calls for the press on its side under an instructed rule, and the answer depends only on the tone just heard, which is Respond under a rule. The stop signal on a third of the trials is said by the rule response_demand."
+        "reasoning": "Each tone calls for the press on its side under an instructed rule, and the answer depends only on the tone just heard, which is Respond based on rules. The stop signal on a third of the trials is said by the rule response_demand."
       },
       "rules": {
         "competitor": {
@@ -352,7 +352,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -890,7 +890,7 @@
       ],
       "summary": "The same tones as the main task without any stop signals: a short tone sounds in the left or the right ear and the patient presses the button on that side as fast as possible.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -900,7 +900,7 @@
             "quote": "it was purely a two-alternative forced-choice reaction time task."
           }
         ],
-        "reasoning": "Each tone calls for the press on its side under an instructed rule, and the answer depends only on the tone just heard, which is Respond under a rule."
+        "reasoning": "Each tone calls for the press on its side under an instructed rule, and the answer depends only on the tone just heard, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -1078,7 +1078,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

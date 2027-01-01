@@ -173,7 +173,7 @@
       ],
       "summary": "A yellow bar appears at the left or right edge of the screen; then a pink ball appears in the centre. The participant imagines the left or the right hand opening and closing, and the ball moves sideways under the control of their EEG until it touches an edge or 6 s pass.",
       "game_type": {
-        "value": "imagine_action",
+        "value": "imagine_performing_action",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -193,7 +193,7 @@
             "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
           }
         ],
-        "reasoning": "The participant imagines a hand opening and closing and makes no movement; a decoder turns the EEG recorded meanwhile into the movement of a cursor. Imagining is not a motor action, so the game is Imagine performing an action, whatever the imagining moves on the screen; the control of Keep control is exercised by motor action. The cursor, which is shown all the time and ends each trial as a hit, a miss or a timeout, is recorded as the device brain_computer_interface, the phase closed_loop_use and continuous feedback. Respond under a rule was also considered, since each target calls for the instructed imagery, but no response is made: the imagery is held and adjusted for up to 6 s while the cursor is watched."
+        "reasoning": "The participant imagines a hand opening and closing and makes no movement; a decoder turns the EEG recorded meanwhile into the movement of a cursor. Imagining is not a motor action, so the game is Imagine performing action, whatever the imagining moves on the screen; the control of Keep control is exercised by motor action. The cursor, which is shown all the time and ends each trial as a hit, a miss or a timeout, is recorded as the device brain_computer_interface, the phase closed_loop_use and continuous feedback. Respond based on rules was also considered, since each target calls for the instructed imagery, but no response is made: the imagery is held and adjusted for up to 6 s while the cursor is watched."
       },
       "rules": {
         "imagined_action": {
@@ -253,7 +253,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -829,7 +829,7 @@
       ],
       "summary": "A yellow bar appears at the top or bottom edge of the screen; then a pink ball appears in the centre. The participant imagines both hands opening and closing to move the ball up, or rests and clears the mind to move it down, until it touches an edge or 6 s pass.",
       "game_type": {
-        "value": "imagine_action",
+        "value": "imagine_performing_action",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -849,7 +849,7 @@
             "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
           }
         ],
-        "reasoning": "The participant imagines a hand opening and closing and makes no movement; a decoder turns the EEG recorded meanwhile into the movement of a cursor. Imagining is not a motor action, so the game is Imagine performing an action, whatever the imagining moves on the screen; the control of Keep control is exercised by motor action. The cursor, which is shown all the time and ends each trial as a hit, a miss or a timeout, is recorded as the device brain_computer_interface, the phase closed_loop_use and continuous feedback. The down direction is reached by resting with a clear mind, which is the absence of imagery, as the rest blocks of other imagery tasks are. Respond under a rule was also considered, since each target calls for the instructed imagery, but no response is made: the imagery is held and adjusted for up to 6 s while the cursor is watched."
+        "reasoning": "The participant imagines a hand opening and closing and makes no movement; a decoder turns the EEG recorded meanwhile into the movement of a cursor. Imagining is not a motor action, so the game is Imagine performing action, whatever the imagining moves on the screen; the control of Keep control is exercised by motor action. The cursor, which is shown all the time and ends each trial as a hit, a miss or a timeout, is recorded as the device brain_computer_interface, the phase closed_loop_use and continuous feedback. The down direction is reached by resting with a clear mind, which is the absence of imagery, as the rest blocks of other imagery tasks are. Respond based on rules was also considered, since each target calls for the instructed imagery, but no response is made: the imagery is held and adjusted for up to 6 s while the cursor is watched."
       },
       "rules": {
         "imagined_action": {
@@ -909,7 +909,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1485,7 +1485,7 @@
       ],
       "summary": "A yellow bar appears at one of the four edges of the screen; then a pink ball appears in the centre. The participant uses the four instructed imageries (left hand, right hand, both hands, rest) to steer the ball in two dimensions until it touches an edge or 6 s pass.",
       "game_type": {
-        "value": "imagine_action",
+        "value": "imagine_performing_action",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1505,7 +1505,7 @@
             "quote": "The participants were then given up to 6 s to contact the target by moving the cursor in the correct direction by modulating their SMRs."
           }
         ],
-        "reasoning": "The participant imagines a hand opening and closing and makes no movement; a decoder turns the EEG recorded meanwhile into the movement of a cursor. Imagining is not a motor action, so the game is Imagine performing an action, whatever the imagining moves on the screen; the control of Keep control is exercised by motor action. The cursor, which is shown all the time and ends each trial as a hit, a miss or a timeout, is recorded as the device brain_computer_interface, the phase closed_loop_use and continuous feedback. The down direction is reached by resting with a clear mind, which is the absence of imagery, as the rest blocks of other imagery tasks are. Respond under a rule was also considered, since each target calls for the instructed imagery, but no response is made: the imagery is held and adjusted for up to 6 s while the cursor is watched."
+        "reasoning": "The participant imagines a hand opening and closing and makes no movement; a decoder turns the EEG recorded meanwhile into the movement of a cursor. Imagining is not a motor action, so the game is Imagine performing action, whatever the imagining moves on the screen; the control of Keep control is exercised by motor action. The cursor, which is shown all the time and ends each trial as a hit, a miss or a timeout, is recorded as the device brain_computer_interface, the phase closed_loop_use and continuous feedback. The down direction is reached by resting with a clear mind, which is the absence of imagery, as the rest blocks of other imagery tasks are. Respond based on rules was also considered, since each target calls for the instructed imagery, but no response is made: the imagery is held and adjusted for up to 6 s while the cursor is watched."
       },
       "rules": {
         "imagined_action": {
@@ -1565,7 +1565,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

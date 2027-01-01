@@ -178,7 +178,7 @@
       ],
       "summary": "A red rectangle appears to the left or the right of a fixation cross for 4 s, and the participant imagines grasping with all fingers of the hand on that side three times, at about one grasp per second, without moving.",
       "game_type": {
-        "value": "imagine_action",
+        "value": "imagine_performing_action",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -193,7 +193,7 @@
             "quote": "Upon cue onset, participants initiate the mental task, imagining grasping the corresponding hand three times at a self-paced rhythm of approximately 1 Hz."
           }
         ],
-        "reasoning": "On a cue the participant imagines a movement without making it, and the measure is the recording made meanwhile (ERD/ERS and classification of left against right). Nothing is produced and nothing is reported, which is Imagine performing an action."
+        "reasoning": "On a cue the participant imagines a movement without making it, and the measure is the recording made meanwhile (ERD/ERS and classification of left against right). Nothing is produced and nothing is reported, which is Imagine performing action."
       },
       "rules": {
         "imagined_action": {
@@ -253,7 +253,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -770,7 +770,7 @@
       ],
       "summary": "A red rectangle appears to the left or the right of a fixation cross for 4 s, and the participant grasps with all fingers of the hand on that side three times, at about one grasp per second.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -785,7 +785,7 @@
             "quote": "basic analyses of Event-Related Desynchronization/ Synchronization (ERD/ERS) for Motor Execution (ME) and Motor Imagery (MI) tasks are presented."
           }
         ],
-        "reasoning": "The participant really makes the cued hand movement, and the measure is the brain activity that goes with it (ERD/ERS, pupil size); the movement does not express a choice. That is Make a movement. It is not Imagine performing an action because the grasps are executed."
+        "reasoning": "The participant really makes the cued hand movement, and the measure is the brain activity that goes with it (ERD/ERS, pupil size); the movement does not express a choice. That is Make movement. It is not Imagine performing action because the grasps are executed."
       },
       "rules": {
         "movement": {
@@ -881,7 +881,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1366,7 +1366,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_rhythmic_movement",
         "hedvar_id": "",
-        "note": "The catalog has no task of cued, executed hand movements for decoding; Finger Tapping is the nearest Make a movement task. Here the whole hand grasps three times in a 4-s window, the hand is chosen by a visual cue on each trial, and the measure is ERD/ERS, not tapping rate or timing. The task is the executed twin of the Motor Imagery base form (hedtsk_motor_imagery), which lists 'the same movement really made' as a comparison condition."
+        "note": "The catalog has no task of cued, executed hand movements for decoding; Finger Tapping is the nearest Make movement task. Here the whole hand grasps three times in a 4-s window, the hand is chosen by a visual cue on each trial, and the measure is ERD/ERS, not tapping rate or timing. The task is the executed twin of the Motor Imagery base form (hedtsk_motor_imagery), which lists 'the same movement really made' as a comparison condition."
       },
       "processes": [
         {
@@ -1430,7 +1430,7 @@
       "dataset_tasks": [],
       "summary": "Four black-and-white checkerboards, one in each quadrant of the screen, flicker at 10, 11, 12 and 13 Hz. A red arrow shows which one to look at, and after a short black screen the participant fixates that checkerboard for 4.5 s.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1445,7 +1445,7 @@
             "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
           }
         ],
-        "reasoning": "On each trial an arrow says where to look and the participant applies the instructed rule (fixate the checkerboard the arrow points to); the response is a shift of gaze, as in the catalog's Anti-Saccade Task, which is also Respond under a rule. The arrow calls for a response, so Hold a state does not fit. The same reading was used for the SSVEP task of Lee et al. (2019). Experience passively with attention to one of several sources is also defensible: four checkerboards flicker at once, the participant is told to look at one, and this paper reports no decoding accuracy for the task."
+        "reasoning": "On each trial an arrow says where to look and the participant applies the instructed rule (fixate the checkerboard the arrow points to); the response is a shift of gaze, as in the catalog's Anti-Saccade Task, which is also Respond based on rules. The arrow calls for a response, so Hold state does not fit. The same reading was used for the SSVEP task of Lee et al. (2019). Experience passively with attention to one of several sources is also defensible: four checkerboards flicker at once, the participant is told to look at one, and this paper reports no decoding accuracy for the task."
       },
       "rules": {
         "competitor": {
@@ -1692,7 +1692,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2175,7 +2175,7 @@
       ],
       "summary": "A matrix of 36 gray letters, digits and a hyphen is on the screen. For each letter of a word, a green ellipse marks the target letter for 1 s; then groups of six symbols turn white in turn, and the participant silently counts the three times the target letter lights up.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -2190,7 +2190,7 @@
             "quote": "In the conventional visual oddball paradigm, the identification of the P3b component is used to deduce the intended stimulus."
           }
         ],
-        "reasoning": "Each flash of a group of symbols is a stimulus to which the participant applies the instructed rule: does it include the target letter, and if so count it. The answer depends only on the flash and the rule. The target letter is decoded from the response to each flash and scored against the true target, so Experience passively does not fit; nothing is imagined, so Imagine performing an action does not either. The same reading was used for the ERP speller of Lee et al. (2019)."
+        "reasoning": "Each flash of a group of symbols is a stimulus to which the participant applies the instructed rule: does it include the target letter, and if so count it. The answer depends only on the flash and the rule. The target letter is decoded from the response to each flash and scored against the true target, so Experience passively does not fit; nothing is imagined, so Imagine performing action does not either. The same reading was used for the ERP speller of Lee et al. (2019)."
       },
       "rules": {
         "competitor": {
@@ -2416,7 +2416,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

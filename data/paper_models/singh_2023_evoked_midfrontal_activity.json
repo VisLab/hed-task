@@ -208,7 +208,7 @@
       ],
       "summary": "A colored shape appears on the left or the right of the screen. The participant presses a left key for yellow or red and a right key for cyan or blue, so the side of the shape matches the response hand on half of the trials and not on the other half.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -218,7 +218,7 @@
             "quote": "participants were instructed to press a left key when the stimulus was yellow or red, and a right key when it was cyan or blue."
           }
         ],
-        "reasoning": "Each stimulus is answered by an instructed color-to-key rule, which is Respond under a rule."
+        "reasoning": "Each stimulus is answered by an instructed color-to-key rule, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -420,7 +420,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -821,7 +821,7 @@
       ],
       "summary": "On each trial a tone (with a visual cue) comes shortly before a white arrow, and the participant presses 'q' for a left arrow or 'p' for a right arrow as quickly as possible. On 10% of trials the tone is replaced by a new, unexpected sound, and on another 10% the visual cue is unexpected; these rare events are to be ignored.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -831,7 +831,7 @@
             "quote": "A white arrow appeared in the centre of a black screen, and the participant was required to press the key that corresponded with the direction of the arrow (‘q’ for left arrow, ‘p’ for right arrow) as quickly as possible."
           }
         ],
-        "reasoning": "Each arrow is answered by an instructed direction-to-key rule; the rare sounds call for no response of their own. This is Respond under a rule."
+        "reasoning": "Each arrow is answered by an instructed direction-to-key rule; the rare sounds call for no response of their own. This is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -1059,7 +1059,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1485,7 +1485,7 @@
       ],
       "summary": "A text instruction is shown for 1 s, then a solid box appears in the centre of the screen and stays on. The participant presses the space bar when they judge that the target interval (7 s on long trials; 3 s on short trials per the dataset README) has passed since the box appeared.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1500,7 +1500,7 @@
             "quote": "estimated the duration of an interval after reading instructions were displayed as text at the centre of a video screen."
           }
         ],
-        "reasoning": "The box appears and the participant applies an instructed rule - press when the target interval has elapsed - with one response per trial, so Respond under a rule. The answer is a duration given by producing it, which rule_asks estimate covers (MODEL.md:18, provisional, 2026-12-21: producing an interval is respond_to_rule with estimate, as judging one is). The interval to produce is held from earlier trials (reference held_in_mind)."
+        "reasoning": "The box appears and the participant applies an instructed rule - press when the target interval has elapsed - with one response per trial, so Respond based on rules. The answer is a duration given by producing it, which rule_asks estimate covers (MODEL.md:18, provisional, 2026-12-21: producing an interval is respond_based_on_rules with estimate, as judging one is). The interval to produce is held from earlier trials (reference held_in_mind)."
       },
       "rules": {
         "competitor": {
@@ -1726,7 +1726,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2174,7 +2174,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Producing an interval is coded respond_to_rule with rule_asks estimate (MODEL.md:18, provisional, 2026-12-21); the proposed game type produce_an_interval and rule_asks value produce_interval are withdrawn. The text cue that says which interval to time is given as rule_cue, fit nearest (proposed parameter_cue).",
+      "game_model_limits": "Producing an interval is coded respond_based_on_rules with rule_asks estimate (MODEL.md:18, provisional, 2026-12-21); the proposed game type produce_an_interval and rule_asks value produce_interval are withdrawn. The text cue that says which interval to time is given as rule_cue, fit nearest (proposed parameter_cue).",
       "notes": "The paper states only the 7-s interval and that short and long intervals were intermixed; the 3-s short interval, the cue texts Short interval and Long interval, the instruction not to count, the distractor vowels, and that durations were never told are from the dataset README (on004579 README.md:5-13), and a feedback event from the events sidecar (task-IntervalTiming_events.json, level feedback). What the feedback showed is not stated. The paper says the box stayed on for at least 14 s on 7-s trials; the README (README.md:10-11) says 14 s for 7-s and 6 s for 3-s intervals. The dataset README (README.md:3) says 139 subjects, 94 with PD and 45 controls; the paper reports 41 controls and 92 patients completing the task. Practice and payment are not stated. Timing: stimulus duration 1 s (instruction text); stimulus duration at least 14 for 7-s intervals (6 for 3-s intervals per the dataset README) s (box)."
     },
     {
@@ -2199,7 +2199,7 @@
             "quote": "Resting-state EEG was collected from patients sitting in a quiet room with their eyes open for two minutes."
           }
         ],
-        "reasoning": "Sitting at rest with eyes open, nothing presented and nothing to respond to, is Hold a state. The source is the dataset README only."
+        "reasoning": "Sitting at rest with eyes open, nothing presented and nothing to respond to, is Hold state. The source is the dataset README only."
       },
       "rules": {
         "temporal_structure": {
@@ -2241,7 +2241,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

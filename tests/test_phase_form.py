@@ -226,7 +226,7 @@ class TestTaskFiles(PhaseFormTestCase):
     def test_continuous_recognition_is_a_stream_answered_item_by_item_and_not_a_study_form(self):
         # each item of one stream is judged against the earlier items, as in N-Back (provisional, 2026-12-31)
         task_file = self.by_id["hedtsk_continuous_recognition"]
-        self.assertEqual(task_file["base_form"]["game"], "respond_to_rule")
+        self.assertEqual(task_file["base_form"]["game"], "respond_based_on_rules")
         self.assertEqual([p["phase"] for p in task_file["base_form"]["phases"]], ["perform_game"])
         self.assertEqual(set(phase_form.base_fit(task_file).values()), {"exactly"})
         for form in task_file["variations"]:

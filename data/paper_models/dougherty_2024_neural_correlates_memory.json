@@ -161,7 +161,7 @@
       ],
       "summary": "Riding a bicycle through a virtual town with a game controller, the participant goes to each of the 17 businesses in turn as on-screen instructions name them. Nothing is delivered and nothing is to be remembered; an arrow on the street shows the way if the participant takes longer than 12 s.",
       "game_type": {
-        "value": "navigate",
+        "value": "find_way",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -213,7 +213,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -480,7 +480,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The navigate tasks of the catalog are the virtual radial arm maze and the virtual Morris water maze; going to named landmarks in a town follows neither procedure."
+        "note": "The find_way tasks of the catalog are the virtual radial arm maze and the virtual Morris water maze; going to named landmarks in a town follows neither procedure."
       },
       "processes": [
         {
@@ -526,7 +526,7 @@
       ],
       "summary": "The participant rides a bicycle through a virtual town to a series of named businesses. On reaching each of the first 15, a word naming the item delivered there is shown and spoken. At the 16th business the screen goes black, a beep sounds, and the participant has 90 s to say aloud as many of the day's 15 items as possible, in any order.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -752,7 +752,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1024,7 +1024,7 @@
       "material": "Concrete words naming items, each semantically related to the business it is delivered to and unrelated to the other items of the day, never repeated within a session; a virtual town of 17 businesses whose layout is fixed for each participant across sessions.",
       "combined_with": [
         {
-          "game_type": "navigate",
+          "game_type": "find_way",
           "task": "",
           "how": "inserted",
           "note": "Before each item and before the recall, the participant rides to the next named business; an arrow shows the way after 12 s. The next business is never visible from the current one. Navigation efficiency (excess path length) is a reported measure."
@@ -1371,7 +1371,7 @@
       ],
       "summary": "Each business of the day is shown on screen for 6 s, one at a time in random order, and the participant tries to say aloud the item delivered there.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1591,7 +1591,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1957,7 +1957,7 @@
       ],
       "summary": "The participant is asked to recall the items from the previous five delivery days and has 2 minutes to say aloud as many as possible, in any order.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -2177,7 +2177,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

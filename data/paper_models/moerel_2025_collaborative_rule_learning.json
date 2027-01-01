@@ -137,7 +137,7 @@
             "quote": "This means that the stimulus sorting rules were indeed arbitrary, in that different pairs of individuals derived different sets of rules during the communication phase."
           }
         ],
-        "reasoning": "The two partners settle one grouping of the 16 images between them, talking and moving the images on one shared display, and both must approve it: one result, settled in the exchange, so Decide together. No player has an outcome of their own - nothing is paid and the grouping belongs to the pair - so it is not Play an economic game. Nothing is fixed beforehand that the partner only times, so it is not Make a movement. Solve a puzzle needs an answer that has to be worked out, but any two of the four dimensions give a valid grouping, so there is nothing to solve beyond choosing."
+        "reasoning": "The two partners settle one grouping of the 16 images between them, talking and moving the images on one shared display, and both must approve it: one result, settled in the exchange, so Decide together. No player has an outcome of their own - nothing is paid and the grouping belongs to the pair - so it is not Play economic game. Nothing is fixed beforehand that the partner only times, so it is not Make movement. Solve puzzle needs an answer that has to be worked out, but any two of the four dimensions give a valid grouping, so there is nothing to solve beyond choosing."
       },
       "rules": {
         "exchange": {
@@ -318,7 +318,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -681,7 +681,7 @@
       ],
       "summary": "An image flashes for 100 ms, then the screen is blank for 900 ms while each partner decides which of the four agreed groups it belongs to. A screen then shows which of four keys stands for which group (the mapping changes every trial) and each partner presses a key within 1 s. The fixation mark turns green if both were right, orange if one was, and red if neither was.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -696,7 +696,7 @@
             "quote": "Both participants in the pair were asked to respond. Participants used 4 buttons on a QWERTY keyboard to respond, marked with white dots."
           }
         ],
-        "reasoning": "Each partner applies the grouping rule to the image in front of them and responds; the answer depends only on the image and the rule. The partner does not change which answer is correct and nothing is paid, so it is not Play an economic game; the cooperation is recorded in the social_aspect facet and the joint feedback."
+        "reasoning": "Each partner applies the grouping rule to the image in front of them and responds; the answer depends only on the image and the rule. The partner does not change which answer is correct and nothing is paid, so it is not Play economic game; the cooperation is recorded in the social_aspect facet and the joint feedback."
       },
       "rules": {
         "competitor": {
@@ -939,7 +939,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1491,7 +1491,7 @@
       ],
       "summary": "The 16 images flash one after another at two per second. Each partner silently counts how many times an image is shown twice in a row, and reports the count at the end of each stream. The groups agreed on in the main task do not matter here.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1723,7 +1723,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

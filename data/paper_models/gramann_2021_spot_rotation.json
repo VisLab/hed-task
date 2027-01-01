@@ -143,7 +143,7 @@
       ],
       "summary": "In a virtual world with only a green and black floor, the participant faces a red pole and presses a button. A red sphere appears and moves around them; they turn to keep it in the middle of their view. When it stops and turns blue, they turn back to the direction they started from and press the button.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -158,7 +158,7 @@
             "quote": "they confirmed their heading with a button press and the red pole reappeared for reorientation"
           }
         ],
-        "reasoning": "A heading is taken in, held over the turn, and reproduced. Not navigate: there is no movement through space, only a turn on the spot, and the measure is the end heading, not the path. Not produce_movement: the turn is scored only as the expression of the remembered heading."
+        "reasoning": "A heading is taken in, held over the turn, and reproduced. Not find_way: there is no movement through space, only a turn on the spot, and the measure is the end heading, not the path. Not make_movement: the turn is scored only as the expression of the remembered heading."
       },
       "rules": {
         "cycles": {
@@ -374,7 +374,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -636,7 +636,7 @@
       "material": "A sparse virtual world with an endless green and black floor; a red pole marks the start, and a red sphere at eye level 30 m away moves around the participant and turns blue when it stops.",
       "combined_with": [
         {
-          "game_type": "respond_to_rule",
+          "game_type": "respond_based_on_rules",
           "task": "",
           "how": "inserted",
           "note": "The outward turn: keep the moving sphere in the centre of the view (continuous tracking), inside each trial between taking in the heading and reproducing it. It is not scored as a task of its own in what was read."
@@ -855,7 +855,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The nearest catalog entry is the variant 'Path Integration Tasks' (hedvar_virtual_morris_water_maze__path_integration_tasks) of hedtsk_virtual_morris_water_maze: 'return to or point to the start using self-motion alone'. This task returns to a start heading, not a start place, with the landmark taken away (the floor is turned at random), but it has no path and no goal location, and its parent is a navigate task. hedtsk_mental_rotation is not a match: nothing is rotated in the mind."
+        "note": "The nearest catalog entry is the variant 'Path Integration Tasks' (hedvar_virtual_morris_water_maze__path_integration_tasks) of hedtsk_virtual_morris_water_maze: 'return to or point to the start using self-motion alone'. This task returns to a start heading, not a start place, with the landmark taken away (the floor is turned at random), but it has no path and no goal location, and its parent is a find_way task. hedtsk_mental_rotation is not a match: nothing is rotated in the mind."
       },
       "processes": [
         {
@@ -947,7 +947,7 @@
         }
       ],
       "game_model_limits": "What is kept in mind is the direction the participant faces at the start, which is not an item, and the model has no value for it (a proposed value, heading). The participant answers by turning back to that direction, scored by its angular error, not by recalling an item (a proposed value, reproduction). Following the moving sphere is not an unrelated job, because the turn it causes is what must be undone, and the model has no value for it either (a proposed value, self_motion).",
-      "notes": "The two conditions are one task with different senses and devices. physR: visual and vestibular (plus proprioception), head-mounted display, whole-body turning, task halts and a yellow sphere guides the participant back if they leave the centre. joyR: visual only, joystick and a 40-inch TV monitor at 1.5 m, standing and told to move as little as possible. The facet lists hold the union; vestibular and immersive_display belong to physR, joystick and computer_screen to joyR; motion capture is worn in both. The game type is a judgment: the task fits study_then_test's boundary (a heading kept and tested seconds later), but four rule answers are nearest values (studied_material, test_form, interval_filler, and study_job only loosely), so a dedicated spatial-updating or path-integration game type may be the better fix. The authors frame the task as heading computation and translating between reference frames ('computing heading direction and translating between distinct spatial reference frames', Abstract); the process list has no heading, spatial updating or path integration process. Not stated in the paper: feedback on accuracy, the wording of the instructions, any emphasis on speed or accuracy, the device used for the button press, the duration of each turn, the session length. The sphere moving clockwise or anticlockwise is stated in the Methods ('The sphere moved either clockwise or anticlockwise around the participant'), and direction is a factor of the heading-error ANOVA."
+      "notes": "The two conditions are one task with different senses and devices. physR: visual and vestibular (plus proprioception), head-mounted display, whole-body turning, task halts and a yellow sphere guides the participant back if they leave the centre. joyR: visual only, joystick and a 40-inch TV monitor at 1.5 m, standing and told to move as little as possible. The facet lists hold the union; vestibular and immersive_display belong to physR, joystick and computer_screen to joyR; motion capture is worn in both. The game type is a judgment: the task fits study_then_be_tested's boundary (a heading kept and tested seconds later), but four rule answers are nearest values (studied_material, test_form, interval_filler, and study_job only loosely), so a dedicated spatial-updating or path-integration game type may be the better fix. The authors frame the task as heading computation and translating between reference frames ('computing heading direction and translating between distinct spatial reference frames', Abstract); the process list has no heading, spatial updating or path integration process. Not stated in the paper: feedback on accuracy, the wording of the instructions, any emphasis on speed or accuracy, the device used for the button press, the duration of each turn, the session length. The sphere moving clockwise or anticlockwise is stated in the Methods ('The sphere moved either clockwise or anticlockwise around the participant'), and direction is a factor of the heading-error ANOVA."
     }
   ]
 }

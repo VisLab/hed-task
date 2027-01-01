@@ -14,7 +14,7 @@
         "first_pass": [
           {
             "does": "In one block before and one after the main task, receives a painful laser stimulus that is repeated after one second on half of the trials, and reports on each trial whether one or two stimuli came.",
-            "game_type": "respond_to_rule",
+            "game_type": "respond_based_on_rules",
             "author_task_names": [
               "detection"
             ],
@@ -138,7 +138,7 @@
       "dataset_tasks": [],
       "summary": "Two brief laser heat pulses of the same temperature are applied to the back of the left hand, one second apart. The participant then gives one rating, the average of the two, on a line that runs from no percept through pain threshold to unbearable pain. The temperature first climbs from trial to trial and then varies in shuffled order; the ratings set the temperature used afterwards.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -354,7 +354,7 @@
           "evidence": [],
           "reasoning": "The temperatures follow the calibration procedure; no rating brings on or avoids a stimulus."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "aversive"
           ],
@@ -1056,7 +1056,7 @@
           ],
           "reasoning": "The schedule of the stimuli is set by the design; the participant can neither bring them on nor avoid them."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "aversive"
           ],
@@ -1667,7 +1667,7 @@
           "part": "rule",
           "name": "advance_information",
           "proposed": "event_probability_told",
-          "description": "Experience passively has no rule for what the player is told beforehand about what will come. The value: the player is told how likely an event is in the block about to start. Respond under a rule has the related cue value demand_probability_cue, which is about having to respond; the candidate cand_experience_passively__instruction__contingency_told is about a told link between a cue and an event. A tone run announced as mostly repeated or mostly changing would also fall here.",
+          "description": "Experience passively has no rule for what the player is told beforehand about what will come. The value: the player is told how likely an event is in the block about to start. Respond based on rules has the related cue value demand_probability_cue, which is about having to respond; the candidate cand_experience_passively__instruction__contingency_told is about a told link between a cue and an event. A tone run announced as mostly repeated or mostly changing would also fall here.",
           "evidence": [
             {
               "source": "paper",
@@ -1698,7 +1698,7 @@
       ],
       "summary": "A painful laser heat pulse is applied to the back of the left hand and, on half of the trials, is repeated one second later. Shortly after the trial the participant says within two seconds whether they felt one stimulus or two.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1915,7 +1915,7 @@
           "evidence": [],
           "reasoning": "The stimuli follow the schedule of the task; no answer brings on or avoids a stimulus."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "aversive"
           ],

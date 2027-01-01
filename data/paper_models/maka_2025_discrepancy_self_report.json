@@ -190,7 +190,7 @@
             "quote": "Before completing the main tasks, participants were informed about how to use cognitive reappraisal strategies and were trained to generate reinterpretations of unpleasant stimuli to reduce their emotional responses"
           }
         ],
-        "reasoning": "On REAPPRAISE trials the participant is told to reinterpret the negative picture so that it feels less bad; on WATCH trials, which include every neutral picture and half of the negative ones, the participant only looks. The participant is told to change a state of their own, a feeling, by a named method, and trials with only looking are mixed in for comparison, so the game is Regulate your own state (provisional ruling of 2026-12-17). The earlier choice, experience_passively with the instruction regulate, has been removed. The ratings of arousal and valence after each picture are extra answers and do not change the game."
+        "reasoning": "On REAPPRAISE trials the participant is told to reinterpret the negative picture so that it feels less bad; on WATCH trials, which include every neutral picture and half of the negative ones, the participant only looks. The participant is told to change a state of their own, a feeling, by a named method, and trials with only looking are mixed in for comparison, so the game is Regulate own state (provisional ruling of 2026-12-17). The earlier choice, experience_passively with the instruction regulate, has been removed. The ratings of arousal and valence after each picture are extra answers and do not change the game."
       },
       "rules": {
         "direction": {
@@ -400,7 +400,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

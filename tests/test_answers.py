@@ -20,10 +20,10 @@ from generators.utils import load_json  # noqa: E402
 
 DATA_DIR = ROOT / "data"
 PASSIVE = "hedtsk_affective_picture_viewing"  # experience_passively, asks for no answer
-FLANKER = "hedtsk_eriksen_flanker"  # respond_to_rule
+FLANKER = "hedtsk_eriksen_flanker"  # respond_based_on_rules
 INTEROCEPTIVE = "hedtsk_interoceptive_detection"
 METAMEMORY = "hedtsk_metamemory_judgment"
-TOWER = "hedtsk_tower"  # solve_problem
+TOWER = "hedtsk_tower"  # solve_puzzle
 
 
 def catalog_answer(label="game_answer", form="categories", when="answer_each_item", told="told_in_advance", **more):
@@ -290,7 +290,7 @@ class TestPaperChecker(PaperTestCase):
                 entry["not_in_vocabulary"] = [row]
                 self.assert_problem(model, "schema, at tasks/0/not_in_vocabulary/0")
                 problems = []
-                paper_models._check_gap_row(self.vocab, "respond_to_rule", row, "the task", problems, [])
+                paper_models._check_gap_row(self.vocab, "respond_based_on_rules", row, "the task", problems, [])
                 self.assertEqual(len(problems), 1, problems)
 
     def test_a_gap_name_the_vocabulary_lacks_is_a_note(self):
@@ -362,15 +362,15 @@ class TestPaperChecker(PaperTestCase):
 class TestGameKey(PaperTestCase):
     """Extra answers are part of the game; the game's own answers are not."""
 
-    def game(self, answers, game_type="respond_to_rule", rules=None):
+    def game(self, answers, game_type="respond_based_on_rules", rules=None):
         return paper_models.game_of(self.vocab, game_type, rules or {}, [], [], answers)
 
     def test_an_extra_answer_is_in_the_key_and_a_game_answer_is_not(self):
         extra = catalog_answer("confidence_in_own_answer", "continuous")
         key = paper_models.game_key(self.vocab, self.game([catalog_answer(), extra]))
-        self.assertEqual(key, "respond_to_rule & confidence_in_own_answer(answer_each_item)")
+        self.assertEqual(key, "respond_based_on_rules & confidence_in_own_answer(answer_each_item)")
         for answers in (None, [], [catalog_answer()], [catalog_answer(), catalog_answer(form="number")]):
-            self.assertEqual(paper_models.game_key(self.vocab, self.game(answers)), "respond_to_rule")
+            self.assertEqual(paper_models.game_key(self.vocab, self.game(answers)), "respond_based_on_rules")
 
     def test_a_base_form_with_no_list_is_not_compared_on_extra_answers(self):
         extra = catalog_answer("confidence_in_own_answer", "continuous")

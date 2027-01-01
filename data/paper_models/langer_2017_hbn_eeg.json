@@ -330,7 +330,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -682,7 +682,7 @@
         "Eye tracking (infrared video, 120 Hz; eye position and pupil size)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The game type Hold a state has no rule answers, so the model does not say that eyes open and eyes closed alternate on a spoken request, in short blocks of 20 s and 40 s, five times over; that is only in the procedure and the settings.",
+      "game_model_limits": "The game type Hold state has no rule answers, so the model does not say that eyes open and eyes closed alternate on a spoken request, in short blocks of 20 s and 40 s, five times over; that is only in the procedure and the settings.",
       "notes": "The paper's Table 1 gives the aim as 'Measures endogenous brain activity during rest.' Not stated: whether gaze was required during eyes open beyond the instruction."
     },
     {
@@ -767,7 +767,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1252,7 +1252,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1590,7 +1590,7 @@
       "dataset_tasks": [],
       "summary": "Two striped patterns, one tilted left and one tilted right, are laid over each other in a ring around a central dot and flicker continuously. Every few seconds one of them slowly gets stronger while the other fades; the participant clicks the left button when the left-tilted one gets stronger and the right button for the right-tilted one. A smiley or sad face follows each change, and a voice warns after three misses in a row.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1600,7 +1600,7 @@
             "quote": "Fixate on the central dot. Press the LEFT button with LEFT hand when the LEFT-tilted pattern gets stronger."
           }
         ],
-        "reasoning": "Each change of contrast calls for the button on the side of the pattern that got stronger, under an instructed rule, and the answer depends only on what the display is doing now, which is Respond under a rule. That the display runs without a break is said by the rule stream."
+        "reasoning": "Each change of contrast calls for the button on the side of the pattern that got stronger, under an instructed rule, and the answer depends only on what the display is doing now, which is Respond based on rules. That the display runs without a break is said by the rule stream."
       },
       "rules": {
         "competitor": {
@@ -1821,7 +1821,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2307,7 +2307,7 @@
       "dataset_tasks": [],
       "summary": "Circles at eight places around a central dot (six places for children aged 8 or under) flash one at a time in a sequence. After each showing the participant clicks the places in the same order with the mouse. The same sequence is shown and reproduced five times, with no feedback.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -2526,7 +2526,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2992,7 +2992,7 @@
       "dataset_tasks": [],
       "summary": "Each row on the screen has two target symbols and five search symbols. For each row the participant decides whether either target appears among the search symbols and clicks a yes or no box with the mouse, doing as many rows as possible in two minutes.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -3002,7 +3002,7 @@
             "quote": "The task is to figure out if either one of the two first symbols are presented again in the same line."
           }
         ],
-        "reasoning": "For each row the participant says whether a target symbol is among the search symbols, under an instructed rule, and the answer depends only on the row in front of them, which is Respond under a rule."
+        "reasoning": "For each row the participant says whether a target symbol is among the search symbols, under an instructed rule, and the answer depends only on the row in front of them, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -3207,7 +3207,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

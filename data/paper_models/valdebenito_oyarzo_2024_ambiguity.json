@@ -342,7 +342,7 @@
           ],
           "reasoning": "Which option is rewarded is decided by chance; the choice decides whether the player has it."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],

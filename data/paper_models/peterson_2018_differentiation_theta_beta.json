@@ -144,7 +144,7 @@
             "quote": "The visual perturbation does not physically alter each subject’s movement, instead relying on the disruption of visual input to require a balance response."
           }
         ],
-        "reasoning": "The participant keeps the body upright on a narrow beam, standing or walking, for ten minutes at a time while pulls at the waist or rotations of the view come at times they cannot predict. There are no trials apart from the perturbations and no set movement to carry out; what the body must do comes from how balance stands at that moment. That is Keep control, not Make a movement."
+        "reasoning": "The participant keeps the body upright on a narrow beam, standing or walking, for ten minutes at a time while pulls at the waist or rotations of the view come at times they cannot predict. There are no trials apart from the perturbations and no set movement to carry out; what the body must do comes from how balance stands at that moment. That is Keep control, not Make movement."
       },
       "rules": {
         "controlled_thing": {
@@ -235,7 +235,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -767,7 +767,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no balance or posture task. The Make a movement tasks (hedtsk_rhythmic_movement, hedtsk_visuomotor_adaptation, hedtsk_motor_sequence_learning) are hand movements to a pattern or a target; none is whole-body balance against perturbations. Proposed new task: perturbed balance (beam walking or standing with physical or sensory perturbations)."
+        "note": "The catalog has no balance or posture task. The Make movement tasks (hedtsk_rhythmic_movement, hedtsk_visuomotor_adaptation, hedtsk_motor_sequence_learning) are hand movements to a pattern or a target; none is whole-body balance against perturbations. Proposed new task: perturbed balance (beam walking or standing with physical or sensory perturbations)."
       },
       "processes": [
         {
@@ -848,7 +848,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "One entry covers four conditions: standing or walking heel-to-toe on the beam, with either a tilt of the view in the headset or a pull at the waist, and the model does not say which condition has which. The rule answers say that the body is controlled and that disturbances come, but not that the disturbances are of the view in two trials and of the body in the other two, or that they come on average every 4 s.",
-      "notes": "No stimulus type or device names a force that moves the body or a harness pull; the modality proprioceptive and the device stationary_movement_device, both added on 2026-12-07, cover the felt pull and the treadmill. Modeled as one task entry, with standing and walking as levels of a manipulation, because the paper treats the four trials as one 2 x 2 design with the same instructions; they could be split into two entries if standing and walking are to be compared as separate tasks. Not stated in the paper: the interval between perturbations (on average one every 4 s), whether the timing was predictable, whether arms were crossed while standing, the order of standing and walking, when the baseline walk was recorded, rest between trials, practice, the instruction wording beyond posture and gaze, what happened on a step off the beam, and payment. Whether the headset was worn during the pull trials is not stated directly; the Discussion contrasts the headset with unaltered viewing during the pulls, which suggests it was not. The dataset README agrees with the paper on the task and adds only the channel counts. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was produce_movement as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed. Timing: stimulus duration 0.5 s (visual rotation); 1 (pull: the motor rotates back after 1 s)."
+      "notes": "No stimulus type or device names a force that moves the body or a harness pull; the modality proprioceptive and the device stationary_movement_device, both added on 2026-12-07, cover the felt pull and the treadmill. Modeled as one task entry, with standing and walking as levels of a manipulation, because the paper treats the four trials as one 2 x 2 design with the same instructions; they could be split into two entries if standing and walking are to be compared as separate tasks. Not stated in the paper: the interval between perturbations (on average one every 4 s), whether the timing was predictable, whether arms were crossed while standing, the order of standing and walking, when the baseline walk was recorded, rest between trials, practice, the instruction wording beyond posture and gaze, what happened on a step off the beam, and payment. Whether the headset was worn during the pull trials is not stated directly; the Discussion contrasts the headset with unaltered viewing during the pulls, which suggests it was not. The dataset README agrees with the paper on the task and adds only the channel counts. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was make_movement as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed. Timing: stimulus duration 0.5 s (visual rotation); 1 (pull: the motor rotates back after 1 s)."
     }
   ]
 }

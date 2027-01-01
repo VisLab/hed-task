@@ -114,7 +114,7 @@
       ],
       "summary": "A row of five black arrowheads appears briefly over a white fixation point; the outer four point the same way as the central one or the opposite way. The participant presses the left-hand or right-hand button for the direction of the central arrowhead, and after each block of 40 trials a message asks for more speed or more accuracy.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -129,7 +129,7 @@
             "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
           }
         ],
-        "reasoning": "Each array is answered on its own by an instructed mapping from the direction of the central arrowhead to the hand, and the answer depends only on the array just shown, which is Respond under a rule."
+        "reasoning": "Each array is answered on its own by an instructed mapping from the direction of the central arrowhead to the hand, and the answer depends only on the array just shown, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -356,7 +356,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

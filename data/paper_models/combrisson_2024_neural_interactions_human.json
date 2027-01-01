@@ -320,7 +320,7 @@
           ],
           "reasoning": "The outcome follows from which cue is chosen, with the cue's probability."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],

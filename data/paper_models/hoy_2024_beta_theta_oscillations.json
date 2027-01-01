@@ -370,7 +370,7 @@
           ],
           "reasoning": "What is won and what must be squeezed follow from the offers the participant accepts. Whether points in the collection trials are lost if the required force is not reached is not stated."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "points",
             "effort_cost"
@@ -699,7 +699,7 @@
       "material": "A picture of an apple tree whose number of apples (1 to 13) gives the points on offer and whose yellow mark on the trunk gives the grip force required (16 to 80% of maximum), followed by a display of which arrow key is accept.",
       "combined_with": [
         {
-          "game_type": "produce_movement",
+          "game_type": "make_movement",
           "task": "",
           "how": "chained",
           "note": "The grip squeezes of a random draw of the offers are carried out at the end of the session in point-collection trials, not after each choice. chained is the nearest form; see not_in_vocabulary."

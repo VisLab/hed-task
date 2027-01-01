@@ -509,8 +509,11 @@ details.phase-stored summary {
 }
 
 /* A name of the vocabulary in the cell that carries its anchor is not broken across
-   lines: `respond_to_rule` stays one word however narrow its column. */
+   lines: `respond_based_on_rules` stays one word however narrow its column. */
 td span[id]:empty + code,
-td a[href^="#"] > code {
+td a[href^="#"] > code,
+.vocab-name,
+table.docutils .vocab-name code {
     white-space: nowrap;
+    overflow-wrap: normal;
 }

@@ -99,7 +99,7 @@
       "key": "retention_interval",
       "kind": "phase_rule",
       "of_phase": "hold_in_memory",
-      "game": "study_then_test",
+      "game": "study_then_be_tested",
       "stored_as": "retention_interval",
       "question": "How long is it held? A rule of the phase `hold_in_memory` in any game, with the stored answers of the game Study, then be tested (provisional, 2026-12-30)."
     },
@@ -107,21 +107,21 @@
       "key": "interval_filler",
       "kind": "phase_rule",
       "of_phase": "hold_in_memory",
-      "game": "study_then_test",
+      "game": "study_then_be_tested",
       "stored_as": "interval_filler",
       "question": "What fills the interval? A rule of the phase `hold_in_memory` in any game, with the stored answers of the game Study, then be tested (provisional, 2026-12-30)."
     },
     {
       "key": "asks",
       "kind": "rule",
-      "game": "respond_to_rule",
+      "game": "respond_based_on_rules",
       "stored_as": "rule_asks",
       "question": "What does the rule ask about each stimulus? The label `asks` is a working word and is not settled (provisional, 2026-12-30)."
     },
     {
       "key": "study_strategy",
       "kind": "rule",
-      "game": "study_then_test",
+      "game": "study_then_be_tested",
       "stored_as": "study_job",
       "question": null,
       "values": [
@@ -153,7 +153,7 @@
     {
       "key": "judged_property",
       "kind": "rule",
-      "game": "study_then_test",
+      "game": "study_then_be_tested",
       "question": "What about the item does the player judge?",
       "values": [
         {
@@ -206,7 +206,7 @@
       "kind": "facet",
       "stored_as": "studied_material",
       "stored_kind": "rule",
-      "game": "study_then_test",
+      "game": "study_then_be_tested",
       "question": "How much of the material comes to the player in one presentation?",
       "values": [
         {

@@ -91,7 +91,7 @@
       ],
       "summary": "A Dutch word appears on a laptop screen for 2 seconds and the participant reads it aloud once; a fixation cross follows for 1 second. This is repeated for 100 words while the brain activity and the participant's voice are recorded.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -111,7 +111,7 @@
             "quote": "Speech production is an intricate process involving a large number of muscles and cognitive processes."
           }
         ],
-        "reasoning": "The participant says each displayed word aloud. The display gives the words to say, so the cue names the movement and nothing has to be worked out: Make a movement, with speech as the movement (provisional ruling of 2026-12-23). Respond under a rule with rule_asks identify, as in Picture Naming, is for a task where the player has to work out what to say, such as the name of a picture. The audio is recorded with the brain activity, the 2-s window is set long so that slow speakers fit, and nothing is timed or scored. This follows the coding of vocalized speech in he_2025_vocalmind_stereotactic_eeg.json."
+        "reasoning": "The participant says each displayed word aloud. The display gives the words to say, so the cue names the movement and nothing has to be worked out: Make movement, with speech as the movement (provisional ruling of 2026-12-23). Respond based on rules with rule_asks identify, as in Picture Naming, is for a task where the player has to work out what to say, such as the name of a picture. The audio is recorded with the brain activity, the 2-s window is set long so that slow speakers fit, and nothing is timed or scored. This follows the coding of vocalized speech in he_2025_vocalmind_stereotactic_eeg.json."
       },
       "rules": {
         "movement": {
@@ -179,7 +179,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -518,7 +518,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no task of reading words aloud for their articulation. The nearest catalog tasks with a spoken response are Picture Naming (hedtsk_picture_naming) and the Pronunciation/Naming variant of Affective Priming (hedvar_priming__pronunciation_naming), in which the target word is read aloud; both are Respond under a rule tasks (rule_asks identify) whose measures are naming latency, errors or a priming effect on them. Here no latency or accuracy is measured: the speech itself is recorded and reconstructed from brain activity, with a window set long enough for slow speakers. The same kind of task is the vocalized speech task of he_2025_vocalmind_stereotactic_eeg.json, also coded Make a movement and new_task."
+        "note": "The catalog has no task of reading words aloud for their articulation. The nearest catalog tasks with a spoken response are Picture Naming (hedtsk_picture_naming) and the Pronunciation/Naming variant of Affective Priming (hedvar_priming__pronunciation_naming), in which the target word is read aloud; both are Respond based on rules tasks (rule_asks identify) whose measures are naming latency, errors or a priming effect on them. Here no latency or accuracy is measured: the speech itself is recorded and reconstructed from brain activity, with a window set long enough for slow speakers. The same kind of task is the vocalized speech task of he_2025_vocalmind_stereotactic_eeg.json, also coded Make movement and new_task."
       },
       "processes": [
         {
@@ -571,7 +571,7 @@
         }
       ],
       "game_model_limits": "The rule answers say that a cued word is spoken when it appears. They do not say that the voice recorded is the target to be reconstructed from the brain activity. No latency or accuracy is scored.",
-      "notes": "The paper does not state: the exact instruction (the dataset README gives one from the source events sidecar), any practice, how many distinct words the stimulus library holds or whether a word could repeat, whether mispronounced or missed words were checked or excluded, where in the hospital the recording was made, time since implantation, medication, handedness, or payment. The game type is a judgment: reading aloud could be coded Respond under a rule with rule_asks identify, as the catalog codes naming tasks, but nothing is scored and the speech itself is the measure, so Make a movement was chosen. Places where a dataset file differs from the paper: (1) README.md line 22 gives 5-19 shafts per participant and participants.tsv line 3 gives 19 shafts for sub-02, while the paper says in its Background that between 5 and 15 shafts are typically implanted (a general statement, not about this cohort; the paper gives no per-participant shaft count). (2) README.md line 50 says the source release's sidecar named the manufacturer BrainProducts, while the paper says Micromed amplifiers were used; the NEMAR sidecar was corrected to Micromed. (3) dataset_description.json line 3 gives BIDSVersion 1.10.0, while the paper says the data follow BIDS 1.7.0; the NEMAR copy is a re-release. (4) README.md line 48 says the iEEG is stored as BrainVision files (NWB for sub-06 and sub-09), while the paper describes NWB files; the README says this is a lossless re-encoding. Age, sex, contact counts, word timing and the number of words agree. Timing: stimulus duration 2 s per word; response deadline 2 s (the word stays on screen while it is read); between trials 1 s (fixation cross)."
+      "notes": "The paper does not state: the exact instruction (the dataset README gives one from the source events sidecar), any practice, how many distinct words the stimulus library holds or whether a word could repeat, whether mispronounced or missed words were checked or excluded, where in the hospital the recording was made, time since implantation, medication, handedness, or payment. The game type is a judgment: reading aloud could be coded Respond based on rules with rule_asks identify, as the catalog codes naming tasks, but nothing is scored and the speech itself is the measure, so Make movement was chosen. Places where a dataset file differs from the paper: (1) README.md line 22 gives 5-19 shafts per participant and participants.tsv line 3 gives 19 shafts for sub-02, while the paper says in its Background that between 5 and 15 shafts are typically implanted (a general statement, not about this cohort; the paper gives no per-participant shaft count). (2) README.md line 50 says the source release's sidecar named the manufacturer BrainProducts, while the paper says Micromed amplifiers were used; the NEMAR sidecar was corrected to Micromed. (3) dataset_description.json line 3 gives BIDSVersion 1.10.0, while the paper says the data follow BIDS 1.7.0; the NEMAR copy is a re-release. (4) README.md line 48 says the iEEG is stored as BrainVision files (NWB for sub-06 and sub-09), while the paper describes NWB files; the README says this is a lossless re-encoding. Age, sex, contact counts, word timing and the number of words agree. Timing: stimulus duration 2 s per word; response deadline 2 s (the word stays on screen while it is read); between trials 1 s (fixation cross)."
     }
   ]
 }

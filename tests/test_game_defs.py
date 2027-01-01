@@ -17,7 +17,7 @@ from generators.utils import load_json  # noqa: E402
 
 DATA_DIR = ROOT / "data"
 RULE = "temporal_structure"
-OTHER_GAME = "study_then_test"
+OTHER_GAME = "study_then_be_tested"
 
 
 class GameDefsTestCase(unittest.TestCase):
@@ -71,23 +71,37 @@ class TestSharedRulesOnThePages(GameDefsTestCase):
         page = vocabulary_pages._vocabulary(self.loaded, self.facets)
         self.assertEqual(page.count("### Every game type\n"), 1)
         self.assertEqual(page.count('<span id="rule-every-game-temporal-structure"></span>'), 1)
-        self.assertNotIn("rule-respond-to-rule-temporal-structure", page)
+        self.assertNotIn("rule-respond-based-on-rules-temporal-structure", page)
         without = copy.deepcopy(self.stored)
         without[game_defs.SHARED_KEY] = []
         self.assertNotIn("### Every game type", vocabulary_pages._vocabulary(without, self.facets))
 
     def test_a_term_of_any_game_links_to_the_one_entry(self):
         terms = phase_form_pages.Terms(self.loaded, self.facets, self.phase_defs, {})
-        for game in ("respond_to_rule", OTHER_GAME, "hold_state"):
+        for game in ("respond_based_on_rules", OTHER_GAME, "hold_state"):
             self.assertEqual(terms.target(game, RULE, "continuous"), ("rule-every-game-temporal-structure-continuous", True))
             self.assertEqual(terms.target(game, RULE), ("rule-every-game-temporal-structure", True))
-        self.assertEqual(terms.target(OTHER_GAME, "test_form"), ("rule-study-then-test-test-form", True))
+        self.assertEqual(terms.target(OTHER_GAME, "test_form"), ("rule-study-then-be-tested-test-form", True))
 
     def test_the_table_of_rules_has_one_row_for_the_rule(self):
         tables = fragments._game_model_fragments(self.loaded, self.facets, [])
         rows = [line for line in tables["game_rules_table.md"].splitlines() if "temporal-structure" in line]
         self.assertEqual(len(rows), 1)
         self.assertTrue(rows[0].startswith("| Every game type |"), rows[0])
+
+    def test_the_table_of_rules_names_a_game_type_on_its_first_row_only(self):
+        tables = fragments._game_model_fragments(self.loaded, self.facets, [])
+        rows = tables["game_rules_table.md"].splitlines()[2:]
+        named = [row.split(" | ")[0].strip("| ") for row in rows]
+        with_rules = [g["name"] for g in self.loaded["game_types"] if fragments.own_rules(g)]
+        self.assertEqual([name for name in named if name], [*with_rules, "Every game type"])
+        self.assertGreater(named.count(""), len(with_rules))
+
+    def test_the_table_of_phases_has_the_name_and_the_definition(self):
+        tables = fragments._game_model_fragments(self.loaded, self.facets, [])
+        rows = tables["game_phases_table.md"].splitlines()
+        self.assertEqual(rows[0], "| Phase | Definition |")
+        self.assertTrue(all(row.startswith('| <span class="vocab-name">') for row in rows[2:]), rows[2])
 
 
 class TestTemporalStructureInTheCatalog(GameDefsTestCase):

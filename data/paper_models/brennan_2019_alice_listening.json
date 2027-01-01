@@ -264,7 +264,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -662,7 +662,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Nearest is hedtsk_language_comprehension (study_then_test, with an announced question about each sentence), but its inclusion test requires sentences with a temporary syntactic ambiguity read word by word, and its facets are visual, keys_or_buttons and self-paced trials. Here a continuous natural story is heard with no manipulated sentences. None of the other experience_passively tasks in the catalog (affective picture viewing, emotion regulation, face processing, mismatch negativity, Pavlovian fear conditioning, causal learning, body ownership illusion) is naturalistic listening or viewing, and no catalog task mentions naturalistic, audiobook, story or movie material. Proposed new task: naturalistic story listening."
+        "note": "Nearest is hedtsk_language_comprehension (study_then_be_tested, with an announced question about each sentence), but its inclusion test requires sentences with a temporary syntactic ambiguity read word by word, and its facets are visual, keys_or_buttons and self-paced trials. Here a continuous natural story is heard with no manipulated sentences. None of the other experience_passively tasks in the catalog (affective picture viewing, emotion regulation, face processing, mismatch negativity, Pavlovian fear conditioning, causal learning, body ownership illusion) is naturalistic listening or viewing, and no catalog task mentions naturalistic, audiobook, story or movie material. Proposed new task: naturalistic story listening."
       },
       "processes": [
         {

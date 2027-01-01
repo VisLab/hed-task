@@ -213,7 +213,7 @@
       ],
       "summary": "A colored shape appears on the left or right of the screen and the participant presses the left game pad button for yellow and the right for blue, whatever the side. After a correct press +1 or 0 points appear; which one depends on the shape, and for two of the shapes on whether its side matched the button. After each training block the participant sees pairs of the shapes and picks the one that was more rewarding.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -233,7 +233,7 @@
             "quote": "These presentations were thus either spatially congruent ... as in a standard Simon task."
           }
         ],
-        "reasoning": "In training, each response is set by an instructed color rule and the stimulus in front of the participant, which is Respond under a rule. The learning of stimulus values and the choices of the testing phase are recorded under combined_with and phases, as in the model of the later version of this task (Cavanagh et al., 2017)."
+        "reasoning": "In training, each response is set by an instructed color rule and the stimulus in front of the participant, which is Respond based on rules. The learning of stimulus values and the choices of the testing phase are recorded under combined_with and phases, as in the model of the later version of this task (Cavanagh et al., 2017)."
       },
       "rules": {
         "competitor": {
@@ -483,7 +483,7 @@
           ],
           "reasoning": "The outcome follows from which stimulus appeared (and, for B and C, from congruency), and the schedule is delivered exactly whatever the participant does; errors and misses only repeat the trial. A correct response comes before the outcome is shown, which the definition of nothing allows. In the test phase the choice is what counts, but no outcome is stated there."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "points"
           ],

@@ -140,7 +140,7 @@
       ],
       "summary": "After an exclamation mark with the spoken word 'begin' and the instruction to memorize, the participant hears 5, 9 or 13 spoken digits, one every 2 s, while looking at a fixation cross. After a 3-s pause the participant says the digits aloud in the order heard, within 7, 11 or 15 s.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -455,7 +455,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1168,7 +1168,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1660,7 +1660,7 @@
             "quote": "The participants were seated in a comfortable chair and asked to close their eyes and to sit still."
           }
         ],
-        "reasoning": "The participant is told to close the eyes and sit still; nothing is presented and nothing is answered. Keeping that instructed state is the whole job, which is Hold a state."
+        "reasoning": "The participant is told to close the eyes and sit still; nothing is presented and nothing is answered. Keeping that instructed state is the whole job, which is Hold state."
       },
       "rules": {
         "temporal_structure": {
@@ -1702,7 +1702,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

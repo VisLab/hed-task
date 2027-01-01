@@ -196,7 +196,7 @@
       ],
       "summary": "On each trial a dot pattern (cue A or B) appears and the participant presses the left trigger; after a delay of 2.5 to 5 s a second dot pattern (probe X or Y) appears and the participant presses the right trigger only if it is an X after an A, and the left trigger for every other pairing.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -211,7 +211,7 @@
             "quote": "In the most common (70% of trials) A-X sequence, X probes required a right trigger response, creating a habitual left-right response pattern to cue and probe."
           }
         ],
-        "reasoning": "Each stimulus is answered by an instructed rule that maps the cue-probe pairing to a left or right press; nothing studied earlier is tested and nothing is won, so the game is to respond under a rule."
+        "reasoning": "Each stimulus is answered by an instructed rule that maps the cue-probe pairing to a left or right press; nothing studied earlier is tested and nothing is won, so the game is to respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -499,7 +499,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -14,7 +14,7 @@
         "first_pass": [
           {
             "does": "Views natural object images from ImageNet (800 ms each, then a fixation cross) and presses a button to say whether the object in each image is animate.",
-            "game_type": "respond_to_rule",
+            "game_type": "respond_based_on_rules",
             "basis": "first_pass",
             "confidence": "high",
             "read_from": "nemar_mirror_2026_10_13",
@@ -38,7 +38,7 @@
         "first_pass": [
           {
             "does": "Views natural object images from ImageNet (800 ms each, then a fixation cross) and presses a button to say whether the object in each image is animate.",
-            "game_type": "respond_to_rule",
+            "game_type": "respond_based_on_rules",
             "basis": "first_pass",
             "confidence": "high",
             "read_from": "nemar_mirror_2026_10_13",
@@ -221,7 +221,7 @@
       ],
       "summary": "Photographs of objects in natural scenes appear one after another, each for 0.8 seconds, followed by a fixation cross. For each photograph the participant presses a button to say whether the object in it is animate or not. No photograph is repeated within the MEG or within the EEG experiment.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -464,7 +464,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

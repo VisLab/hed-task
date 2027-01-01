@@ -275,7 +275,7 @@
       ],
       "summary": "Three digits appear in a row, two the same and one different. The participant presses the key whose number is the odd digit, not the key at its position; in congruent trials the other two digits are zeros and the odd digit sits at its own key position, in incongruent trials the other two are digits that name another key and the odd digit is out of place.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -522,7 +522,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1040,7 +1040,7 @@
           "part": "rule",
           "name": "competitor",
           "proposed": "several_competitors",
-          "description": "Two or more of the listed kinds of competitor act on the same trial, so the correct response is opposed from more than one source at once: here the flanking items (neighbouring_items) and the target's own position (the Simon-type irrelevant_dimension). Another task in the class: the catalog's Hybrid Simon-Flanker variant, and a Stroop display placed at a response-incompatible location. No candidate in data/vocabulary_candidates.json is the same idea; cand_respond_to_rule__competitor__contrasted is about a competitor present in some conditions and absent in others.",
+          "description": "Two or more of the listed kinds of competitor act on the same trial, so the correct response is opposed from more than one source at once: here the flanking items (neighbouring_items) and the target's own position (the Simon-type irrelevant_dimension). Another task in the class: the catalog's Hybrid Simon-Flanker variant, and a Stroop display placed at a response-incompatible location. No candidate in data/vocabulary_candidates.json is the same idea; cand_respond_based_on_rules__competitor__contrasted is about a competitor present in some conditions and absent in others.",
           "evidence": [
             {
               "source": "paper",
@@ -1071,7 +1071,7 @@
       ],
       "summary": "A string of 4 or 8 consonants is shown, then a plus sign during a short wait. Three single letters then appear one after another, and for each the participant presses one key if it was in the string and another if it was not.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1319,7 +1319,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1862,7 +1862,7 @@
             "quote": "A resting-state protocol was used to study spontaneous brain activity when no specific task was given."
           }
         ],
-        "reasoning": "The participants were instructed to remain still and quiet with the eyes open or closed, and no task was given; keeping the instructed state is the whole job, which is Hold a state."
+        "reasoning": "The participants were instructed to remain still and quiet with the eyes open or closed, and no task was given; keeping the instructed state is the whole job, which is Hold state."
       },
       "rules": {
         "temporal_structure": {
@@ -1909,7 +1909,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

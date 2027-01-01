@@ -41,7 +41,7 @@ A game is described by five things.
 
 | Part | The question it answers | Example: Color-Word Stroop, a form of the Stroop Task |
 |---|---|---|
-| Game type | What kind of game is the player playing? | Respond under a rule |
+| Game type | What kind of game is the player playing? | Respond based on rules |
 | Game rules | How is this game played? | An irrelevant dimension, the word, competes with the correct response |
 | Game motivators | Why does the player try? | Instructions only; nothing is won or lost |
 | Game phases | Does the game have parts beyond its own structure? | None |
@@ -139,7 +139,7 @@ at sight:
 | Process | `hed_<slug>` | `hed_response_inhibition` |
 | Process category | `<slug>` | `inhibitory_control_and_conflict_monitoring` |
 | Task family | `<slug>` | `conflict_and_interference` |
-| Game type, rule, motivator, phase, facet and their values | `<slug>` | `respond_to_rule`, `irrelevant_dimension` |
+| Game type, rule, motivator, phase, facet and their values | `<slug>` | `respond_based_on_rules`, `irrelevant_dimension` |
 
 The `hed_` prefix on process identifiers is a working prefix and is not a claim of HED
 schema membership. Identifiers are provisional while the models are being developed;

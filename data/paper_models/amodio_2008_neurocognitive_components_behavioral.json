@@ -160,7 +160,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -503,7 +503,7 @@
         "Vertical and horizontal EOG"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The whole task is Hold a state, which has no rule answers, so the model does not say that the eyes are open for four 1-minute intervals and closed for four, in a counterbalanced order, on the experimenter's instruction over the intercom; that is only in the procedure and the settings.",
+      "game_model_limits": "The whole task is Hold state, which has no rule answers, so the model does not say that the eyes are open for four 1-minute intervals and closed for four, in a counterbalanced order, on the experimenter's instruction over the intercom; that is only in the procedure and the settings.",
       "notes": "Eye state, the main design choice of this recording, has no rule in hold_state and is recorded under manipulations (the register has cand_census__not_a_game__eye_state). Not stated: the wording of the instructions, whether anything was on the monitor or a fixation point was to be looked at during eyes-open intervals, whether the intervals were separated by pauses, and how the counterbalanced orders were formed. The paper does not say whether the eyes-open and eyes-closed intervals were analysed separately or pooled into one asymmetry score."
     },
     {
@@ -512,7 +512,7 @@
       "dataset_tasks": [],
       "summary": "A fixation point appears, then the letter M or W flashes for 100 ms. The participant presses a key on a keyboard in the lap as fast as possible for one letter (80% of trials) and does nothing for the other (20%), within 500 ms; late responses bring a 'Too slow!' message and errors bring feedback.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -755,7 +755,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

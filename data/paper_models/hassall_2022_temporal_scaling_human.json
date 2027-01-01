@@ -14,12 +14,12 @@
         "first_pass": [
           {
             "does": "In blocks of 10 trials, each opened by five tones that give the target interval (0.8, 1.65 or 2.5 s), either hears a beep and presses a button when the target time has passed, or hears two beeps and judges whether the interval between them matched the target; feedback after each trial, points paid as a bonus.",
-            "game_type": "respond_to_rule",
+            "game_type": "respond_based_on_rules",
             "basis": "first_pass",
             "confidence": "high",
             "read_from": "nemar_mirror_2026_10_13",
             "checked": false,
-            "notes": "hassall_2022_temporal_scaling_human.md:106 to :116: 18 production and 18 perception blocks of 10 trials in random order; before each block five isochronic tones give the target interval; production feedback is too early, too late or on time against a staircased window; perception asks whether the test interval (very early to very late) matched the target, with feedback; two points per correct response, minus one per error, paid at the end. Producing an interval and judging one are both respond_to_rule with rule_asks estimate (provisional, 2026-12-21), so the production and perception blocks do not differ in game and stay one task (hed-task MODEL.md:29).",
+            "notes": "hassall_2022_temporal_scaling_human.md:106 to :116: 18 production and 18 perception blocks of 10 trials in random order; before each block five isochronic tones give the target interval; production feedback is too early, too late or on time against a staircased window; perception asks whether the test interval (very early to very late) matched the target, with feedback; two points per correct response, minus one per error, paid at the end. Producing an interval and judging one are both respond_based_on_rules with rule_asks estimate (provisional, 2026-12-21), so the production and perception blocks do not differ in game and stay one task (hed-task MODEL.md:29).",
             "history": []
           }
         ]
@@ -105,7 +105,7 @@
       ],
       "summary": "Before each block the participant hears five evenly spaced beeps that give a target interval (0.8, 1.65 or 2.5 s). On each trial one beep sounds, and the participant responds when they judge that the target interval has passed; a picture then says whether the response was too early, too late or on time.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -125,7 +125,7 @@
             "quote": "Prior to each block, participants listened to ﬁve isochronic tones indicating the target interval."
           }
         ],
-        "reasoning": "The beep starts an interval and the participant answers once, by an instructed rule, when the interval kept in mind has elapsed. Producing an interval by pressing when it is judged to have elapsed is a judgment under a rule (provisional, 2026-12-21). The other candidate is study_then_test, because the interval is played first and reproduced later; it was not chosen because the interval is a standard given once for ten trials and has no test of its own, only trials that are each compared with it."
+        "reasoning": "The beep starts an interval and the participant answers once, by an instructed rule, when the interval kept in mind has elapsed. Producing an interval by pressing when it is judged to have elapsed is a judgment under a rule (provisional, 2026-12-21). The other candidate is study_then_be_tested, because the interval is played first and reproduced later; it was not chosen because the interval is a standard given once for ten trials and has no test of its own, only trials that are each compared with it."
       },
       "rules": {
         "competitor": {
@@ -379,7 +379,7 @@
           ],
           "reasoning": "A correct response gains and an incorrect response loses."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],
@@ -880,7 +880,7 @@
       ],
       "summary": "Before each block the participant hears five evenly spaced beeps that give a target interval (0.8, 1.65 or 2.5 s). On each trial two beeps sound, and the participant says yes or no: was the time between them the target interval? A checkmark or an x then says whether the answer was right.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -900,7 +900,7 @@
             "quote": "Prior to each block, participants listened to ﬁve isochronic tones indicating the target interval."
           }
         ],
-        "reasoning": "Each interval marked by two beeps is judged by an instructed rule, match or no match with a target kept in mind, with one answer per trial. The other candidate is study_then_test, because the target is played first and the test interval later; it was not chosen because one target serves for ten test intervals as a standing standard, so the intervals are a series judged against a reference."
+        "reasoning": "Each interval marked by two beeps is judged by an instructed rule, match or no match with a target kept in mind, with one answer per trial. The other candidate is study_then_be_tested, because the target is played first and the test interval later; it was not chosen because one target serves for ten test intervals as a standing standard, so the intervals are a series judged against a reference."
       },
       "rules": {
         "competitor": {
@@ -1170,7 +1170,7 @@
           ],
           "reasoning": "A correct response gains and an incorrect response loses."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],

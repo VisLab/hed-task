@@ -100,7 +100,7 @@
       ],
       "summary": "A black-and-white line drawing appears on a screen and, 1.5 s after it appears, a prompt tells the participant to say its name aloud; the voice is recorded. In 70 of the 270 trials the item to name is the same control word, chien (dog).",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -302,7 +302,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

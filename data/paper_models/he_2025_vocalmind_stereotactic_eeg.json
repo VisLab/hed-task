@@ -134,7 +134,7 @@
       ],
       "summary": "A Mandarin word or sentence appears on the screen and the participant reads it aloud, slowly and clearly, while his voice is recorded. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he reads it within 5 s.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -154,7 +154,7 @@
             "quote": "A high-quality microphone, i.e. JABRA speakerphone, and an sEEG recording system are connected to the computer. The speech signals were sampled at 48kHz, and recorded via OBS Studio software."
           }
         ],
-        "reasoning": "The participant says a displayed text aloud. The display gives the words to say, so the cue names the movement and nothing has to be worked out: Make a movement, with speech as the movement (provisional ruling of 2026-12-23). In Picture Naming, which is Respond under a rule, the player has to work out what to say. The audio of the spoken word or sentence is recorded and is the target the decoder reconstructs."
+        "reasoning": "The participant says a displayed text aloud. The display gives the words to say, so the cue names the movement and nothing has to be worked out: Make movement, with speech as the movement (provisional ruling of 2026-12-23). In Picture Naming, which is Respond based on rules, the player has to work out what to say. The audio of the spoken word or sentence is recorded and is the target the decoder reconstructs."
       },
       "rules": {
         "movement": {
@@ -217,7 +217,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -678,7 +678,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no task of reading text aloud for its articulation. Picture Naming and the pronunciation variant of Affective Priming have a spoken response, but they are Respond under a rule tasks whose measure is naming latency or accuracy; here the speech itself is recorded and reconstructed, with no time pressure (speak slowly). Mimed speech in this paper has the same game type and differs only in that no sound is made."
+        "note": "The catalog has no task of reading text aloud for its articulation. Picture Naming and the pronunciation variant of Affective Priming have a spoken response, but they are Respond based on rules tasks whose measure is naming latency or accuracy; here the speech itself is recorded and reconstructed, with no time pressure (speak slowly). Mimed speech in this paper has the same game type and differs only in that no sound is made."
       },
       "processes": [
         {
@@ -745,7 +745,7 @@
       ],
       "summary": "A Mandarin word or sentence appears on the screen and the participant mouths it: he moves his mouth and face as if speaking but makes no sound. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he mouths it within 5 s.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -770,7 +770,7 @@
             "quote": "No audio recordings were available for the mimed and imagined speech modes, as these modes do not produce any vocal output."
           }
         ],
-        "reasoning": "Mouthing is a real articulatory movement made without voice. The boundary of Imagine performing an action sends a movement that is really made to Make a movement, so mimed speech is not imagined speech. The movement itself is not recorded (there is no audio, video or EMG); what is measured is the brain activity while it is made, in the same way as for an attempted movement, which the same boundary also assigns to Make a movement."
+        "reasoning": "Mouthing is a real articulatory movement made without voice. The boundary of Imagine performing action sends a movement that is really made to Make movement, so mimed speech is not imagined speech. The movement itself is not recorded (there is no audio, video or EMG); what is measured is the brain activity while it is made, in the same way as for an attempted movement, which the same boundary also assigns to Make movement."
       },
       "rules": {
         "movement": {
@@ -833,7 +833,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1279,7 +1279,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no speech articulation task. Mimed speech has the same game type (Make a movement) as vocalized speech and differs only in that the voice is not used; the two could be one task with voicing as a condition. It is kept as its own entry because the paper and the dataset (task-mimed) treat it as a separate task run in separate rounds, and because its measurements differ (no audio). The paper also calls it covert or silently attempted speech; it is not imagined speech."
+        "note": "The catalog has no speech articulation task. Mimed speech has the same game type (Make movement) as vocalized speech and differs only in that the voice is not used; the two could be one task with voicing as a condition. It is kept as its own entry because the paper and the dataset (task-mimed) treat it as a separate task run in separate rounds, and because its measurements differ (no audio). The paper also calls it covert or silently attempted speech; it is not imagined speech."
       },
       "processes": [
         {
@@ -1325,7 +1325,7 @@
         }
       ],
       "game_model_limits": "The rule answers say that the participant speaks a cued text when signalled; that it is mouthed without sound is said only by the summary and the procedure. The model also does not say that the movement itself is not recorded, only the brain activity during it, and that the same words and sentences are used as in the vocalized entry.",
-      "notes": "Not stated: the order of the speech modes and of the rounds, whether the participant actually made no sound (no audio was recorded to check), and how the movement was monitored. Game type: the movement itself is not recorded, only the brain activity during it, which the boundary of Make a movement includes. The dataset README names the task mimed and agrees with the paper. participants.tsv gives n/a for age and sex; the paper gives 22 and male. Timing: stimulus duration 3 s per word; 1 (preparation) then 5 (speaking window, text green) per sentence."
+      "notes": "Not stated: the order of the speech modes and of the rounds, whether the participant actually made no sound (no audio was recorded to check), and how the movement was monitored. Game type: the movement itself is not recorded, only the brain activity during it, which the boundary of Make movement includes. The dataset README names the task mimed and agrees with the paper. participants.tsv gives n/a for age and sex; the paper gives 22 and male. Timing: stimulus duration 3 s per word; 1 (preparation) then 5 (speaking window, text green) per sentence."
     },
     {
       "task_label": "Imagined speech (dataset label imagined)",
@@ -1339,7 +1339,7 @@
       ],
       "summary": "A Mandarin word or sentence appears on the screen and the participant imagines saying it, without any sound or movement of the mouth or face. Words are shown for 3 s; a sentence is shown for 1 s to prepare and then turns green, and he imagines saying it within 5 s.",
       "game_type": {
-        "value": "imagine_action",
+        "value": "imagine_performing_action",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1414,7 +1414,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1860,7 +1860,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no task of imagined speech; its two tasks of the game type Imagine performing an action are the Motor Imagery Task and the Episodic Future Thinking Task. The motor imagery paradigm of Lee et al. 2019 (lee_2019_openbmi_bci.json) is the nearest modeled task, with imagined_action moving instead of speaking."
+        "note": "The catalog has no task of imagined speech; its two tasks of the game type Imagine performing action are the Motor Imagery Task and the Episodic Future Thinking Task. The motor imagery paradigm of Lee et al. 2019 (lee_2019_openbmi_bci.json) is the nearest modeled task, with imagined_action moving instead of speaking."
       },
       "processes": [
         {

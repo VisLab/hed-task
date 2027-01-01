@@ -151,7 +151,7 @@
       ],
       "summary": "Twelve unrelated words are shown one at a time. The patient then solves addition problems of three single digits for 20 s and then recalls as many of the words as possible, in any order, for 30 s.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -397,7 +397,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -920,7 +920,7 @@
       ],
       "summary": "Twelve words are shown one at a time; they come from three semantic categories, four words each, set out in same-category pairs. The patient then solves addition problems of three single digits for 20 s and then recalls as many of the words as possible, in any order, for 30 s.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1171,7 +1171,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -116,7 +116,7 @@
             "quote": "Subjects were instructed to fixate upon a central cross for the duration of the test."
           }
         ],
-        "reasoning": "The participant is instructed to rest with eyes open and keep the eyes on a central cross for five minutes, with nothing to respond to; an instructed rest is Hold a state. Following the batch rule, an eyes-open rest block with a fixation point is the Rest task, not Fixate, and keeping the eyes on the cross is said in the procedure rather than coded as a second game."
+        "reasoning": "The participant is instructed to rest with eyes open and keep the eyes on a central cross for five minutes, with nothing to respond to; an instructed rest is Hold state. Following the batch rule, an eyes-open rest block with a fixation point is the Rest task, not Fixate, and keeping the eyes on the cross is said in the procedure rather than coded as a second game."
       },
       "rules": {
         "temporal_structure": {
@@ -169,7 +169,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -569,7 +569,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Hold a state has no rule questions, so the model does not record that the eyes are open rather than closed, which the authors chose on purpose for their entropy measures; that is said only in the procedure (a rule for eye state is the vocabulary candidate cand_census__not_a_game__eye_state). The instruction to fixate a central cross is not coded either, as the batch rule for rest blocks says.",
+      "game_model_limits": "Hold state has no rule questions, so the model does not record that the eyes are open rather than closed, which the authors chose on purpose for their entropy measures; that is said only in the procedure (a rule for eye state is the vocabulary candidate cand_census__not_a_game__eye_state). The instruction to fixate a central cross is not coded either, as the batch rule for rest blocks says.",
       "notes": "Sources and the link to the dataset. The rest recording is described by the paper (Methods and Materials): eyes open, five minutes, a central fixation cross, a magnetically shielded room. The paper has no task figure; its Figures 1 to 3 are the processing pipeline, the choice of the number of networks and the group-differing networks. The link to NEMAR on003944 (OpenNeuro ds003944) is given by the dataset's dataset_description.json (line 4, ReferencesAndLinks cites this paper; line 2 names the dataset 'EEG: First Episode Psychosis vs. Control Resting Task 1'). The paper reports only the MEG of these sessions; it says EEG was also recorded but not reported. The dataset holds the EEG only, with no MEG, no structural MRI, no events file and no task label; the 5-minute rest is the dataset's one recording per subject. What the dataset files say that the paper does not, or says differently (each answer above comes from the paper unless the evidence cites a dataset file): (1) participants.tsv has 82 rows, 32 Control (20 male, 12 female, ages 12.8 to 30.5) and 50 Psychosis (34 male, 16 female, ages 13.0 to 35.9); the paper has 53 participants, 22 healthy controls (13/9) and 31 patients (20/11), mean age 21.7, with no range. The dataset is therefore not the paper's sample alone, and the paper does not say which subjects of the dataset it used. (2) README.md line 3 says resting EEG and MEG were gathered for two independently collected samples, and line 6 that this dataset is the first sample plus ten subjects of the second (sub-2140A to sub-2221A, listed on line 7, the ten participant ids ending in A); the paper does not mention two samples. (3) participants.json line 10 labels the patient group 'First Episode Psychosis'; the paper's group is first episode schizophrenia-spectrum psychosis. (4) README.md lines 4-5 describe the EEG: 5 minutes, a low-impedance 60-channel 10-10 cap, recorded on the Elekta Neuromag Vectorview system; the paper gives no EEG details beyond the cap carrying the head position coils. The README does not say eyes open or mention the fixation cross; those come from the paper only. (5) README.md lines 9-18 list phenotype files (BPRS, SANS, SAPS, GAF/GAS, SFS, MATRICS, WASI, Hollingshead, medication in chlorpromazine equivalents); the paper reports SES, WASI IQ, MATRICS, GAS, SAPS, SANS, PANSS factor scores, medication and duration of untreated psychosis. BPRS and SFS are not reported in the paper, and the paper's PANSS scores and duration of untreated psychosis are not among the README's files. The phenotype directory is not in the local mirror and was not read. (6) The dataset's author list (dataset_description.json) shares two of the paper's five authors and adds one person not on the paper. Parts of the study not in the dataset: the clinical and cognitive assessments (Table 1) and the structural MRI get no task entry; the paper does not say on which day they were done relative to the rest recording. Not stated in the paper: whether participants sat or lay in the MEG, how the cross was shown, whether drowsiness was checked, what came before or after the rest recording in the session, and how many participants were excluded, if any."
     }
   ]

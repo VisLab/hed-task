@@ -43,7 +43,7 @@
       "statement": "How much of the material comes at one time - single items, paired items, multiple items, a continuous episode - is said in what is presented, in every game. One long film that is only watched is a continuous episode, and a series of short clips is single items.",
       "status": "provisional",
       "since": "2027-01-01",
-      "note": "Not so in the vocabulary yet: the line (`material_batch`) is asked only in the game `study_then_test`, and a film in another game is told from a series of clips only by the rule `temporal_structure`."
+      "note": "Not so in the vocabulary yet: the line (`material_batch`) is asked only in the game `study_then_be_tested`, and a film in another game is told from a series of clips only by the rule `temporal_structure`."
     },
     {
       "statement": "A task page shows the answer to every rule of a phase, also an answer that is the default of its rule. Whether a default is stored with each variation is another matter.",
@@ -649,7 +649,7 @@
       "definition": "A signal that comes before a stimulus and tells the participant what is coming or what to do with the stimulus. The participant does not work on the cue.",
       "status": "provisional",
       "note": "In a spatial cueing task the arrow is the cue and the dot that follows is the stimulus.",
-      "also_in": "task_game_defs.json, the rule `cue` of the game type respond_to_rule, which lists kinds of cue"
+      "also_in": "task_game_defs.json, the rule `cue` of the game type respond_based_on_rules, which lists kinds of cue"
     },
     {
       "word": "response",

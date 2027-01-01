@@ -58,7 +58,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Methods, Experimental Protocol: "PAF was obtained via a 5-minute eyes-closed resting-state electroencephalography recording from 63 electrodes."<br>A 5-minute eyes-closed resting-state recording gives the participant nothing to respond to and nothing to report; keeping the resting state is the whole job, which is Hold a state. The paper does not give the instruction, but a resting-state recording with eyes closed is instructed rest, not Be observed, and with eyes closed there is no fixation mark. |
+| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold state</a> | Hold state | inferred | Methods, Experimental Protocol: "PAF was obtained via a 5-minute eyes-closed resting-state electroencephalography recording from 63 electrodes."<br>A 5-minute eyes-closed resting-state recording gives the participant nothing to respond to and nothing to report; keeping the resting state is the whole job, which is Hold state. The paper does not give the instruction, but a resting-state recording with eyes closed is instructed rest, not Be observed, and with eyes closed there is no fixation mark. |
 | Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | inferred | Methods, Experimental Protocol: "PAF was obtained via a 5-minute eyes-closed resting-state electroencephalography recording from 63 electrodes."<br>The rest runs without a break, and nothing in it marks a trial. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost during the rest recording; the paper mentions no reward. Payment for taking part, if any, is not stated and would not be a motivator. |
@@ -117,7 +117,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-Hold a state has no rule questions, so the model says only that the participant rests with eyes closed for 5 minutes. It cannot say that two of the three recordings are made while the participant is in prolonged jaw pain induced by NGF injections; that is carried by a manipulation and by a proposed value of participant_state.
+Hold state has no rule questions, so the model says only that the participant rests with eyes closed for 5 minutes. It cannot say that two of the three recordings are made while the participant is in prolonged jaw pain induced by NGF injections; that is carried by a manipulation and by a proposed value of participant_state.
 
 ### Notes
 

@@ -127,7 +127,7 @@
             "quote": "Conversely, our study did not provide any of the participating patients with a pre-sleep visual task or a post-sleep behavioral test."
           }
         ],
-        "reasoning": "The recording is clinical bedside monitoring in which the patient sleeps; the study gave no task before or after sleep, delivered no stimulus and gave no instruction to keep a state, and the slow-wave sleep epoch was picked from the record afterwards by visual inspection. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
+        "reasoning": "The recording is clinical bedside monitoring in which the patient sleeps; the study gave no task before or after sleep, delivered no stimulus and gave no instruction to keep a state, and the slow-wave sleep epoch was picked from the record afterwards by visual inspection. That is Be observed. It is not Hold state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
       "rules": {
         "temporal_structure": {
@@ -175,7 +175,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -498,7 +498,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task has the game type Be observed, so no task is named and no differences are computed. The nearest catalog task is hedtsk_rest (Hold a state), which is wakeful and instructed; here the patient sleeps with no instruction and only slow-wave sleep is analysed. Proposed new task: sleep recording."
+        "note": "No catalog task has the game type Be observed, so no task is named and no differences are computed. The nearest catalog task is hedtsk_rest (Hold state), which is wakeful and instructed; here the patient sleeps with no instruction and only slow-wave sleep is analysed. Proposed new task: sleep recording."
       },
       "processes": [
         {

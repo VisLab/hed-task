@@ -429,7 +429,7 @@
             "incentive",
             "sign",
             "earned_by",
-            "what",
+            "outcome_type",
             "real"
           ],
           "properties": {
@@ -442,7 +442,7 @@
             "earned_by": {
               "$ref": "#/definitions/answer_one"
             },
-            "what": {
+            "outcome_type": {
               "$ref": "#/definitions/answer_many"
             },
             "real": {

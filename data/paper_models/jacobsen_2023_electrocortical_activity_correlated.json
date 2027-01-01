@@ -165,7 +165,7 @@
             "quote": "The split-belt initially destabilized participants, but over time participants regained stability and restored step-length symmetry"
           }
         ],
-        "reasoning": "The participant walks for 40 minutes (with breaks whose place and length the paper does not give) and must keep walking upright on the moving belts as their speeds change; what the legs do next comes from how things stand now, and the measure is how the gait reacts to the change of the belts and recovers. That is Keep control with the participant's own gait as the controlled thing, which the definition names. Make a movement was weighed: the gait pattern is measured and it is relearned, but the participant is given no movement pattern to carry out or learn, only to walk naturally, and the change in gait is the reaction to a changed walking surface, which is what the boundary of Keep control assigns to it. Respond under a rule does not apply: there are no discrete stimuli with responses. The three belt conditions are not separate tasks: the instruction, the action and the measure stay the same throughout, and only the belt speeds change, so they are modeled as settings that change in a fixed order within one task."
+        "reasoning": "The participant walks for 40 minutes (with breaks whose place and length the paper does not give) and must keep walking upright on the moving belts as their speeds change; what the legs do next comes from how things stand now, and the measure is how the gait reacts to the change of the belts and recovers. That is Keep control with the participant's own gait as the controlled thing, which the definition names. Make movement was weighed: the gait pattern is measured and it is relearned, but the participant is given no movement pattern to carry out or learn, only to walk naturally, and the change in gait is the reaction to a changed walking surface, which is what the boundary of Keep control assigns to it. Respond based on rules does not apply: there are no discrete stimuli with responses. The three belt conditions are not separate tasks: the instruction, the action and the measure stay the same throughout, and only the belt speeds change, so they are modeled as settings that change in a fixed order within one task."
       },
       "rules": {
         "controlled_thing": {
@@ -262,7 +262,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

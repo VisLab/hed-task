@@ -100,7 +100,7 @@
       ],
       "summary": "Nine squares with the digits 1 to 9 are shown in a 3 by 3 grid on a monitor. One square gets a green border for 4 s; then all nine flicker at different rates for 5 s while the participant looks at the center of the marked square. The computer reads from the EEG which square was looked at and covers it with a red rectangle for 1 s.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -120,7 +120,7 @@
             "quote": "In this study, each participant took part in seven blocks of online SSVEP-BCI task, in which multi-channel EEG were decoded in real time after a target was selected."
           }
         ],
-        "reasoning": "On each trial a stimulus appears (one square is marked with a green border) and the player applies an instructed rule to it (look at the center of the marked square while the squares flicker); the answer depends only on the display and the rule. The response is the direction of gaze, read through the EEG by the online decoder, and the decoded target is scored against the cued one. Nothing is held in memory, so it is not study_then_test; the cue calls for a response, so it is not hold_state or experience_passively; nothing is imagined, since the brain response is driven by the flicker looked at, so it is not imagine_action. The SSVEP tasks of Lee et al. (2019) and Guttmann-Flury et al. (2025) are coded the same way."
+        "reasoning": "On each trial a stimulus appears (one square is marked with a green border) and the player applies an instructed rule to it (look at the center of the marked square while the squares flicker); the answer depends only on the display and the rule. The response is the direction of gaze, read through the EEG by the online decoder, and the decoded target is scored against the cued one. Nothing is held in memory, so it is not study_then_be_tested; the cue calls for a response, so it is not hold_state or experience_passively; nothing is imagined, since the brain response is driven by the flicker looked at, so it is not imagine_performing_action. The SSVEP tasks of Lee et al. (2019) and Guttmann-Flury et al. (2025) are coded the same way."
       },
       "rules": {
         "competitor": {
@@ -367,7 +367,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

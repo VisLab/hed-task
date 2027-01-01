@@ -122,7 +122,7 @@
       ],
       "summary": "Pictures of two spaceships from the video game appear one at a time in the center of the screen: the player's own ship often, an enemy ship rarely. The participant silently counts the enemy ships and makes no response.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -137,7 +137,7 @@
             "quote": "Oddballs occurred with 20% probability, after at least 3 but before 10 standards (there were 40 oddballs and 160 standards)."
           }
         ],
-        "reasoning": "Each picture is judged against an instructed rule (is it the oddball?), and the answer depends only on the picture shown, so this is a game of responding under a rule."
+        "reasoning": "Each picture is judged against an instructed rule (is it the oddball?), and the answer depends only on the picture shown, so this is a game of responding based on rules."
       },
       "rules": {
         "competitor": {
@@ -342,7 +342,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -942,7 +942,7 @@
           ],
           "reasoning": "The outcome follows the chosen door as far as the participant can tell, though it is drawn at random."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "points"
           ],
@@ -1377,7 +1377,7 @@
       ],
       "summary": "The participant flies a spaceship through a continuous 8-bit style space environment with a gamepad: steering with the left thumb stick, firing missiles with a right index-finger button, picking up stars (health) and ammo boxes (missiles), and avoiding walls and three kinds of enemy ships that cost health. When health runs out the round ends and the participant presses the fire button to start a new one; play goes on for 30 minutes with no trials.",
       "game_type": {
-        "value": "play_action_game",
+        "value": "play_competitive_game",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1397,7 +1397,7 @@
             "quote": "Participants were given brief instructions about the nature of controls, the location of the health bar and ammo magazine, how stars increased health and ammo boxes refilled the magazine, and how enemy crashes and wall crashes diminished the health bar."
           }
         ],
-        "reasoning": "The player flies a ship through a scrolling scene without a break, steering clear of walls and enemies, shooting enemies and picking up stars and ammunition. Several jobs go on together - steering, shooting, avoiding and collecting - and the player chooses from moment to moment what to do; there are no trials. What is recorded is events of the play (crashes, missile hits, pick-ups) and the play as a whole (rounds, kills-to-crashes ratio). That is Play an action game or sport, a game built for the study. It is not Keep control, because no one thing is kept on course as the measure; not Respond under a rule (no stimulus with one response); and not Find the way (there is no place to reach and the path is not the measure)."
+        "reasoning": "The player flies a ship through a scrolling scene without a break, steering clear of walls and enemies, shooting enemies and picking up stars and ammunition. Several jobs go on together - steering, shooting, avoiding and collecting - and the player chooses from moment to moment what to do; there are no trials. What is recorded is events of the play (crashes, missile hits, pick-ups) and the play as a whole (rounds, kills-to-crashes ratio). That is Play competitive game, a game built for the study. It is not Keep control, because no one thing is kept on course as the measure; not Respond based on rules (no stimulus with one response); and not Find way (there is no place to reach and the path is not the measure)."
       },
       "rules": {
         "acts_through": {
@@ -1511,7 +1511,7 @@
           ],
           "reasoning": "Gains and losses follow from how the player steers and shoots."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "points"
           ],
@@ -1952,7 +1952,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no video game or continuous goal-directed play task, and no task of the game type play_action_game. hedtsk_virtual_morris_water_maze and hedtsk_virtual_radial_arm_maze are navigate tasks with a goal location; hedtsk_multiple_object_tracking tracks moving objects but is a memory test; hedtsk_oddball and hedtsk_psychomotor_vigilance have discrete stimuli. The paper names the Space Fortress game as a predecessor; it is not in the catalog."
+        "note": "The catalog has no video game or continuous goal-directed play task, and no task of the game type play_competitive_game. hedtsk_virtual_morris_water_maze and hedtsk_virtual_radial_arm_maze are find_way tasks with a goal location; hedtsk_multiple_object_tracking tracks moving objects but is a memory test; hedtsk_oddball and hedtsk_psychomotor_vigilance have discrete stimuli. The paper names the Space Fortress game as a predecessor; it is not in the catalog."
       },
       "processes": [
         {
@@ -2039,7 +2039,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "The rule answers say that a character is played against the program among things to avoid and to collect, but not which events the game holds: crashing into walls, being hit by three kinds of enemy ship, firing missiles, and picking up stars and ammunition. These events, which the study analyses and which arise from the participant's own play, are only in the procedure.",
-      "notes": "Continuous play did not fit the vocabulary in three places when it was first coded. Two were the motivators, settled on 2026-12-07 by the incentive value outcome and by points as any tally the game keeps; the third, the facet stimulus_type, was settled the same day: the sprites are game_objects and the moving scene is said by virtual_world. The game events are not manipulated: their number and timing depend on the player (Table 1), and crashes into walls and star collections came in streaks, so only the first in 500 ms was analyzed. Not stated: whether there was practice, whether a score was shown, how difficulty or enemy rate was set or whether it changed over time, what the walls are, and the size of the display area. The footnote says the game can also be played with a keyboard; here a gamepad was used. The dataset README says the game was written in Java and logs movement, positions and pick-ups to a CSV file. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was respond_to_rule as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed. Re-coded on 2026-12-23 when the game type Play an action game or sport was added (provisional, 2026-12-23): the game type was keep_control, with controlled_thing game_character, controlled_dimensions several and challenge hazards_and_goals; those rule answers left with the old game type."
+      "notes": "Continuous play did not fit the vocabulary in three places when it was first coded. Two were the motivators, settled on 2026-12-07 by the incentive value outcome and by points as any tally the game keeps; the third, the facet stimulus_type, was settled the same day: the sprites are game_objects and the moving scene is said by virtual_world. The game events are not manipulated: their number and timing depend on the player (Table 1), and crashes into walls and star collections came in streaks, so only the first in 500 ms was analyzed. Not stated: whether there was practice, whether a score was shown, how difficulty or enemy rate was set or whether it changed over time, what the walls are, and the size of the display area. The footnote says the game can also be played with a keyboard; here a gamepad was used. The dataset README says the game was written in Java and logs movement, positions and pick-ups to a CSV file. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was respond_based_on_rules as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed. Re-coded on 2026-12-23 when the game type Play competitive game was added (provisional, 2026-12-23): the game type was keep_control, with controlled_thing game_character, controlled_dimensions several and challenge hazards_and_goals; those rule answers left with the old game type."
     }
   ]
 }

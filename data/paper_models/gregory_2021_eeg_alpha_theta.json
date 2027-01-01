@@ -188,7 +188,7 @@
       ],
       "summary": "In a virtual environment seen through a headset, an avatar (or a stick) looks at the participant and then turns to one side of a table; four kitchen items appear briefly on that side or the other, and the participant, told to ignore the cue, remembers where each item was and what state it was in. After a short blank, one item reappears in grey at its old place or another item's place and the participant answers same or different; then a written question asks about one item's state, answered yes or no; feedback follows each answer.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -506,7 +506,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1242,7 +1242,7 @@
           "part": "rule",
           "name": "study_cue",
           "proposed": "study_cue: none | location_cue",
-          "description": "Study, then be tested has no rule for a cue before the study display. Here a directional cue (an avatar's gaze, a pointing stick), which the participant is told is uninformative and to ignore, turns to one side before the items appear on that side or the other; its validity is the main manipulation. respond_to_rule has cue: location_cue, but that game type does not apply. A new rule for study_then_test with the value location_cue (validity carried by the setting proportion_congruent) would say it.",
+          "description": "Study, then be tested has no rule for a cue before the study display. Here a directional cue (an avatar's gaze, a pointing stick), which the participant is told is uninformative and to ignore, turns to one side before the items appear on that side or the other; its validity is the main manipulation. respond_based_on_rules has cue: location_cue, but that game type does not apply. A new rule for study_then_be_tested with the value location_cue (validity carried by the setting proportion_congruent) would say it.",
           "evidence": [
             {
               "source": "paper",
@@ -1267,7 +1267,7 @@
       "dataset_tasks": [],
       "summary": "A human avatar's gaze or a stick turns to one side, and five items are shown on the cued side or the other one. A probe item then appears and the participant says whether it was one of the five.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1460,7 +1460,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

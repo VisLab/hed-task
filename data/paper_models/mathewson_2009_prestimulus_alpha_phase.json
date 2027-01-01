@@ -78,7 +78,7 @@
       "dataset_tasks": [],
       "summary": "A fixation cross appears, then a blank screen, then a brief dark gray disk followed by a dark gray ring around where the disk was; on some trials the disk or the ring is left out. The participant presses one of two buttons to say whether they saw the disk; there is no feedback.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -336,7 +336,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -264,7 +264,7 @@
       ],
       "summary": "An instruction on the screen asks the participant to blink, to move the eyes left and right, to move them up and down, to clench the jaw, to swallow, and to take a deep breath, so that the recording holds a sample of each artifact.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -279,7 +279,7 @@
             "quote": "These recordings can potentially be used to generate automated or semi-automated artifact detection and/or removal algorithms."
           }
         ],
-        "reasoning": "The participant makes movements on instruction, and the recording made while they are made is the point of the run: it is meant for building artifact detection and removal. Nothing is judged or chosen, so it is Make a movement."
+        "reasoning": "The participant makes movements on instruction, and the recording made while they are made is the point of the run: it is meant for building artifact detection and removal. Nothing is judged or chosen, so it is Make movement."
       },
       "rules": {
         "movement": {
@@ -390,7 +390,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -662,7 +662,7 @@
       ],
       "summary": "A face is shown alone in the centre, then a fixation cross, then two faces side by side; the participant presses the left or the right button for the face that shows the same emotion as the first. Some trials use shapes instead of faces.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -672,7 +672,7 @@
             "quote": "We further adapted the task by temporally separating the target and match stimuli with a small delay and fixation cross. The target face is presented first alone, centrally, followed by a fixation cross, and then the two (probe) faces presented centrally as a pair."
           }
         ],
-        "reasoning": "In the original Hariri task the target and the choices are on the screen together, which would be Respond under a rule. Here the target face is shown first and taken away, and the choice comes after a delay with a fixation cross, so the target's emotion has to be held over the delay and then tested by a choice between two faces: Study, then be tested, as in delayed match-to-sample."
+        "reasoning": "In the original Hariri task the target and the choices are on the screen together, which would be Respond based on rules. Here the target face is shown first and taken away, and the choice comes after a delay with a fixation cross, so the target's emotion has to be held over the delay and then tested by a choice between two faces: Study, then be tested, as in delayed match-to-sample."
       },
       "rules": {
         "cycles": {
@@ -883,7 +883,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1312,7 +1312,7 @@
       ],
       "summary": "A string of four or six letters is shown all at once; after it a single letter appears and the participant presses the left or the right button to say whether that letter was in the string.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1532,7 +1532,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1952,7 +1952,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2258,7 +2258,7 @@
       ],
       "summary": "Outlines of shapes appear one after another in quick succession; the participant presses a button for every shape unless it has an X in the middle.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -2472,7 +2472,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2774,7 +2774,7 @@
       ],
       "summary": "The participant hears a stream of sounds: a common 1 kHz tone, a rare higher 1.5 kHz tone, and a burst of white noise; they press a button only for the high tone.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -2968,7 +2968,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -3356,7 +3356,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -3622,7 +3622,7 @@
             "quote": "The resting state scan is 6 minutes in duration, and participants are given no specific instructions other than to close their eyes and remain still."
           }
         ],
-        "reasoning": "The only instruction is to close the eyes and remain still, and nothing is presented or answered; keeping that state is the whole job, which is Hold a state."
+        "reasoning": "The only instruction is to close the eyes and remain still, and nothing is presented or answered; keeping that state is the whole job, which is Hold state."
       },
       "rules": {
         "temporal_structure": {
@@ -3664,7 +3664,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -68,7 +68,7 @@
       "dataset_tasks": [],
       "summary": "Four flashing white rectangles in a row each carry a red symbol that changes about five times a second. Keeping the eyes on a central cross, the participant watches two of the four positions, named before the block, and presses a button whenever the target symbol appears at both of them at once.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -305,7 +305,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

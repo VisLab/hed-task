@@ -14,7 +14,7 @@
         "first_pass": [
           {
             "does": "Reads sentences shown one word at a time (600 ms per word), some with semantic, agreement or word-order violations, and after each sentence judges at a prompt, with one of two gamepad buttons, whether the sentence was acceptable.",
-            "game_type": "respond_to_rule",
+            "game_type": "respond_based_on_rules",
             "basis": "first_pass",
             "confidence": "high",
             "read_from": "nemar_mirror_2026_10_13",
@@ -110,7 +110,7 @@
       ],
       "summary": "The participant reads a sentence shown one word at a time, waits for an orange question mark, and presses one button if the sentence was well formed and made sense or another if it was not acceptable. Some sentences hold a verb that does not fit the meaning, a verb that does not agree with its subject, both, or two words in the wrong order.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -368,7 +368,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -915,7 +915,7 @@
           "part": "rule",
           "name": "response_release",
           "proposed": "go_signal",
-          "description": "When the answer may be given: the player knows what is asked while the item is shown but holds the answer back until a signal, here a question mark one second after the last word. The time of the press is then not the time of the judgment. The idea is in the candidates file as cand_respond_to_rule__response_release__go_signal and cand_respond_to_rule__response_demand__respond_on_go_signal.",
+          "description": "When the answer may be given: the player knows what is asked while the item is shown but holds the answer back until a signal, here a question mark one second after the last word. The time of the press is then not the time of the judgment. The idea is in the candidates file as cand_respond_based_on_rules__response_release__go_signal and cand_respond_based_on_rules__response_demand__respond_on_go_signal.",
           "evidence": [
             {
               "source": "paper",

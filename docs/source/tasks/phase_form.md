@@ -18,25 +18,25 @@ is run).
 
 | Game | Tasks | Variations | One phase | Several phases | With gaps |
 |---|---|---|---|---|---|
-| [Respond under a rule](games/respond_to_rule.md) | 43 | 271 | 267 | 4 | 8 |
-| [Study, then be tested](games/study_then_test.md) | 19 | 108 | 49 | 59 | 37 |
+| [Respond based on rules](games/respond_based_on_rules.md) | 43 | 271 | 267 | 4 | 8 |
+| [Solve puzzle](games/solve_puzzle.md) | 8 | 28 | 28 | 0 | 0 |
+| [Answer questionnaire](games/answer_questionnaire.md) | 1 | 2 | 2 | 0 | 0 |
+| [Study, then be tested](games/study_then_be_tested.md) | 19 | 108 | 49 | 59 | 37 |
 | [Recall from life](games/recall_from_life.md) | 1 | 5 | 5 | 0 | 0 |
-| [Choose for a payoff](games/choose_for_payoff.md) | 11 | 57 | 47 | 10 | 9 |
-| [Play an economic game](games/play_economic_game.md) | 4 | 28 | 26 | 2 | 2 |
+| [Choose for payoff](games/choose_for_payoff.md) | 11 | 57 | 47 | 10 | 9 |
+| [Play economic game](games/play_economic_game.md) | 4 | 28 | 26 | 2 | 2 |
 | Decide together | 0 | 0 | 0 | 0 | 0 |
-| [Solve a puzzle](games/solve_problem.md) | 8 | 28 | 28 | 0 | 0 |
-| [Make a movement](games/produce_movement.md) | 3 | 16 | 14 | 2 | 2 |
-| [Imagine performing an action](games/imagine_action.md) | 2 | 8 | 7 | 1 | 1 |
+| Play competitive game | 0 | 0 | 0 | 0 | 0 |
+| [Make movement](games/make_movement.md) | 3 | 16 | 14 | 2 | 2 |
+| [Imagine performing action](games/imagine_performing_action.md) | 2 | 8 | 7 | 1 | 1 |
+| [Find way](games/find_way.md) | 2 | 8 | 8 | 0 | 0 |
+| Keep control | 0 | 0 | 0 | 0 | 0 |
+| Assess own state | 0 | 0 | 0 | 0 | 0 |
+| [Regulate own state](games/regulate_own_state.md) | 1 | 5 | 5 | 0 | 0 |
+| [Monitor own state](games/monitor_own_state.md) | 2 | 11 | 11 | 0 | 0 |
 | [Experience passively](games/experience_passively.md) | 3 | 11 | 11 | 0 | 0 |
 | [Undergo conditioning](games/undergo_conditioning.md) | 1 | 10 | 0 | 10 | 7 |
-| [Find the way](games/navigate.md) | 2 | 8 | 8 | 0 | 0 |
-| Keep control | 0 | 0 | 0 | 0 | 0 |
-| Play an action game or sport | 0 | 0 | 0 | 0 | 0 |
-| Assess your own state | 0 | 0 | 0 | 0 | 0 |
-| [Regulate your own state](games/regulate_own_state.md) | 1 | 5 | 5 | 0 | 0 |
-| [Answer a questionnaire](games/answer_questionnaire.md) | 1 | 2 | 2 | 0 | 0 |
-| [Hold a state](games/hold_state.md) | 1 | 2 | 2 | 0 | 0 |
-| [Monitor yourself](games/monitor_self.md) | 2 | 11 | 11 | 0 | 0 |
+| [Hold state](games/hold_state.md) | 1 | 2 | 2 | 0 | 0 |
 | Be observed | 0 | 0 | 0 | 0 | 0 |
 | All games | 102 | 570 | 482 | 88 | 66 |
 
@@ -44,19 +44,19 @@ is run).
 :hidden:
 :maxdepth: 1
 
-Respond under a rule <games/respond_to_rule>
-Study, then be tested <games/study_then_test>
+Respond based on rules <games/respond_based_on_rules>
+Solve puzzle <games/solve_puzzle>
+Answer questionnaire <games/answer_questionnaire>
+Study, then be tested <games/study_then_be_tested>
 Recall from life <games/recall_from_life>
-Choose for a payoff <games/choose_for_payoff>
-Play an economic game <games/play_economic_game>
-Solve a puzzle <games/solve_problem>
-Make a movement <games/produce_movement>
-Imagine performing an action <games/imagine_action>
+Choose for payoff <games/choose_for_payoff>
+Play economic game <games/play_economic_game>
+Make movement <games/make_movement>
+Imagine performing action <games/imagine_performing_action>
+Find way <games/find_way>
+Regulate own state <games/regulate_own_state>
+Monitor own state <games/monitor_own_state>
 Experience passively <games/experience_passively>
 Undergo conditioning <games/undergo_conditioning>
-Find the way <games/navigate>
-Regulate your own state <games/regulate_own_state>
-Answer a questionnaire <games/answer_questionnaire>
-Hold a state <games/hold_state>
-Monitor yourself <games/monitor_self>
+Hold state <games/hold_state>
 ```

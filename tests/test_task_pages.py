@@ -90,7 +90,7 @@ class TestTaskPage(TaskPagesTestCase):
         self.assertIn("**Compares:** Trials on which the ignored part", section)
         self.assertIn("<th>Phase</th><th>Game information</th><th>Additional information</th>", section)
         self.assertIn('1. <a href="vocabulary.html#working-phase-perform-game">perform_game</a>', section)
-        self.assertIn('<a href="vocabulary.html#game-respond-to-rule">respond_to_rule</a>', section)
+        self.assertIn('<a href="vocabulary.html#game-respond-based-on-rules">respond_based_on_rules</a>', section)
         self.assertIn('<tr class="phase-all"><td>Whole task</td>', section)
         self.assertIn("**Measures:** Interference", section)
         self.assertEqual(section.count('<table class="phase-form">'), 1)
@@ -141,10 +141,10 @@ class TestTaskPage(TaskPagesTestCase):
 
     def test_an_answer_that_is_the_default_of_its_rule_is_marked(self):
         section = self.section(STROOP, "Color-Word Stroop")
-        marked = 'rule-respond-to-rule-cue-none">none</a> <span class="phase-was">(default)</span></div>'
+        marked = 'rule-respond-based-on-rules-cue-none">none</a> <span class="phase-was">(default)</span></div>'
         self.assertIn(marked, section)
         # an answer that is not the default of its rule has no mark
-        line = section.split('rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant_dimension</a>')[1]
+        line = section.split('rule-respond-based-on-rules-competitor-irrelevant-dimension">irrelevant_dimension</a>')[1]
         self.assertTrue(line.startswith("</div>"), line[:80])
         self.assertIn(phase_form_pages.DEFAULT_LINE, self.pages[STROOP])
 
@@ -219,11 +219,11 @@ class TestTerms(TaskPagesTestCase):
 
     def test_a_borrowed_rule_links_to_the_game_that_defines_it(self):
         anchor, defined = self.phase.terms.target("undergo_conditioning", "retention_interval", "hours_or_days")
-        self.assertEqual(anchor, "rule-study-then-test-retention-interval-hours-or-days")
+        self.assertEqual(anchor, "rule-study-then-be-tested-retention-interval-hours-or-days")
         self.assertTrue(defined)
 
     def test_two_lists_of_the_same_names_are_the_same_answer_in_any_order(self):
-        tables = phase_form_pages._Tables(self.phase.terms, "respond_to_rule", {})
+        tables = phase_form_pages._Tables(self.phase.terms, "respond_based_on_rules", {})
         base = {"emotional_aspect": ["explicit_emotion_task", "emotional_stimuli"]}
         line = tables.from_base("emotional_aspect", ["emotional_stimuli", "explicit_emotion_task"], base)
         self.assertIn('class="kv phase-same"', line)
@@ -234,17 +234,17 @@ class TestTerms(TaskPagesTestCase):
 
     def test_the_default_of_a_rule_is_known_under_the_name_a_page_shows(self):
         terms = self.phase.terms
-        self.assertTrue(terms.is_default("respond_to_rule", "response_demand", "always_respond"))
-        self.assertFalse(terms.is_default("respond_to_rule", "response_demand", "withhold_on_some"))
+        self.assertTrue(terms.is_default("respond_based_on_rules", "response_demand", "always_respond"))
+        self.assertFalse(terms.is_default("respond_based_on_rules", "response_demand", "withhold_on_some"))
         # a stored rule shown under a working name, with its stored answers or with working answers
-        self.assertTrue(terms.is_default("respond_to_rule", "asks", "classify"))
-        self.assertTrue(terms.is_default("study_then_test", "study_strategy", "attend_to_item"))
+        self.assertTrue(terms.is_default("respond_based_on_rules", "asks", "classify"))
+        self.assertTrue(terms.is_default("study_then_be_tested", "study_strategy", "attend_to_item"))
         # a line that is not a rule of the game, and a rule of another game
-        self.assertFalse(terms.is_default("respond_to_rule", "goal", "none"))
+        self.assertFalse(terms.is_default("respond_based_on_rules", "goal", "none"))
         self.assertFalse(terms.is_default("hold_state", "cue", "none"))
 
     def test_the_mark_of_a_default_comes_before_the_answer_of_the_base_form(self):
-        tables = phase_form_pages._Tables(self.phase.terms, "respond_to_rule", {})
+        tables = phase_form_pages._Tables(self.phase.terms, "respond_based_on_rules", {})
         line = tables.rule_lines({"competitor": "none"}, {"competitor": "neighbouring_items"})
         self.assertIn('(default)</span> <span class="phase-was">(base form: ', line)
         line = tables.rule_lines({"competitor": "none"}, {"competitor": "none"})
@@ -252,7 +252,7 @@ class TestTerms(TaskPagesTestCase):
         self.assertIn("(default)", line)
 
     def test_a_term_with_no_entry_is_plain_text(self):
-        self.assertEqual(self.phase.terms.link("respond_to_rule", "no_such_term"), "<code>no_such_term</code>")
+        self.assertEqual(self.phase.terms.link("respond_based_on_rules", "no_such_term"), "<code>no_such_term</code>")
 
 
 class TestListings(TaskPagesTestCase):
@@ -336,7 +336,7 @@ class TestGoalLine(TaskPagesTestCase):
     """The line of a phase table that says, in plain words, what the player is trying to do in the phase."""
 
     def setUp(self):
-        self.tables = phase_form_pages._Tables(self.phase.terms, "respond_to_rule", {})
+        self.tables = phase_form_pages._Tables(self.phase.terms, "respond_based_on_rules", {})
 
     def test_the_goal_is_a_line_of_words_after_a_term_that_links_to_the_vocabulary(self):
         line = self.tables.goal_line({"goal": "name the color"})
@@ -373,9 +373,9 @@ class TestGoalLine(TaskPagesTestCase):
 
     def test_the_goal_is_the_first_line_of_the_game_information_after_the_game(self):
         phases = [{"phase": "perform_game", "goal": "g", "rules": {}}, {"phase": "take_test", "goal": "h", "rules": {}}]
-        table = self.tables.base_table({"game": "respond_to_rule", "motivators": {}, "phases": phases})
+        table = self.tables.base_table({"game": "respond_based_on_rules", "motivators": {}, "phases": phases})
         goal = '<div class="kv"><a href="vocabulary.html#working-goal">goal</a>: '
-        self.assertIn(f"respond_to_rule</a></div>{goal}g</div>", table)
+        self.assertIn(f"respond_based_on_rules</a></div>{goal}g</div>", table)
         self.assertIn(f"take_test</a></td><td>{goal}h</div>", table)
 
     def test_a_phase_stands_for_the_base_phase_of_its_name_with_the_same_goal(self):
@@ -403,17 +403,17 @@ class TestGoalLine(TaskPagesTestCase):
         self.assertIn("<div><b>Presented:</b> nothing</div><div><b>Responds:</b> carries on</div>", acted)
 
     def test_several_phases_are_bullet_points_and_one_phase_is_its_name(self):
-        one = self.phase.phase_links([{"phase": "perform_game"}], "study_then_test")
+        one = self.phase.phase_links([{"phase": "perform_game"}], "study_then_be_tested")
         self.assertEqual(one, '<a href="vocabulary.html#working-phase-perform-game">perform_game</a>')
         three = self.phase.phase_links(
-            [{"phase": "perform_game"}, {"phase": None, "label": "a rest"}, {"phase": "take_test"}], "study_then_test"
+            [{"phase": "perform_game"}, {"phase": None, "label": "a rest"}, {"phase": "take_test"}], "study_then_be_tested"
         )
         self.assertTrue(three.startswith(f'<ul class="phase-list"><li>{one}</li><li>a rest (no phase name)</li><li>'))
         self.assertEqual(three.count("<li>"), 3)
-        self.assertEqual(self.phase.phase_links([], "study_then_test"), "none stated")
+        self.assertEqual(self.phase.phase_links([], "study_then_be_tested"), "none stated")
 
     def test_the_vocabulary_page_defines_the_goal(self):
-        self.assertEqual(self.phase.terms.target("respond_to_rule", "goal"), ("working-goal", True))
+        self.assertEqual(self.phase.terms.target("respond_based_on_rules", "goal"), ("working-goal", True))
         self.assertIn("### Lines of a phase in plain words", vocabulary_pages._working_section(self.phase))
 
 

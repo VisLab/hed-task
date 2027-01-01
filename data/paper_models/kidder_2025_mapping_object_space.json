@@ -14,12 +14,12 @@
         "first_pass": [
           {
             "does": "Watches a stream of object images and their silhouettes at five per second while fixating a central cross, and presses a button when a triangle or square appears.",
-            "game_type": "respond_to_rule",
+            "game_type": "respond_based_on_rules",
             "basis": "first_pass",
             "confidence": "high",
             "read_from": "nemar_mirror_2026_10_13",
             "checked": false,
-            "notes": "kidder_2025_mapping_object_space.md:148, :156: RSVP at 5 Hz (200 ms per image) with an orthogonal task, a button press when a triangle or square appears; watching for certain items is respond_to_rule (hed-task MODEL.md:17, decided).",
+            "notes": "kidder_2025_mapping_object_space.md:148, :156: RSVP at 5 Hz (200 ms per image) with an orthogonal task, a button press when a triangle or square appears; watching for certain items is respond_based_on_rules (hed-task MODEL.md:17, decided).",
             "history": []
           }
         ]
@@ -110,7 +110,7 @@
       ],
       "summary": "While keeping their eyes on a mark in the middle of the screen, the participant watches a stream of object pictures, five per second, and presses a button whenever a square or a triangle appears among them. The objects themselves call for nothing; in half of the runs they are ordinary gray pictures and in the other half dark silhouettes.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -125,7 +125,7 @@
             "quote": "Participants fixated on central cross while completing an orthogonal task (press the button when a triangle or square appeared)."
           }
         ],
-        "reasoning": "The participant is told to watch for two target shapes and press a button for each. Being told to watch and pick out certain things makes the game respond_to_rule (decided, 2026-12-21), although the study analyzes the brain responses to the object pictures and calls the detection orthogonal. The object pictures are the watched material and not a second game."
+        "reasoning": "The participant is told to watch for two target shapes and press a button for each. Being told to watch and pick out certain things makes the game respond_based_on_rules (decided, 2026-12-21), although the study analyzes the brain responses to the object pictures and calls the detection orthogonal. The object pictures are the watched material and not a second game."
       },
       "rules": {
         "competitor": {
@@ -363,7 +363,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

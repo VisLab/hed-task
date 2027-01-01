@@ -49,25 +49,18 @@ the authors study. The questions that separate the types most often are these:
 
 - Is any answer scored against a correct one? If not, and nothing the player does is
   measured against a target, the game is Experience passively, Undergo conditioning,
-  Recall from life, Assess your own state, Regulate your own state, Answer a
-  questionnaire, Hold a state, Monitor yourself, Be observed, or Imagine performing an
-  action. Monitor yourself is among them even when a count of the player's own
+  Recall from life, Assess own state, Regulate own state, Answer questionnaire, Hold state, Monitor own state, Be observed, or Imagine performing action. Monitor own state is among them even when a count of the player's own
   heartbeats is compared with a recording: the player attends to a signal of their own,
   not to something presented. If no option is correct but what the player gets counts, it is one of the games
-  of the third question. A game with no answer whose performance is measured (Make a
-  movement, Find the way, Keep control, Play an action game or sport) is told apart by
+  of the third question. A game with no answer whose performance is measured (Make movement, Find way, Keep control, Play competitive game) is told apart by
   the last two questions.
 - Is the correct answer fixed by a rule and the stimulus in front of the player
-  (Respond under a rule), by material the player studied earlier (Study, then be
-  tested), or must it be worked out (Solve a puzzle)?
-- Is no option correct, and do the options differ in what they pay (Choose for a
-  payoff)? Do the moves of the players set what each of them gets (Play an economic
-  game), or do two or more players settle one result between them (Decide together)?
-- Is the movement itself, or the path through a space, what is measured (Make a
-  movement, Find the way)?
+  (Respond based on rules), by material the player studied earlier (Study, then be
+  tested), or must it be worked out (Solve puzzle)?
+- Is no option correct, and do the options differ in what they pay (Choose for payoff)? Do the moves of the players set what each of them gets (Play economic game), or do two or more players settle one result between them (Decide together)?
+- Is the movement itself, or the path through a space, what is measured (Make movement, Find way)?
 - Is one thing kept on course and that is the measure (Keep control), or is a fast game
-  or sport played as a whole, with several jobs going together (Play an action game or
-  sport)?
+  or sport played as a whole, with several jobs going together (Play competitive game)?
 
 ### 3. Answer the game rules
 
@@ -244,7 +237,7 @@ the nearest value.
 Two commands in the repository support the template:
 
 ```
-python src/paper_models.py new respond_to_rule --from hedtsk_stroop
+python src/paper_models.py new respond_based_on_rules --from hedtsk_stroop
 python src/paper_models.py check data/paper_models/
 ```
 

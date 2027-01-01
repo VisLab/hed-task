@@ -269,7 +269,7 @@
               "quote": "Visual feedback is provided following each choice (a yellow smiley face for correct responses or a red crossout symbol for incorrect responses)."
             }
           ],
-          "reasoning": "The feedback is a yellow smiley face or a red cross, with nothing behind it; the paper mentions no money or points. Being told whether a response was right is feedback, not an outcome to play for (instructions_only); that the player chooses for that feedback is said by the game type, Choose for a payoff."
+          "reasoning": "The feedback is a yellow smiley face or a red cross, with nothing behind it; the paper mentions no money or points. Being told whether a response was right is feedback, not an outcome to play for (instructions_only); that the player chooses for that feedback is said by the game type, Choose for payoff."
         },
         "sign": {
           "value": "",
@@ -285,7 +285,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

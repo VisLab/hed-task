@@ -210,7 +210,7 @@
             "quote": "Paradigm 1: Resting-state with eye closed and eye open (EC and EO, each lasting for 2 min)."
           }
         ],
-        "reasoning": "The participant keeps an instructed state, eyes closed, with nothing presented and nothing to report, which is Hold a state. The paper names the run but does not quote the instruction; recording with the eyes closed in a resting-state run implies an instruction to close them."
+        "reasoning": "The participant keeps an instructed state, eyes closed, with nothing presented and nothing to report, which is Hold state. The paper names the run but does not quote the instruction; recording with the eyes closed in a resting-state run implies an instruction to close them."
       },
       "rules": {
         "temporal_structure": {
@@ -252,7 +252,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -560,7 +560,7 @@
             "quote": "the subject was asked to keep their eyes fixed on the LED (staying off) during the resting state with their eyes open. In the eyes-open run, the subjects were required to keep their eyes fixed in front and blink as little as possible."
           }
         ],
-        "reasoning": "The participant is told to keep the eyes on a point and blink as little as possible, with nothing presented and nothing to report: Hold a state."
+        "reasoning": "The participant is told to keep the eyes on a point and blink as little as possible, with nothing presented and nothing to report: Hold state."
       },
       "rules": {
         "temporal_structure": {
@@ -602,7 +602,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -998,7 +998,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1513,7 +1513,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1926,7 +1926,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2325,7 +2325,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2675,7 +2675,7 @@
       ],
       "summary": "Squares flash one after another at the centre of the screen, mostly white and now and then red; the participant silently counts the red ones and reports the count after the run.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -2690,7 +2690,7 @@
             "quote": "The subjects were asked to count the number of red squares and report after the run so that their attention would remain on the screen."
           }
         ],
-        "reasoning": "The participant applies a rule to each square (red counts, white does not) and reports the result; the count is checkable against the 30 red squares. The paper gives the count as a way to keep attention on the screen, but counting the targets is the job given, so this is Respond under a rule and not a passive stream with an attention check."
+        "reasoning": "The participant applies a rule to each square (red counts, white does not) and reports the result; the count is checkable against the 30 red squares. The paper gives the count as a way to keep attention on the screen, but counting the targets is the job given, so this is Respond based on rules and not a passive stream with an attention check."
       },
       "rules": {
         "competitor": {
@@ -2886,7 +2886,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -3304,7 +3304,7 @@
       ],
       "summary": "A visual cue on the screen says which movement to make; for the 3 s the cue lasts, the participant repeatedly grips the left or right hand, or lifts the right ankle, at twice a second or faster with about 80% of maximum force, keeping the upper body still.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -3319,7 +3319,7 @@
             "quote": "Hence, the executed movement was used instead of motor imagery in classical BCI experiments, and no feedback or training was given to the subjects."
           }
         ],
-        "reasoning": "The movement is really made and the brain activity that goes with it is what is measured; the paper chose executed movement over motor imagery on purpose. The movement does not express a choice, so this is Make a movement."
+        "reasoning": "The movement is really made and the brain activity that goes with it is what is measured; the paper chose executed movement over motor imagery on purpose. The movement does not express a choice, so this is Make movement."
       },
       "rules": {
         "movement": {
@@ -3421,7 +3421,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -3925,7 +3925,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

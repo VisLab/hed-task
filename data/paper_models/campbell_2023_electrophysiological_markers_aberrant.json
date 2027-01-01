@@ -244,7 +244,7 @@
                 "quote": "participants had 1500 ms to select one of the images by pressing buttons corresponding to their locations"
               }
             ],
-            "reasoning": "The option picked is the game's own answer in Choose for a payoff; the paper describes no other answer. The answer is one of the three pictures on the screen, given by the button for its place."
+            "reasoning": "The option picked is the game's own answer in Choose for payoff; the paper describes no other answer. The answer is one of the three pictures on the screen, given by the button for its place."
           },
           "options": {
             "value": "3",
@@ -330,7 +330,7 @@
           ],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "points"
           ],
@@ -968,7 +968,7 @@
       "dataset_tasks": [],
       "summary": "Pictures of puppies, nature scenes, babies, alcoholic drinks, neutral objects and unpleasant things (such as garbage) are shown one at a time, and the participant rates how pleasant each one is from 1 (very unpleasant) to 9 (very pleasant).",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -988,7 +988,7 @@
             "quote": "Participants were presented with an image from one of five categories: puppies, scenes of nature, babies, alcohol, neutral (e.g., a chair), and negative images (e.g., garbage)."
           }
         ],
-        "reasoning": "Each picture is shown as a trial and the participant rates how pleasant the picture is, from 1 (very unpleasant) to 9 (very pleasant). The picture is the stimulus and the instructed rating is applied to the picture, so the game is Respond under a rule, and the rating is an opinion of the item with no correct answer, so the rule asks the participant to evaluate. Provisional ruling of 2026-12-18: when the question names the item as the thing rated, the answer is an evaluation of the item whatever verb the paper uses; Assess your own state is for a question about the participant with no item as its object. The paper says the task was given to obtain ratings of liking, and the ends of the scale describe the image. From 2026-12-17 to 2026-12-18 the entry was coded Assess your own state on the word felt; before that, Experience passively with a rating afterwards, which no longer holds because a rating asked on each item is a judgment made throughout."
+        "reasoning": "Each picture is shown as a trial and the participant rates how pleasant the picture is, from 1 (very unpleasant) to 9 (very pleasant). The picture is the stimulus and the instructed rating is applied to the picture, so the game is Respond based on rules, and the rating is an opinion of the item with no correct answer, so the rule asks the participant to evaluate. Provisional ruling of 2026-12-18: when the question names the item as the thing rated, the answer is an evaluation of the item whatever verb the paper uses; Assess own state is for a question about the participant with no item as its object. The paper says the task was given to obtain ratings of liking, and the ends of the scale describe the image. From 2026-12-17 to 2026-12-18 the entry was coded Assess own state on the word felt; before that, Experience passively with a rating afterwards, which no longer holds because a rating asked on each item is a judgment made throughout."
       },
       "rules": {
         "competitor": {
@@ -1205,7 +1205,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1461,7 +1461,7 @@
         "relation": "variant",
         "hedtsk_id": "hedtsk_affective_stimulus_rating",
         "hedvar_id": "hedvar_affective_stimulus_rating__picture_pleasantness",
-        "note": "Matched 2026-12-21 (provisional) to the Pleasantness of the Picture form of the Affective Stimulus Rating Task, made that day for rated emotional material: the game is respond_to_rule with rule_asks evaluate, an opinion of each picture. From 2026-12-18 to 2026-12-21 the relation was new_task to hedtsk_affective_picture_viewing; from 2026-12-17 to 2026-12-18 the entry was assess_own_state; before that the relation was base_form of hedtsk_affective_picture_viewing. Pictures in content categories (including alcohol) are rated for pleasantness only; arousal is not rated."
+        "note": "Matched 2026-12-21 (provisional) to the Pleasantness of the Picture form of the Affective Stimulus Rating Task, made that day for rated emotional material: the game is respond_based_on_rules with rule_asks evaluate, an opinion of each picture. From 2026-12-18 to 2026-12-21 the relation was new_task to hedtsk_affective_picture_viewing; from 2026-12-17 to 2026-12-18 the entry was assess_own_state; before that the relation was base_form of hedtsk_affective_picture_viewing. Pictures in content categories (including alcohol) are rated for pleasantness only; arousal is not rated."
       },
       "processes": [
         {

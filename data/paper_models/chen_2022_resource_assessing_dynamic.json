@@ -110,7 +110,7 @@
       "dataset_tasks": [],
       "summary": "A food picture appears at the center of the screen and the participant rates it on a five-point scale for how much they like its taste, how healthy it is, and how much they want to eat it after the experiment.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -130,7 +130,7 @@
             "quote": "In the third rating, participants were asked to judge how much they wanted to eat the target food after the experiment"
           }
         ],
-        "reasoning": "The participant is shown a food picture and rates it on a five-point scale for how much they like it, how healthy it is and how much they want to eat it after the experiment. The pictures are stimuli presented one at a time, each with an instructed judgment, which is Respond under a rule. The rating is the participant's opinion of the item and no rating is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17). The earlier choice, report_on_self, has been removed."
+        "reasoning": "The participant is shown a food picture and rates it on a five-point scale for how much they like it, how healthy it is and how much they want to eat it after the experiment. The pictures are stimuli presented one at a time, each with an instructed judgment, which is Respond based on rules. The rating is the participant's opinion of the item and no rating is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17). The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -482,7 +482,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -751,7 +751,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Ratings of pictures, not items of a questionnaire; Take Questionnaire is the nearest catalog task. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks evaluate; the relation is still new_task."
+        "note": "Ratings of pictures, not items of a questionnaire; Take Questionnaire is the nearest catalog task. Recoded 2026-12-17 from report_on_self to respond_based_on_rules with rule_asks evaluate; the relation is still new_task."
       },
       "processes": [
         {
@@ -802,7 +802,7 @@
       ],
       "summary": "Two food pictures appear in the upper left and upper right corners of the screen. The participant moves the mouse from a start box at the bottom of the screen to the food they prefer and clicks it; the chosen picture is outlined for a second.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -817,7 +817,7 @@
             "quote": "A food preference task based on mouse-tracking."
           }
         ],
-        "reasoning": "On every trial the participant is shown two foods and moves the mouse to the one they prefer and clicks it. The pair is the stimulus and the instructed choice is applied to it, so the game is Respond under a rule. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for a payoff was rejected because nothing pays: the paper describes no outcome shown, won or delivered, and the options are pictures of foods, not statements of what they pay. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for a payoff. Keep control with challenge reach_target was weighed and rejected: the mouse path expresses the choice and nothing makes steering hard. The earlier choice, report_on_self, has been removed."
+        "reasoning": "On every trial the participant is shown two foods and moves the mouse to the one they prefer and clicks it. The pair is the stimulus and the instructed choice is applied to it, so the game is Respond based on rules. A preference between two foods is an opinion of the items and no choice is correct, so the rule asks the participant to evaluate (provisional ruling of 2026-12-17: an evaluation may be given by picking the preferred item among those presented). Choose for payoff was rejected because nothing pays: the paper describes no outcome shown, won or delivered, and the options are pictures of foods, not statements of what they pay. This rests on the paper's silence; if a chosen food was given to the participant, the task would be Choose for payoff. Keep control with challenge reach_target was weighed and rejected: the mouse path expresses the choice and nothing makes steering hard. The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -1055,7 +1055,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1423,7 +1423,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task is a report of which of two things the participant prefers. Take Questionnaire is the nearest catalog task of the same game type; the choice tasks with described options (Delay Discounting, Effort-Based Decision Making) state what each option pays, which this task does not. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks evaluate; the relation is still new_task. Take Questionnaire, named above, is no longer of the same game type."
+        "note": "No catalog task is a report of which of two things the participant prefers. Take Questionnaire is the nearest catalog task of the same game type; the choice tasks with described options (Delay Discounting, Effort-Based Decision Making) state what each option pays, which this task does not. Recoded 2026-12-17 from report_on_self to respond_based_on_rules with rule_asks evaluate; the relation is still new_task. Take Questionnaire, named above, is no longer of the same game type."
       },
       "processes": [
         {
@@ -1499,7 +1499,7 @@
       ],
       "summary": "A picture of an object appears at the center of the screen. The participant moves the mouse from a start box at the bottom of the screen to the upper-left or upper-right option, animate or inanimate, and clicks it; the chosen option is outlined for a second.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1514,7 +1514,7 @@
             "quote": "A semantic classification task for images based on mouse-tracking."
           }
         ],
-        "reasoning": "The participant applies an instructed rule (animate or inanimate) to the object in front of them and gives one response, so the game is Respond under a rule. Keep control with challenge reach_target was weighed because the response is a continuous cursor movement to a fixed box: it was rejected because each stimulus calls for one response under a rule, which the definition of Keep control sends to Respond under a rule, and because the measures are accuracy, response time and how far the path bends toward the other option, not how well the cursor is kept under control. Make a movement and Find the way were rejected because the path matters as an expression of the classification, not as a movement or route in itself. The catalog treats a mouse-tracking response the same way in its Mouse-Tracking Simon variant of the Simon task."
+        "reasoning": "The participant applies an instructed rule (animate or inanimate) to the object in front of them and gives one response, so the game is Respond based on rules. Keep control with challenge reach_target was weighed because the response is a continuous cursor movement to a fixed box: it was rejected because each stimulus calls for one response under a rule, which the definition of Keep control sends to Respond based on rules, and because the measures are accuracy, response time and how far the path bends toward the other option, not how well the cursor is kept under control. Make movement and Find way were rejected because the path matters as an expression of the classification, not as a movement or route in itself. The catalog treats a mouse-tracking response the same way in its Mouse-Tracking Simon variant of the Simon task."
       },
       "rules": {
         "competitor": {
@@ -1698,7 +1698,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2168,7 +2168,7 @@
       ],
       "summary": "A written Chinese word naming an object appears at the center of the screen. The participant moves the mouse from a start box at the bottom of the screen to the upper-left or upper-right option, animate or inanimate, and clicks it; the chosen option is outlined for a second.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -2183,7 +2183,7 @@
             "quote": "A semantic classification task for written words based on mouse-tracking."
           }
         ],
-        "reasoning": "The participant applies an instructed rule (animate or inanimate) to the object in front of them and gives one response, so the game is Respond under a rule. Keep control with challenge reach_target was weighed because the response is a continuous cursor movement to a fixed box: it was rejected because each stimulus calls for one response under a rule, which the definition of Keep control sends to Respond under a rule, and because the measures are accuracy, response time and how far the path bends toward the other option, not how well the cursor is kept under control. Make a movement and Find the way were rejected because the path matters as an expression of the classification, not as a movement or route in itself. The catalog treats a mouse-tracking response the same way in its Mouse-Tracking Simon variant of the Simon task."
+        "reasoning": "The participant applies an instructed rule (animate or inanimate) to the object in front of them and gives one response, so the game is Respond based on rules. Keep control with challenge reach_target was weighed because the response is a continuous cursor movement to a fixed box: it was rejected because each stimulus calls for one response under a rule, which the definition of Keep control sends to Respond based on rules, and because the measures are accuracy, response time and how far the path bends toward the other option, not how well the cursor is kept under control. Make movement and Find way were rejected because the path matters as an expression of the classification, not as a movement or route in itself. The catalog treats a mouse-tracking response the same way in its Mouse-Tracking Simon variant of the Simon task."
       },
       "rules": {
         "competitor": {
@@ -2392,7 +2392,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2930,7 +2930,7 @@
             "quote": "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."
           }
         ],
-        "reasoning": "The participant is asked to look at the fixation cross and has nothing to answer or report; keeping the eyes on the cross is the whole job, which is Hold a state."
+        "reasoning": "The participant is asked to look at the fixation cross and has nothing to answer or report; keeping the eyes on the cross is the whole job, which is Hold state."
       },
       "rules": {
         "temporal_structure": {
@@ -2972,7 +2972,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

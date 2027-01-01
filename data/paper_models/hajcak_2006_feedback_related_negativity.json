@@ -378,7 +378,7 @@
           ],
           "reasoning": "As presented, the outcome goes with the door chosen (the paper says earnings were described as based on performance, and the only thing done on a trial is choosing a door); in fact the outcome was set in advance (recorded under deception)."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],
@@ -1217,7 +1217,7 @@
           ],
           "reasoning": "As presented, the outcome goes with the door chosen (the paper says earnings were described as based on performance, and the only thing done on a trial is choosing a door); in fact the outcome was set in advance (recorded under deception)."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],

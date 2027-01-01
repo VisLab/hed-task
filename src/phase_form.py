@@ -29,10 +29,10 @@ from pathlib import Path
 
 from game_defs import SHARED_KEY, load_game_defs
 
-STUDY_GAME = "study_then_test"
-RULE_GAME = "respond_to_rule"
+STUDY_GAME = "study_then_be_tested"
+RULE_GAME = "respond_based_on_rules"
 PERFORM, HOLD, TEST, UPDATE = "perform_game", "hold_in_memory", "take_test", "update_expectation"
-# The stored rule of the game Respond under a rule that a form states first.
+# The stored rule of the game Respond based on rules that a form states first.
 RULE_LINE = "rule_asks"
 # The stored rules of that game that a form shows with words when they are not at their default;
 # these rules at their default, and the other rules, are shown with their stored answer alone.
@@ -381,7 +381,7 @@ class PhaseForm:
         """Return the rules of the game of a variation, as the phase in which the game is played states them.
 
         The study game: the stored rules, the two about taking the material in under their working
-        names. Respond under a rule: what the rule asks, then every other stored rule. Any other
+        names. Respond based on rules: what the rule asks, then every other stored rule. Any other
         game: the stored rules. A rule of the game is stated at its default as well (provisional,
         2027-01-01); only a rule that every game has is left out where it is at its default.
         """
@@ -533,7 +533,7 @@ class PhaseForm:
         The task record stores no phases. The phases are from the hand entry of the task; where
         there is none the base form has the one phase `perform_game`. The hand entry states no
         phases where no phase is the same in every variation. An answer the task states is
-        written in the phase it belongs to, or in the first phase. For Respond under a rule the
+        written in the phase it belongs to, or in the first phase. For Respond based on rules the
         first phase states what the rule asks: the answer the task stores, or the answer that
         every variation stores where the task stores none. The goal of each phase is from the
         hand entry of the task, in general words.

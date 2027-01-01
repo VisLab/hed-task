@@ -95,7 +95,7 @@
       "dataset_tasks": [],
       "summary": "Five arrowheads appear in a row and the participant clicks the left or right mouse button for the direction of the middle one, ignoring the outer four, which point the same or the other way. On some trials a loud burst of noise sounds 300 ms after the click, most often after mistakes and after the trial that follows a mistake; the blink it causes is measured.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -328,7 +328,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -986,7 +986,7 @@
       "dataset_tasks": [],
       "summary": "The same arrow flanker task, clicking the left or right mouse button for the direction of the middle arrowhead, with no noise bursts.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1284,7 +1284,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

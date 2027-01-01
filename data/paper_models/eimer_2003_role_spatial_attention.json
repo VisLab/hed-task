@@ -74,7 +74,7 @@
       "dataset_tasks": [],
       "summary": "Two identical faces appear briefly left and right of fixation, with two small lines near fixation. The participant presses a left-hand or right-hand button to say whether the faces show an emotional or a neutral expression, ignoring the lines.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -279,7 +279,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -885,7 +885,7 @@
       "dataset_tasks": [],
       "summary": "The same displays of two faces and two small lines appear. The participant attends to the two lines near fixation and presses a left-hand or right-hand button to say whether they are the same length or different, ignoring the faces.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1090,7 +1090,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1744,7 +1744,7 @@
         }
       ],
       "game_model_limits": "The point of this task is the faces the participant is told to ignore: their emotion changes from block to block and from trial to trial, and the brain response to them is what is measured. The rule answers have no place for material that is manipulated but answered by nothing, and they say competitor none because the faces favour neither key. The model therefore does not say that the faces carry emotion that varies; that is only in the procedure and the facets.",
-      "notes": "The point of this task is the faces it asks the participant to ignore: their emotion is manipulated block by block and trial by trial, and the measure is the brain response to them. No rule of respond_to_rule records ignored material that is manipulated but not mapped to any response; competitor is none because the faces do not favour either answer. The share of identical line pairs is not given; about 50% is inferred from the equiprobable short and long lines on each side. Not stated: practice, feedback, breaks, the response deadline, and whether the 2000 ms interval is onset to onset. Timing: stimulus duration 300 ms; between trials 2000 ms."
+      "notes": "The point of this task is the faces it asks the participant to ignore: their emotion is manipulated block by block and trial by trial, and the measure is the brain response to them. No rule of respond_based_on_rules records ignored material that is manipulated but not mapped to any response; competitor is none because the faces do not favour either answer. The share of identical line pairs is not given; about 50% is inferred from the equiprobable short and long lines on each side. Not stated: practice, feedback, breaks, the response deadline, and whether the 2000 ms interval is onset to onset. Timing: stimulus duration 300 ms; between trials 2000 ms."
     }
   ]
 }

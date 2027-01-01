@@ -112,7 +112,7 @@
       ],
       "summary": "Standing in a motion capture array with an sEMG band on each wrist, the participant follows a video of example hand movements, making a mix of 3 to 5 similar gestures in random order (finger pinches, counting up and down on the fingers, thumb swipes, a vulcan salute, mimed throws, handling a cup or chess pieces) while moving the hands across the body between waist and shoulders.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -127,7 +127,7 @@
             "quote": "All sEMG and motion capture data were streamed to a real-time data acquisition system at 2kHz and 60 Hz, respectively."
           }
         ],
-        "reasoning": "The prompted hand movements themselves, with the muscle activity and joint angles that go with them, are what is recorded, to train decoders of hand pose; nothing is chosen, judged or scored. That is Make a movement."
+        "reasoning": "The prompted hand movements themselves, with the muscle activity and joint angles that go with them, are what is recorded, to train decoders of hand pose; nothing is chosen, judged or scored. That is Make movement."
       },
       "rules": {
         "movement": {
@@ -229,7 +229,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -784,7 +784,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog's Make a movement tasks are finger tapping, mirror tracing and motor sequence learning. None has the participant copy a demonstrated mix of varied hand gestures; finger tapping repeats one tap and motor sequence learning repeats a fixed sequence to be learned."
+        "note": "The catalog's Make movement tasks are finger tapping, mirror tracing and motor sequence learning. None has the participant copy a demonstrated mix of varied hand gestures; finger tapping repeats one tap and motor sequence learning repeats a fixed sequence to be learned."
       },
       "processes": [
         {
@@ -850,7 +850,7 @@
       ],
       "summary": "Standing in a motion capture array with an sEMG band on each wrist, the participant moves the fingers, one hand, or both hands freely for 60 to 120 s, in any way they like, while moving the hands across the body between waist and shoulders.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -860,7 +860,7 @@
             "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
           }
         ],
-        "reasoning": "The free hand movements themselves, with the muscle activity and joint angles that go with them, are what is recorded, to give the decoders a wide range of hand poses; nothing is chosen for a payoff, judged or scored. That is Make a movement."
+        "reasoning": "The free hand movements themselves, with the muscle activity and joint angles that go with them, are what is recorded, to give the decoders a wide range of hand poses; nothing is chosen for a payoff, judged or scored. That is Make movement."
       },
       "rules": {
         "movement": {
@@ -957,7 +957,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1342,7 +1342,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task records free, unconstrained hand movement; the catalog's Make a movement tasks (finger tapping, mirror tracing, motor sequence learning) all set the movement."
+        "note": "No catalog task records free, unconstrained hand movement; the catalog's Make movement tasks (finger tapping, mirror tracing, motor sequence learning) all set the movement."
       },
       "processes": [
         {
