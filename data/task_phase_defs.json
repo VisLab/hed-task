@@ -230,7 +230,7 @@
           "stored_as": [
             "sample_array"
           ],
-          "definition": "More than one item, in any layout."
+          "definition": "Multiple items in any layout."
         },
         {
           "value": "continuous_episode",

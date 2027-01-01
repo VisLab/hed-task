@@ -1434,7 +1434,7 @@
       "values": [
         {
           "value": "discrete_trials",
-          "definition": "Play is a series of trials. A trial is a unit that comes again and again, such as cue, stimulus, response, feedback and the rest that follows; the rest belongs to the trial before it. A trial may be long and may hold steady play: twenty seconds of clenching the hand followed by twenty seconds of rest is one trial. A stimulus followed by one long response is one trial as well, also when it is given only once: a letter is named and the player says words beginning with it for a minute. It makes no difference whether there is a pause between trials."
+          "definition": "Play is a series of trials. A trial is one round of play that starts when a cue or a stimulus is given. Most tasks repeat the trial many times. A typical trial has a cue, a stimulus, a response, feedback and a rest, or a subset of these steps. The rest belongs to the trial before the rest. A trial may be long. Twenty seconds of clenching the hand followed by twenty seconds of rest is one trial. A stimulus followed by one long response is one trial, even when the trial is given only once. An example is a letter that is named, after which the player says words beginning with the letter for a minute. The stimulus of a trial may be many items shown in rapid succession. An example is twenty letters shown in two seconds, after which the player reports the two digits among the letters. Trials may follow one another with or without a pause or a rest."
         },
         {
           "value": "continuous",

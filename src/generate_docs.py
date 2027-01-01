@@ -10,6 +10,8 @@ Inputs, all under data/ and all edited in this repository by pull request:
     task_family_defs.tsv     the task families (membership is on each task record)
     task_facet_defs.json     the facet vocabulary
     task_game_defs.json      game types, rules, motivators, phases, settings, combinations
+    task_model.json          what the model of a task consists of (provisional); checked
+                             against the task files by src/task_model.py
     task_phase_defs.json     the working terms of the phase form (provisional)
     task_phase_entries.json  the hand entries of the phase form (provisional); with
                              src/phase_form.py they turn a stored task into the task file
@@ -61,6 +63,7 @@ if str(_HERE) not in sys.path:
 
 import dataset_records  # noqa: E402
 import phase_form  # noqa: E402
+import task_model  # noqa: E402
 from game_defs import load_game_defs, with_shared_rules  # noqa: E402
 from generators import (  # noqa: E402
     crossref_atlas_pages,
@@ -835,6 +838,17 @@ def main() -> None:
     game_defs = load_game_defs(data_dir / "task_game_defs.json")
     facet_defs = load_json(data_dir / "task_facet_defs.json")["facets"]
     task_files = [converter.task_file(task) for task in tasks]
+
+    # The model file says which parts a task file has; a part it does not name is an error.
+    print("Validating data/task_model.json ...")
+    problems = []
+    model = task_model.load(data_dir)
+    _schema_check(model, data_dir / "schemas" / "task_model.schema.json", "task_model.json", problems)
+    _check_ascii("task_model.json", model, problems)
+    problems += task_model.problems(model, task_files, tasks)
+    if problems:
+        sys.exit("data/task_model.json does not agree with the task files; nothing written.\n  " + "\n  ".join(problems))
+    print(f"  {len(model['parts'])} parts of the model, every key of the task files named: consistent")
     phase = phase_form_pages.PhasePages(task_files, game_defs, facet_defs, converter.defs)
     n_forms = sum(len(f["variations"]) for f in task_files)
     print(f"  {len(task_files)} tasks and {n_forms} variations in phase form: consistent")
