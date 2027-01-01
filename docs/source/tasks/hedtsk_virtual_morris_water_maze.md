@@ -14,7 +14,7 @@ Participants move through a virtual space to reach a goal location that is not m
 What every variation has. Each variation below is written in full.
 <span class="phase-same">A line in gray italics is the same as in the base form.</span>
 Where a variation differs, the answer of the base form is shown beside its own, and a
-phase it adds is marked. Every term links to its definition in the
+phase it adds is marked. An answer marked "(default)" is the default of its rule. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
 **Does:** Participants move through a virtual space to find, or return to, a location that is not marked. They locate it from the environment's landmarks or boundaries, or from their own movement, across trials.

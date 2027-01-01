@@ -14,7 +14,7 @@ The participant is given nothing to do with a stream of repeated events (usually
 What every variation has. Each variation below is written in full.
 <span class="phase-same">A line in gray italics is the same as in the base form.</span>
 Where a variation differs, the answer of the base form is shown beside its own, and a
-phase it adds is marked. Every term links to its definition in the
+phase it adds is marked. An answer marked "(default)" is the default of its rule. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
 **Does:** A repeated standard event is occasionally replaced by a deviant that differs in some feature. The participant ignores the stream, typically reading or watching a silent video.

@@ -139,6 +139,18 @@ class TestTaskPage(TaskPagesTestCase):
         self.assertIn('motivator-sign-gain">gain</a> <span class="phase-was">(base form: <a href=', section)
         self.assertIn('motivator-sign-loss">loss</a>)</span>', section)
 
+    def test_an_answer_that_is_the_default_of_its_rule_is_marked(self):
+        section = self.section(STROOP, "Color-Word Stroop")
+        marked = 'rule-respond-to-rule-cue-none">none</a> <span class="phase-was">(default)</span></div>'
+        self.assertIn(marked, section)
+        # an answer that is not the default of its rule has no mark
+        line = section.split('rule-respond-to-rule-competitor-irrelevant-dimension">irrelevant_dimension</a>')[1]
+        self.assertTrue(line.startswith("</div>"), line[:80])
+        self.assertIn(phase_form_pages.DEFAULT_LINE, self.pages[STROOP])
+
+    def test_a_rule_of_every_game_at_its_default_is_not_on_the_page(self):
+        self.assertNotIn("discrete_trials", self.section(STROOP, "Color-Word Stroop"))
+
     def test_a_phase_the_variation_adds_is_marked_in_words(self):
         section = self.section(PAVLOVIAN, "Differential Fear Conditioning")
         self.assertIn('working-phase-update-expectation">update_expectation</a> <span class="phase-was">added</span>', section)
@@ -219,6 +231,25 @@ class TestTerms(TaskPagesTestCase):
         line = tables.from_base("emotional_aspect", ["emotional_stimuli"], base)
         self.assertIn("(base form: ", line)
         self.assertEqual(len(tables.differs), 1)
+
+    def test_the_default_of_a_rule_is_known_under_the_name_a_page_shows(self):
+        terms = self.phase.terms
+        self.assertTrue(terms.is_default("respond_to_rule", "response_demand", "always_respond"))
+        self.assertFalse(terms.is_default("respond_to_rule", "response_demand", "withhold_on_some"))
+        # a stored rule shown under a working name, with its stored answers or with working answers
+        self.assertTrue(terms.is_default("respond_to_rule", "asks", "classify"))
+        self.assertTrue(terms.is_default("study_then_test", "study_strategy", "attend_to_item"))
+        # a line that is not a rule of the game, and a rule of another game
+        self.assertFalse(terms.is_default("respond_to_rule", "goal", "none"))
+        self.assertFalse(terms.is_default("hold_state", "cue", "none"))
+
+    def test_the_mark_of_a_default_comes_before_the_answer_of_the_base_form(self):
+        tables = phase_form_pages._Tables(self.phase.terms, "respond_to_rule", {})
+        line = tables.rule_lines({"competitor": "none"}, {"competitor": "neighbouring_items"})
+        self.assertIn('(default)</span> <span class="phase-was">(base form: ', line)
+        line = tables.rule_lines({"competitor": "none"}, {"competitor": "none"})
+        self.assertIn('class="kv phase-same"', line)
+        self.assertIn("(default)", line)
 
     def test_a_term_with_no_entry_is_plain_text(self):
         self.assertEqual(self.phase.terms.link("respond_to_rule", "no_such_term"), "<code>no_such_term</code>")

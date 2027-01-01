@@ -32,10 +32,10 @@ from game_defs import SHARED_KEY, load_game_defs
 STUDY_GAME = "study_then_test"
 RULE_GAME = "respond_to_rule"
 PERFORM, HOLD, TEST, UPDATE = "perform_game", "hold_in_memory", "take_test", "update_expectation"
-# The stored rule of the game Respond under a rule that every form shows, at its default or not.
+# The stored rule of the game Respond under a rule that a form states first.
 RULE_LINE = "rule_asks"
 # The stored rules of that game that a form shows with words when they are not at their default;
-# the other rules not at their default are shown with their stored answer alone.
+# these rules at their default, and the other rules, are shown with their stored answer alone.
 WORDED_RULES = ("competitor", "response_demand", "cue", "rule_stability", "rule_source", "reference")
 # The stored facets that are written in a phase; the others are written for the whole form.
 PLACED_FACETS = ("stimulus_modality", "stimulus_type", "task_io_device", "trial_structure")
@@ -116,7 +116,7 @@ class _State:
         self.used: set[str] = set()  # stored rules written in a phase
         self.kept: dict[str, str] = {}  # stored rules kept and not shown as rules
         self.said: dict[str, str] = {}  # stored rules that the structure says
-        self.at_default: dict[str, str] = {}  # stored rules at their default, which no phase shows
+        self.at_default: dict[str, str] = {}  # stored rules of every game at their default, which no phase shows
         self.placed: Counter = Counter()  # how often each stored answer line is written
         self.when_said = False
 
@@ -381,9 +381,9 @@ class PhaseForm:
         """Return the rules of the game of a variation, as the phase in which the game is played states them.
 
         The study game: the stored rules, the two about taking the material in under their working
-        names. Respond under a rule: what the rule asks, then every other stored rule that is not
-        at its default; the rules at their default are kept apart. Any other game: the stored rules.
-        In every game a rule that every game has is left out where it is at its default.
+        names. Respond under a rule: what the rule asks, then every other stored rule. Any other
+        game: the stored rules. A rule of the game is stated at its default as well (provisional,
+        2027-01-01); only a rule that every game has is left out where it is at its default.
         """
         rules = var.get("rules") or {}
         if game == STUDY_GAME:
@@ -400,8 +400,6 @@ class PhaseForm:
             return out
         names = self.renamed.get(game, {})
         if game == RULE_GAME:
-            defaults = self.defaults[game]
-            state.at_default = {k: v for k, v in rules.items() if k != RULE_LINE and v == defaults[k]}
             shown = [RULE_LINE, *(k for k in rules if k != RULE_LINE and k not in state.at_default)]
             return {names.get(k, k): rules[k] for k in shown}
         return {names.get(k, k): v for k, v in rules.items() if k not in state.at_default}

@@ -54,8 +54,8 @@ Rules of the game type `respond_to_rule`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="rule-respond-to-rule-competitor-none"></span>`none` | Nothing competes with the correct response. | not on a task page |
-| <span id="rule-respond-to-rule-competitor-neighbouring-items"></span>`neighbouring_items` | Items next to the target call for a different response (the flankers of a flanker display). | 7 tasks, 36 variations; e.g. <a href="hedtsk_attention_network.html#variation-arrow-ant">Arrow ANT</a> |
+| <span id="rule-respond-to-rule-competitor-none"></span>`none` | Nothing competes with the correct response. | 32 tasks, 168 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
+| <span id="rule-respond-to-rule-competitor-neighbouring-items"></span>`neighbouring_items` | Items next to the target call for a different response (the flankers of a flanker display). | 7 tasks, 37 variations; e.g. <a href="hedtsk_attention_network.html#variation-arrow-ant">Arrow ANT</a> |
 | <span id="rule-respond-to-rule-competitor-irrelevant-dimension"></span>`irrelevant_dimension` | Another feature of the same item, which the player must ignore, calls for a different response (the word in Stroop). | 6 tasks, 28 variations; e.g. <a href="hedtsk_navon.html#variation-letter-navon">Letter Navon</a> |
 | <span id="rule-respond-to-rule-competitor-distractor"></span>`distractor` | Something in or beside the item, which the player must ignore, calls for none of the responses but can draw attention away (the threat word in the emotional Stroop). | 3 tasks, 5 variations; e.g. <a href="hedtsk_oddball.html#variation-cpt-with-emotional-distractors">CPT with Emotional Distractors</a> |
 | <span id="rule-respond-to-rule-competitor-noise-or-mask"></span>`noise_or_mask` | Noise or a mask degrades the target. | 4 tasks, 14 variations; e.g. <a href="hedtsk_biological_motion_perception.html#variation-detection-in-noise">Detection in Noise</a> |
@@ -68,7 +68,7 @@ Rules of the game type `respond_to_rule`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="rule-respond-to-rule-cue-none"></span>`none` | No cue comes before the target. | not on a task page |
+| <span id="rule-respond-to-rule-cue-none"></span>`none` | No cue comes before the target. | 39 tasks, 232 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
 | <span id="rule-respond-to-rule-cue-location-cue"></span>`location_cue` | An item shown before the target marks a place where the target may appear, whether or not the player is told that the item says anything about the target. In: the box that flashes before the target in a spatial cueing task; the pair of faces before the probe of a dot-probe task. Out: an item that says only that the target is coming, which is `alerting_cue`. | 4 tasks, 13 variations; e.g. <a href="hedtsk_attention_network.html#variation-arrow-ant">Arrow ANT</a> |
 | <span id="rule-respond-to-rule-cue-incentive-cue"></span>`incentive_cue` | A cue says what can be won or lost on the trial. | 2 tasks, 8 variations; e.g. <a href="hedtsk_go_no_go.html#variation-reward-punishment-go-no-go">Reward/Punishment Go/No-Go</a> |
 | <span id="rule-respond-to-rule-cue-rule-cue"></span>`rule_cue` | A cue says which rule to apply. | 4 tasks, 9 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-interleaved-pro-anti-saccade">Interleaved Pro/Anti-Saccade</a> |
@@ -80,14 +80,14 @@ Rules of the game type `respond_to_rule`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="rule-respond-to-rule-reference-none"></span>`none` | The response depends on the present stimulus alone. | not on a task page |
+| <span id="rule-respond-to-rule-reference-none"></span>`none` | The response depends on the present stimulus alone. | 39 tasks, 247 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
 | <span id="rule-respond-to-rule-reference-held-in-mind"></span>`held_in_mind` | The stimulus is compared with something the player keeps in memory, such as the item n steps back. | 9 tasks, 24 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-memory-guided-anti-saccade">Memory-Guided Anti-Saccade</a> |
 
 <span id="rule-respond-to-rule-response-demand"></span>**Must the player ever hold back?** Rule `response_demand`, default `always_respond`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="rule-respond-to-rule-response-demand-always-respond"></span>`always_respond` | The player responds on every trial. | not on a task page |
+| <span id="rule-respond-to-rule-response-demand-always-respond"></span>`always_respond` | The player responds on every trial. | 39 tasks, 212 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
 | <span id="rule-respond-to-rule-response-demand-withhold-on-some"></span>`withhold_on_some` | The player responds to some items and makes no response to the others: go and no-go trials, or a press at each target of a stream. | 9 tasks, 45 variations; e.g. <a href="hedtsk_eriksen_flanker.html#variation-combined-flanker-go-no-go">Combined Flanker + Go/No-Go</a> |
 | <span id="rule-respond-to-rule-response-demand-cancel-on-signal"></span>`cancel_on_signal` | The player stops a response already under way when a signal comes. | 1 task, 6 variations; one task only; e.g. <a href="hedtsk_stop_signal.html#variation-staircase-stop-signal">Staircase Stop-Signal</a> |
 | <span id="rule-respond-to-rule-response-demand-covert-response"></span>`covert_response` | The player makes no overt response to any single item: the items are counted silently or only attended, and a report, if any, comes once after the stream or block. Withholding a press on no-go trials while pressing on go trials is `withhold_on_some`. | 2 tasks, 2 variations; e.g. <a href="hedtsk_oddball.html#variation-active-counting-vs-button-press-response">Active Counting vs. Button-Press Response</a> |
@@ -112,7 +112,7 @@ Rules of the game type `respond_to_rule`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="rule-respond-to-rule-rule-source-instructed"></span>`instructed` | The player is told the rule. | not on a task page |
+| <span id="rule-respond-to-rule-rule-source-instructed"></span>`instructed` | The player is told the rule. | 41 tasks, 261 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
 | <span id="rule-respond-to-rule-rule-source-hidden-regularity"></span>`hidden_regularity` | A sequence or layout repeats and the player is not told. | 2 tasks, 10 variations; e.g. <a href="hedtsk_contextual_cueing.html#variation-letter-array-contextual-cueing">Letter-Array Contextual Cueing</a> |
 | <span id="rule-respond-to-rule-rule-source-chosen-by-player"></span>`chosen_by_player` | The player, alone or with partners, makes up the rule. | not on a task page |
 
@@ -120,7 +120,7 @@ Rules of the game type `respond_to_rule`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="rule-respond-to-rule-rule-stability-fixed"></span>`fixed` | The rule stays the same throughout. | not on a task page |
+| <span id="rule-respond-to-rule-rule-stability-fixed"></span>`fixed` | The rule stays the same throughout. | 41 tasks, 244 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
 | <span id="rule-respond-to-rule-rule-stability-changes-by-block"></span>`changes_by_block` | The rule is the same within a block and changes between blocks; an instruction before the block says which rule applies. | 4 tasks, 12 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-blocked-pro-anti-saccade">Blocked Pro/Anti-Saccade</a> |
 | <span id="rule-respond-to-rule-rule-stability-shifts-unsignalled"></span>`shifts_unsignalled` | The rule changes without warning and the player finds out from feedback. | 1 task, 1 variation; one task only; e.g. <a href="hedtsk_go_no_go.html#variation-reversal-go-no-go">Reversal Go/No-Go</a> |
 | <span id="rule-respond-to-rule-rule-stability-switches-on-cue"></span>`switches_on_cue` | The rule changes from one trial to the next, or within a trial, and the player knows which rule applies: from a cue, from a known order, or by the player's own choice. Out: a rule that is the same for a whole block, which is `changes_by_block`; a change the player must find out from feedback, which is `shifts_unsignalled`. | 6 tasks, 14 variations; e.g. <a href="hedtsk_anti_saccade.html#variation-interleaved-pro-anti-saccade">Interleaved Pro/Anti-Saccade</a> |
@@ -129,7 +129,7 @@ Rules of the game type `respond_to_rule`.
 
 | Value | Definition | In use |
 |---|---|---|
-| <span id="rule-respond-to-rule-target-stimulus-rate-frequent"></span>`frequent` | The target stimulus occurs on most or all trials, or makes up most of a stream. | not on a task page |
+| <span id="rule-respond-to-rule-target-stimulus-rate-frequent"></span>`frequent` | The target stimulus occurs on most or all trials, or makes up most of a stream. | 41 tasks, 237 variations; e.g. <a href="hedtsk_affective_stimulus_rating.html#variation-iaps-picture-rating-sam">IAPS Picture Rating (SAM)</a> |
 | <span id="rule-respond-to-rule-target-stimulus-rate-balanced"></span>`balanced` | The target stimulus occurs on roughly half of the trials or events: neither the usual case nor the exception. | not on a task page |
 | <span id="rule-respond-to-rule-target-stimulus-rate-rare"></span>`rare` | The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance). | 4 tasks, 34 variations; e.g. <a href="hedtsk_face_processing.html#variation-face-localizer">Face Localizer</a> |
 

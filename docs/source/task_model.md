@@ -39,7 +39,7 @@ not say which mental processes the task engages, which is the job of
 | Part | The question it answers | How it is recorded |
 |---|---|---|
 | [Game type](#game-type) | What kind of game is the player playing? | One of twenty types |
-| [Game rules](#game-rules) | How is this game played? | An answer to every rule question of the game type; a page shows only the answers that differ from the default |
+| [Game rules](#game-rules) | How is this game played? | An answer to every rule question of the game type; a page marks the answers that are the default |
 | [Game motivators](#game-motivators) | Why does the player try? | Answers to five questions, the same for every game type |
 | [Game phases](#game-phases) | Does the game have parts beyond its own structure? | A list of phase names, usually empty |
 | [Game facets](#game-facets) | How is the game delivered? | Values for twelve facets, the same for every game type |
@@ -68,9 +68,10 @@ Each game type asks its own questions about how the game is played, and one ques
 asked of every game: how play is laid out in time - one trial at a time, without a break,
 or as a rapid stream of items. Every question has
 a **default answer**, the usual way that game is played, and a list of other answers.
-Every variation of a catalog task stores its answer to every question. A page leaves the
-default answers unsaid, so the rules a page shows for a model are what makes it
-distinctive, and a model with no rules shown plays its game in the default way.
+Every variation of a catalog task stores its answer to every question. A task page shows
+every answer and marks the ones that are the default, so the answers without the mark are
+what makes a model distinctive. Only "one trial at a time" is left unsaid: trials are the
+normal case.
 
 ```{include} _generated/game_rules_table.md
 ```
@@ -258,8 +259,9 @@ add is an optional step of the procedure. The rules are in
 
 ## Worked examples
 
-Each example is one variation of a catalog task, written as its page shows it: the
-rule answers that differ from the default are listed and the others are left unsaid.
+Each example is one variation of a catalog task. Only the rule answers that differ from
+the default are listed here; the task page shows the others as well, each marked as the
+default.
 
 ### One rule: Color-Word Stroop
 

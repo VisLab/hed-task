@@ -91,18 +91,45 @@ class TestTaskFiles(PhaseFormTestCase):
             self.assertEqual([v["id"] for v in task_file["variations"]], [v["variant_id"] for v in task["variants"]])
             self.assertEqual([v["name"] for v in task_file["variations"]], [v["name"] for v in task["variants"]])
 
-    def test_a_form_of_respond_under_a_rule_states_what_the_rule_asks_and_the_rules_not_at_their_default(self):
+    def test_a_form_of_respond_under_a_rule_states_what_the_rule_asks_and_then_every_other_rule(self):
         task_file = self.by_id[FLANKER]
         self.assertEqual(
             task_file["base_form"]["phases"][0]["rules"], {"asks": "classify", "competitor": "neighbouring_items"}
         )
         form = next(v for v in task_file["variations"] if v["id"] == FLANKER_FORM)
         phase = form["phases"][0]
-        self.assertEqual(phase["rules"], {"asks": "classify", "competitor": "neighbouring_items"})
+        self.assertEqual(
+            phase["rules"],
+            {
+                "asks": "classify",
+                "competitor": "neighbouring_items",
+                "cue": "none",
+                "reference": "none",
+                "response_demand": "always_respond",
+                "rule_source": "instructed",
+                "rule_stability": "fixed",
+                "target_stimulus_rate": "frequent",
+            },
+        )
+        self.assertEqual(list(phase["rules"])[0], "asks")
+        # words are written for a rule that is not at its default
         self.assertEqual(list(phase["words"]), ["asks", "competitor"])
-        self.assertEqual(len(form["rules_at_default"]), 7)
-        self.assertEqual(form["rules_at_default"]["response_demand"], "always_respond")
+        self.assertEqual(form["rules_at_default"], {"temporal_structure": "discrete_trials"})
         self.assertNotIn("stored_as_rules_today", form)
+
+    def test_a_rule_of_the_game_is_stated_at_its_default_as_well(self):
+        """Provisional, 2027-01-01: only a rule that every game has is left out at its default."""
+        shared = set(self.converter.every_game)
+        for task, task_file in zip(self.tasks, self.files, strict=True):
+            for stored, var in zip(task["variants"], task_file["variations"], strict=True):
+                self.assertLessEqual(set(var.get("rules_at_default", {})), shared, var["id"])
+                if task["game_type"] != phase_form.RULE_GAME:
+                    continue
+                wanted = {"asks" if k == phase_form.RULE_LINE else k: v for k, v in stored["rules"].items()}
+                wanted = {k: v for k, v in wanted.items() if k not in var.get("rules_at_default", {})}
+                holders = [p for p in var["phases"] if "asks" in p["rules"]]
+                self.assertTrue(holders, var["id"])
+                self.assertTrue(any(wanted.items() <= p["rules"].items() for p in holders), var["id"])
 
     def test_a_form_has_at_least_one_phase_and_every_phase_an_id_of_its_own(self):
         names = self.converter.phase_names | {None}

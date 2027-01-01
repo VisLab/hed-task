@@ -14,7 +14,7 @@ The participant, most often an infant, watches events acted out or on a screen. 
 What every variation has. Each variation below is written in full.
 <span class="phase-same">A line in gray italics is the same as in the base form.</span>
 Where a variation differs, the answer of the base form is shown beside its own, and a
-phase it adds is marked. Every term links to its definition in the
+phase it adds is marked. An answer marked "(default)" is the default of its rule. Every term links to its definition in the
 [game vocabulary](vocabulary.md).
 
 **Does:** The participant watches events, acted out or on a screen; nothing is asked. Some events break what the participant should expect, and others keep it. Looking time, where the participant looks, or a brain response is recorded.
