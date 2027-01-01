@@ -97,6 +97,15 @@ class TestSharedRulesOnThePages(GameDefsTestCase):
         self.assertEqual([name for name in named if name], [*with_rules, "Every game type"])
         self.assertGreater(named.count(""), len(with_rules))
 
+    def test_the_table_of_facets_says_where_a_facet_is_written(self):
+        tables = fragments._game_model_fragments(self.loaded, self.facets, [])
+        rows = tables["game_facets_table.md"].splitlines()[2:]
+        in_a_phase = [row for row in rows if "| A phase: " in row]
+        self.assertEqual(len(in_a_phase), len(phase_form.PLACED_FACETS))
+        self.assertEqual(set(fragments.FACET_PLACE), set(phase_form.PLACED_FACETS))
+        self.assertEqual(len([row for row in rows if "| The form |" in row]), len(rows) - len(in_a_phase))
+        self.assertEqual(tables["game_facets_table.md"].splitlines()[0], "| Facet | Question | Written in | Values |")
+
     def test_the_table_of_phases_has_the_name_and_the_definition(self):
         tables = fragments._game_model_fragments(self.loaded, self.facets, [])
         rows = tables["game_phases_table.md"].splitlines()

@@ -4,13 +4,17 @@
 
 # The task game model
 
-Every task is modeled as a **game** played by the experiment participant. A game is
-described by five parts: its **game type**, its **game rules**, its **game
-motivators**, its **game phases**, and its **game facets**. This page defines each part,
-says what else a model records, and works through examples. Every value named here is
+Every task is modeled as a **game** played by the experiment participant. A task has a
+**base form** and **variations**. Each of them is a **form**, written as a list of
+**phases**, and every phase says six things in the same order: the game, the goal, the
+rules, what is presented, the response, and how the phase is run. This page defines each
+level and each of the six lines, and works through examples. Every value named here is
 defined on the [game vocabulary](tasks/vocabulary.md) pages.
 
 On this page the participant is called the **player** when the game is being described.
+
+*The model described here is provisional (2026-12-31): every name and every definition
+may change.*
 
 ## Why model tasks as games?
 
@@ -35,61 +39,87 @@ not describe the events of any one run, which is what HED annotation does, and i
 not say which mental processes the task engages, which is the job of
 [the cognitive process model](process_model.md).
 
-## The five parts
+## The three levels
 
-| Part | The question it answers | How the model represents the answer |
+| Level | What it is | What it says |
 |---|---|---|
-| [Game type](#game-type) | What is the game? | One of twenty types |
-| [Game rules](#game-rules) | How is this game played? | An answer to every rule question of the game type |
-| [Game motivators](#game-motivators) | Why does the player try? | Answers to five questions, the same for every game type |
-| [Game phases](#game-phases) | Does the game have parts beyond its own structure? | A list of phase names, usually empty |
-| [Game facets](#game-facets) | How is the game delivered? | Values for the same twelve facets for every game type |
+| [Task](#the-task) | A task of the catalog: a base form and the variations of the base form | The name, a description, what studies vary, what is measured |
+| [Form](#the-form) | One way the task is run: the base form or one variation | What is compared, the phases and their order, the motivators, the settings, combined games |
+| [Phase](#the-phase) | One stretch of a form, with many trials in it or going on for some time | The game, the goal, the rules, what is presented, the response, how the phase is run |
 
-(game-type)=
-### Game type
+Time is not a level or a line of its own. Trials are the normal case, and anything else
+is said by the game, by what is presented or by how the phase is run.
 
-The game type defines what the player is doing. Each type has a sentence that distinguishes it from the other game types, given in the "How to tell"
-column: a task is of that type when the sentence is true of it.
+## The task
 
-```{include} _generated/game_types_table.md
-```
+A task of the catalog is said once, whatever form it is run in:
 
-The type is decided by what the player does and what is measured, not by what
-the task is meant to study. The N-Back Task is used to study working memory, but the
-player answers each item under a rule (does the item match the one n items back?), so it is a game
-of responding based on rules, with a rule saying that something is held in mind. The Memory
-Span Task, with digit span among its forms, also studies working memory, and it is a game
-of studying and then being tested.
+- its **name** and the other names it goes by;
+- one sentence and one paragraph that **describe** the task for a reader who does not
+  know the task;
+- what studies **vary** from one run of the task to another: for the Stroop Task, the
+  kind of ignored content, the proportion of conflicting trials, whether the response is
+  spoken or pressed;
+- what is **measured**: for the Stroop Task, interference, facilitation, the error rate.
 
-(game-rules)=
-### Game rules
+Everything else is said form by form.
 
-Each game type asks its own questions defining how the game is played. Every question has a **default answer**, the usual way that game is played, and a list of other answers.
-Every variation of a catalog task stores its answer to every question. A task page shows
-every answer including the defaults. A default is marked "(default)" in a lighter font color to distinguish it from the answers that make the model distinctive.
+### The base form and its variations
 
-```{include} _generated/game_rules_table.md
-```
+A named task is not one game but a small family of games, so the model of a catalog task
+has a base form and one or more variations.
 
-Three tasks of one game type, respond based on rules, show how rules separate tasks, each
-in the form in which it was first published:
+The **base form** says what every variation of the task has: what the player does, the
+general form of what is compared, and the phases as far as every variation plays them,
+with the game, the goal, and the rules and motivators on which the variations agree. A
+line that the variations answer differently is not written in the base form. The base
+form is not a game that can be run on its own; it is what the variations have in common.
+The base form of the Stroop Task has one phase, the game Respond based on rules and the
+goal "respond to one feature of each item and ignore the rest", and no rule answers,
+because its variations differ in them.
 
-- **Color-Word Stroop**, of the Stroop Task, states one rule. *What competes with the
-  correct response?* An `irrelevant_dimension`: the word, which the player must ignore.
-- **Arrow Flanker**, of the Eriksen Flanker Task, states the same rule with another
-  answer: `neighbouring_items`, the flankers.
-- **Letter Go/No-Go**, of the Go/No-Go Task, leaves that rule at its default, `none`, and
-  states a different one. *Must the player ever hold back?* `withhold_on_some`.
+The **variations** are the forms that whole studies run, side by side and on an equal
+footing; the form in which the task was first published is one of them. Each variation
+is written in full, so it can be read without the base form or any other variation. On a
+task page a line in gray italics is the same as in the base form, and where a variation
+differs, the answer of the base form is shown beside its own.
 
-Which game types have no rule questions yet, and which have no task in the catalog, is
-said on [Status of the game model](task_model_status.md).
+Three variations of the Stroop Task, as the catalog records them:
+
+- **Color-Word Stroop** is the form first published. A color word is printed in ink of
+  a matching or a different color, and the player names the ink color aloud.
+- **Manual (Button-Press) Stroop** plays the same game and is run differently: the
+  device is a computer screen and keys, and the ink color is reported by key press.
+- **Counting Stroop** plays the game with a different rule answer: the rule asks the
+  player to `count`. A number word is printed one to four times and the player reports
+  how many words there are. It is a variation of the Stroop Task all the same, because it
+  makes the Stroop comparison.
+
+How the task of a paper is related to a catalog task and its variations is described in
+[Tasks, papers and datasets](tasks_papers_and_datasets.md).
+
+Not every difference between two studies is a variation. A factor that one study varies
+(congruent against incongruent trials) is a manipulation, and a part that some studies
+add is an optional step of the procedure. The rules are in
+[Task facets and variations](methods/task_criteria/04_task_facets_and_variants.md).
+
+## The form
+
+A form says, for the form as a whole:
+
+- what the player is given and **does**, in plain words;
+- what is **compared** with what to get the result: for Color-Word Stroop, "Incongruent
+  words against congruent and neutral words";
+- its **phases**, in the order in which they run;
+- the **motivators**, the **settings** and any **combined game**, described below;
+- the [facets](#game-facets) that are said of the whole form and not of one phase.
 
 (game-motivators)=
-### Game motivators
+### Motivators
 
 The motivators say what, if anything, the player has to gain or lose. There are five
 questions, the same for every game type. The first, `incentive`, is answered for every
-task. The other four are answered only when something is gained, lost or delivered.
+form. The other four are answered only when something is gained, lost or delivered.
 
 ```{include} _generated/game_motivators_table.md
 ```
@@ -116,40 +146,200 @@ The motivators are not the cognitive processes of reward or motivation. They rec
 what the experimenter built into the game; what that engages in the player belongs to
 the process model.
 
-(game-phases)=
-### Game phases
+### Settings
 
-A phase is a named part of a game that a study reports separately, beyond the structure
-its game type already has. A game of studying and then being tested already has a study
-part and a test part, and those are not listed as phases. Phases are listed when the
-same game is played through distinct stages, as when a relation is learned and then
-withdrawn.
+The settings name the quantities a study chooses when it runs the form: a set size, the
+probability of a target, the proportion of congruent trials. How many options an answer
+is picked from is said with the response, not here. The model of a task in the catalog
+lists the names of the settings that studies vary, with no numbers, because the numbers
+differ from study to study. The model of the task in one paper gives the values.
 
-```{include} _generated/game_phases_table.md
+Times are not settings - how long a stimulus is shown, the gap before the next trial,
+how long the player has to respond, how long material is held. How the phase is run says
+whether the program or the player sets the pace and whether a response must come within
+a set time, and a rule says roughly how long material is held. The model of the task in
+one paper gives the exact times in one sentence of its notes; the times of each run are
+in a dataset's event files.
+
+### Combined games
+
+Some forms give the player a second job at the same time. The second job is written as a
+second game, with its own game type, and the way the two are combined: in quick
+succession, throughout, interleaved, inserted or chained. The main game is the one the
+task's measure comes from. Locating a car toward the edge of the display while
+identifying the vehicle at the centre, in the Divided Attention subtest of the Useful
+Field of View Task, is a second game of responding based on rules, combined `throughout`;
+verifying an equation between the items of a memory list, in the Operation Span Task, is
+a game of responding based on rules combined `interleaved`. Holding the eyes on a
+fixation point while the main game is played is not a combined game: it is part of how
+the main game is run.
+
+A second job that comes after the first, as a stretch of its own that uses what the
+first gave, is not a combined game. It is a later [phase](#more-than-one-phase).
+
+## The phase
+
+A phase is a stretch of a form that has many trials in it or goes on for some time. A
+short rest between trials is not a phase. Most forms have one phase, in which the game
+is played. A phase says six things, and a task page shows them in this order.
+
+| Line | The question it answers |
+|---|---|
+| [The game](#game-type) | What kind of game is the player playing? |
+| [The goal](#the-goal) | What is the player trying to do? |
+| [The rules](#game-rules) | How is the game played in this phase? |
+| [What is presented](#what-is-presented) | What is the player given? |
+| [The response](#the-response) | What does the player do that the task records? |
+| [How the phase is run](#how-the-phase-is-run) | On what equipment, and who sets the pace? |
+
+(game-type)=
+### The game
+
+The game type defines what the player is doing. Each type has a sentence that
+distinguishes it from the other game types, given in the "How to tell" column: a task is
+of that type when the sentence is true of it. The types are listed in groups by what the
+player does, so that neighbours in the table are the types a reader has to tell apart.
+
+```{include} _generated/game_types_table.md
 ```
 
-Most tasks name no phase. The Pavlovian Conditioning Task names `acquisition` and
-`extinction`; the Probabilistic Selection forms of the Probabilistic Reward Learning Task
-name `acquisition` and `transfer`.
-The list of phases is short. Most of it was drawn from the traditional tasks; two
-values, `calibration` and `closed_loop_use`, came from modeling the tasks of papers, for
-brain-computer interface sessions in which a decoder is first set up and then used, as in
-the With Neurofeedback form of the Motor Imagery Task. Modeling more papers, which have
-practice blocks and multi-part sessions, is expected to show whether more is needed.
+The type is decided by what the player does and what is measured, not by what
+the task is meant to study. The N-Back Task is used to study working memory, but the
+player answers each item under a rule (does the item match the one n items back?), so it is a game
+of responding based on rules, with a rule saying that something is held in mind. The Memory
+Span Task, with digit span among its forms, also studies working memory, and it is a game
+of studying and then being tested.
+
+Each phase has its own game. In most forms every phase has the same game.
+
+### The goal
+
+The goal is one line in plain words from the player's side, as the player would say it:
+"respond to one feature of each item and ignore the rest" for a Stroop form, "draw cards
+from the decks to win as much money as possible" for the Iowa Gambling Task. Where the
+player is misled or not told, the goal is what the player believes. The goal has no
+closed list of values. It is what tells two phases of the same game apart: "study the
+items for a later memory test" and "say whether each item was studied or is new".
+
+(game-rules)=
+### The rules
+
+Each game type asks its own questions defining how the game is played. Every question has a **default answer**, the usual way that game is played, and a list of other answers.
+Every variation of a catalog task stores its answer to every question. A task page shows
+every answer including the defaults. A default is marked "(default)" in a lighter font color to distinguish it from the answers that make the model distinctive.
+
+```{include} _generated/game_rules_table.md
+```
+
+Three tasks of one game type, respond based on rules, show how rules separate tasks, each
+in the form in which it was first published:
+
+- **Color-Word Stroop**, of the Stroop Task. *What competes with the correct response?*
+  An `irrelevant_dimension`: the word, which the player must ignore.
+- **Arrow Flanker**, of the Eriksen Flanker Task, answers the same rule differently:
+  `neighbouring_items`, the flankers.
+- **Letter Go/No-Go**, of the Go/No-Go Task, has that rule at its default, `none`, and
+  differs in another. *Must the player ever hold back?* `withhold_on_some`.
+
+A rule answer comes from a closed list, so a task page may add plain words that say what
+the answer means in this form. In Color-Word Stroop the rule `asks` is `classify`, with
+the words "the ink color of the word", and the rule `competitor` is
+`irrelevant_dimension`, with the words "the color that the word names".
+
+Most rule questions belong to a game type. A few belong to a kind of phase, whatever the
+game: a phase in which something is kept in memory says for how long and what fills the
+interval. One question is asked of every game: how play is laid out in time.
+
+### What is presented
+
+What is presented says what the player is given in the phase:
+
+- through which **sense**: `visual_presentation`, `auditory_presentation`;
+- what **kind of material**: `words`, `faces`, `tones`;
+- **how much at a time**: single items, paired items, several items, or a continuous
+  episode such as a story or a film;
+- one sentence that **describes the material**: "Color words (RED, BLUE) printed in ink
+  of a matching or a different color."
+
+The sense and the kind of material are two of the [facets](#game-facets), written in the
+phase in which the material is presented.
+
+### The response
+
+The response is what the player does in the phase that the task records or depends on:
+naming a color, saying the words remembered, tapping in time with clicks, imagining a
+movement.
+
+Where the player picks or says something, the phase lists the answers, one line for
+each. A line says which answer it is - the game's own answer, or one beyond it, such as
+a rating of confidence - and the form the answer takes: one of a set of categories, a
+step on a scale, a place on a line with no fixed steps, a number, or a free response. It
+may also say how many categories or scale steps there are, when the answer is asked (on
+each item, after the material has ended, or when the player is stopped and asked), and
+whether the player was told beforehand that it would be asked. The Confidence-Accuracy
+Paradigm of the Interoceptive Detection Task has two lines: the game's own answer, a
+count of heartbeats given as a `number`, and a `confidence_in_own_answer` given as a
+mark on a line (`continuous`); both are asked on each item and announced in advance.
+
+Where the response is a movement or something that nothing shows, the phase says what
+the player does in plain words. A phase in which nothing is asked of the player has no
+response, as in Differential Fear Conditioning, where the player's reactions are
+recorded and nothing is reported.
+
+### How the phase is run
+
+Two lines say how the phase is run:
+
+- the **device**: what the player sees or hears the task on and responds with, such as
+  `computer_screen` and `microphone`;
+- the **trial structure**: who sets the pace of the trials, whether there is a deadline,
+  and how the conditions are mixed, such as `fixed_time_trials` or `self_paced_trials`.
+
+Both are [facets](#game-facets). How a response is made - by hand, by voice, by the
+eyes - is said by the device and not by the response.
+
+(game-phases)=
+### More than one phase
+
+A form has more than one phase when it is played through stretches that differ in what
+the player is doing: studying and then being tested, or learning a relation that is then
+withdrawn. A phase is of one of these kinds:
+
+| Kind of phase | What happens in it |
+|---|---|
+| <span class="vocab-name">`perform_game`</span> | The player plays the game of the task, or learns what a later phase calls on: studies material, practices, or is shown how things go together. The goal says which. The only phase of most forms is of this kind. |
+| <span class="vocab-name">`hold_in_memory`</span> | The player keeps what was learned in an earlier phase until a later phase asks for it. The stretch may be empty or filled with something else to do. |
+| <span class="vocab-name">`take_test`</span> | What was learned or kept in an earlier phase, or what the player knew before the session, is called on, and nothing new is to be learned. |
+| <span class="vocab-name">`update_expectation`</span> | After a relationship has been learned, something about it is made different, and the player comes to expect something else. |
+| <span class="vocab-name">`perform_for_calibration`</span> | The phase is played without a system acting on the player's recorded signals; the recording is used to set up a decoder for the phase that follows. |
+| <span class="vocab-name">`control_by_own_signals`</span> | A system acts on the player's recorded signals as they are produced and shows the player the result. |
+
+The phases of a form are numbered in the order in which they run. A later phase may say
+what it **uses** from an earlier one: the sum earned, the targets memorized. Two
+stretches with different games are phases of one form only when the later stretch uses
+something the earlier stretch gave. Otherwise the two stretches are two tasks.
 
 (game-facets)=
-### Game facets
+## Game facets
 
 The facets say how the game is delivered: what the player perceives, what equipment is
 used, how the trials are run, and who the players are. There are twelve, the same for
 every game type. A facet lists the values that are present, and a facet with nothing to
-say is left out; there are no "none" values. Two facets are about the players. For a
-catalog task, `designed_for` says which group a form of the task is designed for, such
-as children; an ordinary form names none. For the task of a paper, `population` says who
-was tested, which is a fact about the study and not about the task.
+say is left out; there are no "none" values.
+
+Four facets are written in a phase, because they can differ from one phase of a form to
+the next: the stimulus modality and the stimulus type say [what is
+presented](#what-is-presented), and the task I/O device and the trial structure say [how
+the phase is run](#how-the-phase-is-run). The other eight are written once for the whole
+form. The column "Written in" says which.
 
 ```{include} _generated/game_facets_table.md
 ```
+
+Two facets are about the players. For a catalog task, `designed_for` says which group a
+form of the task is designed for, such as children; an ordinary form names none. For the
+task of a paper, `population` says who was tested, which is a fact about the study and
+not about the task.
 
 Every facet value corresponds to HED tags, listed with the value on the
 [game vocabulary](tasks/vocabulary.md) page: the stimulus modality `visual` is the tag
@@ -158,201 +348,163 @@ Every facet value corresponds to HED tags, listed with the value on the
 nearest one and says so. The facets are where a task model meets the HED annotation of
 the events of a run.
 
-## What else a model records
-
-Four more things complete the description of a game. They are not classification axes
-but they are needed to compare two tasks or to rebuild one.
-
-- **Answers.** A model lists the answers the task asks of the player, one line for each.
-  A line says which answer it is - the game's own answer, or one beyond it, such as a
-  rating of confidence - and the form the answer takes: one of a set of categories, a
-  step on a scale, a place on a line with no fixed steps, a number, or a free response.
-  It may also say how many categories or scale steps there are, when the answer is asked
-  (on each item, after the material has ended, or when the player is stopped and asked),
-  and whether the player was told beforehand that it would be asked. The
-  Confidence-Accuracy Paradigm of the Interoceptive Detection Task has two lines: the
-  game's own answer, a count of heartbeats given as a `number`, and a
-  `confidence_in_own_answer` given as a mark on a line (`continuous`); both are asked on
-  each item and announced in advance. An empty list says that no answer is asked, as in
-  Differential Fear Conditioning, where the player's reactions are recorded and nothing
-  is reported.
-- **Settings** name the quantities a study chooses when it runs the game: a set size,
-  the probability of a target, the proportion of congruent trials. How many options an
-  answer is picked from is said in the list of answers, not here. The model of a task in the
-  catalog lists the names of the settings that studies vary, with no numbers, because
-  the numbers differ from study to study. The model of the task in one paper gives the
-  values. Times are not settings - how long a stimulus is shown, the gap before the next
-  trial, how long the participant has to respond, how long material is held: the trial
-  structure says whether the program or the participant sets the pace and whether a
-  response must come within a set time, and a rule of the game says roughly how long
-  material is held. The model of the task in one paper gives the exact times in one
-  sentence of its notes; the times of each run are in a dataset's event files.
-- **Material** is one sentence saying what the stimuli are: "Color words (RED, BLUE)
-  printed in ink of a matching or a different color."
-- **Combined games.** Some tasks give the player a second job, so a task can have more
-  than one game type. The second job is recorded as a second game, with its own game
-  type, and the way the two are combined: in quick
-  succession, throughout, interleaved, inserted or chained. The main game is the one the
-  task's measure comes from. Locating a car toward the edge of the display while
-  identifying the vehicle at the centre, in the Divided Attention subtest of the Useful Field
-  of View Task, is a second game of responding based on rules, combined `throughout`;
-  verifying an equation between the items of a memory list, in the Operation Span Task,
-  is a game of responding based on rules combined `interleaved`. Holding the eyes on a
-  fixation point while the main game is played is not recorded as a combined game: it is
-  part of how the main game is delivered.
-
-## The base form and its variations
-
-A named task is not one game but a small family of them. The model of a catalog task
-therefore has two parts.
-
-The **base form** says what every form of the task has: what the participant does, the
-general form of what is compared, and the game as far as every form plays it - the game
-type, and the rules and motivators on which the forms agree. A rule that the forms
-answer differently is left open, and the task page shows it as "Depends on the
-variation". The base form is not a game that can be run on its own; it is what the
-forms have in common. The oddball's base form, for example, leaves the sense open: a
-stream of tones and a stream of shapes on a screen are the same job.
-
-The **variations** are the forms that whole studies run, side by side and on an equal
-footing; the form in which the task was first published is one of them. Each variation
-is a complete game. Its record gives its own answer to every rule of the game type and
-its own motivators, facets, phases and combined games, so it can be read without the
-base form or any other variation. The task page shows what each variation has beyond
-the base form and how it differs from the others.
-
-Three variations of the Stroop Task, as the catalog records them:
-
-- **Color-Word Stroop** is the form first published. A color word is printed in ink of
-  a matching or a different color, and the player names the ink color aloud.
-- **Manual (Button-Press) Stroop** plays the same game and is delivered differently:
-  the task I/O device is a computer screen and keys, and the ink color is reported by
-  key press.
-- **Counting Stroop** plays a different game: the rule asks the player to `count`. A
-  number word is printed one to four times and the player reports how many words there
-  are. It is a variation of the Stroop Task all the same, because it makes the Stroop
-  comparison.
-
-How the task of a paper is related to a catalog task and its variations is described in
-[Tasks, papers and datasets](tasks_papers_and_datasets.md).
-
-Not every difference between two studies is a variation. A factor that one study varies
-(congruent against incongruent trials) is a manipulation, and a part that some studies
-add is an optional step of the procedure. The rules are in
-[Task facets and variations](methods/task_criteria/04_task_facets_and_variants.md).
-
 ## Worked examples
 
-Each example is one variation of a catalog task. Only the rule answers that differ from
-the default are listed here; the task page shows the others as well, each marked as the
-default.
+Each example is one variation of a catalog task, written as its task page shows it.
 
-### One rule: Color-Word Stroop
+### One phase: Color-Word Stroop
 
 The form in which the Stroop Task was first published.
 
-- **Game type:** Respond based on rules. The answer depends only on the stimulus in front
-  of the player and the rule: name the ink color.
-- **Game rules:** one stated. *What competes with the correct response?*
-  `irrelevant_dimension`. Every other rule takes its default: no cue, nothing held in
-  mind, a response on every trial, the rule is instructed and does not change.
-- **Game motivators:** `incentive` is `instructions_only`.
-- **Game phases:** none.
-- **Game facets:** stimulus modality `visual`; stimulus type `words`; task I/O device
-  `computer_screen` and `microphone`; trial structure `fixed_time_trials`.
-- **Settings:** `proportion_congruent`. **Material:** color words printed in ink of a
-  matching or a different color.
+- **Compares:** incongruent words against congruent and neutral words.
+- **Phase 1**, `perform_game`:
+  - **Game:** Respond based on rules. The answer depends only on the stimulus in front
+    of the player and the rule.
+  - **Goal:** respond to one feature of each item and ignore the rest.
+  - **Rules:** `asks` is `classify` (default): the ink color of the word. `competitor`
+    is `irrelevant_dimension`: the color that the word names. The other six rules are at
+    their default: no cue, nothing held in mind, a response on every trial, and a rule
+    that is instructed and does not change.
+  - **Presented:** `visual_presentation`; `words`. Color words (RED, BLUE) printed in
+    ink of a matching or a different color.
+  - **Response:** the game's own answer, one of a set of `categories`, given on each
+    item and announced in advance.
+  - **Run:** `computer_screen` and `microphone`; `fixed_time_trials`.
+- **Whole form:** `incentive` is `instructions_only`. Setting: `proportion_congruent`.
 
-### Motivators and phases: Differential Fear Conditioning
+### Motivators: the Iowa Gambling Task
 
-A variation of the Pavlovian Conditioning Task.
+In the catalog this is the variation Standard IGT of the Deck Gambling Task.
 
-- **Game type:** Undergo conditioning. A cue is followed, time after time, by an event
-  that matters in itself, here a mild shock or a loud noise, whatever the player does;
-  the player's reaction to the cue is measured rather than reported by the player.
-- **Game rules:** none stated. It is the default game of its type: one cue is followed by
-  the event and a second cue never is (`cue_against_control`), and the player learns the
-  link only by going through the pairings (`not_told`).
-- **Answers:** none.
-- **Game motivators:** `incentive` is `outcome`; `sign` is `loss`; `earned_by` is
-  `nothing`; `outcome_type` is `aversive`; `real` is `paid`. The shock comes whatever the player
-  does.
-- **Game phases:** `acquisition`, then `extinction`.
-- **Game facets:** stimulus modality `visual` and `somatic`; stimulus type `electrical`
-  and `shapes`; emotional aspect `emotion_induction`; task I/O device `computer_screen`
-  and `stimulator`; trial structure `fixed_time_trials`.
+- **Compares:** choices of the advantageous decks against the disadvantageous decks,
+  block by block.
+- **Phase 1**, `perform_game`:
+  - **Game:** Choose for payoff. No option is correct by instruction; the decks differ
+    in what they pay.
+  - **Goal:** draw cards from the decks to win as much money as possible.
+  - **Rules:** all five at their default: several options with hidden payoffs
+    (`k_hidden_outcome`), learned by trying them (`experienced`), trading the amount won
+    against the risk of loss (`amount_vs_risk`), with payoffs that do not change and no
+    cue to them.
+  - **Presented:** `visual_presentation`; `value_amounts` and `game_objects`. Four decks
+    of cards, each draw showing a money win and sometimes a loss.
+  - **Response:** the game's own answer, one of 4 `categories`, given on each item.
+  - **Run:** `keys_or_buttons` and `computer_screen`; `self_paced_trials`.
+- **Whole form:** `incentive` is `outcome`; `sign` is `both`; `earned_by` is `choice`;
+  `outcome_type` is `money`; `real` is `paid` or `hypothetical`, because the task is
+  commonly run both ways. Feedback: `trial_feedback`.
+
+### Two phases: Differential Fear Conditioning
+
+A variation of the Pavlovian Conditioning Task. Its two phases are what the literature
+calls acquisition and extinction.
+
+- **Compares:** responses to the cue that is paired with the shock against the cue that
+  is not, and to the paired cue early against late in the second phase.
+- **Phase 1**, `perform_game`:
+  - **Game:** Undergo conditioning. A cue is followed, time after time, by an event that
+    matters in itself, whatever the player does.
+  - **Goal:** watch or listen to the cues and to what follows them.
+  - **Rules:** one cue is followed by the event and a second cue never is
+    (`cue_against_control`), and the player learns the link only by going through the
+    pairings (`not_told`).
+  - **Presented:** `visual_presentation` and `somatic_presentation`; `shapes` and
+    `electrical`. A neutral cue paired with a mild shock or a loud noise, and a second
+    cue that is never paired.
+  - **Response:** none. The player's reaction to the cue is measured.
+  - **Run:** `computer_screen` and `stimulator`; `fixed_time_trials`.
+- **Phase 2**, `update_expectation`:
+  - **Goal:** the same.
+  - **Rules:** what is changed is `outcome_withheld`.
+  - **Presented:** the paired cue with no shock or noise.
+- **Whole form:** `incentive` is `outcome`; `sign` is `loss`; `earned_by` is `nothing`;
+  `outcome_type` is `aversive`; `real` is `paid`. The shock comes whatever the player
+  does. Emotional aspect: `emotion_induction`.
 
 The variation Appetitive Conditioning plays the same game with a pleasant event, and
 differs from this form in its motivators: `sign` is `gain` and `outcome_type` is `food`.
 
-### A game about winning: the Iowa Gambling Task
+### Three phases: Word Old/New Recognition
 
-In the catalog this is the variation Standard IGT of the Deck Gambling Task.
+A variation of the Recognition Memory Task. The game of every phase is Study, then be
+tested.
 
-- **Game type:** Choose for payoff. No option is correct by instruction; the decks
-  differ in what they pay.
-- **Game rules:** none stated. It is the default game of its type: several options with
-  hidden payoffs, learned by trying them, trading the amount won against the risk of
-  loss.
-- **Game motivators:** `incentive` is `outcome`; `sign` is `both`; `earned_by` is
-  `choice`; `outcome_type` is `money`; `real` is `paid` or `hypothetical`, because the task is
-  commonly run both ways.
-- **Game phases:** none.
-- **Game facets:** stimulus modality `visual`; stimulus type `value_amounts` and
-  `game_objects`; task I/O device `keys_or_buttons` and `computer_screen`; trial structure
-  `self_paced_trials`; feedback `trial_feedback`.
+- **Compares:** studied words against new words, in how often each is called old.
+- **Phase 1**, `perform_game`:
+  - **Goal:** study the items for a later memory test.
+  - **Rules:** the player attends to each item (`attend_to_item`) and is told to
+    remember all of them (`remember_all`).
+  - **Presented:** `visual_presentation`; `words`; `single_items`. A list of words.
+  - **Run:** `keys_or_buttons` and `computer_screen`; `fixed_time_trials` and
+    `deadline_trials`.
+- **Phase 2**, `hold_in_memory`:
+  - **Goal:** keep the items in mind until the test.
+  - **Rules:** the items are held for `minutes`, and `nothing` fills the interval.
+- **Phase 3**, `take_test`:
+  - **Goal:** say whether each item was studied or is new.
+  - **Rules:** the form of the test is `old_new`.
+  - **Presented:** the studied words mixed with new words.
+  - **Response:** the game's own answer, one of 2 `categories`, announced in advance.
+  - **Run:** as in phase 1.
+- **Whole form:** `incentive` is `instructions_only`.
 
-### A second game: Equation-Letter Span
+### A combined game: Equation-Letter Span
 
-A variation of the Operation Span Task.
+A variation of the Operation Span Task, with one phase.
 
-- **Game type:** Study, then be tested.
-- **Game rules:** four stated. The studied material is a `sequence_order`; it is held
-  for `seconds`; the interval is filled by a `distraction`; the test is `serial_recall`.
-- **Game motivators:** `incentive` is `instructions_only`.
+- **Phase 1**, `perform_game`:
+  - **Game:** Study, then be tested.
+  - **Goal:** do each job, remember each item, and recall the items in order.
+  - **Rules:** three are not at their default. The items are held for `seconds`; the
+    interval is filled by a `distraction`; the test is `serial_recall`.
+  - **Presented:** `visual_presentation`; `math_expressions` and `letters`;
+    `single_items`. Simple equations to verify, each followed by a letter to remember,
+    in sets of three to seven pairs.
+  - **Response:** the game's own answer, a series of picks given in order after the
+    material has ended.
+  - **Run:** `mouse` and `computer_screen`; `fixed_time_trials`.
+- **Whole form:** `incentive` is `instructions_only`.
 - **Combined with:** a game of responding based on rules, `interleaved`: an equation is
-  verified between each item to be remembered.
+  verified before each letter to be remembered.
 
 ## Comparing tasks
 
 Because every model answers the same questions, two tasks are compared by laying their
 answers side by side. Three variations, one from each of three catalog tasks (the Stroop
-Task, the Eriksen Flanker Task and the Go/No-Go Task):
+Task, the Eriksen Flanker Task and the Go/No-Go Task), each with one phase:
 
-| Part | Color-Word Stroop | Arrow Flanker | Letter Go/No-Go |
+| Line | Color-Word Stroop | Arrow Flanker | Letter Go/No-Go |
 |---|---|---|---|
-| Game type | Respond based on rules | Respond based on rules | Respond based on rules |
+| Game | Respond based on rules | Respond based on rules | Respond based on rules |
+| Goal | respond to one feature of each item and ignore the rest | respond to the central item and ignore the items beside it | respond quickly to go items and hold back for the rare no-go items |
 | Rule: what competes? | `irrelevant_dimension` | `neighbouring_items` | `none` (default) |
 | Rule: must the player hold back? | `always_respond` (default) | `always_respond` (default) | `withhold_on_some` |
-| Answers: game answer | `categories` | `categories`, 2 options | `categories`, 2 options |
+| Presented: sense | `visual_presentation` | `visual_presentation` | `visual_presentation` |
+| Presented: kind of material | `words` | `symbols` | `letters` |
+| Response: game answer | `categories` | `categories`, 2 options | `categories`, 2 options |
+| Run: device | `computer_screen`, `microphone` | `computer_screen`, `keys_or_buttons` | `computer_screen`, `keys_or_buttons` |
+| Run: trial structure | `fixed_time_trials` | `fixed_time_trials`, `deadline_trials` | `fixed_time_trials`, `deadline_trials` |
 | Motivators: incentive | `instructions_only` | `instructions_only` | `instructions_only` |
-| Phases | none | none | none |
-| Facet: stimulus modality | `visual` | `visual` | `visual` |
-| Facet: stimulus type | `words` | `symbols` | `letters` |
-| Facet: task I/O device | `computer_screen`, `microphone` | `computer_screen`, `keys_or_buttons` | `computer_screen`, `keys_or_buttons` |
-| Facet: trial structure | `fixed_time_trials` | `fixed_time_trials`, `deadline_trials` | `fixed_time_trials`, `deadline_trials` |
 
-The three are the same kind of game, answered, motivated and delivered in much the same
-way; the record of Color-Word Stroop does not fix how many ink colors there are. What
-separates them is one rule each, and the table says which. The same comparison can be
-made between a catalog variation and the task in a paper, or between two papers, and it is
-what the listings [tasks by base task](tasks/by_base_task.md) and
+The three are the same kind of game, presented, answered, run and motivated in much the
+same way; the record of Color-Word Stroop does not fix how many ink colors there are.
+What separates them is the goal and one rule each, and the table says which. The same
+comparison can be made between a catalog variation and the task in a paper, or between
+two papers, and it is what the listings [tasks by base task](tasks/by_base_task.md) and
 [tasks by facet](tasks/by_facet.md) are built from.
 
-## What the vocabulary does not yet say
+## What is not settled
 
-The vocabulary is deliberately small. A value is generally admitted when two or more tasks need
-it; a value that only one task needs is written as a note on that task and kept in a
-register of candidates (`data/vocabulary_candidates.json` in the
-[repository](https://github.com/hed-standard/hed-task)), where it waits for a second
-use. Most of what waits there is a new value for a rule, a new rule, or a difference
-between two forms of a task that no part of the model can yet record; a few are values
-for facets, settings or motivators. The vocabulary was drawn from the traditional tasks
-of the catalog, so it is expected to grow as the tasks of papers and datasets are
-modeled, and [The modeling process](modeling_process.md) says how a missing value is
-recorded.
+The model is provisional, and the task pages are not yet all the way there:
 
-Some questions are not answered yet. What game a free conversation is, where nothing is
-settled and nothing is at stake, is open; a dataset task of that kind keeps the game type
-it had. It is open whether `population` stays among the facets or becomes a statement
-about the study.
+- The game is written once for a task. A form whose phases have different games cannot
+  yet say so phase by phase.
+- A base form writes fewer lines than a variation does.
+- The response is written where an answer is asked or a movement is made; the other
+  phases say nothing about the response.
+- How much of the material comes at one time is written only in the game Study, then be
+  tested.
+- The model of the task of a paper does not have this shape yet.
+
+How far the vocabulary has been filled in, and what the vocabulary cannot yet say, is on
+[Status of the game model](task_model_status.md).

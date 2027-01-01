@@ -26,3 +26,21 @@ include.
 | Play competitive game | Video games and table tennis | 1 | 2 |
 | Assess own state | Reports of the player's own state, such as ongoing pain or mood | 0 | 1 |
 | Be observed | Recordings in which the person is given nothing to do: sleep, seizure monitoring and other clinical recordings | 8 | 71 |
+
+## What the vocabulary does not yet say
+
+The vocabulary is deliberately small. A value is generally admitted when two or more tasks need
+it; a value that only one task needs is written as a note on that task and kept in a
+register of candidates (`data/vocabulary_candidates.json` in the
+[repository](https://github.com/hed-standard/hed-task)), where it waits for a second
+use. Most of what waits there is a new value for a rule, a new rule, or a difference
+between two forms of a task that no part of the model can yet record; a few are values
+for facets, settings or motivators. The vocabulary was drawn from the traditional tasks
+of the catalog, so it is expected to grow as the tasks of papers and datasets are
+modeled, and [The modeling process](modeling_process.md) says how a missing value is
+recorded.
+
+Some questions are not answered yet. What game a free conversation is, where nothing is
+settled and nothing is at stake, is open; a dataset task of that kind keeps the game type
+it had. It is open whether `population` stays among the facets or becomes a statement
+about the study.

@@ -23,6 +23,15 @@ from generators.utils import cell, facet_label, load_json, read_tsv, table, voca
 
 KINDS = ("exact", "close", "related", "none")
 
+# Where a task page writes a facet: four facets are written in a phase (phase_form.PLACED_FACETS),
+# the others once for the whole form.
+FACET_PLACE = {
+    "stimulus_modality": "A phase: what is presented",
+    "stimulus_type": "A phase: what is presented",
+    "task_io_device": "A phase: how it is run",
+    "trial_structure": "A phase: how it is run",
+}
+
 
 def _share_table(rows: list[dict], label: str) -> str:
     counts = collections.Counter(r["match_type"] for r in rows)
@@ -64,7 +73,6 @@ def _game_model_fragments(games: dict, facets: list[dict], tasks: list[dict]) ->
     """
     by_type = collections.Counter(t["game_type"] for t in tasks)
     answered = collections.Counter(key for t in tasks for key in t.get("motivators") or {})
-    with_facet = collections.Counter(f for t in tasks for f in t.get("task_facets") or {})
     return {
         "game_types_table.md": table(
             ["Game type", "What the player does", "How to tell", "Rules", "Tasks"],
@@ -126,13 +134,13 @@ def _game_model_fragments(games: dict, facets: list[dict], tasks: list[dict]) ->
             ],
         ),
         "game_facets_table.md": table(
-            ["Facet", "Question", "Values", "Tasks that state it"],
+            ["Facet", "Question", "Written in", "Values"],
             [
                 [
                     _vocab(facet_label(f["facet"]), vocab_anchor("facet", f["facet"])),
                     cell(f["question"]),
+                    FACET_PLACE.get(f["facet"], "The form"),
                     len(f["values"]),
-                    with_facet[f["facet"]],
                 ]
                 for f in facets
             ],
