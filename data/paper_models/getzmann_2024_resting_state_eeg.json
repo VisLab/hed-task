@@ -177,7 +177,7 @@
             "quote": "During the resting-state EEG measurement, the subjects should sit quietly and relaxed."
           }
         ],
-        "reasoning": "The participant is recorded at rest with the eyes closed or open for 3 minutes each, with nothing to answer, and no stimulus described; keeping that state is the whole job, which is Hold a state. The paper describes rest as remaining still and relaxed without an assigned task, and the dataset README says the participants were to sit quietly and relaxed, so this is instructed rest, not Be observed. No fixation mark is mentioned, so it is not Fixate."
+        "reasoning": "The participant is recorded at rest with the eyes closed or open for 3 minutes each, with nothing to answer, and no stimulus described; keeping that state is the whole job, which is Hold state. The paper describes rest as remaining still and relaxed without an assigned task, and the dataset README says the participants were to sit quietly and relaxed, so this is instructed rest, not Be observed. No fixation mark is mentioned, so it is not Fixate."
       },
       "rules": {
         "temporal_structure": {
@@ -219,7 +219,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

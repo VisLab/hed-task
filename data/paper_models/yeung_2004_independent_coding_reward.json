@@ -274,7 +274,7 @@
           ],
           "reasoning": "As presented, the card chosen decides what is won or lost. In fact only the magnitude follows from the choice (the color); whether it is a win or a loss is set pseudorandomly."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],

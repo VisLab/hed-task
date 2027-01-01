@@ -43,13 +43,13 @@
       "statement": "How much of the material comes at one time - single items, paired items, multiple items, a continuous episode - is said in what is presented, in every game. One long film that is only watched is a continuous episode, and a series of short clips is single items.",
       "status": "provisional",
       "since": "2027-01-01",
-      "note": "Not so in the vocabulary yet: the line (`material_batch`) is asked only in the game `study_then_test`, and a film in another game is told from a series of clips only by the rule `temporal_structure`."
+      "note": "Not so in the vocabulary yet: the line (`material_batch`) is asked only in the game `study_then_be_tested`, and a film in another game is told from a series of clips only by the rule `temporal_structure`."
     },
     {
       "statement": "A task page shows the answer to every rule of a phase, also an answer that is the default of its rule. Whether a default is stored with each variation is another matter.",
       "status": "provisional",
       "since": "2027-01-01",
-      "note": "Not so on the pages yet: a task file puts the defaults under `rules_at_default` (555 variations) and the page does not show them."
+      "note": "Carried out on the pages: a phase of a task file states every rule of its game, and a page marks an answer that is the default of its rule with `(default)`. One answer is still left out: `discrete_trials`, the default of the rule that every game has (`temporal_structure`), because trials are the normal case; a task file keeps that answer under `rules_at_default` (542 variations)."
     },
     {
       "statement": "The model of a task of a paper is to have the same shape as a form of the catalog.",
@@ -570,7 +570,7 @@
       "key": "rules_at_default",
       "place": "variation",
       "kind": "left_from_the_stored_record",
-      "definition": "Stored rule answers that are the default of their rule. The phases leave them out today; a task page is to show them (2027-01-01)."
+      "definition": "The stored answer to a rule that every game has (`temporal_structure`), where that answer is the default of the rule. No phase states the answer: trials are the normal case. A rule of the game itself is stated in a phase at its default as well (2027-01-01)."
     },
     {
       "key": "material_as_stored",
@@ -649,7 +649,7 @@
       "definition": "A signal that comes before a stimulus and tells the participant what is coming or what to do with the stimulus. The participant does not work on the cue.",
       "status": "provisional",
       "note": "In a spatial cueing task the arrow is the cue and the dot that follows is the stimulus.",
-      "also_in": "task_game_defs.json, the rule `cue` of the game type respond_to_rule, which lists kinds of cue"
+      "also_in": "task_game_defs.json, the rule `cue` of the game type respond_based_on_rules, which lists kinds of cue"
     },
     {
       "word": "response",

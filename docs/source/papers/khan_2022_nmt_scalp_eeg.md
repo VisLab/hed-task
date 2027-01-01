@@ -64,7 +64,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | assumed | Section 1, Introduction: "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."<br>Section 2.1, Data Collection Protocol: "All adult patients were advised to get a full night’s sleep before the recording session."<br>Section 2.1, Data Collection Protocol: "For children aged 2 years or less, recording sessions were conducted while they were asleep."<br>Section 2.1, Data Collection Protocol: "with 5 years of experience of managing the hospital’s EEG recording room."<br>The paper describes the recording only as a routine EEG session of spontaneous brain activity run by a technician in the hospital's EEG room; it gives no instruction, no stimulus and no response. Adults were asked to sleep well the night before and only children of 2 years or less were recorded asleep, which implies the others were recorded awake. An awake patient recorded with nothing to do is taken to be at instructed rest, which is Hold a state; that the patient was told to rest, keep still or close the eyes is assumed. If the recordings included the usual activation procedures of a clinical EEG (eyes opening and closing, hyperventilation, flashing light), the paper does not mention them. |
+| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold state</a> | Hold state | assumed | Section 1, Introduction: "Electroencephalogram (EEG) is a noninvasive method used to record the brain’s spontaneous electrical activity over a period of time."<br>Section 2.1, Data Collection Protocol: "All adult patients were advised to get a full night’s sleep before the recording session."<br>Section 2.1, Data Collection Protocol: "For children aged 2 years or less, recording sessions were conducted while they were asleep."<br>Section 2.1, Data Collection Protocol: "with 5 years of experience of managing the hospital’s EEG recording room."<br>The paper describes the recording only as a routine EEG session of spontaneous brain activity run by a technician in the hospital's EEG room; it gives no instruction, no stimulus and no response. Adults were asked to sleep well the night before and only children of 2 years or less were recorded asleep, which implies the others were recorded awake. An awake patient recorded with nothing to do is taken to be at instructed rest, which is Hold state; that the patient was told to rest, keep still or close the eyes is assumed. If the recordings included the usual activation procedures of a clinical EEG (eyes opening and closing, hyperventilation, flashing light), the paper does not mention them. |
 | Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | inferred | Section 2.2, Data Statistics: "The average duration of each record is 15 min."<br>The recording is one stretch of about 15 minutes with nothing presented, so nothing marks a trial. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost during a routine EEG and the paper mentions no reward; the patient is taken to do what the technician asks. |
@@ -102,7 +102,7 @@ and *no value fits* means the answer was left empty.
 
 ### Game model limits
 
-Hold a state has no rule questions, so the model does not say what state the patient held (eyes open or closed, still, awake); the paper does not say either, and the game type itself is assumed from what a routine EEG of an awake patient usually is. Any activation procedures of the clinical routine, such as hyperventilation or flashing light, would be a second job and a stimulus that the model does not have.
+Hold state has no rule questions, so the model does not say what state the patient held (eyes open or closed, still, awake); the paper does not say either, and the game type itself is assumed from what a routine EEG of an awake patient usually is. Any activation procedures of the clinical routine, such as hyperventilation or flashing light, would be a second job and a stimulus that the model does not have.
 
 ### Notes
 
@@ -118,7 +118,7 @@ A child aged 2 years or less is recorded with scalp EEG while asleep, for a rout
 
 ### Relation to the catalog
 
-**New task.** No catalog task has the game type Be observed, so no task is named. The nearest catalog task is hedtsk_rest (Hold a state), which asks an awake participant to rest; here a young child is recorded asleep with no instruction. Proposed new task: daytime sleep EEG recording.
+**New task.** No catalog task has the game type Be observed, so no task is named. The nearest catalog task is hedtsk_rest (Hold state), which asks an awake participant to rest; here a young child is recorded asleep with no instruction. Proposed new task: daytime sleep EEG recording.
 
 ### Game model
 

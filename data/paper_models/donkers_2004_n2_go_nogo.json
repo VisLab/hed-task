@@ -124,7 +124,7 @@
       "dataset_tasks": [],
       "summary": "An arrow pointing left or right appears for half a second. If it is white the participant presses with the index finger of the hand it points to, with a moderate force; if it is red the participant does not press. A plot of the force appears after a correct press, a black screen after an error.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -397,7 +397,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1045,7 +1045,7 @@
       "dataset_tasks": [],
       "summary": "An arrow pointing left or right appears for half a second. If it is white the participant presses with the index finger of the hand it points to, with a moderate force; if it is green the participant presses with that finger as hard as possible. A plot of the force appears after a correct press, a black screen after an error.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1318,7 +1318,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

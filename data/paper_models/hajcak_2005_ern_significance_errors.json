@@ -135,7 +135,7 @@
       "dataset_tasks": [],
       "summary": "Before each trial a '5' or a '100' on the screen says how many points the trial is worth. A row of five arrowheads then appears for 200 ms and the participant clicks the left or right mouse button for the direction of the centre arrowhead, ignoring the four around it. The participant is told that points earned by being fast and accurate will be converted to money; in fact pay did not depend on performance.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -380,7 +380,7 @@
           ],
           "reasoning": "As presented to the participant, points are earned by responding fast and accurately."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],
@@ -993,7 +993,7 @@
       "dataset_tasks": [],
       "summary": "The same arrowhead flanker task with no point cues, done twice, about 20 min each. In the evaluation condition a male research assistant sits half a metre away at a laptop said to receive the participant's speed and accuracy and to compare them with other students; in the control condition he is absent and the participant is only encouraged to be fast and accurate. No evaluation actually took place, and at the end every participant was told they had performed above average.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1304,7 +1304,7 @@
           ],
           "reasoning": "As presented, the evaluation is of the speed and accuracy of the participant's performance."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "social"
           ],

@@ -242,7 +242,7 @@
             "quote": "An auditory cue was used to announce the switching between eyes open and eyes closed."
           }
         ],
-        "reasoning": "The participant is told to relax, keep still and stay awake while spontaneous activity is recorded; nothing is presented to be judged and no response is scored. Keeping that state is the whole job, which is Hold a state. The sound that announces each switch of eye state tells the participant what state to hold next, not something to answer. No fixation mark is mentioned, so it is not Fixate."
+        "reasoning": "The participant is told to relax, keep still and stay awake while spontaneous activity is recorded; nothing is presented to be judged and no response is scored. Keeping that state is the whole job, which is Hold state. The sound that announces each switch of eye state tells the participant what state to hold next, not something to answer. No fixation mark is mentioned, so it is not Fixate."
       },
       "rules": {
         "temporal_structure": {
@@ -290,7 +290,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -715,7 +715,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The game type Hold a state has no rule answers, so the model does not say that eyes open and eyes closed alternate every 30 s on an auditory cue, five times each; that is only in the procedure and the settings.",
+      "game_model_limits": "The game type Hold state has no rule answers, so the model does not say that eyes open and eyes closed alternate every 30 s on an auditory cue, five times each; that is only in the procedure and the settings.",
       "notes": "Only the rest recording has a task label in the dataset and is modeled. The dataset README (line 17) lists the nine session-2 tasks as available tasks: they are in the dataset as behavioural data only, in .iqdat files, with no EEG and no task label (the NEMAR copy of on005305, seen 2026-12-10), so the dataset is recorded as resting state. The nine executive function tasks of session 2 (antisaccade, stop signal, Stroop, keep track, letter memory, dual 2-back, number-letter, color-shape, category switch) are listed as session parts and not modeled. The Space Fortress video game and the second rest recording of session 1 are part of a larger study and are not described here. Not stated in the paper: whether the recording began with eyes open or eyes closed (the paper lists open first, the README closed first, neither says which came first), what the auditory cue was (tone or voice) and how it was played, whether anything was on the screen during eyes-open blocks, and whether the participant was seated (the README says seated). Dataset files compared with the paper: (1) README.md line 38 describes session 1 as only a 5-min rest recording; the paper (2.2.2) says session 1 held a 5-min rest, 30 minutes of video game playing and a second 5-min rest. (2) README.md line 42 gives the acquisition period as February 2022 to July 2023 (the last session-1 date in README.md line 236 is 17/07/2023); the paper (2.1.4) says participants were recruited between February 2022 and October 2023. (3) participants.tsv has 165 rows with 141 marked Inclusion 1 (66 women, 75 men, 13 left-handed); the paper's final sample is 140 (66 women, 13 left-handed). participants.tsv line 164 (sub-163) is marked Inclusion 1 although README.md line 234 says sub-163 had no session 2. (4) README.md lines 177 and 234 list two participants with no session 2 (sub-106, sub-163); the paper (2.1.4) says one participant was not included for not being able to attend the second session. (5) participants.tsv line 162 (sub-161) is excluded with the comment Panic attack during rest, a reason the paper does not list. (6) README.md line 38 lists the eye states as eyes closed and eyes open, the paper (2.3.1) as eyes open and eyes closed; neither says which came first. README.md line 34 adds refusal to sign the consent form to the exclusion criteria; this does not contradict the paper. The entry rests on the paper for every answer; the dataset README is cited only for the seated position."
     }
   ]

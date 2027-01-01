@@ -393,7 +393,7 @@
             "quote": "passive tasks (involving no motor responses) included Resting"
           }
         ],
-        "reasoning": "The participant keeps an instructed eye state and gaze while the recording runs; the voice prompts say only which state to hold and call for no response, which is Hold a state. An eyes-open block with a fixation cross is rest, not a separate fixation game."
+        "reasoning": "The participant keeps an instructed eye state and gaze while the recording runs; the voice prompts say only which state to hold and call for no response, which is Hold state. An eyes-open block with a fixation cross is rest, not a separate fixation game."
       },
       "rules": {
         "temporal_structure": {
@@ -440,7 +440,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -816,7 +816,7 @@
         "Eye tracking (table-top eye tracker; not yet released in the datasets)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "Hold a state has no rule answers, so the model does not say that eyes open and eyes closed alternate on a spoken prompt in 20 s and 40 s blocks; that is only in the procedure and the settings.",
+      "game_model_limits": "Hold state has no rule answers, so the model does not say that eyes open and eyes closed alternate on a spoken prompt in 20 s and 40 s blocks; that is only in the procedure and the settings.",
       "notes": "Block lengths and the number of cycles are from Langer 2017; Shirazi 2024 says only that a voice instructed eyes open or closed and fixation during eyes open. Dataset file: task-RestingState_events.json line 18 describes instructed_toCloseEyes as 'A voice prompt instructed subject to open their eyes' (a copy error; its HED on line 23 says close); the definition on line 38 gives a black cross on a white background, which neither paper states."
     },
     {
@@ -961,7 +961,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1713,7 +1713,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2119,7 +2119,7 @@
       ],
       "summary": "Two overlaid flickering striped disks, one tilted left and one tilted right, are always on the screen. Now and then one of them slowly gets stronger while the other fades; the participant clicks the left or right mouse button for the one that got stronger, as soon as they can tell, and sees a smiley or a sad face.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -2348,7 +2348,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2954,7 +2954,7 @@
       ],
       "summary": "Circles at eight places on a ring (six for children under 8) flash one at a time in a sequence of 10 (7). After each showing the participant clicks the places in the same order with the mouse. The same sequence is shown and reproduced five times.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -3162,7 +3162,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -3678,7 +3678,7 @@
       ],
       "summary": "Each row on the screen has two target symbols and five search symbols. For each row the participant clicks yes or no with the mouse for whether either target is among the search symbols, 15 rows to a page, doing as many rows as possible in two minutes.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -3893,7 +3893,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

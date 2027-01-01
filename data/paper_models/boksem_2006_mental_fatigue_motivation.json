@@ -79,7 +79,7 @@
       "dataset_tasks": [],
       "summary": "An arrow above the fixation asterisk points to the hand that will probably be needed; one second later an H or an S appears left or right of fixation, and the participant lifts the left index finger for H and the right for S, whatever the side, and may correct an error within half a second. This goes on without a break for 2 h 20 min; before the last 20 min a message on the screen says that performance will now be compared with other participants' and the best will receive 25 extra.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -350,7 +350,7 @@
           ],
           "reasoning": "As presented, the payment goes to those who perform best compared with other subjects, with speed and accuracy both stressed."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],
@@ -1197,7 +1197,7 @@
         },
         {
           "part": "motivator",
-          "name": "what",
+          "name": "outcome_type",
           "proposed": "competition",
           "description": "The player plays against others' performance: the outcome goes to those who rank best, or the player's score is compared with other players'. Here the money goes only to the best performers and the comparison is stressed. Register candidate cand_what__competition is the same idea; another task in the class is any game with a leaderboard.",
           "evidence": [

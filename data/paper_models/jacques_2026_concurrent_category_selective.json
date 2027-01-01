@@ -91,7 +91,7 @@
       ],
       "summary": "Photographs of objects flash up six per second at the center of the screen for about a minute, and every fifth one is a face. The participant keeps the eyes on a small black cross in the middle of the images and watches for the moments when it briefly turns red; nothing is asked about the images.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -106,7 +106,7 @@
             "quote": "observers perform an orthogonal task, are unaware of the periodicity of face stimulation and unable to determine it due to the rapid base stimulation rate."
           }
         ],
-        "reasoning": "The participant's instructed job is to fixate the cross at the center of the images and detect its brief color changes. Watching for and picking out a change is responding to a rule, so the game is respond_to_rule; the stream of objects and faces, whose responses the study measures, is the watched material and not a game. Recoded 2026-12-21 from experience_passively with this job as a combined respond_to_rule game, by the decided rule that a participant told to watch and pick out certain things plays respond_to_rule and the watched material is not a game (MODEL.md, 2026-12-21)."
+        "reasoning": "The participant's instructed job is to fixate the cross at the center of the images and detect its brief color changes. Watching for and picking out a change is responding to a rule, so the game is respond_based_on_rules; the stream of objects and faces, whose responses the study measures, is the watched material and not a game. Recoded 2026-12-21 from experience_passively with this job as a combined respond_based_on_rules game, by the decided rule that a participant told to watch and pick out certain things plays respond_based_on_rules and the watched material is not a game (MODEL.md, 2026-12-21)."
       },
       "rules": {
         "competitor": {
@@ -314,7 +314,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -770,7 +770,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_face_processing",
         "hedvar_id": "",
-        "note": "Faces are contrasted with non-face objects to locate face-selective cortex while a simple job keeps attention, which is the inclusion test of the Face Processing Task; the catalog's base form is respond_to_rule, as this model is since 2026-12-21. It is a new variant because the faces are not in blocks but inserted periodically into a rapid 6 Hz stream of objects (fast periodic visual stimulation, frequency tagging), the face-selective response is read out at the face frequency, and the cover job is on the fixation cross rather than a repetition detection on the images. No variant of the catalog has this form. Proposed variant name: Fast Periodic Visual Stimulation (faces among objects)."
+        "note": "Faces are contrasted with non-face objects to locate face-selective cortex while a simple job keeps attention, which is the inclusion test of the Face Processing Task; the catalog's base form is respond_based_on_rules, as this model is since 2026-12-21. It is a new variant because the faces are not in blocks but inserted periodically into a rapid 6 Hz stream of objects (fast periodic visual stimulation, frequency tagging), the face-selective response is read out at the face frequency, and the cover job is on the fixation cross rather than a repetition detection on the images. No variant of the catalog has this form. Proposed variant name: Fast Periodic Visual Stimulation (faces among objects)."
       },
       "processes": [
         {
@@ -845,7 +845,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Respond under a rule describes the job on the fixation cross. The defining design of this task - a face inserted as every fifth image of a 6 Hz stream so that the face response is tagged at 1.2 Hz - is the watched material and is said only by the settings presentation_rate and stimulus_frequency. The paper gives little about the detection job itself (how it was reported, how many changes, performance).",
+      "game_model_limits": "Respond based on rules describes the job on the fixation cross. The defining design of this task - a face inserted as every fifth image of a 6 Hz stream so that the face response is tagged at 1.2 Hz - is the watched material and is said only by the settings presentation_rate and stimulus_frequency. The paper gives little about the detection job itself (how it was reported, how many changes, performance).",
       "notes": "Not stated in the paper: how the fixation-cross color changes were reported (button or not), how many changes a sequence held and when, the detection performance, the screen size and viewing distance, the image size, whether the sequences of one participant were run in one sitting, payment, and practice. The paper says the HFB onset was shifted by 33 ms to allow for the sinusoidal fade-in of each image. The supplement (Table S1, Figures S1-S7) was not available as text. The Figure 1B caption (paper line 83) says a sequence lasts 65 s and gives the face interval as 0.835 s; the Methods (line 301) say 70 s, of which 66 s at full contrast, and the analysis window is 79 face cycles, about 65.8 s (line 329). Dataset files that differ from the paper: (1) participants.tsv lines 2-3 (sub-001, sub-002) give a sequence_length of 50 s, where the paper says a sequence lasted 70 s; (2) participants.tsv has 123 R, 13 L, 4 n/a and no A in the handedness column (n/a at lines 47, 48, 58, 129), where the paper reports 123 right-handed and 3 ambidextrous; (3) README.md line 7 and participants.tsv (lines 5, 8, 70: sub-004, sub-007, sub-069) give 3 files sampled at 256 Hz, where the paper says recordings were sampled at 500 or 512 Hz; (4) README.md line 3 and dataset_description.json line 2 date the paper 2025, where the Reviewed Preprint is dated January 22, 2026. participants.tsv agrees with the paper on 140 participants, 71 female, mean age (32.99) and the number of sequences per participant (69, 6, 55, 1, 3 and 6); it adds an age range of 14 to 56 that the paper does not give. Timing: stimulus duration 500 ms (color change of the fixation cross, second job)."
     }
   ]

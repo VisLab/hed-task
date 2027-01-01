@@ -281,7 +281,7 @@
       ],
       "summary": "A colored shape appears on the left or right of the screen and the participant presses the left gamepad button for yellow and the right for blue, whatever the side. After a correct press a green +1 or a red 0 appears; which one depends on the shape, and for two of the shapes on whether its side matched the button. After each training block the participant sees pairs of the shapes and picks the one that was more rewarding, with no feedback stated.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -301,7 +301,7 @@
             "quote": "as in a standard Simon task."
           }
         ],
-        "reasoning": "In training, each response is set by an instructed color rule and the stimulus in front of the participant, which is Respond under a rule. The learning of stimulus values and the choices of the test phase are recorded under combined_with and phases."
+        "reasoning": "In training, each response is set by an instructed color rule and the stimulus in front of the participant, which is Respond based on rules. The learning of stimulus values and the choices of the test phase are recorded under combined_with and phases."
       },
       "rules": {
         "competitor": {
@@ -591,7 +591,7 @@
           ],
           "reasoning": "The outcome follows from which stimulus appeared (and, for B and C, from congruency), and the schedule is delivered exactly whatever the participant does; errors and misses only repeat the trial. A correct response comes before the outcome is shown, which the definition of nothing allows."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "points"
           ],
@@ -1378,7 +1378,7 @@
             "quote": "These stimulus pairs (and their probabilities of reward) were termed Afc/Bfc (90%/10%) or Cfc/Dfc (70%/30%) for the free choice trials and Anc/Bnc or Cnc/Dnc for the identically reinforced no-choice trials (Fig. 1d)."
           }
         ],
-        "reasoning": "On free-choice trials the participant picks one of two shapes whose reward probabilities differ and must be learned from feedback, which is Choose for a payoff. The instructed Match trials are recorded under combined_with."
+        "reasoning": "On free-choice trials the participant picks one of two shapes whose reward probabilities differ and must be learned from feedback, which is Choose for payoff. The instructed Match trials are recorded under combined_with."
       },
       "rules": {
         "contingency_cue": {
@@ -1604,7 +1604,7 @@
           ],
           "reasoning": "On free-choice trials the chosen shape determines the outcome; on Match trials the outcome follows the instructed selection, yoked to a free choice."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "points"
           ],
@@ -1959,7 +1959,7 @@
       "material": "Eight colored shapes in four pairs, a Choose or Match instruction screen, a square outline marking the shape to select on Match trials, and green 1 or red 0 feedback; a different set of shapes in each visit.",
       "combined_with": [
         {
-          "game_type": "respond_to_rule",
+          "game_type": "respond_based_on_rules",
           "task": "",
           "how": "interleaved",
           "note": "No-choice (Match) trials: a box marks the shape to select and the other does not register; their pairs (Anc/Bnc, Cnc/Dnc) and outcomes are yoked to the free choices, in equal number."
@@ -2305,7 +2305,7 @@
         }
       ],
       "game_model_limits": "On half of the trials the participant does not choose: a box marks the shape to select, and what it pays is copied from a free choice. The rules of a choice game cannot say that some choices are instructed and their outcomes tied to the free ones, so these trials are given as a second, interleaved game and the link between the two is only in its note.",
-      "notes": "Who was tested: Parkinson's patients ON and OFF medication and matched older controls; the task was made easier and faster than the original (fewer pairs, more discriminating probabilities, fewer blocks, an easier training criterion), in a study of patients. Dataset on003506 holds this task (its README: reinforcement learning task with volitional and instructed choices, adapted from Cockburn et al. 2014). The instructed Match trials are given as an interleaved respond_to_rule game; the rules of choose_for_payoff cannot say that some choices are instructed and their outcomes yoked to free choices. Not stated in the paper: whether Choose and Match trials were mixed within a block or how they were ordered (inferred mixed from the per-trial instruction screen); how a Match trial is matched to a free choice in time; stimulus colors and shapes; whether there was practice; the order of the two tasks within a visit. The template's sessions cannot say that the same task is repeated by the same patient in two drug states on two visits seven days apart, with the order of visits counterbalanced across patients; this is given in the session descriptions and as a manipulation. Differences from the dataset files: none found. The participants.tsv files agree with the paper on group sizes, sex, mean ages and the ON-first/OFF-first balance (14 and 14). The README says 28 patients and 28 controls, as the paper does, and adds EEG and accelerometer recording, which this paper does not mention. The supplement (analyses only) was not read. Timing: stimulus duration instruction screen 500; feedback 1250; stimulus pair until the choice, up to 4000 ms; response deadline 4000 ms in training and test; between trials 1000 ms; between stimuli 800-1000 ms, jittered (crosshair between the instruction screen and the stimulus pair)."
+      "notes": "Who was tested: Parkinson's patients ON and OFF medication and matched older controls; the task was made easier and faster than the original (fewer pairs, more discriminating probabilities, fewer blocks, an easier training criterion), in a study of patients. Dataset on003506 holds this task (its README: reinforcement learning task with volitional and instructed choices, adapted from Cockburn et al. 2014). The instructed Match trials are given as an interleaved respond_based_on_rules game; the rules of choose_for_payoff cannot say that some choices are instructed and their outcomes yoked to free choices. Not stated in the paper: whether Choose and Match trials were mixed within a block or how they were ordered (inferred mixed from the per-trial instruction screen); how a Match trial is matched to a free choice in time; stimulus colors and shapes; whether there was practice; the order of the two tasks within a visit. The template's sessions cannot say that the same task is repeated by the same patient in two drug states on two visits seven days apart, with the order of visits counterbalanced across patients; this is given in the session descriptions and as a manipulation. Differences from the dataset files: none found. The participants.tsv files agree with the paper on group sizes, sex, mean ages and the ON-first/OFF-first balance (14 and 14). The README says 28 patients and 28 controls, as the paper does, and adds EEG and accelerometer recording, which this paper does not mention. The supplement (analyses only) was not read. Timing: stimulus duration instruction screen 500; feedback 1250; stimulus pair until the choice, up to 4000 ms; response deadline 4000 ms in training and test; between trials 1000 ms; between stimuli 800-1000 ms, jittered (crosshair between the instruction screen and the stimulus pair)."
     }
   ]
 }

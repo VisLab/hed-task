@@ -118,7 +118,7 @@
       ],
       "summary": "A fixation cross is shown for 3 s, then an arrow pointing left or right. For 4 s the participant imagines grasping with the hand on that side, without moving. In the online run the cross moves left or right according to what a classifier reads from the EEG.",
       "game_type": {
-        "value": "imagine_action",
+        "value": "imagine_performing_action",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -128,7 +128,7 @@
             "quote": "the subject performed the imagery task of grasping with the appropriate hand for 4 s when the right or left arrow appeared as a visual cue"
           }
         ],
-        "reasoning": "On each cue the player imagines a hand movement and makes none; nothing outward is produced and the measure is the EEG during the imagery. That is Imagine performing an action, not Make a movement (no movement) and not Respond under a rule (no response)."
+        "reasoning": "On each cue the player imagines a hand movement and makes none; nothing outward is produced and the measure is the EEG during the imagery. That is Imagine performing action, not Make movement (no movement) and not Respond based on rules (no response)."
       },
       "rules": {
         "imagined_action": {
@@ -254,7 +254,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -746,7 +746,7 @@
       "dataset_tasks": [],
       "summary": "A 6 by 6 grid of letters and digits is on the screen and the participant spells a given sentence one character at a time. For each character the participant looks at it while groups of symbols flash rapidly, with a familiar face shown in the flash, and silently counts how often the target flashes. In the online run the character the computer reads from the EEG is shown after each one.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -771,7 +771,7 @@
             "quote": "For performance validation, the classification accuracy and information transfer rates (ITRs) were calculated in each sequence (i.e., one to a maximum of five sequences)."
           }
         ],
-        "reasoning": "Each flash is a stimulus to which the player applies an instructed rule: does this flash contain my target character? If so, count it. The answer depends only on the flash in front of the player and the rule, which is the boundary of respond_to_rule. The authors call the task passive, meaning a low workload, but the player does judge every flash, and the main measure (the decoded character, and the target versus non-target classification) is scored against the correct target, so experience_passively does not fit. Nothing is imagined and the content is driven by the display, so the imagine_action type proposed for the motor imagery entry does not fit either. hold_state is out because the flashes call for a judgment."
+        "reasoning": "Each flash is a stimulus to which the player applies an instructed rule: does this flash contain my target character? If so, count it. The answer depends only on the flash in front of the player and the rule, which is the boundary of respond_based_on_rules. The authors call the task passive, meaning a low workload, but the player does judge every flash, and the main measure (the decoded character, and the target versus non-target classification) is scored against the correct target, so experience_passively does not fit. Nothing is imagined and the content is driven by the display, so the imagine_performing_action type proposed for the motor imagery entry does not fit either. hold_state is out because the flashes call for a judgment."
       },
       "rules": {
         "competitor": {
@@ -1062,7 +1062,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1670,7 +1670,7 @@
       "dataset_tasks": [],
       "summary": "Four patches flicker at different rates at the top, bottom, left and right of the screen. The participant looks at the center, then at whichever patch is highlighted in a different color, for 4 s. In the online run the patch the computer reads from the EEG is outlined in red at the end of the trial.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1690,7 +1690,7 @@
             "quote": "Given a single trial X, the frequency index that had the highest correlation between EEG data X and reference signals Yi was selected as the target frequency."
           }
         ],
-        "reasoning": "On each trial a stimulus appears (one of four patches is highlighted) and the player applies an instructed rule to it (look at the highlighted one); the answer depends only on the display and the rule. The response is a shift of gaze, as in the catalog's Anti-Saccade Task, which is also respond_to_rule. The authors call the task passive, meaning a low workload, but the player chooses where to look from the highlight, and the decoded target is scored against the highlighted one as the main measure, so experience_passively does not fit. hold_state is out because the highlight calls for a response. Nothing is imagined: the brain response is driven by the flicker the player looks at, so the imagine_action type proposed for the motor imagery entry does not fit."
+        "reasoning": "On each trial a stimulus appears (one of four patches is highlighted) and the player applies an instructed rule to it (look at the highlighted one); the answer depends only on the display and the rule. The response is a shift of gaze, as in the catalog's Anti-Saccade Task, which is also respond_based_on_rules. The authors call the task passive, meaning a low workload, but the player chooses where to look from the highlight, and the decoded target is scored against the highlighted one as the main measure, so experience_passively does not fit. hold_state is out because the highlight calls for a response. Nothing is imagined: the brain response is driven by the flicker the player looks at, so the imagine_performing_action type proposed for the motor imagery entry does not fit."
       },
       "rules": {
         "competitor": {
@@ -1977,7 +1977,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

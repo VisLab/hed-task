@@ -127,7 +127,7 @@
             "quote": "Of note, the next trial occurred within a 5–10 second interval after finishing the current trial, during which the subject had to maneuverer the car back to the centre line of the third car lane."
           }
         ],
-        "reasoning": "The driver keeps a simulated car in its lane for the whole session, and at unpredictable times the car is made to drift and the driver steers it back. There are no trials apart from the drifts, and the measure is how fast control is recovered. That is Keep control. It is not Respond under a rule, which would model only the reaction to each drift and leave out the lane keeping between drifts."
+        "reasoning": "The driver keeps a simulated car in its lane for the whole session, and at unpredictable times the car is made to drift and the driver steers it back. There are no trials apart from the drifts, and the measure is how fast control is recovered. That is Keep control. It is not Respond based on rules, which would model only the reaction to each drift and leave out the lane keeping between drifts."
       },
       "rules": {
         "controlled_thing": {
@@ -224,7 +224,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -747,7 +747,7 @@
       ],
       "not_in_vocabulary": [],
       "game_model_limits": "The study is built around time on task and the drowsiness it brings, and the model has no place for what a task is designed to do to the participant over time; it appears only as a manipulation and as the length of the session. The rule answers say that a vehicle is kept on course against disturbances, but not that each drift is a separately timed event whose response time is the measure.",
-      "notes": "First coded from a fetch tool that gives short verbatim sentences and summaries; the full text was then read from the PDF on 2026-12-03 and the quotations checked against it. Not stated in the full paper: whether the motion platform moved with the drift (vestibular is inferred), the drift's speed or size (the only scale given is the lane width of 60 units), the exact instruction wording beyond 'quickly compensate', and whether the pre-test was repeated before later sessions. Every file name in Table 3 ends in 'm' or 'n' (for example s01_051017m.set and s01_060227n.set); the paper never explains the suffix, and it may mark a session-level condition such as motion platform on versus off (Background & Summary mentions kinaesthetic stimuli from the motion platform) - a guess, not stated. Time on task and the drowsiness it induces are what the study is built around, yet the model has no place for what a game is designed to do to the player over time; it appears here only as a manipulation line and the session_duration setting. The experimenter's trial (one drift) is not something the driver experiences as a trial: the driver drives continuously. The dataset README adds an undocumented trigger 255 in two subjects. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was respond_to_rule as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed."
+      "notes": "First coded from a fetch tool that gives short verbatim sentences and summaries; the full text was then read from the PDF on 2026-12-03 and the quotations checked against it. Not stated in the full paper: whether the motion platform moved with the drift (vestibular is inferred), the drift's speed or size (the only scale given is the lane width of 60 units), the exact instruction wording beyond 'quickly compensate', and whether the pre-test was repeated before later sessions. Every file name in Table 3 ends in 'm' or 'n' (for example s01_051017m.set and s01_060227n.set); the paper never explains the suffix, and it may mark a session-level condition such as motion platform on versus off (Background & Summary mentions kinaesthetic stimuli from the motion platform) - a guess, not stated. Time on task and the drowsiness it induces are what the study is built around, yet the model has no place for what a game is designed to do to the player over time; it appears here only as a manipulation line and the session_duration setting. The experimenter's trial (one drift) is not something the driver experiences as a trial: the driver drives continuously. The dataset README adds an undocumented trigger 255 in two subjects. Re-coded on 2026-12-04 when the game type Keep control was added: the game type was respond_based_on_rules as the nearest value, and its rule answers and the gap rows for the game type and for those rules were removed."
     }
   ]
 }

@@ -166,7 +166,7 @@
             "quote": "During the EO task, participants were instructed to look at their surroundings, rather than the laptop or the researcher."
           }
         ],
-        "reasoning": "The participant is asked to sit quietly with the eyes closed or open for 3 minutes each, with nothing presented and nothing to answer; keeping that state is the whole job, which is Hold a state. The recording is instructed rest at a field site, not a ward recording without instruction, so it is not Be observed. No fixation mark is shown in the eyes-open part, so it is not Fixate either."
+        "reasoning": "The participant is asked to sit quietly with the eyes closed or open for 3 minutes each, with nothing presented and nothing to answer; keeping that state is the whole job, which is Hold state. The recording is instructed rest at a field site, not a ward recording without instruction, so it is not Be observed. No fixation mark is shown in the eyes-open part, so it is not Fixate either."
       },
       "rules": {
         "temporal_structure": {
@@ -208,7 +208,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -573,7 +573,7 @@
       ],
       "summary": "While EEG is recorded, the participant works for two to five minutes on Raven's progressive matrices: each item is a pattern with a missing piece, and the participant picks the piece that completes it.",
       "game_type": {
-        "value": "solve_problem",
+        "value": "solve_puzzle",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -588,7 +588,7 @@
             "quote": "Two to five minutes of 16-channel EEG when performing a Raven's progressive matrix task"
           }
         ],
-        "reasoning": "The paper names the task only as Raven's progressive matrices. In that task the answer to each item has to be worked out by finding the rules of the pattern, which is Solve a puzzle, the game type of the catalog task. The paper does not describe the items or the answer format."
+        "reasoning": "The paper names the task only as Raven's progressive matrices. In that task the answer to each item has to be worked out by finding the rules of the pattern, which is Solve puzzle, the game type of the catalog task. The paper does not describe the items or the answer format."
       },
       "rules": {
         "what_is_produced": {
@@ -726,7 +726,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

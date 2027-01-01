@@ -183,7 +183,7 @@
       ],
       "summary": "A central arrowhead points left or right between two arrowheads on each side that point the same or the opposite way. The participant presses a button with the hand on the side the central arrowhead points to.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -203,7 +203,7 @@
             "quote": "Participants indicated the direction of the central arrowhead on each trial with a left or right-hand buttonpress."
           }
         ],
-        "reasoning": "The participant presses for the direction of the central arrowhead under an instructed rule, and the answer depends only on the display just shown, which is Respond under a rule."
+        "reasoning": "The participant presses for the direction of the central arrowhead under an instructed rule, and the answer depends only on the display just shown, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -474,7 +474,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1107,7 +1107,7 @@
       ],
       "summary": "Letters A to E appear one at a time in the center of the screen. At the start of each block one letter is named the target; the participant presses one button for the target and another for any other letter.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1122,7 +1122,7 @@
             "quote": "Participants pressed one button for targets and another button for non-targets."
           }
         ],
-        "reasoning": "Each letter is answered with one of two buttons under an instructed rule, target or not, and the answer depends only on the letter just shown, which is Respond under a rule."
+        "reasoning": "Each letter is answered with one of two buttons under an instructed rule, target or not, and the answer depends only on the letter just shown, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -1398,7 +1398,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2068,7 +2068,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2603,7 +2603,7 @@
       ],
       "summary": "A photograph of a face or a car, or a scrambled version of one, appears in the center of the screen. The participant presses one button for an object (face or car) and another for a texture (scrambled).",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -2874,7 +2874,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -3356,7 +3356,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_face_processing",
         "hedvar_id": "",
-        "note": "Faces against cars and scrambled images, as in the catalog task, but event-related and with an object/texture judgment on every image instead of passive viewing or repetition detection. The face/car contrast is irrelevant to the judgment (both are 'object'). The catalog codes its base form as experience_passively with a repetition-detection respond_to_rule job combined throughout; the alternative here would be experience_passively combined with a classify job, but the judgment is the participant's only job, so it is coded as the game."
+        "note": "Faces against cars and scrambled images, as in the catalog task, but event-related and with an object/texture judgment on every image instead of passive viewing or repetition detection. The face/car contrast is irrelevant to the judgment (both are 'object'). The catalog codes its base form as experience_passively with a repetition-detection respond_based_on_rules job combined throughout; the alternative here would be experience_passively combined with a classify job, but the judgment is the participant's only job, so it is coded as the game."
       },
       "processes": [
         {
@@ -3408,7 +3408,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The participant judges every image as an object (face or car) or a texture (scrambled), which makes it a game of Respond under a rule. The catalog task it is a variant of treats the faces as passive viewing, so the game type differs from it; and the face against car contrast, the thing the study compares, is irrelevant to the judgment and is only in the stimulus settings.",
+      "game_model_limits": "The participant judges every image as an object (face or car) or a texture (scrambled), which makes it a game of Respond based on rules. The catalog task it is a variant of treats the faces as passive viewing, so the game type differs from it; and the face against car contrast, the thing the study compares, is irrelevant to the judgment and is only in the stimulus settings.",
       "notes": "Not stated in the paper or the supplement: practice and feedback. The supplement gives the gamepad, the index and middle fingers of the dominant hand with the mapping counterbalanced, and the instruction to respond as quickly and accurately as possible. The game type differs from the catalog task because the catalog's base form is passive viewing; this is the honest coding of an overt judgment on every trial, not a claim that the catalog is wrong. Timing: stimulus duration 300 ms; between trials 1100-1300 ms."
     },
     {
@@ -3423,7 +3423,7 @@
       ],
       "summary": "Each display has 24 outlined squares, 12 on each side: 22 black, one blue and one pink, on opposite sides. The participant reports whether the gap in the square of this block's target color (blue or pink) is at the top or the bottom.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -3438,7 +3438,7 @@
             "quote": "Participants pressed a button to indicate the location of the gap in the target square using the index finger (top gap) and middle finger (bottom gap) of the dominant hand."
           }
         ],
-        "reasoning": "The participant reports where the gap is in the square of the target color under an instructed rule, and the answer depends only on the display just shown, which is Respond under a rule."
+        "reasoning": "The participant reports where the gap is in the square of the target color under an instructed rule, and the answer depends only on the display just shown, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -3709,7 +3709,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -4376,7 +4376,7 @@
       ],
       "summary": "A red word is followed about a second later by a green word. The participant presses one button if the green word is related in meaning to the red word and another if it is not.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -4391,7 +4391,7 @@
             "quote": "Participants were instructed to press one button if the target word was semantically related to the prime word and another button if the words were unrelated."
           }
         ],
-        "reasoning": "The participant says with one of two buttons whether the green word is related to the red word that came just before it, under an instructed rule; nothing is studied for a later test, which is Respond under a rule."
+        "reasoning": "The participant says with one of two buttons whether the green word is related to the red word that came just before it, under an instructed rule; nothing is studied for a later test, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -4671,7 +4671,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

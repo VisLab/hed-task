@@ -107,7 +107,7 @@
           },
           {
             "does": "Looks at dots that appear at set points on the screen, so that gaze direction can be estimated from the fMRI (PEER calibration).",
-            "game_type": "produce_movement",
+            "game_type": "make_movement",
             "author_task_names": [
               "peer"
             ],
@@ -115,7 +115,7 @@
             "confidence": "high",
             "read_from": "nemar_mirror_2026_10_13",
             "checked": false,
-            "notes": "telesford_2023_open_access_dataset.md:182: predictive eye estimation regression, participants told to direct their gaze at dots appearing at predefined points; gaze is estimated from the scan. The eye movements to the targets are what is measured, so produce_movement.",
+            "notes": "telesford_2023_open_access_dataset.md:182: predictive eye estimation regression, participants told to direct their gaze at dots appearing at predefined points; gaze is estimated from the scan. The eye movements to the targets are what is measured, so make_movement.",
             "history": []
           },
           {
@@ -549,7 +549,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1037,7 +1037,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1376,7 +1376,7 @@
             "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
           }
         ],
-        "reasoning": "The animation is shown and watched; the paper describes no judgment, response or report. Something is presented throughout, so it is not Hold a state."
+        "reasoning": "The animation is shown and watched; the paper describes no judgment, response or report. Something is presented throughout, so it is not Hold state."
       },
       "rules": {
         "instruction": {
@@ -1430,7 +1430,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1859,7 +1859,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2267,7 +2267,7 @@
       ],
       "summary": "Dots appear at set places on the screen and the participant looks at them. The scan is used to work out from the brain images where the eyes point.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -2277,7 +2277,7 @@
             "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
           }
         ],
-        "reasoning": "Each dot calls for a look at it, and a look that a cue calls for is a response under the instructed rule (provisional, 2026-12-23). The other candidate is Make a movement, with an aimed movement to a cued target, because nothing has to be worked out."
+        "reasoning": "Each dot calls for a look at it, and a look that a cue calls for is a response under the instructed rule (provisional, 2026-12-23). The other candidate is Make movement, with an aimed movement to a cued target, because nothing has to be worked out."
       },
       "rules": {
         "competitor": {
@@ -2473,7 +2473,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

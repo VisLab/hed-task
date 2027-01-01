@@ -24,7 +24,7 @@
             "history": [
               {
                 "date": "2026-12-21",
-                "was": "respond_to_rule",
+                "was": "respond_based_on_rules",
                 "why": "after step 13 of the conversion, from the paper: kocsis_2023_immediate_neural_impact.md:87, :185, the recordings in the operating room are a passive version of the task with no button presses, so experience_passively; for P2 a tone detection task to keep the patient engaged was interleaved, a second game clearly secondary (hed-task MODEL.md:29, :30, provisional), so the two patients are separate tasks."
               }
             ]
@@ -34,7 +34,7 @@
             "game_type": "experience_passively",
             "combined_with": [
               {
-                "game_type": "respond_to_rule",
+                "game_type": "respond_based_on_rules",
                 "how": "interleaved"
               }
             ],
@@ -47,7 +47,7 @@
             "history": [
               {
                 "date": "2026-12-21",
-                "was": "respond_to_rule",
+                "was": "respond_based_on_rules",
                 "why": "after step 13 of the conversion, from the paper: kocsis_2023_immediate_neural_impact.md:87, :185, the recordings in the operating room are a passive version of the task with no button presses, so experience_passively; for P2 a tone detection task to keep the patient engaged was interleaved, a second game clearly secondary (hed-task MODEL.md:29, :30, provisional), so the two patients are separate tasks."
               }
             ]
@@ -247,7 +247,7 @@
       "dataset_tasks": [],
       "summary": "The participant hears a sentence whose last word starts with a sound between b and p, and presses a button to say whether the word began with b or p. The sentence leads the listener to expect one of the two words, and the last word may or may not agree. On a few trials two written words appear after the sentence and the participant picks the one that fits.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -479,7 +479,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -715,7 +715,7 @@
       "material": "Naturally spoken sentences that lead to a b word or a p word, ending in a target word whose first sound is one of six steps between b and p (bark to park), plus sentences that fully predict a word with no counterpart.",
       "combined_with": [
         {
-          "game_type": "respond_to_rule",
+          "game_type": "respond_based_on_rules",
           "task": "",
           "how": "interleaved",
           "note": "Catch trials, 63 of 693: after the sentence the target word appears on a screen beside another written word, and the participant presses a button for the word that best fits the sentence. The main game is the phoneme judgment; the authors call the filler and catch trials control tasks. That catch trials are mixed in with the others is taken from their name."
@@ -1062,7 +1062,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1643,7 +1643,7 @@
       ],
       "summary": "During awake brain surgery the patient listens to sentences whose last word is the expected one, an unexpected one or something in between, and presses a hand-held button whenever a short tone sounds between them. Nothing is pressed to the words. The same recording is made again after a brain region has been disconnected.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1658,7 +1658,7 @@
             "quote": "For P2, to additionally ensure the participant was awake and attending to the sounds presented, they participated in a simple tone-detection task during the speech priming paradigm."
           }
         ],
-        "reasoning": "The patient is told to listen for one kind of sound in a stream and to press for it. By the decided statement on watching for certain things this is Respond under a rule, and the speech, although its brain response is what the study measures, is material and not a second game."
+        "reasoning": "The patient is told to listen for one kind of sound in a stream and to press for it. By the decided statement on watching for certain things this is Respond based on rules, and the speech, although its brain response is what the study measures, is material and not a second game."
       },
       "rules": {
         "competitor": {
@@ -1880,7 +1880,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

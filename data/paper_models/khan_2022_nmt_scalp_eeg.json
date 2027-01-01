@@ -163,7 +163,7 @@
             "quote": "with 5 years of experience of managing the hospital’s EEG recording room."
           }
         ],
-        "reasoning": "The paper describes the recording only as a routine EEG session of spontaneous brain activity run by a technician in the hospital's EEG room; it gives no instruction, no stimulus and no response. Adults were asked to sleep well the night before and only children of 2 years or less were recorded asleep, which implies the others were recorded awake. An awake patient recorded with nothing to do is taken to be at instructed rest, which is Hold a state; that the patient was told to rest, keep still or close the eyes is assumed. If the recordings included the usual activation procedures of a clinical EEG (eyes opening and closing, hyperventilation, flashing light), the paper does not mention them."
+        "reasoning": "The paper describes the recording only as a routine EEG session of spontaneous brain activity run by a technician in the hospital's EEG room; it gives no instruction, no stimulus and no response. Adults were asked to sleep well the night before and only children of 2 years or less were recorded asleep, which implies the others were recorded awake. An awake patient recorded with nothing to do is taken to be at instructed rest, which is Hold state; that the patient was told to rest, keep still or close the eyes is assumed. If the recordings included the usual activation procedures of a clinical EEG (eyes opening and closing, hyperventilation, flashing light), the paper does not mention them."
       },
       "rules": {
         "temporal_structure": {
@@ -205,7 +205,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -604,7 +604,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Hold a state has no rule questions, so the model does not say what state the patient held (eyes open or closed, still, awake); the paper does not say either, and the game type itself is assumed from what a routine EEG of an awake patient usually is. Any activation procedures of the clinical routine, such as hyperventilation or flashing light, would be a second job and a stimulus that the model does not have.",
+      "game_model_limits": "Hold state has no rule questions, so the model does not say what state the patient held (eyes open or closed, still, awake); the paper does not say either, and the game type itself is assumed from what a routine EEG of an awake patient usually is. Any activation procedures of the clinical routine, such as hyperventilation or flashing light, would be a second job and a stimulus that the model does not have.",
       "notes": "The paper says nothing about what patients were asked to do during the recording: no eye state, no hyperventilation, no flashing light, no instruction to rest. It says only that recordings ran between 11:00 and 17:00, that adults were advised to sleep well beforehand, that sedatives were to be avoided, and that children aged 2 years or less were recorded asleep. The reasons for referral, the diagnoses, the share of inpatients and outpatients, and how many patients were over 2 years old are not given. The README of the dataset says nothing about the recording procedure. The dataset files differ from the paper: README.md line 3 and dataset_description.json line 2 expand NMT as 'Neurodiagnostic Montage Template', the paper as NUST-MH-TUKL EEG; README.md line 10 says variable sampling rates, the paper says the sampling rate of all channels is 200 Hz; dataset_description.json line 7 gives the author as Hussain A. Khan, the paper's first author is Hassan Aqeel Khan; participants.tsv (rows 2-2418) gives age and sex as n/a for all 2417 participants, while the paper reports age and gender per record (1,608 male, 808 female, 1 unknown) in its Labels.csv. The link between paper and dataset is likely, not certain: the first author's surname, the dataset name NMT, the count of 2,417 recordings and the 19 channels plus 2 ear references agree; dataset_description.json line 9 cites Khan, H.A. (2022), matching the first author's initials and the year; README.md line 8 describes clinical normal and abnormal recordings; participants.tsv holds one participant per recording, as the paper's unique patients; the paper points to a NUST download page, while NEMAR mirrors a Zenodo record (10.5281/zenodo.10909103) that the paper does not name. The dataset holds no task label and no events files, so the recordings of young children asleep cannot be told apart from the others in the dataset files; the paper's normal/abnormal labels and train/eval split are not in the NEMAR participants file."
     },
     {
@@ -682,7 +682,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1010,7 +1010,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task has the game type Be observed, so no task is named. The nearest catalog task is hedtsk_rest (Hold a state), which asks an awake participant to rest; here a young child is recorded asleep with no instruction. Proposed new task: daytime sleep EEG recording."
+        "note": "No catalog task has the game type Be observed, so no task is named. The nearest catalog task is hedtsk_rest (Hold state), which asks an awake participant to rest; here a young child is recorded asleep with no instruction. Proposed new task: daytime sleep EEG recording."
       },
       "processes": [
         {

@@ -195,7 +195,7 @@
       ],
       "summary": "Two audiobooks, one read by a man and one by a woman, play at once, mixed into both ears. Before each 64-s trial the participant is told which narrator to follow, and a blue or magenta fixation dot keeps reminding them; after the trial they answer two multiple-choice questions about the story and are told whether they were right.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -215,7 +215,7 @@
             "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
           }
         ],
-        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering questions about its content is study_then_test when the participant knows the questions are coming. Questions follow every trial, the participant gets feedback on the answers, and every 12 trials sees the score on the comprehension questions, so the participant knows that questions come. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper says the questions keep the participant engaged and are not analysed, so the result may look forced. The cue to attend to one of the two talkers is said only through study_instruction."
+        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering questions about its content is study_then_be_tested when the participant knows the questions are coming. Questions follow every trial, the participant gets feedback on the answers, and every 12 trials sees the score on the comprehension questions, so the participant knows that questions come. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper says the questions keep the participant engaged and are not analysed, so the result may look forced. The cue to attend to one of the two talkers is said only through study_instruction."
       },
       "rules": {
         "cycles": {
@@ -421,7 +421,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -919,7 +919,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_language_comprehension (also study_then_test, with a question about each sentence), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening). Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_test (provisional)."
+        "note": "No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_language_comprehension (also study_then_be_tested, with a question about each sentence), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening). Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_be_tested (provisional)."
       },
       "processes": [
         {
@@ -994,7 +994,7 @@
       ],
       "summary": "The same two audiobooks play at once, now one in each ear. Before each 64-s trial the participant is told which story to follow by the story name, the narrator's sex and the side; after the trial they answer three questions about it.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1014,7 +1014,7 @@
             "quote": "Every 12 trials, subjects were given an update on their progress and overall score on the comprehension questions and instructed to take a longer break."
           }
         ],
-        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering questions about its content is study_then_test when the participant knows the questions are coming. Questions follow every trial, the participant gets feedback on the answers, and every 12 trials sees the score on the comprehension questions, so the participant knows that questions come. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper says the questions keep the participant engaged and are not analysed, so the result may look forced. The cue to attend to one of the two talkers is said only through study_instruction. The design is that of the diotic experiment with one story in each ear and three questions instead of two."
+        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering questions about its content is study_then_be_tested when the participant knows the questions are coming. Questions follow every trial, the participant gets feedback on the answers, and every 12 trials sees the score on the comprehension questions, so the participant knows that questions come. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper says the questions keep the participant engaged and are not analysed, so the result may look forced. The cue to attend to one of the two talkers is said only through study_instruction. The design is that of the diotic experiment with one story in each ear and three questions instead of two."
       },
       "rules": {
         "cycles": {
@@ -1230,7 +1230,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1679,7 +1679,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_language_comprehension (also study_then_test, with a question about each sentence), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening). Here the two talkers come to separate ears. Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_test (provisional)."
+        "note": "No catalog task is listening to one of two concurrent speech streams. Nearest is hedtsk_language_comprehension (also study_then_be_tested, with a question about each sentence), but its inclusion test needs sentences with a temporary syntactic ambiguity read word by word; here two continuous audiobooks are heard at once, one attended by a cue on each trial. hedtsk_mismatch_negativity is passive listening with no instruction and tones. Proposed new task: selective listening to one of two talkers (competing-speech or cocktail-party listening). Here the two talkers come to separate ears. Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_be_tested (provisional)."
       },
       "processes": [
         {
@@ -1833,7 +1833,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

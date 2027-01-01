@@ -92,7 +92,7 @@
       "dataset_tasks": [],
       "summary": "A fixation point appears, then the letter M or W flashes in the middle of the screen. The participant presses a key on a keyboard on the lap within half a second when the go letter appears (80% of trials) and does nothing when the other letter appears (20%); 'Too slow!' follows a late response and 'Incorrect' an error.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -318,7 +318,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

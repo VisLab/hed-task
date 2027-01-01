@@ -113,7 +113,7 @@
       ],
       "summary": "The patient, awake and seated on a hospital bed, hears a short spoken question from a speaker, such as 'What flies in the sky?', and says aloud a one- or two-word answer naming the thing described. The examiner plays the next question once the patient has answered.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -123,7 +123,7 @@
             "quote": "A series of questions were delivered via a speaker, and we instructed patients to overtly provide an answer (e.g., 'Bird' or 'Plane') for each question (e.g., 'What flies in the sky?')"
           }
         ],
-        "reasoning": "Each spoken question is a stimulus and the patient applies one instructed job to it, name what is described, with no material studied earlier and nothing to work out over several steps; that is Respond under a rule. The answer comes from general knowledge, as in picture naming, which the catalog also models this way."
+        "reasoning": "Each spoken question is a stimulus and the patient applies one instructed job to it, name what is described, with no material studied earlier and nothing to work out over several steps; that is Respond based on rules. The answer comes from general knowledge, as in picture naming, which the catalog also models this way."
       },
       "rules": {
         "competitor": {
@@ -344,7 +344,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -796,7 +796,7 @@
       "dataset_tasks": [],
       "summary": "While a pair of implanted electrodes delivers a few seconds of 50-Hz electrical stimulation, the patient is asked a spoken what, when, where or who question and tries to answer it aloud. Failure to hear, understand or answer, and other symptoms, are recorded for each stimulated site.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -806,7 +806,7 @@
             "quote": "During each trial, patients were asked to answer auditory questions beginning with 'what', 'when', 'where', or 'who'."
           }
         ],
-        "reasoning": "The patient's job is the same as in the naming task, answer a spoken question with a word, so it is Respond under a rule; the stimulation is applied to the patient from outside the game and is said by stimulus_type and the device."
+        "reasoning": "The patient's job is the same as in the naming task, answer a spoken question with a word, so it is Respond based on rules; the stimulation is applied to the patient from outside the game and is said by stimulus_type and the device."
       },
       "rules": {
         "competitor": {
@@ -1001,7 +1001,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

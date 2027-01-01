@@ -121,7 +121,7 @@
             "quote": "The EEG recordings included in this study were obtained during routine clinical care"
           }
         ],
-        "reasoning": "The patients are comatose and are recorded during routine intensive care; the paper names no intervention, stimulus, task or instruction. Their state takes its own course and what happened (epileptiform activity, background continuity, outcome) is labelled afterwards from the record. That is Be observed: not Hold a state, which needs an instruction, and not Experience passively, since nothing is presented."
+        "reasoning": "The patients are comatose and are recorded during routine intensive care; the paper names no intervention, stimulus, task or instruction. Their state takes its own course and what happened (epileptiform activity, background continuity, outcome) is labelled afterwards from the record. That is Be observed: not Hold state, which needs an instruction, and not Experience passively, since nothing is presented."
       },
       "rules": {
         "temporal_structure": {
@@ -169,7 +169,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -529,7 +529,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task has the game type Be observed, so no task is named and no differences are computed. The nearest catalog task, Rest (hedtsk_rest), is Hold a state: an awake participant instructed to rest for minutes, where this is clinical monitoring of comatose patients over hours to days with no instruction. Proposed new task: ICU EEG monitoring of patients in coma."
+        "note": "No catalog task has the game type Be observed, so no task is named and no differences are computed. The nearest catalog task, Rest (hedtsk_rest), is Hold state: an awake participant instructed to rest for minutes, where this is clinical monitoring of comatose patients over hours to days with no instruction. Proposed new task: ICU EEG monitoring of patients in coma."
       },
       "processes": [
         {

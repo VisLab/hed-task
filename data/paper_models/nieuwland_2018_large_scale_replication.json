@@ -112,7 +112,7 @@
       ],
       "summary": "The participant reads 80 sentences shown one word at a time in the middle of a computer screen at a fixed rate of two words per second. In each, an article (a or an) and a noun that are more or less expected from the context come part way through; after one sentence in four a yes/no question about it is answered with a hand-held button.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -127,7 +127,7 @@
             "quote": "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"
           }
         ],
-        "reasoning": "Provisional ruling of 2026-12-18: reading material and then answering questions about its content is study_then_test when the participant knows the questions are coming. The participants were instructed to read the sentences for comprehension and to answer yes/no comprehension questions, so they know that questions come; a question follows one sentence in four. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The study analyses only the brain response to the article and noun, and the question after one sentence in four only keeps the reader attentive, so the result may look forced."
+        "reasoning": "Provisional ruling of 2026-12-18: reading material and then answering questions about its content is study_then_be_tested when the participant knows the questions are coming. The participants were instructed to read the sentences for comprehension and to answer yes/no comprehension questions, so they know that questions come; a question follows one sentence in four. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The study analyses only the brain response to the article and noun, and the question after one sentence in four only keeps the reader attentive, so the result may look forced."
       },
       "rules": {
         "cycles": {
@@ -340,7 +340,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -725,7 +725,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Fixed-rate word-by-word reading (RSVP) for ERPs with occasional comprehension questions, manipulating word predictability (cloze). hedtsk_language_comprehension has the same game type and also asks about the content, but its inclusion test requires sentences with a temporary syntactic ambiguity; hedtsk_language_comprehension lists word predictability as a manipulation, but the reader advances each word by key press and reading time is the measure. Neither is fixed-rate RSVP reading measured by ERPs. Proposed new task: RSVP sentence reading with an ERP measure (the N400 cloze paradigm). Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_test (provisional)."
+        "note": "Fixed-rate word-by-word reading (RSVP) for ERPs with occasional comprehension questions, manipulating word predictability (cloze). hedtsk_language_comprehension has the same game type and also asks about the content, but its inclusion test requires sentences with a temporary syntactic ambiguity; hedtsk_language_comprehension lists word predictability as a manipulation, but the reader advances each word by key press and reading time is the measure. Neither is fixed-rate RSVP reading measured by ERPs. Proposed new task: RSVP sentence reading with an ERP measure (the N400 cloze paradigm). Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_be_tested (provisional)."
       },
       "processes": [
         {
@@ -903,7 +903,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

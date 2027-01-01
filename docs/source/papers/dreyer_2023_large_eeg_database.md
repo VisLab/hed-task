@@ -70,7 +70,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | stated | Methods, Protocol: "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."<br>Methods, Protocol: "During this task participants were instructed to relax and not to move."<br>The participant is told to relax and not to move while the recording runs; nothing calls for a response. |
+| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold state</a> | Hold state | stated | Methods, Protocol: "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."<br>Methods, Protocol: "During this task participants were instructed to relax and not to move."<br>The participant is told to relax and not to move while the recording runs; nothing calls for a response. |
 | Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | stated | Methods, Protocol: "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."<br>Each eye state is one unbroken stretch of rest, and nothing in it marks a trial. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Nothing is won or lost; the participant rests as instructed. |
@@ -121,7 +121,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-Hold a state has no rule answers, so the model does not say that the eyes are open for one block and closed for the other; that is said in the procedure and the manipulations.
+Hold state has no rule answers, so the model does not say that the eyes are open for one block and closed for the other; that is said in the procedure and the manipulations.
 
 ### Notes
 
@@ -150,8 +150,8 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-imagine-action">Imagine performing an action</a> | Imagine performing an action | stated | Methods, Protocol: "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements."<br>Methods, Protocol: "encourage users to perform kinesthetic imagination"<br>Methods, Protocol: "explained the importance of not generating any muscular activity during the MI task"<br>The participant imagines a hand movement on a cue and must not move; nothing outward is produced and the decoder output only drives the bar, which is Imagine performing an action. |
-| Rule: *What kind of action does the player imagine?* | <a href="../tasks/vocabulary.html#rule-imagine-action-imagined-action-moving">moving</a> (default) | moving | stated | Methods, Protocol: "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements."<br>Methods, Protocol: "leave them free to choose their mental imagery strategy"<br>The imagined action is a movement of the left or the right hand; the kind of hand movement is left to the participant. |
+| Game type | <a href="../tasks/vocabulary.html#game-imagine-performing-action">Imagine performing action</a> | Imagine performing action | stated | Methods, Protocol: "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements."<br>Methods, Protocol: "encourage users to perform kinesthetic imagination"<br>Methods, Protocol: "explained the importance of not generating any muscular activity during the MI task"<br>The participant imagines a hand movement on a cue and must not move; nothing outward is produced and the decoder output only drives the bar, which is Imagine performing action. |
+| Rule: *What kind of action does the player imagine?* | <a href="../tasks/vocabulary.html#rule-imagine-performing-action-imagined-action-moving">moving</a> (default) | moving | stated | Methods, Protocol: "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements."<br>Methods, Protocol: "leave them free to choose their mental imagery strategy"<br>The imagined action is a movement of the left or the right hand; the kind of hand movement is left to the participant. |
 | Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Methods, Run procedure: "During each run, participants performed 40 trials (20 per MI-task, presented in a random order) each trial lasting 8 s."<br>Methods, Run procedure: "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."<br>Each cued imagery period is one trial of 8 s, from the green cross to the black screen. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | No payment or reward for performance is mentioned. The instruction to make the bar as long as possible is a goal shown through feedback, not an outcome that is won or lost; the trial-wise accuracy was shown only to the experimenters. |
@@ -220,7 +220,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-Imagine performing an action has a single rule, so the model does not say that the cued hand changes at random from trial to trial, that the bar appears only when the decoder agrees with the cue, or that the first two runs show a replay built from another participant's data; these are said only in the procedure, the phases and the deception facet.
+Imagine performing action has a single rule, so the model does not say that the cued hand changes at random from trial to trial, that the bar appears only when the decoder agrees with the cue, or that the first two runs show a replay built from another participant's data; these are said only in the procedure, the phases and the deception facet.
 
 ### Notes
 

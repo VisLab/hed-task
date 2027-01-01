@@ -121,7 +121,7 @@
       ],
       "summary": "Letters A to E appear one at a time at the center of the screen. Before each block one letter is named the target; the participant presses one game-pad button for the target and another for any other letter.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -136,7 +136,7 @@
             "quote": "Participants pressed one button for the target stimulus and another button for non-target stimuli."
           }
         ],
-        "reasoning": "Each letter is answered with one of two buttons under an instructed rule, target or not, and the answer depends only on the letter just shown and the block's target, which is Respond under a rule."
+        "reasoning": "Each letter is answered with one of two buttons under an instructed rule, target or not, and the answer depends only on the letter just shown and the block's target, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -389,7 +389,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

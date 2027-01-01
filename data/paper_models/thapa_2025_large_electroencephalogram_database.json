@@ -111,7 +111,7 @@
       ],
       "summary": "Four cups stand on the desk, two with water and two empty. After a 'start' audio cue the participant, whenever they like within 12 seconds, picks any one of the cups with the right hand; a water cup is sipped from and then set on a red square, an empty cup is set on the square directly. After the 'end' cue the participant puts the cup back and rests the hands until the next trial.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -126,7 +126,7 @@
             "quote": "Movement onset was marked at the first sample where the difference exceeded the threshold within the time window between the 'start' and 'end' of the trial."
           }
         ],
-        "reasoning": "The player carries out a real arm and hand movement, and what is recorded and analysed is the EEG around the movement and its onset. The choice of cup has no payoff and no correct answer, so it is not Choose for a payoff or Respond under a rule; it is not imagined, so it is not Imagine performing an action. The free choice of target and the self-paced onset are answers of the rules of this game type."
+        "reasoning": "The player carries out a real arm and hand movement, and what is recorded and analysed is the EEG around the movement and its onset. The choice of cup has no payoff and no correct answer, so it is not Choose for payoff or Respond based on rules; it is not imagined, so it is not Imagine performing action. The free choice of target and the self-paced onset are answers of the rules of this game type."
       },
       "rules": {
         "movement": {
@@ -212,7 +212,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -665,7 +665,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no reach-to-grasp task and no self-initiated (freewill) movement task. Its Make a movement tasks are finger tapping (whose self-paced form is the nearest in pacing), mirror tracing (whose prism-adaptation variant reaches to targets) and motor sequence learning; none has a free choice among real objects to reach for, grasp and move."
+        "note": "The catalog has no reach-to-grasp task and no self-initiated (freewill) movement task. Its Make movement tasks are finger tapping (whose self-paced form is the nearest in pacing), mirror tracing (whose prism-adaptation variant reaches to targets) and motor sequence learning; none has a free choice among real objects to reach for, grasp and move."
       },
       "processes": [
         {
@@ -744,7 +744,7 @@
           "part": "rule",
           "name": "movement",
           "proposed": "reach_grasp_and_place",
-          "description": "Reach to a real object, grasp it and carry it to a marked place (here with a sip from the cup when it holds water). The catalog candidate reach_to_target (cand_produce_movement__movement__reach_to_target) has no grasp or transport of an object.",
+          "description": "Reach to a real object, grasp it and carry it to a marked place (here with a sip from the cup when it holds water). The catalog candidate reach_to_target (cand_make_movement__movement__reach_to_target) has no grasp or transport of an object.",
           "evidence": [
             {
               "source": "paper",
@@ -756,7 +756,7 @@
         }
       ],
       "game_model_limits": "The rule answers say that the participant freely chooses the target and the moment of a reach. The movement is only the nearest value: a real cup is grasped, sipped from if it holds water, and carried to a marked place, which an aimed movement does not say (proposed value of the rule movement: reach_grasp_and_place).",
-      "notes": "Not stated in the paper: what the 'start' and 'end' cues sound like (words or tones; only the file names Start.wav and End.wav are given), which cups are on the left and which on the right (only that the cups are numbered counterclockwise and that one water cup and one empty cup are on each side; the positions are in Fig. 2, which was not readable in the extracted text), whether participants were asked to choose the cups equally often or at random (Table 1 shows all four chosen in every session, with Tgt2 chosen most), practice trials, payment, and the exact instruction wording. The paper gives no behavioural result other than the counts of cups chosen. Supplementary Table 1 was not read; the paper describes it as a list of other datasets, not methods. The NEMAR README of nm000324 labels the paradigm 'imagery' and 'motor_imagery' (a MOABB category) while also saying 'Task type: motor execution'; the paper makes clear the movements were really made, so imagine_action was not used. The README also says 5 runs per session and a 0-4 s trial interval, which are loader defaults, not the paper's 3-7 runs and 12-s trials. Timing: response deadline 12 s (trial window from 'start' to 'end' cue); between trials 7 s (break from 'end' cue to next 'start' cue)."
+      "notes": "Not stated in the paper: what the 'start' and 'end' cues sound like (words or tones; only the file names Start.wav and End.wav are given), which cups are on the left and which on the right (only that the cups are numbered counterclockwise and that one water cup and one empty cup are on each side; the positions are in Fig. 2, which was not readable in the extracted text), whether participants were asked to choose the cups equally often or at random (Table 1 shows all four chosen in every session, with Tgt2 chosen most), practice trials, payment, and the exact instruction wording. The paper gives no behavioural result other than the counts of cups chosen. Supplementary Table 1 was not read; the paper describes it as a list of other datasets, not methods. The NEMAR README of nm000324 labels the paradigm 'imagery' and 'motor_imagery' (a MOABB category) while also saying 'Task type: motor execution'; the paper makes clear the movements were really made, so imagine_performing_action was not used. The README also says 5 runs per session and a 0-4 s trial interval, which are loader defaults, not the paper's 3-7 runs and 12-s trials. Timing: response deadline 12 s (trial window from 'start' to 'end' cue); between trials 7 s (break from 'end' cue to next 'start' cue)."
     }
   ]
 }

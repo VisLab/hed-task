@@ -178,7 +178,7 @@
             "quote": "they were instructed to look directly at the screen (a grey screen with a white fixation cross in the middle)."
           }
         ],
-        "reasoning": "The participant is told to relax and let the thoughts wander, with the eyes open or closed as instructed; nothing calls for a response and nothing is reported, so keeping the instructed state is the whole job (Hold a state). The fixation cross of the eyes-open periods is something to look at during rest, which makes this the Rest task, not Fixate."
+        "reasoning": "The participant is told to relax and let the thoughts wander, with the eyes open or closed as instructed; nothing calls for a response and nothing is reported, so keeping the instructed state is the whole job (Hold state). The fixation cross of the eyes-open periods is something to look at during rest, which makes this the Rest task, not Fixate."
       },
       "rules": {
         "temporal_structure": {
@@ -226,7 +226,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -625,7 +625,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "Hold a state has no rule answers, so the model does not say that the eye state alternates every 63 s on a spoken instruction, four times each; that is only in the procedure, settings and manipulations.",
+      "game_model_limits": "Hold state has no rule answers, so the model does not say that the eye state alternates every 63 s on a spoken instruction, four times each; that is only in the procedure, settings and manipulations.",
       "notes": "Neither the paper nor the README says whether the recording started with the eyes open or closed, or what the spoken instruction said. The paper describes the recording; the README agrees with it (63-s periods, about 8 minutes) and adds event codes 1 (open) and 2 (closed). Dataset files against the paper: no difference found."
     },
     {
@@ -640,7 +640,7 @@
       ],
       "summary": "Common German words of four or five letters appear one at a time in the centre of the screen. The participant presses the space bar only when the word is an animal name (one word in five) and does nothing for the other words; the hand used for the press changes after 80 words.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -655,7 +655,7 @@
             "quote": "During the trials, words (words task) or pictures (faces, emotions, and houses task) were shown in the centre of the screen for one second, followed ... by a fixation cross for 500–700 ms."
           }
         ],
-        "reasoning": "Each item is shown on its own and the participant applies the instructed rule to it: press the space bar if it is one of the animal names, do nothing otherwise. The answer depends only on the item in view and the rule, not on studied material, which is Respond under a rule."
+        "reasoning": "Each item is shown on its own and the participant applies the instructed rule to it: press the space bar if it is one of the animal names, do nothing otherwise. The answer depends only on the item in view and the rule, not on studied material, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -872,7 +872,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1398,7 +1398,7 @@
       ],
       "summary": "Grey-scale photographs of faces appear one at a time in the centre of the screen. The participant presses the space bar only when the face is a woman's (one face in five) and does nothing for men's faces; the hand used for the press changes after 80 faces.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1413,7 +1413,7 @@
             "quote": "During the trials, words (words task) or pictures (faces, emotions, and houses task) were shown in the centre of the screen for one second, followed ... by a fixation cross for 500–700 ms."
           }
         ],
-        "reasoning": "Each item is shown on its own and the participant applies the instructed rule to it: press the space bar if it is one of the female faces, do nothing otherwise. The answer depends only on the item in view and the rule, not on studied material, which is Respond under a rule."
+        "reasoning": "Each item is shown on its own and the participant applies the instructed rule to it: press the space bar if it is one of the female faces, do nothing otherwise. The answer depends only on the item in view and the rule, not on studied material, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -1630,7 +1630,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2186,7 +2186,7 @@
       ],
       "summary": "Photographs of faces with angry, fearful or happy expressions appear one at a time in the centre of the screen. The participant presses the space bar only when the face is a woman's (one face in five) and does nothing for men's faces, whatever the expression; the hand used for the press changes after 80 faces.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -2201,7 +2201,7 @@
             "quote": "During the trials, words (words task) or pictures (faces, emotions, and houses task) were shown in the centre of the screen for one second, followed ... by a fixation cross for 500–700 ms."
           }
         ],
-        "reasoning": "Each item is shown on its own and the participant applies the instructed rule to it: press the space bar if it is one of the female faces, do nothing otherwise. The answer depends only on the item in view and the rule, not on studied material, which is Respond under a rule."
+        "reasoning": "Each item is shown on its own and the participant applies the instructed rule to it: press the space bar if it is one of the female faces, do nothing otherwise. The answer depends only on the item in view and the rule, not on studied material, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -2424,7 +2424,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -3005,7 +3005,7 @@
       ],
       "summary": "Grey-scale pictures of houses appear one at a time in the centre of the screen. The participant presses the space bar only when the house has a pitched roof (one house in five) and does nothing for flat-roofed houses; the hand used for the press changes after 80 pictures.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -3020,7 +3020,7 @@
             "quote": "During the trials, words (words task) or pictures (faces, emotions, and houses task) were shown in the centre of the screen for one second, followed ... by a fixation cross for 500–700 ms."
           }
         ],
-        "reasoning": "Each item is shown on its own and the participant applies the instructed rule to it: press the space bar if it is one of the houses with a pitched roof, do nothing otherwise. The answer depends only on the item in view and the rule, not on studied material, which is Respond under a rule."
+        "reasoning": "Each item is shown on its own and the participant applies the instructed rule to it: press the space bar if it is one of the houses with a pitched roof, do nothing otherwise. The answer depends only on the item in view and the rule, not on studied material, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -3237,7 +3237,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

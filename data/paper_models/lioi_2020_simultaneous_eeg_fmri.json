@@ -218,7 +218,7 @@
       ],
       "summary": "In alternating 20 s blocks the participant rests, looking at a fixation cross, or clenches the right hand once a second while a cue on the screen says to move the right hand. Eight rest and eight movement blocks.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -233,7 +233,7 @@
             "quote": "An additional limit of the experimental setup is that hand movements were only monitored online by means of a camera in the MR bore and were not recorded (by measuring the electromyographic signal, for instance)."
           }
         ],
-        "reasoning": "The participant really makes a hand movement, paced at about one a second, in each task block, and the movement is the point of the task. The movement itself is not recorded (only watched on a camera); what is measured is the brain activity that goes with it, used to localize the motor cortex, which the boundary of Make a movement includes."
+        "reasoning": "The participant really makes a hand movement, paced at about one a second, in each task block, and the movement is the point of the task. The movement itself is not recorded (only watched on a camera); what is measured is the brain activity that goes with it, used to localize the motor cortex, which the boundary of Make movement includes."
       },
       "rules": {
         "movement": {
@@ -296,7 +296,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -715,7 +715,7 @@
       ],
       "summary": "In alternating 20 s blocks the participant rests, looking at a fixation cross, or imagines moving the right hand without moving it. In the three feedback runs a white ball on the screen moves with the participant's brain activity (up-down for EEG, left-right for fMRI, or both) and the job is to bring it to a square target; the runs before and after have no ball.",
       "game_type": {
-        "value": "imagine_action",
+        "value": "imagine_performing_action",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -796,7 +796,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1427,7 +1427,7 @@
       ],
       "summary": "In alternating 20 s blocks the participant rests or imagines moving one hand without moving it. In three feedback runs a ball moves with the participant's EEG and fMRI activity, on a vertical gauge (1d group), where the job is to bring it to the target at the top, or in a plane whose two axes are EEG and fMRI (2d group), where the paper names no target; a run before and a run after have no ball.",
       "game_type": {
-        "value": "imagine_action",
+        "value": "imagine_performing_action",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1513,7 +1513,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

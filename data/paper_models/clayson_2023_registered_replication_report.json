@@ -157,7 +157,7 @@
       ],
       "summary": "A row of five white arrowheads flashes on a black screen; the participant clicks the left or right mouse button for the direction of the middle arrowhead, whose neighbours point the same way on half the trials and the other way on the other half. After each block a message asks for more accuracy or more speed, or says the participant is doing well.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -384,7 +384,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1026,7 +1026,7 @@
       ],
       "summary": "The word 'red', 'green' or 'blue' flashes in red or green letters on a black screen; the participant clicks the left mouse button for red letters and the right button for green letters, whatever the word says. A third of the words match their color, a third name the other response color, and a third are 'blue', a color with no response. After each block a message asks for more accuracy or more speed, or says the participant is doing well.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1253,7 +1253,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1923,7 +1923,7 @@
       ],
       "summary": "A green triangle flashes on a black screen; the participant clicks the right mouse button when it is upright (80% of trials) and does nothing when it is tilted by 10 degrees (20%). After each block a message based on accuracy on the tilted triangles asks for more accuracy or more speed, or says the participant is doing well.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -2150,7 +2150,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

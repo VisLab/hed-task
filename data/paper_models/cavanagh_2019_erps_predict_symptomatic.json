@@ -270,7 +270,7 @@
       ],
       "summary": "Sounds play one at a time from loudspeakers: mostly low tones, now and then a high tone, and now and then an odd natural sound. The participant silently counts the high tones and ignores the rest; nothing is pressed.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -280,7 +280,7 @@
             "quote": "Participants were instructed to count the targets (“high tones”) and ignore standards (“low tones”) and novels (“weird tones”)."
           }
         ],
-        "reasoning": "Each sound is judged against an instructed rule (high tone or not) and the targets are counted; the answer depends only on the present sound and the rule, which is Respond under a rule."
+        "reasoning": "Each sound is judged against an instructed rule (high tone or not) and the targets are counted; the answer depends only on the present sound and the rule, which is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -502,7 +502,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1064,7 +1064,7 @@
             "quote": "\"Name\": \"EEG: Three-Stim Auditory Oddball and Rest in Acute and Chronic TBI\","
           }
         ],
-        "reasoning": "A rest recording in an EEG session is instructed rest, which is Hold a state. That an instruction was given, and whether eyes were open or closed, is not stated in the sources read."
+        "reasoning": "A rest recording in an EEG session is instructed rest, which is Hold state. That an instruction was given, and whether eyes were open or closed, is not stated in the sources read."
       },
       "rules": {
         "temporal_structure": {
@@ -1106,7 +1106,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

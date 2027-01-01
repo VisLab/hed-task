@@ -141,7 +141,7 @@
       ],
       "summary": "A row of four arrows appears and 100 ms later a central arrow joins it, pointing the same way as the others or the opposite way; the participant clicks the mouse button for the direction of the central arrow as fast and accurately as possible. There is no feedback.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -334,7 +334,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -873,7 +873,7 @@
       ],
       "summary": "A row of five arrows flashes for 200 ms, the central arrow pointing the same way as the others or the opposite way; the participant clicks the mouse button for the direction of the central arrow as fast and accurately as possible. After each block a message asks for more accuracy or more speed, or praises the performance.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1061,7 +1061,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1611,7 +1611,7 @@
       ],
       "summary": "A row of five arrows flashes for 200 ms, the central arrow pointing the same way as the others or the opposite way; the participant clicks the mouse button for the direction of the central arrow as fast and accurately as possible, before the next array. Each block starts with Ready, Set, Go, and ends with a message asking for more speed or more accuracy, or praising the performance.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1799,7 +1799,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

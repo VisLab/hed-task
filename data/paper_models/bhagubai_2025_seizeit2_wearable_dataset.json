@@ -121,7 +121,7 @@
             "quote": "admitted to the Epilepsy Monitoring Unit (EMU) for long-term vEEG monitoring as a presurgical evaluation procedure."
           }
         ],
-        "reasoning": "The patients undergo the standard monitoring of an epilepsy monitoring unit, a ward recording; the paper describes no instruction to keep a state and no stimulus, and the events of interest, the seizures, take their own course and are labelled afterwards by clinicians from the video and the scalp EEG. That is Be observed, the reading agreed for a ward recording with no instruction, rather than Hold a state, which needs an instructed state."
+        "reasoning": "The patients undergo the standard monitoring of an epilepsy monitoring unit, a ward recording; the paper describes no instruction to keep a state and no stimulus, and the events of interest, the seizures, take their own course and are labelled afterwards by clinicians from the video and the scalp EEG. That is Be observed, the reading agreed for a ward recording with no instruction, rather than Hold state, which needs an instructed state."
       },
       "rules": {
         "temporal_structure": {
@@ -169,7 +169,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -550,7 +550,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task has the game type Be observed. The nearest catalog task, Rest (hedtsk_rest), is Hold a state: an instructed state for minutes, where this is clinical monitoring with no instruction over a day or more."
+        "note": "No catalog task has the game type Be observed. The nearest catalog task, Rest (hedtsk_rest), is Hold state: an instructed state for minutes, where this is clinical monitoring with no instruction over a day or more."
       },
       "processes": [
         {

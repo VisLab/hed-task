@@ -63,7 +63,7 @@ Amodio, D. M., Jost, J. T., Master, S. L., & Yee, C. M. (2007). Neurocognitive c
 
 **Go/No-Go task**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: base form of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md)
 - Rules: competitor: none; cue: none; reference: none; response demand: withhold on some; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructed emphasis
@@ -86,16 +86,16 @@ Amodio, D. M., Master, S. L., Yee, C. M., & Taylor, S. E. (2008). Neurocognitive
 
 **Baseline EEG assessment (resting EEG, eyes open and closed)**
 
-- Game type: Hold a state
+- Game type: Hold state
 - Catalog: base form of [Rest Task](../tasks/hedtsk_rest.md)
 - Rules: temporal structure: continuous
 - Motivators: incentive: instructions only
 - Facets: stimulus modality: auditory; stimulus type: text; task io device: loudspeaker; trial structure: blocked trials
-- Game model limits: The whole task is Hold a state, which has no rule answers, so the model does not say that the eyes are open for four 1-minute intervals and closed for four, in a counterbalanced order, on the experimenter's instruction over the intercom; that is only in the procedure and the settings.
+- Game model limits: The whole task is Hold state, which has no rule answers, so the model does not say that the eyes are open for four 1-minute intervals and closed for four, in a counterbalanced order, on the experimenter's instruction over the intercom; that is only in the procedure and the settings.
 
 **Go/No-Go task**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: base form of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md)
 - Rules: competitor: none; cue: none; reference: none; response demand: withhold on some; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructed emphasis
@@ -118,7 +118,7 @@ Eimer, M. (1993). Effects of attention and stimulus probability on ERPs in a Go/
 
 **Cued Go/Nogo letter task, experiment I**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md)
 - Rules: competitor: none; cue: location cue; reference: none; response demand: withhold on some; rule asks: classify; rule source: instructed; rule stability: changes by block; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -126,7 +126,7 @@ Eimer, M. (1993). Effects of attention and stimulus probability on ERPs in a Go/
 
 **Cued Go/Nogo letter task, experiment II**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md)
 - Differs from *Cued Go/Nogo letter task, experiment I* in: target stimulus rate: balanced (there: frequent)
 
@@ -144,7 +144,7 @@ Donkers, F. C. L., & van Boxtel, G. J. M. (2004). The N2 in go/no-go tasks refle
 
 **Go/no-go task (white go arrows, red no-go arrows)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md)
 - Rules: competitor: none; cue: none; reference: none; response demand: withhold on some; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -154,7 +154,7 @@ Donkers, F. C. L., & van Boxtel, G. J. M. (2004). The N2 in go/no-go tasks refle
 
 **Go/GO task (white go arrows, green GO arrows answered with maximal force)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new task; the nearest catalog task is [Go/No-Go Task](../tasks/hedtsk_go_no_go.md)
 - Differs from *Go/no-go task (white go arrows, red no-go arrows)* in: response demand: always respond (there: withhold on some)
 - Not in the vocabulary (proposed): `force_sensor` (facet task_io_device)
@@ -181,7 +181,7 @@ Hajcak, G., McDonald, N., & Simons, R. F. (2003). Anxiety and error-related brai
 
 **Modified Stroop task (Gehring et al., 2000 version)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: base form of [Stroop Task](../tasks/hedtsk_stroop.md)
 - Rules: competitor: irrelevant dimension; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -204,7 +204,7 @@ Inzlicht, M., McGregor, I., Hirsh, J. B., & Nash, K. (2009). Neural markers of r
 
 **Stroop task, Study 1**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: base form of [Stroop Task](../tasks/hedtsk_stroop.md)
 - Rules: competitor: irrelevant dimension; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -212,7 +212,7 @@ Inzlicht, M., McGregor, I., Hirsh, J. B., & Nash, K. (2009). Neural markers of r
 
 **Stroop task, Study 2**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: base form of [Stroop Task](../tasks/hedtsk_stroop.md)
 - Rules, motivators and facets as for *Stroop task, Study 1*; the two differ in their settings.
 
@@ -232,7 +232,7 @@ Vidal, F., Hasbroucq, T., Grapperon, J., & Bonnet, M. (2000). Is the ‘error ne
 
 **Colour-word go/no-go choice reaction time task (Experiment I)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Stroop Task](../tasks/hedtsk_stroop.md)
 - Rules: competitor: irrelevant dimension; cue: none; reference: none; response demand: withhold on some; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -240,13 +240,13 @@ Vidal, F., Hasbroucq, T., Grapperon, J., & Bonnet, M. (2000). Is the ‘error ne
 
 **Three-choice word-meaning reaction time task (Experiment II, choice RT task)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new task; the nearest catalog task is [Stroop Task](../tasks/hedtsk_stroop.md)
 - Differs from *Colour-word go/no-go choice reaction time task (Experiment I)* in: competitor: none (there: irrelevant dimension); response demand: always respond (there: withhold on some)
 
 **Simple reaction time task with 10% catch trials (Experiment II, simple RT task)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Go/No-Go Task](../tasks/hedtsk_go_no_go.md)
 - Differs from *Colour-word go/no-go choice reaction time task (Experiment I)* in: competitor: none (there: irrelevant dimension); rule stability: changes by block (there: fixed); trial structure: fixed time trials, blocked trials, interleaved trials (there: fixed time trials, interleaved trials, deadline trials)
 
@@ -267,19 +267,19 @@ Hajcak, G., Moser, J. S., Yeung, N., & Simons, R. F. (2005). On the ERN and the 
 
 **Arrowhead flanker task with 5- or 100-point cues**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md)
 - Rules: competitor: neighbouring items; cue: incentive cue; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
-- Motivators: incentive: outcome; sign: gain; earned by: performance; what: money; real: paid
+- Motivators: incentive: outcome; sign: gain; earned by: performance; outcome type: money; real: paid
 - Facets: stimulus modality: visual; stimulus type: symbols, value amounts; task io device: mouse, computer screen; trial structure: fixed time trials, interleaved trials
 - Not in the vocabulary (proposed): `stakes` (facet deception)
 - Game model limits: The participant is told that points become money, and in fact everyone is paid the same. The motivators are answered as the task is presented, so they show a paid, performance-based reward; that it was not paid can only be said by a proposed value of the facet deception (stakes), which the vocabulary does not have.
 
 **Arrowhead flanker task under evaluation and control conditions**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: base form of [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md)
-- Differs from *Arrowhead flanker task with 5- or 100-point cues* in: cue: none (there: incentive cue); incentive: outcome, instructions only (there: outcome); sign: both (there: gain); what: social (there: money); stimulus type: symbols (there: symbols, value amounts); social aspect: being observed (there: none); deception: result (nearest value) (there: none); trial structure: fixed time trials, blocked trials, interleaved trials (there: fixed time trials, interleaved trials); feedback: block feedback (there: none)
+- Differs from *Arrowhead flanker task with 5- or 100-point cues* in: cue: none (there: incentive cue); incentive: outcome, instructions only (there: outcome); sign: both (there: gain); outcome type: social (there: money); stimulus type: symbols (there: symbols, value amounts); social aspect: being observed (there: none); deception: result (nearest value) (there: none); trial structure: fixed time trials, blocked trials, interleaved trials (there: fixed time trials, interleaved trials); feedback: block feedback (there: none)
 - Not in the vocabulary (proposed): `stakes` (facet deception)
 - Game model limits: One entry covers both the evaluation and the control condition, so the incentive lists two values and the model does not say which condition each belongs to. That no evaluation was in fact carried out can only be said by a proposed value of the facet deception (stakes), which the vocabulary does not have.
 
@@ -300,7 +300,7 @@ Hajcak, G., & Foti, D. (2008). Errors are aversive: Defensive motivation and the
 
 **Arrow flanker task with startle probes**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md)
 - Rules: competitor: neighbouring items; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -310,7 +310,7 @@ Hajcak, G., & Foti, D. (2008). Errors are aversive: Defensive motivation and the
 
 **Arrow flanker task without startle probes (comparison sample, footnote 1)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: base form of [Eriksen Flanker Task](../tasks/hedtsk_eriksen_flanker.md)
 - Differs from *Arrow flanker task with startle probes* in: stimulus modality: visual (there: visual, auditory); stimulus type: symbols, text (there: symbols, noise, text)
 
@@ -330,12 +330,12 @@ Boksem, M. A. S., Meijman, T. F., & Lorist, M. M. (2006). Mental fatigue, motiva
 
 **Cued Simon task performed for 2 h 20 min, with a reward instruction for the last 20 min**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Simon Task](../tasks/hedtsk_simon.md)
 - Rules: competitor: irrelevant dimension; cue: feature cue (nearest value); reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
-- Motivators: incentive: instructions only, outcome; sign: gain; earned by: performance; what: money (nearest value); real: paid
+- Motivators: incentive: instructions only, outcome; sign: gain; earned by: performance; outcome type: money (nearest value); real: paid
 - Facets: stimulus modality: visual; stimulus type: letters, symbols; social aspect: being observed; deception: purpose; task io device: keys or buttons, computer screen; trial structure: fixed time trials, interleaved trials, deadline trials
-- Not in the vocabulary (proposed): `response_cue` (rule cue); `competition` (motivator what); `stakes_change` (phases)
+- Not in the vocabulary (proposed): `response_cue` (rule cue); `competition` (motivator outcome_type); `stakes_change` (phases)
 - Game model limits: The run has two parts with the same rule, 2 h and then 20 min after a reward is announced, and their comparison is a main result; the model has no way to say that an incentive is added partway (a proposed phase value, stakes_change). The arrow before each letter names the hand to be used, with 80% validity, and the model can only call it a cue to a feature of the target (a proposed cue value, response_cue). Money goes only to the best performers, which the model cannot say as competition with others (a proposed motivator value, competition). The 500 ms in which an error may be corrected has no setting (a proposed setting, correction_window).
 
 ## Guessing, gambling and learning from feedback
@@ -360,16 +360,16 @@ Hajcak, G., Holroyd, C. B., Moser, J. S., & Simons, R. F. (2005). Brain potentia
 
 **Door guessing task with reward-probability cues (Experiment 1)**
 
-- Game type: Choose for a payoff
+- Game type: Choose for payoff
 - Catalog: new task; the nearest catalog task is [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md)
 - Rules: contingency cue: per trial cue; contingency stability: fixed; option set: equivalent options; outcome knowledge: described; tradeoff: none; temporal structure: discrete trials
-- Motivators: incentive: outcome; sign: gain; earned by: choice; what: money; real: paid
+- Motivators: incentive: outcome; sign: gain; earned by: choice; outcome type: money; real: paid
 - Facets: stimulus modality: visual; stimulus type: numbers, pictures, symbols; deception: result; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials; feedback: trial feedback, block feedback
 - Game model limits: The cue digit, which tells how many of the four doors hide a prize, is in the rule answers as a cue before each trial.
 
 **Balloon guessing task with block-wise reward frequency (Experiment 2)**
 
-- Game type: Choose for a payoff
+- Game type: Choose for payoff
 - Catalog: new task; the nearest catalog task is [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md)
 - Differs from *Door guessing task with reward-probability cues (Experiment 1)* in: contingency cue: none (there: per trial cue); contingency stability: fixed (nearest value) (there: fixed); outcome knowledge: described and experienced (there: described); stimulus type: shapes, symbols (there: numbers, pictures, symbols); trial structure: self paced trials, blocked trials (there: self paced trials, interleaved trials)
 - Not in the vocabulary (proposed): `changes_between_blocks` (rule contingency_stability)
@@ -377,7 +377,7 @@ Hajcak, G., Holroyd, C. B., Moser, J. S., & Simons, R. F. (2005). Brain potentia
 
 **Visual oddball counting task (Experiment 2 control, footnote 2)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: variant of [Oddball Task](../tasks/hedtsk_oddball.md), variant *Active Counting vs. Button-Press Response*
 - Rules: competitor: none; cue: none; reference: none; response demand: covert response; rule asks: count; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: rare
 - Motivators: incentive: instructions only
@@ -397,15 +397,15 @@ Hajcak, G., Moser, J. S., Holroyd, C. B., & Simons, R. F. (2006). The feedback-r
 
 **Four-door gambling task with four outcome values (Experiment 1)**
 
-- Game type: Choose for a payoff
+- Game type: Choose for payoff
 - Catalog: new task; the nearest catalog task is [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md)
 - Rules: contingency cue: none; contingency stability: fixed; option set: equivalent options; outcome knowledge: described; tradeoff: none; temporal structure: discrete trials
-- Motivators: incentive: outcome; sign: both; earned by: choice; what: money; real: paid
+- Motivators: incentive: outcome; sign: both; earned by: choice; outcome type: money; real: paid
 - Facets: stimulus modality: visual; stimulus type: pictures, symbols; deception: result; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials; feedback: trial feedback
 
 **Five-door gambling task with a break-even outcome (Experiment 2)**
 
-- Game type: Choose for a payoff
+- Game type: Choose for payoff
 - Catalog: new task; the nearest catalog task is [Multi-Armed Bandit Task](../tasks/hedtsk_multi_armed_bandit.md)
 - Differs from *Four-door gambling task with four outcome values (Experiment 1)* in: stimulus type: pictures, symbols, value amounts (there: pictures, symbols)
 
@@ -425,10 +425,10 @@ Yeung, N., & Sanfey, A. G. (2004). Independent coding of reward magnitude and va
 
 **Gambling game with two colored cards (chosen and alternative outcomes)**
 
-- Game type: Choose for a payoff
+- Game type: Choose for payoff
 - Catalog: new variant of [Deck Gambling Task](../tasks/hedtsk_iowa_gambling.md)
 - Rules: contingency cue: none; contingency stability: fixed; option set: k hidden outcome; outcome knowledge: experienced (nearest value); tradeoff: amount vs risk; temporal structure: discrete trials
-- Motivators: incentive: outcome; sign: both; earned by: choice; what: money; real: paid
+- Motivators: incentive: outcome; sign: both; earned by: choice; outcome type: money; real: paid
 - Facets: stimulus modality: visual; stimulus type: game objects, value amounts; task io device: keys or buttons, computer screen; trial structure: self paced trials, interleaved trials; feedback: trial feedback, block feedback
 - Not in the vocabulary (proposed): `experienced_with_foregone_outcome` (rule outcome_knowledge); `expected_value` (setting expected_value)
 - Game model limits: After each choice the participant is also shown what the other card would have paid, which the model can only say as learning from the outcome of the choice (proposed value of the rule outcome_knowledge: experienced_with_foregone_outcome). That the card colors have the same expected value, none being the better choice, is only in the settings (proposed setting expected_value).
@@ -447,7 +447,7 @@ Frank, M. J., Woroch, B. S., & Curran, T. (2005). Error-related negativity predi
 
 **Probabilistic selection task (probabilistic cognitive reinforcement learning task)**
 
-- Game type: Choose for a payoff
+- Game type: Choose for payoff
 - Catalog: base form of [Probabilistic Reward Learning Task](../tasks/hedtsk_probabilistic_reward_learning.md)
 - Rules: contingency cue: none; contingency stability: fixed; option set: stimulus pairs; outcome knowledge: experienced; tradeoff: probability learning; temporal structure: discrete trials
 - Motivators: incentive: instructions only
@@ -475,7 +475,7 @@ Clark, V. P., & Hillyard, S. A. (1996). Spatial selective attention affects earl
 
 **Sustained spatial attention to one of two checkerboard locations, rare-target detection (attend-left and attend-right runs)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Oddball Task](../tasks/hedtsk_oddball.md)
 - Rules: competitor: neighbouring items (nearest value); cue: none; reference: none; response demand: withhold on some; rule asks: detect; rule source: instructed; rule stability: fixed; temporal structure: rapid stream; target stimulus rate: rare
 - Motivators: incentive: instructions only
@@ -499,7 +499,7 @@ Müller, M. M., Malinowski, P., Gruber, T., & Hillyard, S. A. (2003). Sustained 
 
 **Divided spatial attention to two of four symbol streams (SSVEP)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md), variant *Target Detection RSVP*
 - Rules: competitor: neighbouring items; cue: none; reference: none; response demand: withhold on some; rule asks: detect; rule source: instructed; rule stability: fixed; temporal structure: rapid stream; target stimulus rate: rare
 - Motivators: incentive: instructions only
@@ -522,7 +522,7 @@ Busch, N. A., & VanRullen, R. (2010). Spontaneous EEG oscillations reveal period
 
 **Cued detection of threshold light flashes**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Posner Spatial Cueing Task](../tasks/hedtsk_posner_spatial_cueing.md)
 - Rules: competitor: none; cue: location cue (nearest value); reference: none; response demand: withhold on some; rule asks: detect; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -548,7 +548,7 @@ Eimer, M. (1996). The N2pc component as an indicator of attentional selectivity.
 
 **Form discrimination task, experiment 1 (experiment 1a)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Visual Search Task](../tasks/hedtsk_visual_search.md)
 - Rules: competitor: irrelevant dimension; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -556,31 +556,31 @@ Eimer, M. (1996). The N2pc component as an indicator of attentional selectivity.
 
 **Color discrimination task, experiment 1 (experiment 1b)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Visual Search Task](../tasks/hedtsk_visual_search.md)
 - Differs from *Form discrimination task, experiment 1 (experiment 1a)* in: stimulus type: shapes (there: letters, shapes)
 
 **Form discrimination task, experiment 2**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Visual Search Task](../tasks/hedtsk_visual_search.md)
 - Rules, motivators and facets as for *Form discrimination task, experiment 1 (experiment 1a)*; the two differ in their settings.
 
 **Color discrimination task, experiment 2**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Visual Search Task](../tasks/hedtsk_visual_search.md)
 - Differs from *Form discrimination task, experiment 1 (experiment 1a)* in: stimulus type: shapes (there: letters, shapes)
 
 **Word discrimination task, target content condition, experiment 3**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Visual Search Task](../tasks/hedtsk_visual_search.md)
 - Differs from *Form discrimination task, experiment 1 (experiment 1a)* in: stimulus type: words (there: letters, shapes)
 
 **Word discrimination task, target location condition, experiment 3**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Visual Search Task](../tasks/hedtsk_visual_search.md)
 - Differs from *Form discrimination task, experiment 1 (experiment 1a)* in: rule asks: localize (there: classify); stimulus type: words (there: letters, shapes)
 
@@ -601,7 +601,7 @@ Eimer, M., Holmes, A., & McGlone, F. P. (2003). The role of spatial attention in
 
 **Emotion task**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Face Processing Task](../tasks/hedtsk_face_processing.md)
 - Rules: competitor: none; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -609,7 +609,7 @@ Eimer, M., Holmes, A., & McGlone, F. P. (2003). The role of spatial attention in
 
 **Lines task**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new task; no catalog task is near
 - Differs from *Emotion task* in: rule asks: compare (there: classify); emotional aspect: emotional stimuli (there: emotional stimuli, explicit emotion task)
 - Game model limits: The point of this task is the faces the participant is told to ignore: their emotion changes from block to block and from trial to trial, and the brain response to them is what is measured. The rule answers have no place for material that is manipulated but answered by nothing, and they say competitor none because the faces favour neither key. The model therefore does not say that the faces carry emotion that varies; that is only in the procedure and the facets.
@@ -628,7 +628,7 @@ Carretié, L., Hinojosa, J. A., Martín-Loeches, M., Mercado, F., & Tapia, M. (2
 
 **Visual passive oddball with emotional deviant pictures and a frame-color counting task**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md)
 - Rules: competitor: distractor; cue: none; reference: held in mind; response demand: covert response; rule asks: count; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -656,7 +656,7 @@ Mathewson, K. E., Gratton, G., Fabiani, M., Beck, D. M., & Ro, T. (2009). To see
 
 **Metacontrast masking target detection**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: base form of [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md)
 - Rules: competitor: noise or mask; cue: none; reference: none; response demand: always respond; rule asks: detect; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -678,7 +678,7 @@ Del Cul, A., Baillet, S., & Dehaene, S. (2007). Brain dynamics underlying the no
 
 **Masked digit: comparison with 5, then subjective visibility rating**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Sensory Masking Task](../tasks/hedtsk_sensory_masking.md)
 - Rules: competitor: noise or mask; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -701,7 +701,7 @@ Luck, S. J., Vogel, E. K., & Shapiro, K. L. (1996). Word meanings can be accesse
 
 **Attentional blink task with semantic probe, experimental condition (report both targets)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md)
 - Rules: competitor: neighbouring items; cue: none; reference: held in mind; response demand: always respond; rule asks: compare (nearest value); rule source: instructed; rule stability: fixed; temporal structure: rapid stream; target stimulus rate: rare
 - Motivators: incentive: instructions only
@@ -711,7 +711,7 @@ Luck, S. J., Vogel, E. K., & Shapiro, K. L. (1996). Word meanings can be accesse
 
 **Attentional blink task with semantic probe, control condition (ignore the first target)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md)
 - Differs from *Attentional blink task with semantic probe, experimental condition (report both targets)* in: rule asks: compare (there: compare (nearest value))
 - Not in the vocabulary (proposed): `serial_position` (setting serial_position)
@@ -733,7 +733,7 @@ Sergent, C., Baillet, S., & Dehaene, S. (2005). Timing of the brain events under
 
 **Attentional blink with subjective visibility rating, dual task (report T1 and rate T2)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md)
 - Rules: competitor: noise or mask; cue: none; reference: none; response demand: always respond; rule asks: classify; rule source: instructed; rule stability: fixed; temporal structure: rapid stream; target stimulus rate: frequent
 - Motivators: incentive: instructions only
@@ -742,7 +742,7 @@ Sergent, C., Baillet, S., & Dehaene, S. (2005). Timing of the brain events under
 
 **Attentional blink with subjective visibility rating, single task (rate T2 only)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new variant of [Rapid Serial Visual Presentation Task](../tasks/hedtsk_rapid_serial_visual_presentation.md)
 - Differs from *Attentional blink with subjective visibility rating, dual task (report T1 and rate T2)* in: rule asks: estimate (there: classify); target stimulus rate: balanced (there: frequent)
 - Game model limits: The rule answers describe the visibility rating of the second target but not that the item rated is the second target of a rapid, masked sequence; that is only in the procedure, the phases and the settings. The game type differs from that of the catalog task it is a variant of, the Rapid Serial Visual Presentation Task, only in the rule answers.
@@ -819,10 +819,10 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherenc
 
 **Pain threshold determination (method of limits)**
 
-- Game type: Respond under a rule
+- Game type: Respond based on rules
 - Catalog: new task; no catalog task is near
 - Rules: competitor: none; cue: none; reference: none; response demand: always respond; rule asks: estimate; rule source: instructed; rule stability: fixed; temporal structure: discrete trials; target stimulus rate: frequent
-- Motivators: incentive: outcome; sign: loss; earned by: nothing; what: aversive; real: paid
+- Motivators: incentive: outcome; sign: loss; earned by: nothing; outcome type: aversive; real: paid
 - Facets: stimulus modality: somatic; stimulus type: electrical, pain; task io device: stimulator; trial structure: graded intensity series
 
 **Differential classical conditioning with colored room lights and painful shock**
@@ -830,7 +830,7 @@ Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherenc
 - Game type: Undergo conditioning
 - Catalog: new variant of [Pavlovian Conditioning Task](../tasks/hedtsk_pavlovian_conditioning.md)
 - Rules: what is paired: cue against control; link told: not told; temporal structure: discrete trials
-- Motivators: incentive: outcome; sign: loss; earned by: nothing; what: aversive; real: paid
+- Motivators: incentive: outcome; sign: loss; earned by: nothing; outcome type: aversive; real: paid
 - Phases: acquisition, extinction
 - Facets: stimulus modality: visual, somatic; stimulus type: lights, electrical, pain; emotional aspect: emotion induction; task io device: light source, stimulator; trial structure: fixed time trials, interleaved trials
 - Game model limits: The model does not say how the colour-preference questionnaire is answered or when it is given within a phase.

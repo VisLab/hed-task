@@ -140,7 +140,7 @@
       "dataset_tasks": [],
       "summary": "A French colour word (red, blue or green) printed in red, blue or green appears in the centre of the screen. The participant presses the right-thumb button for one ink colour, the left-thumb button for another, and makes no response to the third, ignoring what the word says; the press clears the word and the next word comes half a second later.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -388,7 +388,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1091,7 +1091,7 @@
       "dataset_tasks": [],
       "summary": "A French word meaning right, left or all appears in white at the centre of the screen. The participant presses the right-thumb button, the left-thumb button, or both buttons at once, as the word says; the press clears the word and the next word comes half a second later.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1344,7 +1344,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1855,7 +1855,7 @@
       "dataset_tasks": [],
       "summary": "In each pair of blocks the participant always makes the same response - right thumb, left thumb or both thumbs - as soon as a word appears. The word is the one that names that response; on one trial in ten the word 'trap' appears instead and the participant must not respond.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -2123,7 +2123,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

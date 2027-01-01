@@ -303,7 +303,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -947,7 +947,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1432,7 +1432,7 @@
       "dataset_tasks": [],
       "summary": "Colour photographs of indoor and outdoor scenes flash one after another at the same place, five per second, for 10 minutes at a time. Before each block the participant is told which kind of object to look for (stairs, containers, posters, chairs or doors) and presses a button only on seeing a scene that holds one; every 10 s a blank screen with the word 'blink' gives a chance to blink.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1773,7 +1773,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

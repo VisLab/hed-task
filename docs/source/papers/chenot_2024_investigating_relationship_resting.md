@@ -74,7 +74,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | 2.3.1 Resting-state: "relax, refrain from moving, and let your mind wander while staying awake"<br>2.3.1 Resting-state: "Spontaneous brain activity was recorded during a RS."<br>2.3.1 Resting-state: "An auditory cue was used to announce the switching between eyes open and eyes closed."<br>The participant is told to relax, keep still and stay awake while spontaneous activity is recorded; nothing is presented to be judged and no response is scored. Keeping that state is the whole job, which is Hold a state. The sound that announces each switch of eye state tells the participant what state to hold next, not something to answer. No fixation mark is mentioned, so it is not Fixate. |
+| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold state</a> | Hold state | inferred | 2.3.1 Resting-state: "relax, refrain from moving, and let your mind wander while staying awake"<br>2.3.1 Resting-state: "Spontaneous brain activity was recorded during a RS."<br>2.3.1 Resting-state: "An auditory cue was used to announce the switching between eyes open and eyes closed."<br>The participant is told to relax, keep still and stay awake while spontaneous activity is recorded; nothing is presented to be judged and no response is scored. Keeping that state is the whole job, which is Hold state. The sound that announces each switch of eye state tells the participant what state to hold next, not something to answer. No fixation mark is mentioned, so it is not Fixate. |
 | Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | stated | 2.4 Neurophysiological measures: "The sampling rate was 512 Hz and the total duration of the RS acquisition lasted 5 min."<br>The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | 2.2.1 Overview: "Participants received a ﬁnancial compensation of 30 euros once they completed both sessions."<br>Nothing is won or lost during rest; the 30-euro compensation is payment for taking part, not a motivator, and the paper names no other reward. |
@@ -132,7 +132,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-The game type Hold a state has no rule answers, so the model does not say that eyes open and eyes closed alternate every 30 s on an auditory cue, five times each; that is only in the procedure and the settings.
+The game type Hold state has no rule answers, so the model does not say that eyes open and eyes closed alternate every 30 s on an auditory cue, five times each; that is only in the procedure and the settings.
 
 ### Notes
 

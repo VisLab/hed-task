@@ -128,7 +128,7 @@
       "dataset_tasks": [],
       "summary": "An arrow in the middle of the screen points left or right; 0.9 s after it appears, the letter M or W is flashed 6 degrees to the left or right, on the side the arrow pointed to on about three trials in four. For the go letter (about three trials in four) the participant presses the button under the hand on the letter's side; for the nogo letter they do nothing. Halfway through, the two letters swap roles.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -390,7 +390,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1094,7 +1094,7 @@
       "dataset_tasks": [],
       "summary": "An arrow in the middle of the screen points left or right; 0.9 s after it appears, the letter M or W is flashed 6 degrees to the left or right, on the side the arrow pointed to on about three trials in four. For the go letter the participant presses the button under the hand on the letter's side; for the nogo letter, now as often as the go letter, they do nothing. Halfway through, the two letters swap roles.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1361,7 +1361,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -197,7 +197,7 @@
       ],
       "summary": "Sentences from movie reviews - positive, negative or neutral - appear one at a time on the screen. The participant reads each at their own pace and presses a key to go on. After 47 of the 400 sentences a question asks them to rate the movie from 1 (very bad) to 5 (very good) on the strength of the sentence just read.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -217,7 +217,7 @@
             "quote": "Based on the previous sentence, how would you rate this movie?"
           }
         ],
-        "reasoning": "The paper words the task as reading the sentences and rating the quality of the movie from the sentence read, so the participant knows of the rating, and an answer the participant was told about is the job (provisional). The rating depends only on the sentence just read and an instructed question, which is Respond under a rule. Until 2026-12-22 the entry was coded experience_passively, with the rating as a report afterwards. The rating is asked after 47 of the 400 sentences, the paper calls it a control condition, and the measure is the eye movements and EEG during reading, so the result may look forced."
+        "reasoning": "The paper words the task as reading the sentences and rating the quality of the movie from the sentence read, so the participant knows of the rating, and an answer the participant was told about is the job (provisional). The rating depends only on the sentence just read and an instructed question, which is Respond based on rules. Until 2026-12-22 the entry was coded experience_passively, with the rating as a report afterwards. The rating is asked after 47 of the 400 sentences, the paper calls it a control condition, and the measure is the eye movements and EEG during reading, so the result may look forced."
       },
       "rules": {
         "competitor": {
@@ -444,7 +444,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -874,7 +874,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Natural reading of whole sentences with eye tracking and occasional control questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but hedtsk_language_comprehension requires sentences with a temporary syntactic ambiguity, and none is manipulated here; hedtsk_language_comprehension reveals one word or phrase per key press. Recoded 2026-12-22 from experience_passively to respond_to_rule (provisional), because the rating is announced; the relation is still new_task. hedtsk_affective_stimulus_rating also asks for announced ratings of emotional material, but of every item, and the rating is what it studies."
+        "note": "Natural reading of whole sentences with eye tracking and occasional control questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but hedtsk_language_comprehension requires sentences with a temporary syntactic ambiguity, and none is manipulated here; hedtsk_language_comprehension reveals one word or phrase per key press. Recoded 2026-12-22 from experience_passively to respond_based_on_rules (provisional), because the rating is announced; the relation is still new_task. hedtsk_affective_stimulus_rating also asks for announced ratings of emotional material, but of every item, and the rating is what it studies."
       },
       "processes": [
         {
@@ -947,7 +947,7 @@
       ],
       "summary": "Sentences about notable people from Wikipedia appear one at a time. The participant reads each at their own pace and presses a key to go on. After 68 of the 300 sentences a multiple-choice question about the sentence just read is answered with the number keys.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -972,7 +972,7 @@
             "quote": "Although the reading material was of the same type, in Task 2 passive reading was recorded, while in Task 3 the subjects had to search for a specific relation type."
           }
         ],
-        "reasoning": "Provisional ruling of 2026-12-18: reading material and then answering questions about its content is study_then_test when the participant knows the questions are coming. The paper says that in all tasks the understanding was tested by questions, and the on-screen instructions show an example multiple-choice question about a sentence, so the participant knows that questions come; a question follows 68 of the 300 sentences. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper calls the reading passive and the questions a control condition, and only about one sentence in four is followed by a question, so the result may look forced."
+        "reasoning": "Provisional ruling of 2026-12-18: reading material and then answering questions about its content is study_then_be_tested when the participant knows the questions are coming. The paper says that in all tasks the understanding was tested by questions, and the on-screen instructions show an example multiple-choice question about a sentence, so the participant knows that questions come; a question follows 68 of the 300 sentences. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper calls the reading passive and the questions a control condition, and only about one sentence in four is followed by a question, so the result may look forced."
       },
       "rules": {
         "cycles": {
@@ -1194,7 +1194,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1606,7 +1606,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Same form as Task 1 with neutral factual sentences and multiple-choice comprehension questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but no syntactic ambiguity is manipulated. Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_test (provisional)."
+        "note": "Same form as Task 1 with neutral factual sentences and multiple-choice comprehension questions. The nearest catalog record is hedvar_language_comprehension__eye_tracking_reading, but no syntactic ambiguity is manipulated. Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_be_tested (provisional)."
       },
       "processes": [
         {
@@ -1670,7 +1670,7 @@
       ],
       "summary": "Sentences about notable people from Wikipedia appear one at a time, in blocks that each go with one relation type, such as award or political affiliation. A block starts with a definition of the relation and three practice sentences. Under each sentence a question asks whether it contains that relation, and the participant presses 1 for yes or 2 for no.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1901,7 +1901,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

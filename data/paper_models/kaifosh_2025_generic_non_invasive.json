@@ -161,7 +161,7 @@
           "what": "open-loop centre-out wrist movements following a visual prompt",
           "task_label": "",
           "catalog_task": "",
-          "note": "40 movements, 5 in each of 8 directions, in pseudorandom order. A Make a movement game, not modeled as its own entry: see the notes of the wrist task."
+          "note": "40 movements, 5 in each of 8 directions, in pseudorandom order. A Make movement game, not modeled as its own entry: see the notes of the wrist task."
         },
         {
           "what": "calibration and closed-loop cursor control",
@@ -185,7 +185,7 @@
       ],
       "summary": "The participant wears an sEMG band on the dominant wrist and watches gesture prompts scroll from right to left across a laptop screen. When a prompt reaches a line, the participant makes that gesture: an index or middle finger pinch (held until the bar ends), a thumb tap, or a thumb swipe left, right, up or down, in different arm and hand postures.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -200,7 +200,7 @@
             "quote": "All of our tasks were framed as supervised machine learning problems."
           }
         ],
-        "reasoning": "Each prompt names the gesture to make, so nothing is decided or judged; the gestures themselves and the muscle activity that goes with them are what is recorded, to train a decoder. That is Make a movement. It is not Respond under a rule, whose point is the answer to a stimulus, since no answer is scored here."
+        "reasoning": "Each prompt names the gesture to make, so nothing is decided or judged; the gestures themselves and the muscle activity that goes with them are what is recorded, to train a decoder. That is Make movement. It is not Respond based on rules, whose point is the answer to a stimulus, since no answer is scored here."
       },
       "rules": {
         "movement": {
@@ -285,7 +285,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -717,7 +717,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog's Make a movement tasks are finger tapping, mirror tracing and motor sequence learning. None is a stream of cued, varied hand gestures timed to a scrolling prompt; finger tapping repeats one tap, and motor sequence learning repeats a fixed sequence to be learned."
+        "note": "The catalog's Make movement tasks are finger tapping, mirror tracing and motor sequence learning. None is a stream of cued, varied hand gestures timed to a scrolling prompt; finger tapping repeats one tap, and motor sequence learning repeats a fixed sequence to be learned."
       },
       "processes": [
         {
@@ -772,7 +772,7 @@
       ],
       "summary": "The participant wears an sEMG band on the dominant wrist, holds the fingers together as if holding a pen, and writes the letters, numbers, words, strings or phrases shown on a laptop screen, without a pen, on a table or on their leg, seated or standing.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -782,7 +782,7 @@
             "quote": "During the handwriting task, the participants were prompted to hold their fingers together (as if holding an imaginary writing implement) and ‘write’ the prompted text."
           }
         ],
-        "reasoning": "The writing movements are really made and are what is recorded, to train a decoder; the text to write is given, so nothing is worked out or judged. That is Make a movement. It is not Imagine performing an action: only the pen is imaginary, the hand moves."
+        "reasoning": "The writing movements are really made and are what is recorded, to train a decoder; the text to write is given, so nothing is worked out or judged. That is Make movement. It is not Imagine performing action: only the pen is imaginary, the hand moves."
       },
       "rules": {
         "movement": {
@@ -851,7 +851,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1313,7 +1313,7 @@
             "quote": "Finally, in the smooth pursuit task, the participants were instructed to move the cursor to follow a moving target on the screen as closely as possible (Extended Data Fig. 4c)."
           }
         ],
-        "reasoning": "As presented to the participant, the job is to steer a cursor with the wrist, without a break, to a target or after a moving target; what to do next depends on where the cursor is now. That is Keep control. The wrist movements and the EMG that goes with them are what the study keeps, which would suggest Make a movement, but the movement is not set in advance: it is whatever brings the cursor to the target."
+        "reasoning": "As presented to the participant, the job is to steer a cursor with the wrist, without a break, to a target or after a moving target; what to do next depends on where the cursor is now. That is Keep control. The wrist movements and the EMG that goes with them are what the study keeps, which would suggest Make movement, but the movement is not set in advance: it is whatever brings the cursor to the target."
       },
       "rules": {
         "controlled_thing": {
@@ -1410,7 +1410,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1936,7 +1936,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The rules take one value each, so the model says only roughly that the cursor moves in two directions (two of the four parts confine it to one axis) and that the challenge is reaching a target (the smooth pursuit trials are moving_target). The open-loop stage that opens each session, 40 centre-out wrist movements following a moving cursor, is a Make a movement game and is listed only as a session part.",
+      "game_model_limits": "The rules take one value each, so the model says only roughly that the cursor moves in two directions (two of the four parts confine it to one axis) and that the challenge is reaching a target (the smooth pursuit trials are moving_target). The open-loop stage that opens each session, 40 centre-out wrist movements following a moving cursor, is a Make movement game and is listed only as a session part.",
       "notes": "The paper does not say how the range of motion was measured in the corpus sessions (for the online study it was rapid wrist flexions and extensions), how long the calibration took, whether there was practice, or the size of the targets. The cursor in these recordings follows the motion-capture wrist angles, not a decoder; the paper excluded the vertical block from decoder training because the flexion-extension angle hardly changed in it. The closed-loop horizontal cursor task driven by the sEMG decoder (17 naive participants, 50 trials per block, a trackpad baseline) is reported but is not in nm000107 and is not modeled. Where the dataset files differ from the paper: README.md line 7 describes the task as 1D continuous cursor control via wrist flexion/extension, line 33 as controlling the horizontal cursor position, and line 98 says extension to 2D control was not demonstrated, while the paper's corpus sessions map both wrist angles to a cursor that moves in two dimensions (a 5 x 5 grid and a 2D pursuit) and include an open-loop centre-out stage in eight directions; the README describes the decoder evaluation rather than the data in the set. Timing: stimulus duration 1 min per smooth pursuit trial."
     }
   ]

@@ -37,6 +37,19 @@ def _vocab(text: str, anchor: str) -> str:
     return f'<a href="tasks/vocabulary.html#{anchor}">{text}</a>'
 
 
+def _name_once(rows: list[list]) -> list[list]:
+    """Return the rows with the first cell left blank where it repeats the row above.
+
+    A table that lists several rows for one game type names the game type on the first of
+    them only, so the eye finds where each game type starts.
+    """
+    out, above = [], None
+    for row in rows:
+        out.append(["" if row[0] == above else row[0], *row[1:]])
+        above = row[0]
+    return out
+
+
 def _game_model_fragments(games: dict, facets: list[dict], tasks: list[dict]) -> dict[str, str]:
     """Return the tables of the game model, for the narrative pages at the docs root.
 
@@ -51,7 +64,6 @@ def _game_model_fragments(games: dict, facets: list[dict], tasks: list[dict]) ->
     """
     by_type = collections.Counter(t["game_type"] for t in tasks)
     answered = collections.Counter(key for t in tasks for key in t.get("motivators") or {})
-    with_phase = collections.Counter(p for t in tasks for p in t.get("phases") or [])
     with_facet = collections.Counter(f for t in tasks for f in t.get("task_facets") or {})
     return {
         "game_types_table.md": table(
@@ -69,25 +81,27 @@ def _game_model_fragments(games: dict, facets: list[dict], tasks: list[dict]) ->
         ),
         "game_rules_table.md": table(
             ["Game type", "Rule question", "Default answer", "Other answers"],
-            [
+            _name_once(
                 [
-                    g["name"],
-                    _vocab(r["question"], vocab_anchor("rule", g["game_type"], r["rule"])),
-                    f"`{r['default']}`",
-                    ", ".join(f"`{v['value']}`" for v in r["values"] if v["value"] != r["default"]),
+                    [
+                        g["name"],
+                        _vocab(r["question"], vocab_anchor("rule", g["game_type"], r["rule"])),
+                        f'<span class="vocab-name">`{r["default"]}`</span>',
+                        ", ".join(f"`{v['value']}`" for v in r["values"] if v["value"] != r["default"]),
+                    ]
+                    for g in games["game_types"]
+                    for r in own_rules(g)
                 ]
-                for g in games["game_types"]
-                for r in own_rules(g)
-            ]
-            + [
-                [
-                    "Every game type",
-                    _vocab(r["question"], vocab_anchor("rule", EVERY_GAME, r["rule"])),
-                    f"`{r['default']}`",
-                    ", ".join(f"`{v['value']}`" for v in r["values"] if v["value"] != r["default"]),
+                + [
+                    [
+                        "Every game type",
+                        _vocab(r["question"], vocab_anchor("rule", EVERY_GAME, r["rule"])),
+                        f'<span class="vocab-name">`{r["default"]}`</span>',
+                        ", ".join(f"`{v['value']}`" for v in r["values"] if v["value"] != r["default"]),
+                    ]
+                    for r in games.get(SHARED_KEY, [])
                 ]
-                for r in games.get(SHARED_KEY, [])
-            ],
+            ),
         ),
         "game_motivators_table.md": table(
             ["Question", "Key", "Answers", "Tasks that answer it"],
@@ -102,12 +116,11 @@ def _game_model_fragments(games: dict, facets: list[dict], tasks: list[dict]) ->
             ],
         ),
         "game_phases_table.md": table(
-            ["Phase", "Definition", "Tasks whose base form names it"],
+            ["Phase", "Definition"],
             [
                 [
-                    _vocab(f"`{p['phase']}`", vocab_anchor("phase", p["phase"])),
+                    '<span class="vocab-name">' + _vocab(f"`{p['phase']}`", vocab_anchor("phase", p["phase"])) + "</span>",
                     cell(p["definition"]),
-                    with_phase[p["phase"]] or "-",
                 ]
                 for p in games["phases"]
             ],

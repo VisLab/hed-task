@@ -118,7 +118,7 @@
             "quote": "Participants were informed that their goal was to win as much money as possible and that they would be paid their total at the end of the experiment."
           }
         ],
-        "reasoning": "The participant picks one of two arms and is paid according to what it yields; no arm is correct by instruction, the arms differ in how often they pay. That is Choose for a payoff. The paper also calls the casinos probabilistic learning tasks, but the participant is told to gamble and is paid per win, which rules out Respond under a rule with a rule learned from feedback."
+        "reasoning": "The participant picks one of two arms and is paid according to what it yields; no arm is correct by instruction, the arms differ in how often they pay. That is Choose for payoff. The paper also calls the casinos probabilistic learning tasks, but the participant is told to gamble and is paid per win, which rules out Respond based on rules with a rule learned from feedback."
       },
       "rules": {
         "contingency_cue": {
@@ -339,7 +339,7 @@
           ],
           "reasoning": "As presented to the participant, the arm chosen determines the chance of a win."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],
@@ -953,7 +953,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_multi_armed_bandit",
         "hedvar_id": "hedvar_multi_armed_bandit__contextual_bandit",
-        "note": "Closest to the Contextual Bandit: the coloured shape on each trial says which two-armed machine is in play. What makes it a new variant is the tradeoff: the probabilities are fixed and the rewards equal, so it is probability_learning, where the catalog's multi-armed bandit is explore_vs_exploit. The block-level mix of learnable (80/20) and unlearnable (50/50) machines, varied across three casinos to set average task value, is the paper's manipulation of reward probabilities. Compared with hedtsk_probabilistic_reward_learning: there the options are pairs of symbols with a transfer phase; here the options are the two arms of one cued machine and there is no transfer test. hedtsk_category_learning is respond_to_rule with no payoff, while here wins are paid."
+        "note": "Closest to the Contextual Bandit: the coloured shape on each trial says which two-armed machine is in play. What makes it a new variant is the tradeoff: the probabilities are fixed and the rewards equal, so it is probability_learning, where the catalog's multi-armed bandit is explore_vs_exploit. The block-level mix of learnable (80/20) and unlearnable (50/50) machines, varied across three casinos to set average task value, is the paper's manipulation of reward probabilities. Compared with hedtsk_probabilistic_reward_learning: there the options are pairs of symbols with a transfer phase; here the options are the two arms of one cued machine and there is no transfer test. hedtsk_category_learning is respond_based_on_rules with no payoff, while here wins are paid."
       },
       "processes": [
         {

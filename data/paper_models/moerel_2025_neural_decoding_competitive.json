@@ -308,7 +308,7 @@
           ],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "win_or_loss"
           ],

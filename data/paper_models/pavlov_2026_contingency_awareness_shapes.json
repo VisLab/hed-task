@@ -266,7 +266,7 @@
           ],
           "reasoning": "The noise follows the trials on which the word-hand pairing is broken, which the program sets; nothing the participant does changes it."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "aversive"
           ],

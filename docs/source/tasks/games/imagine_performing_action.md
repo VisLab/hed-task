@@ -1,8 +1,8 @@
-# Imagine performing an action
+# Imagine performing action
 
 *The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
 
-On a cue, the player imagines performing an action - moving, speaking, or picturing a scene or an event - and makes no movement or sound. Game type <a href="../vocabulary.html#game-imagine-action">imagine_action</a>; 2 tasks, 8 variations.
+On a cue, the player imagines performing an action - moving, speaking, or picturing a scene or an event - and makes no movement or sound. Game type <a href="../vocabulary.html#game-imagine-performing-action">imagine_performing_action</a>; 2 tasks, 8 variations.
 
 ## Tasks
 

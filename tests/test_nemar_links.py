@@ -42,10 +42,10 @@ def _model():
             ]
         },
         "tasks": [
-            _entry("Flanker task", "respond_to_rule", "hedtsk_eriksen_flanker", ("on000001", "flanker")),
-            _entry("Go task", "respond_to_rule", "", ("on000001", "mixed")),
-            _entry("Maze", "navigate", "hedtsk_maze", ("on000001", "mixed")),
-            _entry("Online task", "respond_to_rule", ""),
+            _entry("Flanker task", "respond_based_on_rules", "hedtsk_eriksen_flanker", ("on000001", "flanker")),
+            _entry("Go task", "respond_based_on_rules", "", ("on000001", "mixed")),
+            _entry("Maze", "find_way", "hedtsk_maze", ("on000001", "mixed")),
+            _entry("Online task", "respond_based_on_rules", ""),
         ],
     }
 
@@ -92,13 +92,13 @@ class ModelClaimsTest(unittest.TestCase):
         cells = self.claims["flanker"]
         self.assertEqual(
             (cells["basis"], cells["paper_task"], cells["game_type"], cells["hedtsk_id"]),
-            ("own_paper", "Flanker task", "respond_to_rule", "hedtsk_eriksen_flanker"),
+            ("own_paper", "Flanker task", "respond_based_on_rules", "hedtsk_eriksen_flanker"),
         )
 
     def test_label_shared_by_two_entries_lists_both_in_step(self):
         cells = self.claims["mixed"]
         self.assertEqual(cells["paper_task"], "Go task; Maze")
-        self.assertEqual((cells["game_type"], cells["hedtsk_id"]), ("respond_to_rule; navigate", "-; hedtsk_maze"))
+        self.assertEqual((cells["game_type"], cells["hedtsk_id"]), ("respond_based_on_rules; find_way", "-; hedtsk_maze"))
 
     def test_label_listed_as_not_modeled_and_label_not_mentioned(self):
         self.assertEqual((self.claims["rest"]["basis"], self.claims["rest"]["notes"]), ("not_modeled", "no entry"))
@@ -133,9 +133,9 @@ class RowsTest(unittest.TestCase):
         self.assertEqual([r["task_label"] for r in rows], [""])
 
     def test_combined_game_follows_the_main_game(self):
-        task = _task("respond_to_rule", combined_with=[{"game_type": "produce_movement", "how": "throughout"}])
+        task = _task("respond_based_on_rules", combined_with=[{"game_type": "make_movement", "how": "throughout"}])
         self.assertEqual(
-            self.rows_of(_dataset("nm000002", ["a"], [task]))[0]["game_type"], "respond_to_rule; produce_movement"
+            self.rows_of(_dataset("nm000002", ["a"], [task]))[0]["game_type"], "respond_based_on_rules; make_movement"
         )
 
     def test_same_kind_and_none_tasks(self):
@@ -156,13 +156,13 @@ class RowsTest(unittest.TestCase):
             does="Presses a key.",
             notes="One more remark.",
             confidence="medium",
-            history=[{"date": "2026-12-18", "was": "experience_passively", "why": "a rating is respond_to_rule."}],
+            history=[{"date": "2026-12-18", "was": "experience_passively", "why": "a rating is respond_based_on_rules."}],
         )
         note = self.rows_of(_dataset("nm000002", ["a"], [task]))[0]["notes"]
         self.assertEqual(
             note,
             "First pass, medium confidence: Presses a key. One more remark. "
-            "Recoded 2026-12-18: was experience_passively; a rating is respond_to_rule.",
+            "Recoded 2026-12-18: was experience_passively; a rating is respond_based_on_rules.",
         )
 
     def test_swept_history_is_written_as_swept(self):

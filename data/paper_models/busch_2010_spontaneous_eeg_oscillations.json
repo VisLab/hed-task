@@ -70,7 +70,7 @@
       "dataset_tasks": [],
       "summary": "At the start of each run a central arrow tells the participant to attend to the left or the right while keeping the eyes on a central cross. Over the next nine trials a tiny, very faint point of light flashes for 6 ms at the attended or the unattended side (or not at all), and the participant presses the space bar whenever they see one, wherever it is. The faintness is adjusted so that about half the flashes are seen.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -302,7 +302,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -128,7 +128,7 @@
             "quote": "The design allowed assessment of photic driving responses at multiple frequencies, while also capturing EEG segments with variations in eye state."
           }
         ],
-        "reasoning": "A flashing light is delivered and the EEG response to it is what is recorded; the participant makes no judgment, choice or response and nothing is reported afterwards. Stimulation delivered with nothing to judge or answer is Experience passively. It is not Hold a state, because a stimulus is delivered, and not Be observed, because the participant is told to keep the eyes open and a stimulus is presented."
+        "reasoning": "A flashing light is delivered and the EEG response to it is what is recorded; the participant makes no judgment, choice or response and nothing is reported afterwards. Stimulation delivered with nothing to judge or answer is Experience passively. It is not Hold state, because a stimulus is delivered, and not Be observed, because the participant is told to keep the eyes open and a stimulus is presented."
       },
       "rules": {
         "instruction": {
@@ -194,7 +194,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -374,7 +374,7 @@
               "quote": "EEG and MEG signals were locked to these feedback presentations, which we refer to using operant learning terms of"
             }
           ],
-          "reasoning": "The feedback is the word Correct or Incorrect, with nothing behind it; the paper mentions no money or points. Being told whether a response was right is feedback, not an outcome to play for (instructions_only); that the player chooses for that feedback is said by the game type, Choose for a payoff."
+          "reasoning": "The feedback is the word Correct or Incorrect, with nothing behind it; the paper mentions no money or points. Being told whether a response was right is feedback, not an outcome to play for (instructions_only); that the player chooses for that feedback is said by the game type, Choose for payoff."
         },
         "sign": {
           "value": "",
@@ -390,7 +390,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

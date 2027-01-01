@@ -91,7 +91,7 @@
       "dataset_tasks": [],
       "summary": "Brief electrical pulses of rising and then falling strength are given to the skin, and after each one the participant says how painful it was on a scale from 1 (not painful at all) to 12 (unbearably painful). The current rated 5 is taken as the participant's pain threshold.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -106,7 +106,7 @@
             "quote": "Pain threshold was determined before the training phase by the method of limits using three pairs of ascending and descending series of stimulus intensities."
           }
         ],
-        "reasoning": "The participant is given brief electrical pulses, one at a time, and judges how painful each pulse was on a scale from 1 to 12. The pulse is a stimulus the experimenter delivers and the instructed judgment is applied to the pulse, so the game is Respond under a rule, and the judgment is of a magnitude, so the rule asks the participant to estimate. Provisional ruling of 2026-12-18: a rating of the sensation caused by a stimulus delivered on that trial (how painful, how loud, how bright, how visible) is an estimate; Assess your own state is for a state not tied to one delivered stimulus. The paper words the answer as a judgment of pain intensity and calls the procedure a threshold determination by the method of limits. From 2026-12-17 to 2026-12-18 the entry was coded Assess your own state."
+        "reasoning": "The participant is given brief electrical pulses, one at a time, and judges how painful each pulse was on a scale from 1 to 12. The pulse is a stimulus the experimenter delivers and the instructed judgment is applied to the pulse, so the game is Respond based on rules, and the judgment is of a magnitude, so the rule asks the participant to estimate. Provisional ruling of 2026-12-18: a rating of the sensation caused by a stimulus delivered on that trial (how painful, how loud, how bright, how visible) is an estimate; Assess own state is for a state not tied to one delivered stimulus. The paper words the answer as a judgment of pain intensity and calls the procedure a threshold determination by the method of limits. From 2026-12-17 to 2026-12-18 the entry was coded Assess own state."
       },
       "rules": {
         "competitor": {
@@ -324,7 +324,7 @@
           "evidence": [],
           "reasoning": "The stimuli follow the ascending and descending series; no rating brings on or avoids a stimulus."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "aversive"
           ],
@@ -631,7 +631,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no task for rating graded painful stimuli to set a threshold; the nearest kind is hedtsk_take_questionnaire (answer_questionnaire), which rates printed items, not stimuli. Here it serves only to set the shock intensity for the conditioning. Recoded 2026-12-17 from report_on_self to assess_own_state; the relation is still new_task. Recoded 2026-12-18 from assess_own_state to respond_to_rule with rule_asks estimate (provisional); the relation is still new_task."
+        "note": "The catalog has no task for rating graded painful stimuli to set a threshold; the nearest kind is hedtsk_take_questionnaire (answer_questionnaire), which rates printed items, not stimuli. Here it serves only to set the shock intensity for the conditioning. Recoded 2026-12-17 from report_on_self to assess_own_state; the relation is still new_task. Recoded 2026-12-18 from assess_own_state to respond_based_on_rules with rule_asks estimate (provisional); the relation is still new_task."
       },
       "processes": [
         {
@@ -835,7 +835,7 @@
           ],
           "reasoning": "The shock follows from which colour appears; the participant does nothing to bring it on or avoid it."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "aversive"
           ],

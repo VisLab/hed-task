@@ -163,7 +163,7 @@
             "quote": "PAF was obtained via a 5-minute eyes-closed resting-state electroencephalography recording from 63 electrodes."
           }
         ],
-        "reasoning": "A 5-minute eyes-closed resting-state recording gives the participant nothing to respond to and nothing to report; keeping the resting state is the whole job, which is Hold a state. The paper does not give the instruction, but a resting-state recording with eyes closed is instructed rest, not Be observed, and with eyes closed there is no fixation mark."
+        "reasoning": "A 5-minute eyes-closed resting-state recording gives the participant nothing to respond to and nothing to report; keeping the resting state is the whole job, which is Hold state. The paper does not give the instruction, but a resting-state recording with eyes closed is instructed rest, not Be observed, and with eyes closed there is no fixation mark."
       },
       "rules": {
         "temporal_structure": {
@@ -205,7 +205,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -592,7 +592,7 @@
           "reasoning": "The facet participant_state covers only consciousness and sleep, and the facets have no other place for a condition of the participant that the design induces; here it is what separates the day 0 recording from those of days 2 and 5."
         }
       ],
-      "game_model_limits": "Hold a state has no rule questions, so the model says only that the participant rests with eyes closed for 5 minutes. It cannot say that two of the three recordings are made while the participant is in prolonged jaw pain induced by NGF injections; that is carried by a manipulation and by a proposed value of participant_state.",
+      "game_model_limits": "Hold state has no rule questions, so the model says only that the participant rests with eyes closed for 5 minutes. It cannot say that two of the three recordings are made while the participant is in prolonged jaw pain induced by NGF injections; that is carried by a manipulation and by a proposed value of participant_state.",
       "notes": "What the dataset holds: the NEMAR mirror of on005486 has no task sidecar, events file or file list, and its README gives only provenance; dataset_description.json and the NEMAR metadata give the name PREDICT, the paper's authors and EEG as the only modality (371 GB, 1336 data files). That the EEG files are the 5-minute eyes-closed resting recordings of days 0, 2 and 5 is a guess from the paper, which names no other EEG recording; the TMS mapping (EMG of the masseter) may or may not be included, and nothing in the mirror says. What the paper reports that is not modeled: TMS motor mapping of the right masseter at each visit (single pulses to left M1 at each site of a 1 cm grid, MEPs recorded by EMG, corticomotor excitability as map volume summed over active sites, change from day 0 to day 5 classed as facilitation or depression); pressure pain thresholds at each visit (described only in the supplement); baseline questionnaires on day 0, including the Pain Catastrophizing Scale; NGF injections into the right masseter at the end of the day 0 and day 2 visits; and electronic pain diaries at 10 AM and 7 PM from day 1 to day 30, rating pain 0-10 during activities, with pain on chewing plus yawning over days 1 to 7 as the primary outcome. Not stated in the paper (the eMethods of Supplement 1, not read, may say): the rest instruction, whether the participant sat or lay, the EEG system, reference, sampling rate and montage, the time of day, and where the pressure pain thresholds fall in the visit. Figure 1A shows the resting EEG before the TMS map and the injection at each visit. Dataset files compared with the paper: none says anything different from the paper. participants.tsv has 159 rows (sub-001 to sub-159), which agrees with the 159 enrolled; its age and sex columns are all n/a (participants.tsv lines 2-160), where the paper gives 70 female and 89 male, mean age 25.1. dataset_description.json lists the same 14 authors in the same order as the paper (line 8 writes Alan KI Chiang for Alan K. I. Chiang) and names version 1.0.0 (line 27) while its source DOI is OpenNeuro version 1.0.1 (line 24); CHANGES line 2 says version 1.0.1 corrected the .vhdr files. The paper's abstract and results give different sex counts because they count the 150 analysed and the 159 enrolled."
     }
   ]

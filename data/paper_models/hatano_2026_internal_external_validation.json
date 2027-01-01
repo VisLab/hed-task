@@ -162,7 +162,7 @@
             "quote": "Extraoperative iEEG was recorded at a sampling rate of 1,000 Hz with a 0.016–300 Hz band-pass filter, along with simultaneous video recording, using a Neurofax Digital EEG system (Nihon Kohden, Tokyo, Japan)."
           }
         ],
-        "reasoning": "The recording is clinical extraoperative video-iEEG monitoring in which the patient sleeps; the paper describes no task, stimulus or instruction, and the non-REM sleep segment is picked from the record afterwards by the investigators. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
+        "reasoning": "The recording is clinical extraoperative video-iEEG monitoring in which the patient sleeps; the paper describes no task, stimulus or instruction, and the non-REM sleep segment is picked from the record afterwards by the investigators. That is Be observed. It is not Hold state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
       "rules": {
         "temporal_structure": {
@@ -210,7 +210,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -557,7 +557,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task has the game type Be observed, so no task is named and no differences are computed. The nearest catalog task is hedtsk_rest (Hold a state), which is wakeful and instructed; here the patient sleeps with no instruction and only non-REM sleep is analysed. Proposed new task: sleep recording."
+        "note": "No catalog task has the game type Be observed, so no task is named and no differences are computed. The nearest catalog task is hedtsk_rest (Hold state), which is wakeful and instructed; here the patient sleeps with no instruction and only non-REM sleep is analysed. Proposed new task: sleep recording."
       },
       "processes": [
         {

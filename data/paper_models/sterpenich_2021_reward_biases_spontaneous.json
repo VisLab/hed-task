@@ -261,7 +261,7 @@
       ],
       "summary": "The participant tries to identify a target face from clues, like the game Guess Who, exploring 18 hidden faces. In each 60-s block a presenter gives one written clue; the participant moves a torch with a trackball to see the faces, then clicks on one, and a message says whether it is the right face. The game is rigged: only the last two clues lead to the answer, which is the presenter's own face rather than one of the 18, and only if the maze game has not already been won.",
       "game_type": {
-        "value": "solve_problem",
+        "value": "solve_puzzle",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -276,7 +276,7 @@
             "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
           }
         ],
-        "reasoning": "The participant must work out which face is the target from clues that each describe one feature, so the answer cannot be read off a stimulus by a rule. It is not navigate (the faces do not form a space to move through; the torch only reveals them) and not respond_to_rule (there is one answer per block, worked out across blocks)."
+        "reasoning": "The participant must work out which face is the target from clues that each describe one feature, so the answer cannot be read off a stimulus by a rule. It is not find_way (the faces do not form a space to move through; the torch only reveals them) and not respond_based_on_rules (there is one answer per block, worked out across blocks)."
       },
       "rules": {
         "what_is_produced": {
@@ -463,7 +463,7 @@
           ],
           "reasoning": "As the game is presented to the player, the win comes from their own performance, and the study needed them to believe so; earned_by is answered as the task is presented. That the experimenters arranged which game could still be won is a different kind of fact, the player being misled, and it is recorded under the facet deception."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "win_or_loss"
           ],
@@ -936,7 +936,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task finds a target by deduction from feature clues (Guess Who). Of the solve_problem tasks, none has hidden items explored with a pointer. The rigging and the win are what the study manipulates."
+        "note": "No catalog task finds a target by deduction from feature clues (Guess Who). Of the solve_puzzle tasks, none has hidden items explored with a pointer. The rigging and the win are what the study manipulates."
       },
       "processes": [
         {
@@ -1009,7 +1009,7 @@
         "EEG (64-channel MRI-compatible cap, BrainAmp MR plus, 5000 Hz) with ECG, EOG and chin EMG, recorded simultaneously with fMRI"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The rules of Solve a puzzle say that a hidden item is worked out by trying with feedback, but not that the clues come one in each 60-s block, that the faces are hidden and are revealed one at a time with a torch moved by a trackball, or that the target is the presenter's own face and cannot be reached if the maze was won first; that is only in the procedure and the notes. The rigging is recorded only in the facet deception (result).",
+      "game_model_limits": "The rules of Solve puzzle say that a hidden item is worked out by trying with feedback, but not that the clues come one in each 60-s block, that the faces are hidden and are revealed one at a time with a torch moved by a trackball, or that the target is the presenter's own face and cannot be reached if the maze was won first; that is only in the procedure and the notes. The rigging is recorded only in the facet deception (result).",
       "notes": "Not stated: the exact instructions, how the face chosen in a block is scored beyond the message, and what the participants were told about winning. The game is a cover for the reward manipulation: which game is won is effectively assigned (8 face winners and 10 maze winners among the 18 analysed). Supplementary Information holds the classifier details and Supplementary Fig. 2 the memory-test displays; it was not read. The dataset sidecar (task-game_run-1_events.json) has 11 trial_type levels (prepa_face, face_1, face_2, three rest_face parts, and the same for maze) and no level for the winning block, which the paper models as WIN-block and WIN-rest; the run-2 sidecar adds only that the win came at the end of run 2. The paper disagrees with itself on the target: the Results say it is one of the 18 faces, the Methods say it is the presenter's face and that the instructions never said it was one of the 18; the model follows the Methods. Timing: response deadline 15 s (after 40 s of exploration during which no face can be chosen); stimulus duration 5 s (feedback message)."
     },
     {
@@ -1024,7 +1024,7 @@
       ],
       "summary": "The participant steers with a trackball through a virtual maze (built on the game Duke Nukem 3D) to find the exit. Every 60-s block starts at the same place, with one more arrow pointing the way. The game is rigged: the exit can be reached only from block 7 on, and not at all if the face game was won first.",
       "game_type": {
-        "value": "navigate",
+        "value": "find_way",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1108,7 +1108,7 @@
           ],
           "reasoning": "As the game is presented to the player, the win comes from their own performance, and the study needed them to believe so; earned_by is answered as the task is presented. That the experimenters arranged which game could still be won is a different kind of fact, the player being misled, and it is recorded under the facet deception."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "win_or_loss"
           ],
@@ -1609,7 +1609,7 @@
       "dataset_tasks": [],
       "summary": "The participant sees a grid of 18 empty rectangles where the faces of the face game had been. The faces appear one at a time in random order at the bottom of the screen, and the participant drags each one to the place where they think it was.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1818,7 +1818,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1838,7 +1838,7 @@
         "basis": "inferred",
         "fit": "exact",
         "evidence": [],
-        "reasoning": "The study_then_test game type already holds the study (the face game) and the test; no other phase."
+        "reasoning": "The study_then_be_tested game type already holds the study (the face game) and the test; no other phase."
       },
       "task_facets": {
         "stimulus_modality": {
@@ -2188,7 +2188,7 @@
       "dataset_tasks": [],
       "summary": "The participant is put at a new place in the maze of the maze game and asked to get back to the starting point used in the game as fast as possible. After 30 s the remaining map distance to the starting point is measured.",
       "game_type": {
-        "value": "navigate",
+        "value": "find_way",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -2203,7 +2203,7 @@
             "quote": "Performance was measured as the shortest map distance from the participant ... current location after 30 s to the starting (here goal) point"
           }
         ],
-        "reasoning": "The participant moves through the maze to reach a goal, and the measure is how far along the path the participant got. study_then_test was considered, because the layout was learned two days earlier, but none of its test forms is a way-finding test, and the catalog places way-finding memory tests (the probe of the virtual water maze) under navigate."
+        "reasoning": "The participant moves through the maze to reach a goal, and the measure is how far along the path the participant got. study_then_be_tested was considered, because the layout was learned two days earlier, but none of its test forms is a way-finding test, and the catalog places way-finding memory tests (the probe of the virtual water maze) under find_way."
       },
       "rules": {
         "temporal_structure": {
@@ -2256,7 +2256,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2588,7 +2588,7 @@
       "recording": [],
       "not_in_vocabulary": [],
       "game_model_limits": "The game type Navigate has no rule answers, so the model does not say that the participant is put at a new place and must go back to the starting point of the maze game, that the layout was learned two days earlier, or that only the distance left to the start after 30 s is measured; that is only in the procedure and the notes.",
-      "notes": "Navigate has no rule questions, so the two-day interval and the sleep in it are given only in the timing below and the test phase; the face location test, modeled as study_then_test, carries the sleep in its interval_filler rule instead. Not stated: whether participants knew they would be tested, the devices used, the number of trials, and what the participant saw at the new start. The dataset README says the test was the next day; the paper says two days later. Timing: study to test 2 days."
+      "notes": "Navigate has no rule questions, so the two-day interval and the sleep in it are given only in the timing below and the test phase; the face location test, modeled as study_then_be_tested, carries the sleep in its interval_filler rule instead. Not stated: whether participants knew they would be tested, the devices used, the number of trials, and what the participant saw at the new start. The dataset README says the test was the next day; the paper says two days later. Timing: study to test 2 days."
     },
     {
       "task_label": "Sleep session in the scanner (dataset label rest)",
@@ -2617,7 +2617,7 @@
             "quote": "Two experts sleep scorers performed sleep staging on the artifact-free data from the sleep session according to AASM criteria"
           }
         ],
-        "reasoning": "The only instruction is to try to fall asleep; nothing is presented and nothing is reported, and what happened (wake and sleep stages) is labelled afterwards by scorers from the record. The definition of Hold a state puts sleep, a state that takes its own course, under Be observed, and the definition of nothing_asked says that being told to go to sleep does not make the task an instructed one. The session also holds wakefulness before sleep onset, but no instructed rest separate from the sleep instruction, so there is one entry."
+        "reasoning": "The only instruction is to try to fall asleep; nothing is presented and nothing is reported, and what happened (wake and sleep stages) is labelled afterwards by scorers from the record. The definition of Hold state puts sleep, a state that takes its own course, under Be observed, and the definition of nothing_asked says that being told to go to sleep does not make the task an instructed one. The session also holds wakefulness before sleep onset, but no instructed rest separate from the sleep instruction, so there is one entry."
       },
       "rules": {
         "temporal_structure": {
@@ -2665,7 +2665,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -117,7 +117,7 @@
       "dataset_tasks": [],
       "summary": "A color word flashes for 200 ms in a color that matches it or not; the participant presses the button of the matching color on a response box within 800 ms, ignoring what the word says. Two thirds of the words are congruent. Five blocks of 36 trials after a practice block.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -334,7 +334,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -818,7 +818,7 @@
       "dataset_tasks": [],
       "summary": "A color word flashes for 200 ms in a color that matches it or not; the participant presses the button of the matching color on a response box within 800 ms, ignoring what the word says. Two thirds of the words are congruent. Ten blocks of 48 trials.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1065,7 +1065,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -125,7 +125,7 @@
       ],
       "summary": "A photograph of a famous face, an unfamiliar face, or a scrambled face appears for about a second, followed by a white circle. On each image the participant presses one of two keys to say whether it looks more or less symmetric than average. Each image is shown twice, either straight away or after 5 to 15 other images.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -145,7 +145,7 @@
             "quote": "Because this symmetry judgment is somewhat subjective however, there were no behavioral data of interest"
           }
         ],
-        "reasoning": "On every image the participant applies a rule they were given (more or less symmetric than average) and presses one of two keys, so the game is Respond under a rule. The paper says the judgment is there to hold attention and that it gives no behavioral data of interest; what the study analyses is the brain's response to the three kinds of image. The game type follows what the participant does."
+        "reasoning": "On every image the participant applies a rule they were given (more or less symmetric than average) and presses one of two keys, so the game is Respond based on rules. The paper says the judgment is there to hold attention and that it gives no behavioral data of interest; what the study analyses is the brain's response to the three kinds of image. The game type follows what the participant does."
       },
       "rules": {
         "competitor": {
@@ -382,7 +382,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -813,7 +813,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_face_processing",
         "hedvar_id": "",
-        "note": "The game is respond_to_rule with rule_asks classify: a symmetry judgment on every image. That is the game of the catalog variations that ask for a judgment on each face, such as Emotional Expressions, where the judgment is also not about the factor of interest. The form is none of the thirteen variations of the Face Processing Task: the comparison is famous against unfamiliar against scrambled faces, with an immediate or delayed repeat of each image, in an event-related design. Nearest by comparison are Face Localizer (faces against scrambled images), Familiar vs. Unfamiliar Faces and Identity Adaptation (repeats), all of which ask the participant to detect a repeat instead of judging each image. The repeat design could also be read as the first half of a memory game, but there is no test: the later rating asks about knowing the face before the experiment, not about seeing it in the session."
+        "note": "The game is respond_based_on_rules with rule_asks classify: a symmetry judgment on every image. That is the game of the catalog variations that ask for a judgment on each face, such as Emotional Expressions, where the judgment is also not about the factor of interest. The form is none of the thirteen variations of the Face Processing Task: the comparison is famous against unfamiliar against scrambled faces, with an immediate or delayed repeat of each image, in an event-related design. Nearest by comparison are Face Localizer (faces against scrambled images), Familiar vs. Unfamiliar Faces and Identity Adaptation (repeats), all of which ask the participant to detect a repeat instead of judging each image. The repeat design could also be read as the first half of a memory game, but there is no test: the later rating asks about knowing the face before the experiment, not about seeing it in the session."
       },
       "processes": [
         {
@@ -901,7 +901,7 @@
       ],
       "summary": "The participant sees each of the 300 faces from the session again and presses one of three buttons: had not seen the face before the experiment, it looks familiar but they cannot say from where, or they know who it is.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -921,7 +921,7 @@
             "quote": "remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job,"
           }
         ],
-        "reasoning": "After the recording each of the 300 faces is shown again and the participant presses one of three buttons to say whether they had not seen the face before the experiment, it looks familiar, or they know the person. The face is the stimulus and the instructed three-way judgment is applied to it, so the game is Respond under a rule with rule_asks classify (provisional ruling of 2026-12-17: an answer about a presented item, given trial by trial, is Respond under a rule). The boundary of that game type says the answer depends only on the stimulus and the rule, not on earlier material; here it depends on what the participant knew of the person before, so recall_from_life was weighed, but nothing in the paper describes a recall. answer_questionnaire was rejected because the items are shown as trials. The earlier choice, report_on_self, has been removed."
+        "reasoning": "After the recording each of the 300 faces is shown again and the participant presses one of three buttons to say whether they had not seen the face before the experiment, it looks familiar, or they know the person. The face is the stimulus and the instructed three-way judgment is applied to it, so the game is Respond based on rules with rule_asks classify (provisional ruling of 2026-12-17: an answer about a presented item, given trial by trial, is Respond based on rules). The boundary of that game type says the answer depends only on the stimulus and the rule, not on earlier material; here it depends on what the participant knew of the person before, so recall_from_life was weighed, but nothing in the paper describes a recall. answer_questionnaire was rejected because the items are shown as trials. The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -997,7 +997,7 @@
               "quote": "remember from where, or (3) they knew the face, i.e. could remember definite fact about them, such as their job,"
             }
           ],
-          "reasoning": "Three buttons sort each face as not seen before the experiment, familiar, or known (provisional ruling of 2026-12-17: an answer about a presented item, given trial by trial, is Respond under a rule)."
+          "reasoning": "Three buttons sort each face as not seen before the experiment, familiar, or known (provisional ruling of 2026-12-17: an answer about a presented item, given trial by trial, is Respond based on rules)."
         },
         "rule_source": {
           "value": "instructed",
@@ -1133,7 +1133,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1374,7 +1374,7 @@
         "relation": "new_task",
         "hedtsk_id": "hedtsk_take_questionnaire",
         "hedvar_id": "",
-        "note": "No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (answer_questionnaire, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_test about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: an extra answer of FacePerception, asked later, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. The relation is new_task since 2026-12-22 (provisional; unclear before), because no catalog task fits. Recoded 2026-12-17 from report_on_self to respond_to_rule with rule_asks classify; hedtsk_take_questionnaire is no longer of the same game type and is kept only so that differences are computed."
+        "note": "No catalog task is a rating of pre-experimental familiarity with pictured people. Nearest: hedtsk_take_questionnaire (answer_questionnaire, one response per item; here the items are faces, not text). hedtsk_remember_know shares the three-way known/familiar/unknown scale but is study_then_be_tested about items studied in the session; this rating asks about knowing the face before the experiment ('they had not seen the face before the experiment'), so it is not a memory test of the session. Also defensible: an extra answer of FacePerception, asked later, if the rating is taken as debriefing of the main task - the paper calls them 'debriefing data'. The relation is new_task since 2026-12-22 (provisional; unclear before), because no catalog task fits. Recoded 2026-12-17 from report_on_self to respond_based_on_rules with rule_asks classify; hedtsk_take_questionnaire is no longer of the same game type and is kept only so that differences are computed."
       },
       "processes": [
         {
@@ -1444,11 +1444,11 @@
               "quote": "After the M/EEG acquisition, participants saw each of the 300 faces again"
             }
           ],
-          "reasoning": "Provisional ruling of 2026-12-18: the game type stays respond_to_rule with classify, and the tie to FacePerception is written in words only (this row, the limits text, the notes and the session), with no vocabulary change. This is the first paper model in which one task trains another; the row is here so that a second case can be counted."
+          "reasoning": "Provisional ruling of 2026-12-18: the game type stays respond_based_on_rules with classify, and the tie to FacePerception is written in words only (this row, the limits text, the notes and the session), with no vocabulary change. This is the first paper model in which one task trains another; the row is here so that a second case can be counted."
         }
       ],
       "game_model_limits": "The rule answers do not say that all 300 faces were shown twice in the six runs of FacePerception earlier in the session, so that the first task in a sense trains this one: a face the participant never saw before the study is no longer new when the face is classified here. The tie between the two tasks is only in the session and the notes.",
-      "notes": "Tie to FacePerception (provisional ruling of 2026-12-18): the first task in a sense trains this one. All 300 faces were shown twice in the six runs of FacePerception, so the answers here depend in part on what was shown there; the game type stays respond_to_rule with classify and the two tasks stay two entries. The sketch modeled this as study_then_test with a test that was not announced. The paper's wording overturns that: level 1 is 'they had not seen the face before the experiment', so the rating is about knowing the person before the study, not about seeing the face in the session; every face rated had been seen twice in the session. Not stated in the paper: whether the participants were told about the rating in advance, its timing and display, payment. Methods, M/EEG acquisition: 'On average across participants, 73% of famous faces were given a rating of 2–3, and 86% of nonfamous faces were given a rating of 1.' The ratings 'were not used in the current validation'."
+      "notes": "Tie to FacePerception (provisional ruling of 2026-12-18): the first task in a sense trains this one. All 300 faces were shown twice in the six runs of FacePerception, so the answers here depend in part on what was shown there; the game type stays respond_based_on_rules with classify and the two tasks stay two entries. The sketch modeled this as study_then_be_tested with a test that was not announced. The paper's wording overturns that: level 1 is 'they had not seen the face before the experiment', so the rating is about knowing the person before the study, not about seeing the face in the session; every face rated had been seen twice in the session. Not stated in the paper: whether the participants were told about the rating in advance, its timing and display, payment. Methods, M/EEG acquisition: 'On average across participants, 73% of famous faces were given a rating of 2–3, and 86% of nonfamous faces were given a rating of 1.' The ratings 'were not used in the current validation'."
     }
   ]
 }

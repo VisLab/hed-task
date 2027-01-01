@@ -141,7 +141,7 @@
             "quote": "These are the EEG baseline data used in the study on the association between stunting and EEG brain functional connectivity in Bangladeshi children (https://doi.org/10.1101/447722)."
           }
         ],
-        "reasoning": "A display with sound is presented and the children only watch it; no judgment, choice or response is asked and the measure is the EEG during it. The paper calls the recording resting-state (baseline), but something is presented, so it is Experience passively, not Hold a state (Rest)."
+        "reasoning": "A display with sound is presented and the children only watch it; no judgment, choice or response is asked and the measure is the EEG during it. The paper calls the recording resting-state (baseline), but something is presented, so it is Experience passively, not Hold state (Rest)."
       },
       "rules": {
         "instruction": {
@@ -202,7 +202,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -488,7 +488,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The paper calls the recording resting-state (baseline), but a screensaver with sounds is shown, so it is not the catalog Rest Task (Hold a state, nothing presented). No catalog task is free watching of a non-task display with no instruction, no judgment and no report; the Langer 2017 model treats movie watching the same way."
+        "note": "The paper calls the recording resting-state (baseline), but a screensaver with sounds is shown, so it is not the catalog Rest Task (Hold state, nothing presented). No catalog task is free watching of a non-task display with no instruction, no judgment and no report; the Langer 2017 model treats movie watching the same way."
       },
       "processes": [
         {

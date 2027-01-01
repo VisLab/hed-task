@@ -4,29 +4,30 @@
 
 # The task game model
 
-Every task is modeled as a **game** that the participant is asked to play. A game is
+Every task is modeled as a **game** played by the experiment participant. A game is
 described by five parts: its **game type**, its **game rules**, its **game
-motivators**, its **game phases** and its **game facets**. This page defines each part,
+motivators**, its **game phases**, and its **game facets**. This page defines each part,
 says what else a model records, and works through examples. Every value named here is
-defined on the [game vocabulary](tasks/vocabulary.md) page.
+defined on the [game vocabulary](tasks/vocabulary.md) pages.
 
 On this page the participant is called the **player** when the game is being described.
 
-## Why a game
+## Why model tasks as games?
 
 A task is something a person is asked to do, for a reason, under rules, with particular
-material and equipment. That is also what a game is. Describing a task as a game asks
-the same plain questions of every task: what kind of game is it, how is it played, why
-does the player try, does it come in parts, and how is it delivered.
+material and equipment. That is also what a game is. Describing a task as a game asks the same plain questions of every task:
 
-The answers come from closed lists, so they can be compared. The Stroop Task and the
-Eriksen Flanker Task turn out to be the same kind of game, with one rule answered
-differently. Two experiments that both call themselves "Stroop" turn out to
-differ in how the answer is given. A task with no standard name can still be described
+- what kind of game is it?
+- what are the rules?
+- how is it played?
+- why does the player try?
+- does it come in stages?
+- how is it delivered?
+
+The game model for a task describes the underlying task structure, by providing standardized answers to standardized questions about the model game. The answers come from closed lists, so they can be compared. For example, the Stroop Task and the Eriksen Flanker Task turn out to be the same kind of game, differing by a single rule. Two experiments that both call themselves "Stroop" turn out to differ in how the answer is given. A task with no standard name can still be described
 completely. None of this can be read from a task name.
 
-The model exists to compare tasks: by what the participant does, and by how the task
-affects the participant's state. Both can be read from the task itself. The cognitive
+The model exists to compare tasks by what the participant does and by how the task affects the participant's state. Both can be read from the game model of the task. The cognitive
 processes a task is thought to engage are hypotheses that rest on those two.
 
 The model describes the task as designed: what the participant is asked to do. It does
@@ -36,60 +37,41 @@ not say which mental processes the task engages, which is the job of
 
 ## The five parts
 
-| Part | The question it answers | How it is recorded |
+| Part | The question it answers | How the model represents the answer |
 |---|---|---|
-| [Game type](#game-type) | What kind of game is the player playing? | One of twenty types |
-| [Game rules](#game-rules) | How is this game played? | An answer to every rule question of the game type; a page shows only the answers that differ from the default |
+| [Game type](#game-type) | What is the game? | One of twenty types |
+| [Game rules](#game-rules) | How is this game played? | An answer to every rule question of the game type |
 | [Game motivators](#game-motivators) | Why does the player try? | Answers to five questions, the same for every game type |
 | [Game phases](#game-phases) | Does the game have parts beyond its own structure? | A list of phase names, usually empty |
-| [Game facets](#game-facets) | How is the game delivered? | Values for twelve facets, the same for every game type |
+| [Game facets](#game-facets) | How is the game delivered? | Values for the same twelve facets for every game type |
 
 (game-type)=
 ### Game type
 
-The game type says what the player is doing. There are twenty, and every task has exactly
-one. Each type has a sentence that tells it from the others, given in the "How to tell"
+The game type defines what the player is doing. Each type has a sentence that distinguishes it from the other game types, given in the "How to tell"
 column: a task is of that type when the sentence is true of it.
 
 ```{include} _generated/game_types_table.md
 ```
 
-The type is decided by what the player does and what is measured, not by the construct
+The type is decided by what the player does and what is measured, not by what
 the task is meant to study. The N-Back Task is used to study working memory, but the
-player answers each item under a rule (does it match the one n back?), so it is a game
-of responding under a rule, with a rule saying that something is held in mind. The Memory
+player answers each item under a rule (does the item match the one n items back?), so it is a game
+of responding based on rules, with a rule saying that something is held in mind. The Memory
 Span Task, with digit span among its forms, also studies working memory, and it is a game
 of studying and then being tested.
 
 (game-rules)=
 ### Game rules
 
-Each game type asks its own questions about how the game is played, and one question is
-asked of every game: how play is laid out in time - one trial at a time, without a break,
-or as a rapid stream of items. Every question has
-a **default answer**, the usual way that game is played, and a list of other answers.
-Every variation of a catalog task stores its answer to every question. A page leaves the
-default answers unsaid, so the rules a page shows for a model are what makes it
-distinctive, and a model with no rules shown plays its game in the default way.
+Each game type asks its own questions defining how the game is played. Every question has a **default answer**, the usual way that game is played, and a list of other answers.
+Every variation of a catalog task stores its answer to every question. A task page shows
+every answer including the defaults. A default is marked "(default)" in a lighter font color to distinguish it from the answers that make the model distinctive.
 
 ```{include} _generated/game_rules_table.md
 ```
 
-Four game types (Find the way, Assess your own state, Hold a state and Be observed) have no
-rule questions yet. Few tasks in the catalog are of those types,
-and a rule question is added only when it separates tasks that are actually there. As
-more tasks are modeled those types are expected to gain rules.
-
-Five game types, Keep control, Play an action game or sport, Decide together, Assess
-your own state and Be observed, have no task in the catalog yet. The first three were
-added for tasks modeled from papers and datasets - driving and balance for the first;
-video games and table tennis for the second; players who settle one result between them
-for the third - which the traditional tasks of the catalog do not include. Assess your own
-state was added for reports of the player's own state, such as ongoing pain or mood. Be
-observed was added for recordings found in datasets in which the person is given nothing
-to do: sleep, seizure monitoring and other clinical recordings.
-
-Three tasks of one game type, respond under a rule, show how rules separate tasks, each
+Three tasks of one game type, respond based on rules, show how rules separate tasks, each
 in the form in which it was first published:
 
 - **Color-Word Stroop**, of the Stroop Task, states one rule. *What competes with the
@@ -98,6 +80,9 @@ in the form in which it was first published:
   answer: `neighbouring_items`, the flankers.
 - **Letter Go/No-Go**, of the Go/No-Go Task, leaves that rule at its default, `none`, and
   states a different one. *Must the player ever hold back?* `withhold_on_some`.
+
+Which game types have no rule questions yet, and which have no task in the catalog, is
+said on [Status of the game model](task_model_status.md).
 
 (game-motivators)=
 ### Game motivators
@@ -210,9 +195,9 @@ but they are needed to compare two tasks or to rebuild one.
   succession, throughout, interleaved, inserted or chained. The main game is the one the
   task's measure comes from. Locating a car toward the edge of the display while
   identifying the vehicle at the centre, in the Divided Attention subtest of the Useful Field
-  of View Task, is a second game of responding under a rule, combined `throughout`;
+  of View Task, is a second game of responding based on rules, combined `throughout`;
   verifying an equation between the items of a memory list, in the Operation Span Task,
-  is a game of responding under a rule combined `interleaved`. Holding the eyes on a
+  is a game of responding based on rules combined `interleaved`. Holding the eyes on a
   fixation point while the main game is played is not recorded as a combined game: it is
   part of how the main game is delivered.
 
@@ -258,14 +243,15 @@ add is an optional step of the procedure. The rules are in
 
 ## Worked examples
 
-Each example is one variation of a catalog task, written as its page shows it: the
-rule answers that differ from the default are listed and the others are left unsaid.
+Each example is one variation of a catalog task. Only the rule answers that differ from
+the default are listed here; the task page shows the others as well, each marked as the
+default.
 
 ### One rule: Color-Word Stroop
 
 The form in which the Stroop Task was first published.
 
-- **Game type:** Respond under a rule. The answer depends only on the stimulus in front
+- **Game type:** Respond based on rules. The answer depends only on the stimulus in front
   of the player and the rule: name the ink color.
 - **Game rules:** one stated. *What competes with the correct response?*
   `irrelevant_dimension`. Every other rule takes its default: no cue, nothing held in
@@ -289,7 +275,7 @@ A variation of the Pavlovian Conditioning Task.
   link only by going through the pairings (`not_told`).
 - **Answers:** none.
 - **Game motivators:** `incentive` is `outcome`; `sign` is `loss`; `earned_by` is
-  `nothing`; `what` is `aversive`; `real` is `paid`. The shock comes whatever the player
+  `nothing`; `outcome_type` is `aversive`; `real` is `paid`. The shock comes whatever the player
   does.
 - **Game phases:** `acquisition`, then `extinction`.
 - **Game facets:** stimulus modality `visual` and `somatic`; stimulus type `electrical`
@@ -297,19 +283,19 @@ A variation of the Pavlovian Conditioning Task.
   and `stimulator`; trial structure `fixed_time_trials`.
 
 The variation Appetitive Conditioning plays the same game with a pleasant event, and
-differs from this form in its motivators: `sign` is `gain` and `what` is `food`.
+differs from this form in its motivators: `sign` is `gain` and `outcome_type` is `food`.
 
 ### A game about winning: the Iowa Gambling Task
 
 In the catalog this is the variation Standard IGT of the Deck Gambling Task.
 
-- **Game type:** Choose for a payoff. No option is correct by instruction; the decks
+- **Game type:** Choose for payoff. No option is correct by instruction; the decks
   differ in what they pay.
 - **Game rules:** none stated. It is the default game of its type: several options with
   hidden payoffs, learned by trying them, trading the amount won against the risk of
   loss.
 - **Game motivators:** `incentive` is `outcome`; `sign` is `both`; `earned_by` is
-  `choice`; `what` is `money`; `real` is `paid` or `hypothetical`, because the task is
+  `choice`; `outcome_type` is `money`; `real` is `paid` or `hypothetical`, because the task is
   commonly run both ways.
 - **Game phases:** none.
 - **Game facets:** stimulus modality `visual`; stimulus type `value_amounts` and
@@ -324,7 +310,7 @@ A variation of the Operation Span Task.
 - **Game rules:** four stated. The studied material is a `sequence_order`; it is held
   for `seconds`; the interval is filled by a `distraction`; the test is `serial_recall`.
 - **Game motivators:** `incentive` is `instructions_only`.
-- **Combined with:** a game of responding under a rule, `interleaved`: an equation is
+- **Combined with:** a game of responding based on rules, `interleaved`: an equation is
   verified between each item to be remembered.
 
 ## Comparing tasks
@@ -335,7 +321,7 @@ Task, the Eriksen Flanker Task and the Go/No-Go Task):
 
 | Part | Color-Word Stroop | Arrow Flanker | Letter Go/No-Go |
 |---|---|---|---|
-| Game type | Respond under a rule | Respond under a rule | Respond under a rule |
+| Game type | Respond based on rules | Respond based on rules | Respond based on rules |
 | Rule: what competes? | `irrelevant_dimension` | `neighbouring_items` | `none` (default) |
 | Rule: must the player hold back? | `always_respond` (default) | `always_respond` (default) | `withhold_on_some` |
 | Answers: game answer | `categories` | `categories`, 2 options | `categories`, 2 options |

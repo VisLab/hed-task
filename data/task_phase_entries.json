@@ -3457,7 +3457,7 @@
       "gaps": [
         {
           "kind": "record_disagrees_with_description",
-          "text": "After the predictions the participant rates how strongly the cause produces the outcome. That stretch is stored as a combined game (`study_then_test`, `inserted`) and is copied as stored; the stretch is not written as a phase, and the rating has no line in the stored list of answers."
+          "text": "After the predictions the participant rates how strongly the cause produces the outcome. That stretch is stored as a combined game (`study_then_be_tested`, `inserted`) and is copied as stored; the stretch is not written as a phase, and the rating has no line in the stored list of answers."
         }
       ],
       "goals": {

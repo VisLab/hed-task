@@ -190,7 +190,7 @@
             "quote": "111 participants underwent an experimental, non-invasive long-term potentiation-like stimulation paradigm including a segment of four minutes of resting-state (with eyes closed) recording, from which the current data were extracted."
           }
         ],
-        "reasoning": "The participant is told to close the eyes and stay seated with them closed for four minutes, and that nothing will be seen or heard and no button pressed. Keeping that state is the whole job, which is Hold a state; it is instructed rest, not Be observed, and no fixation mark is involved, so it is not Fixate."
+        "reasoning": "The participant is told to close the eyes and stay seated with them closed for four minutes, and that nothing will be seen or heard and no button pressed. Keeping that state is the whole job, which is Hold state; it is instructed rest, not Be observed, and no fixation mark is involved, so it is not Fixate."
       },
       "rules": {
         "temporal_structure": {
@@ -243,7 +243,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

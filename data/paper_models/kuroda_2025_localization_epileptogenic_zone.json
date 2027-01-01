@@ -121,7 +121,7 @@
             "quote": "bedside during slow-wave sleep and did not analyze iEEG biomarkers obtained intraoperatively under general anesthesia"
           }
         ],
-        "reasoning": "The recording is clinical video-iEEG monitoring at the bedside during which the patient sleeps; the study delivered no stimulus and gave no instruction, and the slow-wave sleep segment was picked from the record afterwards. That is Be observed. It is not Hold a state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
+        "reasoning": "The recording is clinical video-iEEG monitoring at the bedside during which the patient sleeps; the study delivered no stimulus and gave no instruction, and the slow-wave sleep segment was picked from the record afterwards. That is Be observed. It is not Hold state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
       "rules": {
         "temporal_structure": {
@@ -174,7 +174,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -532,7 +532,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "No catalog task has the game type Be observed, so no task is named and no differences are computed. The nearest catalog task is hedtsk_rest (Hold a state), which is wakeful and instructed; here the patient sleeps with no instruction and only slow-wave sleep is analysed. Proposed new task: sleep recording."
+        "note": "No catalog task has the game type Be observed, so no task is named and no differences are computed. The nearest catalog task is hedtsk_rest (Hold state), which is wakeful and instructed; here the patient sleeps with no instruction and only slow-wave sleep is analysed. Proposed new task: sleep recording."
       },
       "processes": [
         {

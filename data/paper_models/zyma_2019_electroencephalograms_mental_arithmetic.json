@@ -111,7 +111,7 @@
       ],
       "summary": "The participant is told a 4-digit number and a 2-digit number and, for 4 minutes, keeps subtracting the second from the running result in their head, at their own pace, without speaking or moving their fingers. At the end they report the number they reached.",
       "game_type": {
-        "value": "solve_problem",
+        "value": "solve_puzzle",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -131,7 +131,7 @@
             "quote": "The task performance was considered accurate if the score was an exact multiple of a corresponding 2-digit subtrahend."
           }
         ],
-        "reasoning": "Each result has to be worked out by calculation, and the final result is reported and scored against the correct value, so the job is to solve a problem. The counting is silent while it runs, but because the answer is reported and scored this is not Imagine performing an action, whose boundary sends reported and scored answers to Solve a puzzle."
+        "reasoning": "Each result has to be worked out by calculation, and the final result is reported and scored against the correct value, so the job is to solve a problem. The counting is silent while it runs, but because the answer is reported and scored this is not Imagine performing action, whose boundary sends reported and scored answers to Solve puzzle."
       },
       "rules": {
         "what_is_produced": {
@@ -285,7 +285,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -688,7 +688,7 @@
         "EEG (Neurocom 23-channel system, 19 scalp electrodes of the 10/20 system, linked-ears reference, 500 Hz)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The rules of Solve a puzzle say that the result of an operation is worked out in the head, but not that a 4-digit number and a 2-digit number are told once, or that the second is subtracted from the running result for 4 minutes at the participant's own pace; that is only in the procedure and the settings. The list of answers says that one number is given afterwards.",
+      "game_model_limits": "The rules of Solve puzzle say that the result of an operation is worked out in the head, but not that a 4-digit number and a 2-digit number are told once, or that the second is subtracted from the running result for 4 minutes at the participant's own pace; that is only in the procedure and the settings. The list of answers says that one number is given afterwards.",
       "notes": "Section 3.1 of the provided text extraction is unreadable (two overlapping text layers), so its content is quoted from a raw-order re-extraction of the same PDF page, added at the end of the paper's text file. Not stated: who spoke the numbers and whether the result was reported aloud; whether eyes were open or closed during the task; how problems were assigned to participants; whether the participant could keep track of anything besides the running result; whether any time cue or end signal was given. Section 3.1 says 'Each trial', but the scoring implies one problem per participant. The text gives ages 18 to 26 while Table 1 lists 16 to 26. The rest-to-task contrast is a study-level comparison, not a manipulation within this task."
     },
     {
@@ -766,7 +766,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

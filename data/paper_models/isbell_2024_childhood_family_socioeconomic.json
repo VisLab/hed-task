@@ -267,7 +267,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -795,7 +795,7 @@
       ],
       "summary": "Letters A to E appear one at a time in the center of the screen. In each block one letter is the target; the participant presses 'up' on a game controller for the target and 'down' for any other letter.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1022,7 +1022,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1512,7 +1512,7 @@
       ],
       "summary": "Each display has 24 small outlined squares, 12 on each side of the screen; one square on each side is colored, blue on one side and pink on the other. The participant presses 'up' if the square of the block's target color has its gap at the top and 'down' if at the bottom.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1753,7 +1753,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2269,7 +2269,7 @@
       ],
       "summary": "A row of five arrowheads appears; the participant presses the left-hand or right-hand button for the direction of the central one, while the four flanking arrowheads point the same way or the opposite way. After each block a message asks for more speed or more accuracy if the error rate is too low or too high.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -2500,7 +2500,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

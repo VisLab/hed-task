@@ -133,7 +133,7 @@
       "dataset_tasks": [],
       "summary": "An arrow at the centre of the screen points left or right. Then colored squares appear briefly on both sides of a fixation cross, and the participant remembers only the squares on the side the arrow pointed to. About a second later the squares appear again, either all the same or with one square in a new color, and the participant presses one of two buttons to say whether the two displays were identical or different.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -349,7 +349,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -61,6 +61,7 @@ Catalog, with two earlier resources: the
 introduction
 task_model
 Game vocabulary <tasks/vocabulary>
+task_model_status
 process_model
 modeling_process
 tasks_papers_and_datasets

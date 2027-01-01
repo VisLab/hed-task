@@ -72,6 +72,9 @@ _PROPER = {
 
 # What the mark "added" beside a phase means; written on every page that uses the mark.
 ADDED_LINE = 'A phase marked "added" is a phase of the variation that the base form does not state.'
+# The mark after an answer that is the default of its rule, and what the mark means.
+DEFAULT_MARK = ' <span class="phase-was">(default)</span>'
+DEFAULT_LINE = 'An answer marked "(default)" is the default of its rule.'
 
 
 def esc(text: object) -> str:
@@ -152,6 +155,18 @@ class Terms:
         self.questions = {
             (g["game_type"], r["rule"]): r["question"] for g in game_defs["game_types"] for r in g.get("rules", [])
         }
+        # (game, rule as a page shows it) -> the default of the rule, as a page shows it
+        self.defaults = {
+            (g["game_type"], r["rule"]): r["default"]
+            for g in game_defs["game_types"]
+            for r in g.get("rules", [])
+            if r.get("default") is not None
+        }
+        for term in phase_defs["terms"]:
+            stored = self.defaults.get((term.get("game"), term.get("stored_as")))
+            if term["kind"] == "rule" and stored is not None:
+                shown = [v["value"] for v in term.get("values") or [] if stored in (v.get("stored_as") or [])]
+                self.defaults[(term["game"], term["key"])] = shown[0] if shown else stored
         self.motivators = {m["key"]: {v["value"]: v["definition"] for v in m["values"]} for m in game_defs["motivators"]}
         self.facets = {f["facet"]: {v["value"]: v["definition"] for v in f["values"]} for f in facets}
         self.facet_questions = {f["facet"]: f["question"] for f in facets}
@@ -189,6 +204,16 @@ class Terms:
         if not text and term["kind"] == "phase" and value.get("stored_as"):
             text = self.stored_phases.get(value["stored_as"][0], "")
         return (text + " " + (value.get("note") or "")).strip()
+
+    def is_default(self, game: str, key: str, value: object) -> bool:
+        """Return whether an answer a page shows is the default of its rule.
+
+        Parameters:
+            game: The game type of the form.
+            key: The rule, under the name a page shows.
+            value: The answer a page shows.
+        """
+        return (game, key) in self.defaults and self.defaults[(game, key)] == value
 
     def question(self, term: dict) -> str:
         """Return the question of a working term: its own, or the one of the stored name it stands for."""
@@ -381,24 +406,30 @@ class _Tables:
         shown = ", ".join(self.link(key, v) for v in values)
         return f'<div class="kv{" phase-same" if same else ""}">{self.link(key)}: {shown}{after}</div>'
 
-    def from_base(self, key: str, values: object, base: dict) -> str:
+    def from_base(self, key: str, values: object, base: dict, mark: str = "") -> str:
         """Return one line `key: value`, marked when the base form states the same answer.
 
         A line that is the same as in the base form is gray and in italics: two signs, so that the
         mark does not rest on color alone. Where the base form states another answer, that answer
         is shown after the line. Two lists of the same names are the same answer in any order.
+
+        Parameters:
+            key: The term of the line.
+            values: Its answer, or its answers.
+            base: What the base form states, or an empty map for the base form itself.
+            mark: A remark that follows the answer, such as the mark of a default.
         """
         if key not in base:
-            return self.kv(key, values)
+            return self.kv(key, values, after=mark)
         was = base[key]
         if was == values or (
             isinstance(was, list) and isinstance(values, list) and sorted(map(str, was)) == sorted(map(str, values))
         ):
-            return self.kv(key, values, same=True)
+            return self.kv(key, values, same=True, after=mark)
         self.differs.append((key, values, base[key]))
         was = base[key] if isinstance(base[key], list) else [base[key]]
         note = ", ".join(self.link(key, v) for v in was)
-        return self.kv(key, values, after=f' <span class="phase-was">(base form: {note})</span>')
+        return self.kv(key, values, after=f'{mark} <span class="phase-was">(base form: {note})</span>')
 
     def response_lines(self, phase: dict) -> str:
         """Return the lines of what the player responds with in a phase, each answer under its stored label."""
@@ -458,6 +489,8 @@ class _Tables:
     def rule_lines(self, rules: dict, base: dict, words: dict | None = None) -> str:
         """Return the lines of the column "Game information"; the words of a rule are indented under its line.
 
+        An answer that is the default of its rule is followed by the mark "(default)".
+
         Parameters:
             rules: The rules of the phase.
             base: What the base form states, or an empty map for the base form itself.
@@ -466,7 +499,8 @@ class _Tables:
         words = words or {}
         out = []
         for key, value in rules.items():
-            out.append(self.from_base(key, value, base))
+            mark = DEFAULT_MARK if self.terms.is_default(self.game, key, value) else ""
+            out.append(self.from_base(key, value, base, mark))
             if key in words:
                 out.append(f'<div class="phase-sub">{esc(words[key])}</div>')
         return "".join(out)
@@ -681,7 +715,7 @@ class PhasePages:
             "What every variation has. Each variation below is written in full.\n"
             '<span class="phase-same">A line in gray italics is the same as in the base form.</span>\n'
             "Where a variation differs, the answer of the base form is shown beside its own, and a\n"
-            "phase it adds is marked. Every term links to its definition in the\n"
+            f"phase it adds is marked. {DEFAULT_LINE} Every term links to its definition in the\n"
             "[game vocabulary](vocabulary.md).\n\n",
         ]
         if base.get("does"):

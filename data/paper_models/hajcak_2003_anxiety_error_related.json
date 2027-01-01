@@ -95,7 +95,7 @@
       "dataset_tasks": [],
       "summary": "The words red, green and blue appear one at a time in red or green font. The participant clicks the left or right mouse button for the font color, ignoring what the word says, as quickly and accurately as possible.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -333,7 +333,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

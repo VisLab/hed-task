@@ -126,7 +126,7 @@
       ],
       "summary": "A target appears at the left or right edge of the screen, and the participant opens and closes the fist on that side until it disappears, then relaxes. In other runs the target appears at the top or bottom, and the participant opens and closes both fists (top) or both feet (bottom).",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -247,7 +247,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -629,7 +629,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_rhythmic_movement",
         "hedvar_id": "",
-        "note": "The catalog has no task of cued, executed limb movements recorded for their brain activity; Finger Tapping is the nearest Make a movement task, as in the Guttmann-Flury (2025) model. Here a screen target picks the fist, both fists or both feet, the hand is opened and closed until the target goes, and the measure is the EEG, not tapping rate or timing. It is the executed twin of the imagery runs."
+        "note": "The catalog has no task of cued, executed limb movements recorded for their brain activity; Finger Tapping is the nearest Make movement task, as in the Guttmann-Flury (2025) model. Here a screen target picks the fist, both fists or both feet, the hand is opened and closed until the target goes, and the measure is the EEG, not tapping rate or timing. It is the executed twin of the imagery runs."
       },
       "processes": [
         {
@@ -686,7 +686,7 @@
       ],
       "summary": "A target appears at the left or right edge of the screen, and the participant imagines opening and closing the fist on that side until it disappears, then relaxes. In other runs the target appears at the top or bottom, and the participant imagines opening and closing both fists (top) or both feet (bottom).",
       "game_type": {
-        "value": "imagine_action",
+        "value": "imagine_performing_action",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -781,7 +781,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1264,7 +1264,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

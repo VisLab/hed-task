@@ -138,7 +138,7 @@
       ],
       "summary": "A white cue at the center of a 5 x 5 grid of dots glides up, down, left or right, quickly or slowly, to a near or far dot while the participant follows it with the eyes. When it stops the participant waits at least a second and then, with the right hand hidden from view and the eyes still on the cue, makes one smooth whole-arm movement that copies it: the same direction, about 5 or 10 cm, at the cue's speed. The cue turns green or red for a second to say whether the direction was right, and then the same is done back toward the center.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -163,7 +163,7 @@
             "quote": "We extracted movement duration (from movement onset to movement offset), response time (from cue stop to movement onset), maximum speed, and movement distance from each trial for each participant."
           }
         ],
-        "reasoning": "The participant makes a real arm movement whose direction, speed and extent are set by the demonstration, and what is measured is the movement's kinematics and the EEG that goes with its preparation and execution, which is Make a movement. It is not Keep control: the hand and any cursor are hidden during the trials (the hand position is shown only in the tutorial), the cue has stopped before the hand moves, and nothing is steered while the participant watches it; the only visual result comes after the movement. It is not Respond under a rule: the movement is not a way to report a classification of the cue (only its direction is scored as right or wrong, and the speed and distance are graded quantities that the analysis even re-labels by what was actually done), and the study's question is how the movement parameters are encoded. It is not Imagine performing an action, since the movement is made. What the movement is, what paces it and how it is chosen are the rules of the game type; that the limb is not seen while it moves is named under not_in_vocabulary."
+        "reasoning": "The participant makes a real arm movement whose direction, speed and extent are set by the demonstration, and what is measured is the movement's kinematics and the EEG that goes with its preparation and execution, which is Make movement. It is not Keep control: the hand and any cursor are hidden during the trials (the hand position is shown only in the tutorial), the cue has stopped before the hand moves, and nothing is steered while the participant watches it; the only visual result comes after the movement. It is not Respond based on rules: the movement is not a way to report a classification of the cue (only its direction is scored as right or wrong, and the speed and distance are graded quantities that the analysis even re-labels by what was actually done), and the study's question is how the movement parameters are encoded. It is not Imagine performing action, since the movement is made. What the movement is, what paces it and how it is chosen are the rules of the game type; that the limb is not seen while it moves is named under not_in_vocabulary."
       },
       "rules": {
         "movement": {
@@ -265,7 +265,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -845,7 +845,7 @@
         "relation": "new_task",
         "hedtsk_id": "hedtsk_visuomotor_adaptation",
         "hedvar_id": "hedvar_visuomotor_adaptation__prism_adaptation_analog",
-        "note": "No catalog task is a cued reach: the catalog's Make a movement tasks are Finger Tapping, Motor Sequence Learning and Mirror Tracing. The nearest is the Prism Adaptation Analog variant of Mirror Tracing, the only catalog entry whose movement is a reach to a target (register candidate cand_produce_movement__movement__reach_to_target), named here only for comparison: its point is adapting to a shifted view of the hand, while here the hand is not seen at all and the reach copies a demonstrated direction, speed and extent. A center-out reaching task, with variants for cued speed and distance, would be a new catalog task."
+        "note": "No catalog task is a cued reach: the catalog's Make movement tasks are Finger Tapping, Motor Sequence Learning and Mirror Tracing. The nearest is the Prism Adaptation Analog variant of Mirror Tracing, the only catalog entry whose movement is a reach to a target (register candidate cand_make_movement__movement__reach_to_target), named here only for comparison: its point is adapting to a shifted view of the hand, while here the hand is not seen at all and the reach copies a demonstrated direction, speed and extent. A center-out reaching task, with variants for cued speed and distance, would be a new catalog task."
       },
       "processes": [
         {
@@ -935,7 +935,7 @@
           "part": "rule",
           "name": "guidance",
           "proposed": "no_view_of_limb",
-          "description": "What the player sees of the moving limb: nothing - neither the limb nor a cursor standing for it is visible while it moves, so the movement is guided by the felt position of the limb and only a result is shown afterwards. A sibling of the register candidates cand_produce_movement__guidance__direct_view, __mirror_reversed, __prism_shifted and __rotated, none of which is this idea. Pointing to remembered targets in the dark, or a hidden-hand reach in a proprioception study, would also fall in it.",
+          "description": "What the player sees of the moving limb: nothing - neither the limb nor a cursor standing for it is visible while it moves, so the movement is guided by the felt position of the limb and only a result is shown afterwards. A sibling of the register candidates cand_make_movement__guidance__direct_view, __mirror_reversed, __prism_shifted and __rotated, none of which is this idea. Pointing to remembered targets in the dark, or a hidden-hand reach in a proprioception study, would also fall in it.",
           "evidence": [
             {
               "source": "paper",

@@ -257,7 +257,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -547,7 +547,7 @@
         "EOG (3 channels, one eye)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "Hold a state has no rule answers, so the model does not say that the eyes are open for one block and closed for the other; that is said in the procedure and the manipulations.",
+      "game_model_limits": "Hold state has no rule answers, so the model does not say that the eyes are open for one block and closed for the other; that is said in the procedure and the manipulations.",
       "notes": "The fixation cross comes from the paper's description of the baseline scenario, which displays a fixation cross for the 3 min; the paper does not say whether the cross stays on during the eyes-closed block. The paper does not analyse the baselines. The paper's data record has the two baselines as separate recordings; NEMAR dataset nm000250 has only the label imagery and holds only the six task runs: its file listing has events files with the acquisition labels R1acquisition, R2acquisition, R3online, R4online, R5online and R6online, six per subject (four for sub-59, who left before runs 5 and 6), and no file with an eyes-open, eyes-closed, baseline or rest label; its README gives 6 runs per session (line 16) of 420 s each (lines 96-97). The eyes-open and eyes-closed baselines of the Zenodo deposit were not converted. The resting_state in the README task list (line 54) is a generated field and names no recording. The entry is therefore linked to no dataset label."
     },
     {
@@ -562,7 +562,7 @@
       ],
       "summary": "On each trial a red arrow points left or right and the participant imagines moving that hand without moving. A blue bar on the side of the cued hand then grows with how sure the decoder is that the cued hand is being imagined, and the participant tries to make it as long as possible; in the first two runs the bar is a replay from another participant.",
       "game_type": {
-        "value": "imagine_action",
+        "value": "imagine_performing_action",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -582,7 +582,7 @@
             "quote": "explained the importance of not generating any muscular activity during the MI task"
           }
         ],
-        "reasoning": "The participant imagines a hand movement on a cue and must not move; nothing outward is produced and the decoder output only drives the bar, which is Imagine performing an action."
+        "reasoning": "The participant imagines a hand movement on a cue and must not move; nothing outward is produced and the decoder output only drives the bar, which is Imagine performing action."
       },
       "rules": {
         "imagined_action": {
@@ -647,7 +647,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1308,7 +1308,7 @@
         "EOG (3 channels, one eye)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "Imagine performing an action has a single rule, so the model does not say that the cued hand changes at random from trial to trial, that the bar appears only when the decoder agrees with the cue, or that the first two runs show a replay built from another participant's data; these are said only in the procedure, the phases and the deception facet.",
+      "game_model_limits": "Imagine performing action has a single rule, so the model does not say that the cued hand changes at random from trial to trial, that the bar appears only when the decoder agrees with the cue, or that the first two runs show a replay built from another participant's data; these are said only in the procedure, the phases and the deception facet.",
       "notes": "Not stated in the paper: what the acoustic signal sounds like and how it is played, whether participants were told that the calibration runs showed sham feedback (the deception value rests on this being withheld), how long the breaks between runs were, and any payment. Instructions are said to be in an instructions file of the Zenodo deposit, which was not read. Participant A59 did only runs 1-4. The trial-wise accuracy was seen online only by the experimenters. Dataset files that differ from the paper: the README (line 44) gives every participant as right-handed and participants.tsv (lines 2-88) gives every participant age 29.0 and hand R, where the paper gives age ranges of 19-59 and records self-reported laterality with codes for right, left and ambidextrous without saying all were right-handed; the README (line 17) lists session IDs calibration and online_training, where the paper describes one session; the README (line 36) lists a gsr auxiliary channel, which the paper does not mention; the README (line 104) gives a 5-35 Hz bandpass filter, where the paper filters each participant's EEG in a participant-specific band selected within 5-35 Hz. Timing: stimulus duration 1.25 s (red arrow cue); stimulus duration 3.75 s (feedback bar period, t = 4.25 to 8 s); onset to onset 1 s (acoustic signal to arrow); 1.25 (arrow to feedback bar); between trials 4.5-6.5 s (a black screen of 1.5-3.5, random, then a green cross for 2 and an acoustic signal 1 before the arrow)."
     }
   ]

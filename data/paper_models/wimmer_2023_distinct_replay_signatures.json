@@ -200,7 +200,7 @@
       ],
       "summary": "A picture is shown in the centre of the screen. After it disappears the participant picks its correct name from two alternatives. Each of the 12 path pictures is shown many times.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -210,7 +210,7 @@
             "quote": "Participants were instructed to pay attention to a picture shown in the center of the screen and then after the picture disappeared, to select the correct name for the picture from two alternatives."
           }
         ],
-        "reasoning": "Each picture calls for one answer, its name, chosen under an instructed rule; nothing studied earlier decides the answer, so the job is Respond under a rule rather than Study, then be tested."
+        "reasoning": "Each picture calls for one answer, its name, chosen under an instructed rule; nothing studied earlier decides the answer, so the job is Respond based on rules rather than Study, then be tested."
       },
       "rules": {
         "competitor": {
@@ -418,7 +418,7 @@
           ],
           "reasoning": "The bonus depends on how well the participant performs."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],
@@ -753,7 +753,7 @@
       ],
       "summary": "On each trial the participant chooses one of two shapes and then sees the three pictures of the path that shape leads to, pressing a button for the side of the screen each picture is on; there are no reward points. The goal is to learn which three pictures, in which order, follow each of the eight shapes. After each block of 20 trials, each shape is shown in turn and the participant picks the first, second and third picture of its path from four choices each, then rates confidence.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1118,7 +1118,7 @@
           ],
           "reasoning": "Accuracy on the memory test earns the payment."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "money"
           ],
@@ -1567,7 +1567,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_paired_associates_learning",
         "hedvar_id": "",
-        "note": "Nearest is Paired Associates Learning, close to its Multi-Trial Learning Curves variant: a cue (a start shape) is studied with what follows it and later cues a choice of the associate, over repeated study-test cycles. It differs in that the associate is an ordered sequence of three pictures, the participant chooses which cue to study on each trial, the test picks each picture from four, and a confidence rating follows. No catalog study_then_test task has self-chosen study of cue-sequence links."
+        "note": "Nearest is Paired Associates Learning, close to its Multi-Trial Learning Curves variant: a cue (a start shape) is studied with what follows it and later cues a choice of the associate, over repeated study-test cycles. It differs in that the associate is an ordered sequence of three pictures, the participant chooses which cue to study on each trial, the test picks each picture from four, and a confidence rating follows. No catalog study_then_be_tested task has self-chosen study of cue-sequence links."
       },
       "processes": [
         {
@@ -1918,7 +1918,7 @@
           ],
           "reasoning": "The points depend on which shape, and so which path, is chosen."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "points",
             "money"
@@ -2208,7 +2208,7 @@
       "material": "Two independent worlds, each with two pairs of start shapes that lead deterministically to the same two paths of three pictures; each path ends in 0-9 reward points that drift over trials; stakes 1x or 5x shown with the shapes.",
       "combined_with": [
         {
-          "game_type": "study_then_test",
+          "game_type": "study_then_be_tested",
           "task": "",
           "how": "inserted",
           "note": "Path memory test trials (a shape cues a forced choice of each of its three pictures, as in the structure learning task) after each scanning block in session 2; in session 1 they were interleaved with the reward trials and their lures came from any stage and path. Correct answers were paid."
@@ -2569,7 +2569,7 @@
           "part": "rule",
           "name": "contingency_cue",
           "proposed": "stakes_cue",
-          "description": "A cue on each trial says how much the outcome of this trial is worth, scaling every option alike, without saying which option pays more. A class of incentive cues in choice tasks: any choose-for-payoff task with high- and low-stakes trials signalled in advance. Respond under a rule has the same idea as cue incentive_cue.",
+          "description": "A cue on each trial says how much the outcome of this trial is worth, scaling every option alike, without saying which option pays more. A class of incentive cues in choice tasks: any choose-for-payoff task with high- and low-stakes trials signalled in advance. Respond based on rules has the same idea as cue incentive_cue.",
           "evidence": [
             {
               "source": "paper",

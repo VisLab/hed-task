@@ -236,7 +236,7 @@
             "quote": "The EEG session comprised a total of 16 blocks, each 60 s long, 8 with eyes-closed (EC) and 8 with eyes-open (EO) (EO and EC segments being interleaved), where the recording started with eyes-closed condition."
           }
         ],
-        "reasoning": "The participant is told to stay awake with the eyes closed or open; nothing calls for a response and nothing is reported, so keeping that state is the whole job, which is Hold a state. The cross of the eyes-open blocks only gives the eyes a place to rest; an eyes-open rest block with a fixation point is the Rest task, not Fixate, and nothing says that gaze was monitored."
+        "reasoning": "The participant is told to stay awake with the eyes closed or open; nothing calls for a response and nothing is reported, so keeping that state is the whole job, which is Hold state. The cross of the eyes-open blocks only gives the eyes a place to rest; an eyes-open rest block with a fixation point is the Rest task, not Fixate, and nothing says that gaze was monitored."
       },
       "rules": {
         "temporal_structure": {
@@ -284,7 +284,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

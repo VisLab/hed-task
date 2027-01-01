@@ -183,7 +183,7 @@
       ],
       "summary": "A photograph of a face or a car, or a scrambled version of one, appears in the middle of the screen. The participant presses one button if it is an object (face or car) and another if it is a texture (scrambled image).",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -208,7 +208,7 @@
             "quote": "Participants made a twoalternative buttonpress response on each trial to indicate whether the stimulus was an object (either face or car) or a texture (either scrambled face or scrambled car)."
           }
         ],
-        "reasoning": "The sidecar codes four image categories and a correct or incorrect response, so each image is answered and scored. The rule itself, object against texture, is from the ERP CORE supplement, which the README names for the task design; a scored judgment of every image under an instructed rule is Respond under a rule."
+        "reasoning": "The sidecar codes four image categories and a correct or incorrect response, so each image is answered and scored. The rule itself, object against texture, is from the ERP CORE supplement, which the README names for the task design; a scored judgment of every image under an instructed rule is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -449,7 +449,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -916,7 +916,7 @@
       ],
       "summary": "A red word is followed about a second later by a green word. The participant presses one button if the green word is related in meaning to the red word and another if it is not.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -946,7 +946,7 @@
             "quote": "Participants were instructed to press one button if the target word was semantically related to the prime word and another button if the words were unrelated."
           }
         ],
-        "reasoning": "The sidecar codes related and unrelated primes and probes and a correct or incorrect response, so each pair is answered and scored. The relatedness judgment is from the ERP CORE supplement, which the README names for the task design; nothing is studied for a later test, so it is Respond under a rule."
+        "reasoning": "The sidecar codes related and unrelated primes and probes and a correct or incorrect response, so each pair is answered and scored. The relatedness judgment is from the ERP CORE supplement, which the README names for the task design; nothing is studied for a later test, so it is Respond based on rules."
       },
       "rules": {
         "competitor": {
@@ -1192,7 +1192,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -113,7 +113,7 @@
       ],
       "summary": "The word 'forward' appears, then a row of 5, 6 or 7 letters for 3 s, then a fixation cross for 6.7 s. A letter appears with a digit, and the participant clicks one mouse button if that letter was at that position in the row as shown and the other button if not.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -355,7 +355,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -914,7 +914,7 @@
       ],
       "summary": "The word 'alphabetical' appears, then a row of 5, 6 or 7 letters for 3 s, then a fixation cross for 6.7 s; the participant puts the letters in alphabetical order in mind and holds the result. A letter appears with a digit, and the participant clicks one mouse button if that letter is at that position in the alphabetized row and the other button if not.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1161,7 +1161,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1713,7 +1713,7 @@
           "part": "rule",
           "name": "study_job",
           "proposed": "transform_held_material",
-          "description": "The player changes the studied material by a stated rule - reorders, reverses, sorts or computes with it - and holds the result for the test, instead of holding it as presented. Defined by a transformation of the held material that the test then checks. Backward digit span and letter-number sequencing (hedtsk_memory_span) fall in it. No candidate in data/vocabulary_candidates.json is the same idea; cand_study_then_test__interval_filler__active_tracking (keeping what is held up to date) is about updating with new input, not transforming what is held.",
+          "description": "The player changes the studied material by a stated rule - reorders, reverses, sorts or computes with it - and holds the result for the test, instead of holding it as presented. Defined by a transformation of the held material that the test then checks. Backward digit span and letter-number sequencing (hedtsk_memory_span) fall in it. No candidate in data/vocabulary_candidates.json is the same idea; cand_study_then_be_tested__interval_filler__active_tracking (keeping what is held up to date) is about updating with new input, not transforming what is held.",
           "evidence": [
             {
               "source": "paper",

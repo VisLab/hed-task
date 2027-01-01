@@ -118,7 +118,7 @@
       ],
       "summary": "After a fixation cross, a color picture (a geometric figure, an animal or an everyday object) is shown for 4 s and the participant looks at it and memorizes it. After a brief mask the screen turns black and for 4 s the participant imagines the picture; a 'Rest' cue then tells them to stop and rest for 4 s. Nothing is responded and there is no feedback.",
       "game_type": {
-        "value": "imagine_action",
+        "value": "imagine_performing_action",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -128,7 +128,7 @@
             "quote": "Then, the screen turned black, signaling the start of the VI task, during which participants performed mental imagery for 4 seconds."
           }
         ],
-        "reasoning": "On a cue the player imagines a picture and produces nothing outward; nothing is scored and the measure is the EEG recorded during the imagery period. That is Imagine performing an action. It is not Study, then be tested, because the memorized picture is never tested, and not Experience passively, because the main job is the imagery, not taking in what is shown."
+        "reasoning": "On a cue the player imagines a picture and produces nothing outward; nothing is scored and the measure is the EEG recorded during the imagery period. That is Imagine performing action. It is not Study, then be tested, because the memorized picture is never tested, and not Experience passively, because the main job is the imagery, not taking in what is shown."
       },
       "rules": {
         "imagined_action": {
@@ -188,7 +188,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -600,7 +600,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no task of visual imagery; its two tasks of the game type imagine_action are the Motor Imagery Task and the Episodic Future Thinking Task. This is cued visual imagery of a just-seen picture, recorded offline for decoding."
+        "note": "The catalog has no task of visual imagery; its two tasks of the game type imagine_performing_action are the Motor Imagery Task and the Episodic Future Thinking Task. This is cued visual imagery of a just-seen picture, recorded offline for decoding."
       },
       "processes": [
         {

@@ -111,7 +111,7 @@
       "dataset_tasks": [],
       "summary": "While keeping the eyes on a central point, the participant sees small checkerboards flashed one at a time, in random order, at a place up and to the left and a place up and to the right. Before each 40-s run they are told which side to attend, and they press a button as fast as they can when a slightly smaller checkerboard (a target) appears on that side, ignoring everything on the other side.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -359,7 +359,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

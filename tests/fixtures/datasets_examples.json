@@ -30,11 +30,11 @@
       "tasks": [
         {
           "does": "Listens to 40 s synthetic music clips meant to induce two affective states in turn and reports felt valence and arousal.",
-          "game_type": "respond_to_rule",
+          "game_type": "respond_based_on_rules",
           "basis": "first_pass", "confidence": "high", "read_from": "nemar_mirror_2026_10_13",
           "checked": false, "notes": "",
           "history": [
-            {"date": "2026-12-18", "was": "experience_passively", "why": "the participant rates, for each item, the emotion the item caused in them; by the provisional ruling of 2026-12-18 that rating is respond_to_rule (rule_asks estimate), like a rating of the pain a pulse caused."}
+            {"date": "2026-12-18", "was": "experience_passively", "why": "the participant rates, for each item, the emotion the item caused in them; by the provisional ruling of 2026-12-18 that rating is respond_based_on_rules (rule_asks estimate), like a rating of the pain a pulse caused."}
           ]
         }
       ],
@@ -61,16 +61,16 @@
           "author_task_names": ["MoveR"],
           "basis": "first_pass", "confidence": "high", "read_from": "nemar_mirror_2026_10_13",
           "checked": false, "notes": "",
-          "history": [{"date": "2026-12-20", "was": "produce_movement; hold_state", "why": "split by the converter from one table row; in turn, from the word 'then' in the note."}]
+          "history": [{"date": "2026-12-20", "was": "make_movement; hold_state", "why": "split by the converter from one table row; in turn, from the word 'then' in the note."}]
         },
         {
           "does": "Clenches the right fist repeatedly at a self-chosen pace, with pauses.",
-          "game_type": "produce_movement",
+          "game_type": "make_movement",
           "where": "after the rest",
           "author_task_names": ["MoveR"],
           "basis": "first_pass", "confidence": "high", "read_from": "nemar_mirror_2026_10_13",
           "checked": false, "notes": "",
-          "history": [{"date": "2026-12-20", "was": "produce_movement; hold_state", "why": "split by the converter from one table row; in turn, from the word 'then' in the note."}]
+          "history": [{"date": "2026-12-20", "was": "make_movement; hold_state", "why": "split by the converter from one table row; in turn, from the word 'then' in the note."}]
         }
       ],
       "notes": ""
@@ -84,14 +84,14 @@
       "tasks": [
         {
           "does": "On a cue makes a sustained right-arm movement (elbow flexion or extension, supination, pronation, hand open or close) or rests.",
-          "game_type": "produce_movement",
+          "game_type": "make_movement",
           "where": "session movement_execution",
           "basis": "first_pass", "confidence": "medium", "read_from": "nemar_mirror_2026_10_13",
           "checked": false, "notes": "", "history": []
         },
         {
           "does": "On a cue imagines the same movements, or rests.",
-          "game_type": "imagine_action",
+          "game_type": "imagine_performing_action",
           "where": "session motor_imagery",
           "basis": "first_pass", "confidence": "medium", "read_from": "nemar_mirror_2026_10_13",
           "checked": false, "notes": "", "history": []
@@ -115,29 +115,29 @@
           "game_type": "hold_state",
           "basis": "first_pass", "confidence": "medium", "read_from": "nemar_mirror_2026_10_13",
           "checked": false, "notes": "",
-          "history": [{"date": "2026-12-20", "was": "respond_to_rule", "why": "the table row named one game for a session holding four tasks; split into tasks."}]
+          "history": [{"date": "2026-12-20", "was": "respond_based_on_rules", "why": "the table row named one game for a session holding four tasks; split into tasks."}]
         },
         {
           "does": "Silently counts deviant tones while standing.",
-          "game_type": "respond_to_rule",
+          "game_type": "respond_based_on_rules",
           "where": "the standing blocks",
           "basis": "first_pass", "confidence": "medium", "read_from": "nemar_mirror_2026_10_13",
           "checked": false, "notes": "", "history": []
         },
         {
           "does": "Silently counts deviant tones while walking.",
-          "game_type": "respond_to_rule",
-          "combined_with": [{"game_type": "produce_movement", "how": "throughout"}],
+          "game_type": "respond_based_on_rules",
+          "combined_with": [{"game_type": "make_movement", "how": "throughout"}],
           "where": "the walking blocks",
           "basis": "first_pass", "confidence": "medium", "read_from": "nemar_mirror_2026_10_13",
           "checked": false, "notes": "", "history": []
         },
         {
           "does": "Walks with an experimenter, naturally, blinded, or synchronizing steps.",
-          "game_type": "produce_movement",
+          "game_type": "make_movement",
           "basis": "first_pass", "confidence": "medium", "read_from": "nemar_mirror_2026_10_13",
           "checked": false, "notes": "",
-          "history": [{"date": "2026-12-20", "was": "respond_to_rule", "why": "the table row named one game for a session holding four tasks; split into tasks."}]
+          "history": [{"date": "2026-12-20", "was": "respond_based_on_rules", "why": "the table row named one game for a session holding four tasks; split into tasks."}]
         }
       ],
       "notes": "The names act and pas name the electrode type (active, passive), not a task; both sessions hold the same four tasks."

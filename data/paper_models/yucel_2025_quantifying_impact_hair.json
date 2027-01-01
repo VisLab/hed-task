@@ -198,7 +198,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -551,7 +551,7 @@
       ],
       "summary": "The participant sits in front of a screen holding a rubber ball in each hand. A written word, with a sound, tells which hand to use; the participant squeezes the ball in that hand at their own pace for 5 seconds until told to stop, then rests for 5 to 15 seconds. Left and right trials come in random order, 15 of each.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -566,7 +566,7 @@
             "quote": "This is a widely used motor task in fNIRS research, typically eliciting an increase in oxyhemoglobin concentration (HbO2) and a decrease in deoxyhemoglobin concentration (HbR) in the motor cortex region corresponding to the hand"
           }
         ],
-        "reasoning": "The squeezing is the point of the task: it is made so that the brain response that goes with it can be measured. It does not express a choice or a judgment, so it is Make a movement."
+        "reasoning": "The squeezing is the point of the task: it is made so that the brain response that goes with it can be measured. It does not express a choice or a judgment, so it is Make movement."
       },
       "rules": {
         "movement": {
@@ -667,7 +667,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

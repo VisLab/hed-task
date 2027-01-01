@@ -52,7 +52,7 @@ and *no value fits* means the answer was left empty.
 
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
-| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold a state</a> | Hold a state | inferred | Methods and Materials: "Five minutes of eyes open resting MEG data were collected in a magnetically shielded room."<br>Methods and Materials: "Subjects were instructed to fixate upon a central cross for the duration of the test."<br>The participant is instructed to rest with eyes open and keep the eyes on a central cross for five minutes, with nothing to respond to; an instructed rest is Hold a state. Following the batch rule, an eyes-open rest block with a fixation point is the Rest task, not Fixate, and keeping the eyes on the cross is said in the procedure rather than coded as a second game. |
+| Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold state</a> | Hold state | inferred | Methods and Materials: "Five minutes of eyes open resting MEG data were collected in a magnetically shielded room."<br>Methods and Materials: "Subjects were instructed to fixate upon a central cross for the duration of the test."<br>The participant is instructed to rest with eyes open and keep the eyes on a central cross for five minutes, with nothing to respond to; an instructed rest is Hold state. Following the batch rule, an eyes-open rest block with a fixation point is the Rest task, not Fixate, and keeping the eyes on the cross is said in the procedure rather than coded as a second game. |
 | Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | stated | Methods and Materials: "Five minutes of eyes open resting MEG data were collected in a magnetically shielded room."<br>Methods and Materials: "phase-locking between rest-state signals that lack event-initiated epochs."<br>The rest runs without a break, and nothing in it marks a trial. |
 | Answers | no answer is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Methods and Materials: "All subjects provided informed consent and were paid for participation."<br>Nothing is won or lost during the recording; the participant rests because instructed to. Payment for taking part is not a motivator. |
@@ -104,7 +104,7 @@ The source says who links the process to the task: the **authors** of the paper,
 
 ### Game model limits
 
-Hold a state has no rule questions, so the model does not record that the eyes are open rather than closed, which the authors chose on purpose for their entropy measures; that is said only in the procedure (a rule for eye state is the vocabulary candidate cand_census__not_a_game__eye_state). The instruction to fixate a central cross is not coded either, as the batch rule for rest blocks says.
+Hold state has no rule questions, so the model does not record that the eyes are open rather than closed, which the authors chose on purpose for their entropy measures; that is said only in the procedure (a rule for eye state is the vocabulary candidate cand_census__not_a_game__eye_state). The instruction to fixate a central cross is not coded either, as the batch rule for rest blocks says.
 
 ### Notes
 

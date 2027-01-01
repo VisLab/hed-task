@@ -318,7 +318,7 @@
       ],
       "summary": "The participant looks at a fixation point while brief laser heat pulses are applied to the back of one hand. A few seconds after each pulse the participant rates how painful it was on a scale from 0 to 10, aloud or by pressing keys.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -333,7 +333,7 @@
             "quote": "After each laser stimulation, participants had a few seconds to report their subjective pain intensity using the Numerical Rating Scale (NRS), either verbally or via a computer keypress."
           }
         ],
-        "reasoning": "A brief laser heat pulse is delivered on each trial and, a few seconds later, the participant reports how painful the pulse was on a scale from 0 to 10. The pulse is a stimulus the experimenter delivers and the instructed judgment is applied to the pulse, so the game is Respond under a rule, and the judgment is of a magnitude, so the rule asks the participant to estimate. Provisional ruling of 2026-12-18: a rating of the sensation caused by a stimulus delivered on that trial (how painful, how loud, how bright, how visible) is an estimate; Assess your own state is for a state not tied to one delivered stimulus. Until 2026-12-18 the entry was coded Experience passively with a rating afterwards; that no longer holds, because a rating asked after every pulse is a judgment the participant knows is coming and makes throughout. The measures are the evoked EEG response and the rating."
+        "reasoning": "A brief laser heat pulse is delivered on each trial and, a few seconds later, the participant reports how painful the pulse was on a scale from 0 to 10. The pulse is a stimulus the experimenter delivers and the instructed judgment is applied to the pulse, so the game is Respond based on rules, and the judgment is of a magnitude, so the rule asks the participant to estimate. Provisional ruling of 2026-12-18: a rating of the sensation caused by a stimulus delivered on that trial (how painful, how loud, how bright, how visible) is an estimate; Assess own state is for a state not tied to one delivered stimulus. Until 2026-12-18 the entry was coded Experience passively with a rating afterwards; that no longer holds, because a rating asked after every pulse is a judgment the participant knows is coming and makes throughout. The measures are the evoked EEG response and the rating."
       },
       "rules": {
         "competitor": {
@@ -571,7 +571,7 @@
           "evidence": [],
           "reasoning": "The pulses follow the schedule of the experiment; no rating brings on or avoids a pulse."
         },
-        "what": {
+        "outcome_type": {
           "value": [
             "aversive"
           ],
@@ -1101,7 +1101,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no task in which a painful or other somatic stimulus is delivered and rated trial by trial. The nearest in shape is Affective Picture Viewing (Experience passively, with no answer asked), whose material is pictures. Recoded 2026-12-18 from experience_passively with report_after rating to respond_to_rule with rule_asks estimate (provisional); the relation is still new_task."
+        "note": "The catalog has no task in which a painful or other somatic stimulus is delivered and rated trial by trial. The nearest in shape is Affective Picture Viewing (Experience passively, with no answer asked), whose material is pictures. Recoded 2026-12-18 from experience_passively with report_after rating to respond_based_on_rules with rule_asks estimate (provisional); the relation is still new_task."
       },
       "processes": [
         {

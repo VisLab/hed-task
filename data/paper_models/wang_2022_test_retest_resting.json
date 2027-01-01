@@ -48,7 +48,7 @@
           },
           {
             "does": "With eyes closed for five minutes, counts backwards from 5000 by sevens; now and then is paused and asked to say the current number.",
-            "game_type": "solve_problem",
+            "game_type": "solve_puzzle",
             "author_task_names": [
               "mathematic"
             ],
@@ -56,7 +56,7 @@
             "confidence": "high",
             "read_from": "nemar_mirror_2026_10_13",
             "checked": false,
-            "notes": "wang_2022_test_retest_resting.md:99: serial subtraction from 5000 by 7s, eyes closed; wang_2022_test_retest_resting.md:63: participants could be probed during the task to say the current number, so answers are worked out and checked (solve_problem).",
+            "notes": "wang_2022_test_retest_resting.md:99: serial subtraction from 5000 by 7s, eyes closed; wang_2022_test_retest_resting.md:63: participants could be probed during the task to say the current number, so answers are worked out and checked (solve_puzzle).",
             "history": []
           },
           {
@@ -73,14 +73,14 @@
             "history": [
               {
                 "date": "2026-12-21",
-                "was": "imagine_action",
+                "was": "imagine_performing_action",
                 "why": "after step 13 of the conversion, from the paper: wang_2022_test_retest_resting.md:99, the memory run asks the participant to recall the events of the day from waking until arriving at the lab; remembering from one's life is recall_from_life (hed-task MODEL.md:21, provisional)."
               }
             ]
           },
           {
             "does": "With eyes closed for five minutes, silently sings favourite songs in the head, repeating a song if finished early.",
-            "game_type": "imagine_action",
+            "game_type": "imagine_performing_action",
             "author_task_names": [
               "music"
             ],
@@ -88,7 +88,7 @@
             "confidence": "medium",
             "read_from": "nemar_mirror_2026_10_13",
             "checked": false,
-            "notes": "wang_2022_test_retest_resting.md:99: (silent) singing of music lyrics, favourite songs sung in the head, eyes closed. Imagined speech, so imagine_action with speaking; the imagine_action boundary sends one state held through a recording with no cues to hold_state, but hed-task MODEL.md:22 keeps hold_state for rest and fixation, so imagine_action is kept.",
+            "notes": "wang_2022_test_retest_resting.md:99: (silent) singing of music lyrics, favourite songs sung in the head, eyes closed. Imagined speech, so imagine_performing_action with speaking; the imagine_performing_action boundary sends one state held through a recording with no cues to hold_state, but hed-task MODEL.md:22 keeps hold_state for rest and fixation, so imagine_performing_action is kept.",
             "history": []
           }
         ]
@@ -471,7 +471,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -922,7 +922,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1263,7 +1263,7 @@
       ],
       "summary": "With the eyes closed, the participant sings favourite songs in their head, without a sound, for five minutes, repeating the song if they finish early.",
       "game_type": {
-        "value": "imagine_action",
+        "value": "imagine_performing_action",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1278,7 +1278,7 @@
             "quote": "The present experiment consisted of three subject-driven cognitive states: retrieval of recent episodic memories, serial subtractions, and (silent) singing of music lyrics"
           }
         ],
-        "reasoning": "The participant imagines an act of the voice, singing, and makes no sound; nothing is worked out and the paper describes no answer. One instruction starts five minutes of singing, with no cue for each act; the boundary of the type covers imagining kept up through a whole recording. Hold a state was set aside because it holds only rest and fixation, and a song is a run of different acts and not one state."
+        "reasoning": "The participant imagines an act of the voice, singing, and makes no sound; nothing is worked out and the paper describes no answer. One instruction starts five minutes of singing, with no cue for each act; the boundary of the type covers imagining kept up through a whole recording. Hold state was set aside because it holds only rest and fixation, and a song is a run of different acts and not one state."
       },
       "rules": {
         "imagined_action": {
@@ -1344,7 +1344,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1595,7 +1595,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no task of imagined singing, speech or music. Its tasks of the game type Imagine performing an action are the Motor Imagery Task and the Episodic Future Thinking Task, which imagine a movement and a future event. The nearest modeled task is the imagined speech of he_2025_vocalmind_stereotactic_eeg.json, where a shown word or sentence is imagined as said on each trial."
+        "note": "The catalog has no task of imagined singing, speech or music. Its tasks of the game type Imagine performing action are the Motor Imagery Task and the Episodic Future Thinking Task, which imagine a movement and a future event. The nearest modeled task is the imagined speech of he_2025_vocalmind_stereotactic_eeg.json, where a shown word or sentence is imagined as said on each trial."
       },
       "processes": [
         {
@@ -1661,7 +1661,7 @@
       ],
       "summary": "With the eyes closed, the participant counts backwards from 5000 in steps of 7 in their head for five minutes. The participant may be stopped during the count and asked to say the number they have reached.",
       "game_type": {
-        "value": "solve_problem",
+        "value": "solve_puzzle",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1671,7 +1671,7 @@
             "quote": "For the subtraction task, participants were asked to count backwards from 5000 by 7s."
           }
         ],
-        "reasoning": "Each number has to be worked out by subtracting from the last one; the definition sends a count worked out in the head to this game and not to Imagine performing an action."
+        "reasoning": "Each number has to be worked out by subtracting from the last one; the definition sends a count worked out in the head to this game and not to Imagine performing action."
       },
       "rules": {
         "what_is_produced": {
@@ -1831,7 +1831,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2189,7 +2189,7 @@
         "EEG (63 or 64 Ag/AgCl active electrodes, extended 10-20 system, Brain Products; 500 Hz; two channels for electrooculograms; online reference FCz)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The rules of Solve a puzzle do not say that each result is the start of the next problem, or that the count goes on for five minutes; that is only in the procedure and the settings. The list of answers says that a number is given at a probe, but nowhere that the steps in between are silent.",
+      "game_model_limits": "The rules of Solve puzzle do not say that each result is the start of the next problem, or that the count goes on for five minutes; that is only in the procedure and the settings. The list of answers says that a number is given at a probe, but nowhere that the steps in between are silent.",
       "notes": "Not stated: how often and when the count was paused, whether the numbers given were checked or scored, whether the time of a probe was marked or cut out of the EEG, and whether speed or accuracy was asked for. The paper reports no behavioural result of the count."
     }
   ]

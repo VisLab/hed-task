@@ -82,7 +82,7 @@
       "dataset_tasks": [],
       "summary": "Two letter strings flash briefly at the centre of the screen, each followed by a scrambled-letter mask: first XOOX or OXXO, then, on most trials, a French number word framed by four small squares. The participant rates on a sliding scale how visible the number word was and then says whether the first string had OO or XX in the middle.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -102,7 +102,7 @@
             "quote": "In the dual-task condition only, once the participant had evaluated T2 visibility, they reported whether the central letters of T1 were ‘OO’ (T1 ¼ ‘XOOX’) or ‘XX’ (T1 ¼ ‘OXXO’)."
           }
         ],
-        "reasoning": "The question on the first target applies an instructed rule to what was just shown (are its central letters OO or XX) and its answer can be scored, so the game is Respond under a rule. The visibility rating of the second target, given on the same trial, is an extra answer of this game, not a second game, as in the model of Del Cul et al. (2007); the rating is in the list of answers as clarity_of_own_perception."
+        "reasoning": "The question on the first target applies an instructed rule to what was just shown (are its central letters OO or XX) and its answer can be scored, so the game is Respond based on rules. The visibility rating of the second target, given on the same trial, is an extra answer of this game, not a second game, as in the model of Del Cul et al. (2007); the rating is in the list of answers as clarity_of_own_perception."
       },
       "rules": {
         "competitor": {
@@ -409,7 +409,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1095,7 +1095,7 @@
       "dataset_tasks": [],
       "summary": "The same flashed and masked sequence as the dual task: XOOX or OXXO, then, on half the trials, a French number word framed by four small squares. The participant ignores the first string and only rates on a sliding scale how visible the number word was.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1110,7 +1110,7 @@
             "quote": "The task on T2, performed shortly after T2 was presented, was to rate its visibility on a continuous scale (see Methods)."
           }
         ],
-        "reasoning": "The only response is a rating, on a continuous scale, of how visible the second target was. The participant is told to rate the visibility of T2 as finely as possible, and the second target, shown briefly and masked, is the stimulus, so the game is Respond under a rule with rule_asks estimate (provisional rulings of 2026-12-17: a rating of how visible a target was, given as the only answer of a trial, is an estimate). The rating is of the participant's own perception as well as of the stimulus, so assess_own_state was the other candidate. The earlier choice, report_on_self, has been removed."
+        "reasoning": "The only response is a rating, on a continuous scale, of how visible the second target was. The participant is told to rate the visibility of T2 as finely as possible, and the second target, shown briefly and masked, is the stimulus, so the game is Respond based on rules with rule_asks estimate (provisional rulings of 2026-12-17: a rating of how visible a target was, given as the only answer of a trial, is an estimate). The rating is of the participant's own perception as well as of the stimulus, so assess_own_state was the other candidate. The earlier choice, report_on_self, has been removed."
       },
       "rules": {
         "competitor": {
@@ -1347,7 +1347,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1868,7 +1868,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_rapid_serial_visual_presentation",
         "hedvar_id": "",
-        "note": "The single-task control of the same new variant: the identical sequence with T1 shown but not reported, so only T2 visibility is rated. The catalog has no single-target control variant of RSVP. The game type is Respond under a rule, as in the catalog, with rule_asks estimate; the first target is not asked about and the visibility rating is the only response."
+        "note": "The single-task control of the same new variant: the identical sequence with T1 shown but not reported, so only T2 visibility is rated. The catalog has no single-target control variant of RSVP. The game type is Respond based on rules, as in the catalog, with rule_asks estimate; the first target is not asked about and the visibility rating is the only response."
       },
       "processes": [
         {

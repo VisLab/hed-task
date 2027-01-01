@@ -140,7 +140,7 @@
       ],
       "summary": "Pictures of angry and happy faces appear one at a time, each repeated 6 to 10 times before a new face takes over, with a fixation cross on each face. The participant watches the stream and presses the space bar as fast as possible whenever the fixation cross is red (10% of trials); the faces themselves call for no response.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -160,7 +160,7 @@
             "quote": "In 10% of trials, the fixation cross superimposed on the face was shown in red. Participants were instructed to press a button in these trials."
           }
         ],
-        "reasoning": "The only thing the participant is asked to do is press the space bar when the fixation cross on a face turns red, a detection rule applied to each item of the stream. The roving face stream that the study measures is not judged or answered; the paper says the detection task was there to check that participants stayed engaged. A cover task with presses to some items is Respond under a rule, not Experience passively."
+        "reasoning": "The only thing the participant is asked to do is press the space bar when the fixation cross on a face turns red, a detection rule applied to each item of the stream. The roving face stream that the study measures is not judged or answered; the paper says the detection task was there to check that participants stayed engaged. A cover task with presses to some items is Respond based on rules, not Experience passively."
       },
       "rules": {
         "competitor": {
@@ -403,7 +403,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

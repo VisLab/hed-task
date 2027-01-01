@@ -171,7 +171,7 @@
       "dataset_tasks": [],
       "summary": "Four items flash for 150 ms above, below, left and right of fixation: one letter, M or W, and three identical arrangements of vertical bars. The participant presses the left or right button to say which letter it was, as fast and accurately as possible, while keeping the eyes on the fixation cross.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -397,7 +397,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -953,7 +953,7 @@
       "dataset_tasks": [],
       "summary": "Four squares flash for 150 ms above, below, left and right of fixation: one blue or green square and three yellow ones. The participant presses the left or right button to say whether the odd square was blue or green, keeping the eyes on the fixation cross.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1179,7 +1179,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1718,7 +1718,7 @@
       "dataset_tasks": [],
       "summary": "Two items flash for 150 ms, one left and one right of fixation: either the letter M or W with a bar arrangement on the other side, or the same letter on both sides. The participant presses the left or right button to say which letter it was.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1959,7 +1959,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -2519,7 +2519,7 @@
       "dataset_tasks": [],
       "summary": "Two squares flash for 150 ms, one left and one right of fixation: either a blue or green square with a yellow square on the other side, or two squares of the same target color. The participant presses the left or right button to say which color it was.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -2760,7 +2760,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -3313,7 +3313,7 @@
       "dataset_tasks": [],
       "summary": "Two German words flash for 150 ms, one left and one right of fixation: a location word (LINKS or RECHTS) and a color word (WEISS or BRAUN). The participant presses the button on the side the location word names, left for LINKS and right for RECHTS, wherever it appears.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -3524,7 +3524,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -4067,7 +4067,7 @@
       "dataset_tasks": [],
       "summary": "Two German words flash for 150 ms, one left and one right of fixation: a location word (LINKS or RECHTS) and a color word (WEISS or BRAUN). The participant presses the button on the side where the location word appeared, whatever it says.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -4303,7 +4303,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

@@ -123,7 +123,7 @@
       ],
       "summary": "Wearing an sEMG wristband on each wrist, the participant touch-types the text shown to them - random dictionary words and sentences from Wikipedia, in lower case with basic punctuation - on a physical keyboard, correcting typos with backspace as they like.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -138,7 +138,7 @@
             "quote": "In contrast, we present non-invasive sEMG recordings of the natural, rapidly time-varying task of typing on a keyboard."
           }
         ],
-        "reasoning": "The text to type is given, so nothing is decided, judged or worked out; the key presses and the muscle activity that makes them are what is recorded, to train a decoder. That is Make a movement. Typing errors are not scored as part of the task."
+        "reasoning": "The text to type is given, so nothing is decided, judged or worked out; the key presses and the muscle activity that makes them are what is recorded, to train a decoder. That is Make movement. Typing errors are not scored as part of the task."
       },
       "rules": {
         "movement": {
@@ -225,7 +225,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

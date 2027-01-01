@@ -140,7 +140,7 @@
             "quote": "Sitting"
           }
         ],
-        "reasoning": "The participant sits with the eyes open for 4 minutes while EEG is recorded, with nothing presented and nothing to answer; that is the instructed resting state of Hold a state. The paper does not give the instruction, but a resting-state recording is one in which the participant is asked to sit and rest, and the recording was made in the laboratory, not on a ward, so it is not Be observed."
+        "reasoning": "The participant sits with the eyes open for 4 minutes while EEG is recorded, with nothing presented and nothing to answer; that is the instructed resting state of Hold state. The paper does not give the instruction, but a resting-state recording is one in which the participant is asked to sit and rest, and the recording was made in the laboratory, not on a ward, so it is not Be observed."
       },
       "rules": {
         "temporal_structure": {
@@ -182,7 +182,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -473,7 +473,7 @@
       ],
       "summary": "The participant walks on a treadmill for about 4 minutes at a comfortable speed, holding the handrails, while EEG is recorded.",
       "game_type": {
-        "value": "produce_movement",
+        "value": "make_movement",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -493,7 +493,7 @@
             "quote": "Walking on a treadmill at a comfortable speed while holding the handrails."
           }
         ],
-        "reasoning": "The participant walks, and the brain activity that goes with the walking is what is measured and compared with rest; nothing is presented, and no response, target or score is involved. That is Make a movement, whose boundary names the brain activity that goes with the movement as a measure. Keep control was weighed, since walking on a moving belt means keeping pace and balance, but nothing is arranged to push the walker off course, the handrails are held, and the study measures neither how well gait is kept nor a reaction to a disturbance; the gait measures of the study come from separate over-ground walks without EEG. Hold a state was weighed and rejected because the participant moves throughout."
+        "reasoning": "The participant walks, and the brain activity that goes with the walking is what is measured and compared with rest; nothing is presented, and no response, target or score is involved. That is Make movement, whose boundary names the brain activity that goes with the movement as a measure. Keep control was weighed, since walking on a moving belt means keeping pace and balance, but nothing is arranged to push the walker off course, the handrails are held, and the study measures neither how well gait is kept nor a reaction to a disturbance; the gait measures of the study come from separate over-ground walks without EEG. Hold state was weighed and rejected because the participant moves throughout."
       },
       "rules": {
         "movement": {
@@ -573,7 +573,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -865,7 +865,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "The catalog has no walking or locomotion task. Its Make a movement tasks (hedtsk_rhythmic_movement, hedtsk_visuomotor_adaptation, hedtsk_motor_sequence_learning) are hand movements, and walking appears only as an imagined movement in a variant of Motor Imagery (hedvar_motor_imagery__imagined_walking_with_exoskeleton). Proposed new task: steady walking (on a treadmill or over ground) while brain activity is recorded."
+        "note": "The catalog has no walking or locomotion task. Its Make movement tasks (hedtsk_rhythmic_movement, hedtsk_visuomotor_adaptation, hedtsk_motor_sequence_learning) are hand movements, and walking appears only as an imagined movement in a variant of Motor Imagery (hedvar_motor_imagery__imagined_walking_with_exoskeleton). Proposed new task: steady walking (on a treadmill or over ground) while brain activity is recorded."
       },
       "processes": [
         {

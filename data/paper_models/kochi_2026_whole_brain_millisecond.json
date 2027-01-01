@@ -146,7 +146,7 @@
       ],
       "summary": "The patient hears a short spoken question, such as 'What flies in the sky?', and answers aloud with a noun naming the thing described. Up to 100 questions are given.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -156,7 +156,7 @@
             "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
           }
         ],
-        "reasoning": "Each spoken question is a stimulus and the patient applies one instructed job to it, name what is described, with no material studied earlier and nothing to work out over several steps; that is Respond under a rule, as picture naming is in the catalog."
+        "reasoning": "Each spoken question is a stimulus and the patient applies one instructed job to it, name what is described, with no material studied earlier and nothing to work out over several steps; that is Respond based on rules, as picture naming is in the catalog."
       },
       "rules": {
         "competitor": {
@@ -356,7 +356,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -790,7 +790,7 @@
       ],
       "summary": "The patient sees a grayscale picture of a thing, such as a dog, on a screen and names it aloud. Up to 60 pictures are shown.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -800,7 +800,7 @@
             "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
           }
         ],
-        "reasoning": "Each picture is a stimulus and the patient applies one instructed job to it, say its name, with nothing studied earlier; that is Respond under a rule, the game type of picture naming in the catalog."
+        "reasoning": "Each picture is a stimulus and the patient applies one instructed job to it, say its name, with nothing studied earlier; that is Respond based on rules, the game type of picture naming in the catalog."
       },
       "rules": {
         "competitor": {
@@ -1000,7 +1000,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

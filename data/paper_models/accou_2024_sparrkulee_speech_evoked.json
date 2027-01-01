@@ -206,7 +206,7 @@
       ],
       "summary": "The participant sits in a soundproof booth with insert earphones, eyes open, and listens to about 15 minutes of natural Dutch speech: a children's or adult audiobook, sometimes with steady speech-shaped noise added, or a popular-science podcast, sometimes with a video of the speaker. After each recording one question about its content is asked; 6 to 10 such recordings make up the session.",
       "game_type": {
-        "value": "study_then_test",
+        "value": "study_then_be_tested",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -231,7 +231,7 @@
             "quote": "Listen carefully to the presented fragment and then answer the question that follows."
           }
         ],
-        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering a question about its content is study_then_test when the participant knows the questions are coming. Here one question about the content follows every recording, and the events sidecar of the dataset tells the participant to listen and then answer the question that follows; the paper itself does not say what the participant was told, and the sidecar was written for the NEMAR re-host. The recording is the material, the question after it tests what was kept. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper says the questions only motivated the participant to pay attention and that the answers are not analysed, so the result may look forced."
+        "reasoning": "Provisional ruling of 2026-12-18: listening to material and then answering a question about its content is study_then_be_tested when the participant knows the questions are coming. Here one question about the content follows every recording, and the events sidecar of the dataset tells the participant to listen and then answer the question that follows; the paper itself does not say what the participant was told, and the sidecar was written for the NEMAR re-host. The recording is the material, the question after it tests what was kept. Before this ruling the entry was coded experience_passively, with the question as a report afterwards. The paper says the questions only motivated the participant to pay attention and that the answers are not analysed, so the result may look forced."
       },
       "rules": {
         "cycles": {
@@ -448,7 +448,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1072,7 +1072,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_language_comprehension",
         "hedvar_id": "hedvar_language_comprehension__cross_modal_self_paced_listening",
-        "note": "A story or podcast is heard, nothing is asked while it runs and a question about its content follows, which is the procedure of the catalog task since its review of 2026-12-21. None of its variants is listening to continuous speech: the one compared with is the only heard form, but there each key press plays the next segment of a sentence. The missing form is continuous story listening with questions after each part, as in habersetzer_2025_meg_scans_comprehensive. Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_test (provisional); the relation brought in line with the catalog task on 2026-12-24."
+        "note": "A story or podcast is heard, nothing is asked while it runs and a question about its content follows, which is the procedure of the catalog task since its review of 2026-12-21. None of its variants is listening to continuous speech: the one compared with is the only heard form, but there each key press plays the next segment of a sentence. The missing form is continuous story listening with questions after each part, as in habersetzer_2025_meg_scans_comprehensive. Recoded 2026-12-18 from experience_passively, with the question as a report afterwards, to study_then_be_tested (provisional); the relation brought in line with the catalog task on 2026-12-24."
       },
       "processes": [
         {
@@ -1161,7 +1161,7 @@
             "quote": "Sit quietly and relax. No action is required."
           }
         ],
-        "reasoning": "Nothing is presented and nothing is asked: the participant sits through silence. The paper says, for the EEG measurement in general, that the participants were told to sit still and keep their eyes open, which is taken to cover the rest recordings, and the events sidecar gives the instruction to sit quietly and relax, so this is instructed rest - Hold a state - and not Be observed. The paper itself only names the recordings; the sidecar text was written for the NEMAR re-host."
+        "reasoning": "Nothing is presented and nothing is asked: the participant sits through silence. The paper says, for the EEG measurement in general, that the participants were told to sit still and keep their eyes open, which is taken to cover the rest recordings, and the events sidecar gives the instruction to sit quietly and relax, so this is instructed rest - Hold state - and not Be observed. The paper itself only names the recordings; the sidecar text was written for the NEMAR re-host."
       },
       "rules": {
         "temporal_structure": {
@@ -1209,7 +1209,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1465,7 +1465,7 @@
       ],
       "summary": "The participant hears short Dutch sentences of five words (name, verb, number, color, object) in noise through insert earphones and after each one picks the words heard from a grid of ten choices per word, plus a blank. The noise level adapts so as to find the signal-to-noise ratio at which half the speech is understood.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "stated",
         "fit": "exact",
         "evidence": [
@@ -1711,7 +1711,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

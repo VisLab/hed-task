@@ -39,7 +39,7 @@
             "history": [
               {
                 "date": "2026-12-21",
-                "was": "imagine_action",
+                "was": "imagine_performing_action",
                 "why": "after step 13 of the conversion, from the paper: aguilargonzales_2026_eeg_alpha_rhythm.md:93, the participant keeps attention on the sound of one object while scripted feedback punishes lack of attention; the provisional answer of 2026-12-21: experience_passively, the focus rating an extra answer."
               }
             ]
@@ -58,7 +58,7 @@
             "history": [
               {
                 "date": "2026-12-21",
-                "was": "imagine_action",
+                "was": "imagine_performing_action",
                 "why": "after step 13 of the conversion, from the paper: aguilargonzales_2026_eeg_alpha_rhythm.md:93, the participant keeps attention on the sound of one object while scripted feedback rewards attention; the provisional answer of 2026-12-21: experience_passively, the focus rating an extra answer."
               }
             ]
@@ -216,7 +216,7 @@
             "quote": "No feedback was provided in the control condition regarding the level of attentional control, although participants were still asked to actively attempt to control their attention."
           }
         ],
-        "reasoning": "The participant takes in running sounds and keeps attention on one of them. Nothing about the sounds is judged, chosen or answered while they run, and the main measure is the EEG. This is Experience passively with attention to one source, with or without the scripted feedback (provisional, 2026-12-21). The rating of focus is asked only after a block, about the block as a whole, with nothing asked item by item, so it is an extra answer that does not change the game (provisional, 2026-12-24). Other types considered: Monitor yourself, whose boundary leaves out attention to something the experimenter presents; Regulate your own state, because the participant tries to raise their own focus and is told that the object shows it; and Respond under a rule, for which there is no judgment of an item."
+        "reasoning": "The participant takes in running sounds and keeps attention on one of them. Nothing about the sounds is judged, chosen or answered while they run, and the main measure is the EEG. This is Experience passively with attention to one source, with or without the scripted feedback (provisional, 2026-12-21). The rating of focus is asked only after a block, about the block as a whole, with nothing asked item by item, so it is an extra answer that does not change the game (provisional, 2026-12-24). Other types considered: Monitor own state, whose boundary leaves out attention to something the experimenter presents; Regulate own state, because the participant tries to raise their own focus and is told that the object shows it; and Respond based on rules, for which there is no judgment of an item."
       },
       "rules": {
         "instruction": {
@@ -357,7 +357,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1092,7 +1092,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",

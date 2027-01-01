@@ -116,7 +116,7 @@
       ],
       "summary": "The participant looks at a fixation cross for 5 s, then watches a film clip of about a minute, with sound, chosen to bring on one emotion. After the clip they rate how much they felt each of eight emotions, and valence, arousal, liking and familiarity, on a 0 to 7 scale, then rest for at least 30 s.",
       "game_type": {
-        "value": "respond_to_rule",
+        "value": "respond_based_on_rules",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -136,7 +136,7 @@
             "quote": "The meaning of the 12 items was explained to the subjects before the experiment."
           }
         ],
-        "reasoning": "A film clip is shown on each trial and, after the clip, the participant rates how much of each of eight emotions the clip made them feel, and valence, arousal, liking and familiarity. The clip is a stimulus the experimenter presents and the instructed ratings are applied to what the clip caused, so the game is Respond under a rule, and the ratings are of a magnitude, so the rule asks the participant to estimate. Provisional ruling of 2026-12-18: a rating of the emotion that a presented item caused in the participant, given for each item, is an estimate, like a rating of how painful a delivered pulse was; Assess your own state is for a state not tied to one presented item. Until 2026-12-18 the entry was coded Experience passively with a rating afterwards; that no longer holds, because the rating items were explained before the experiment and a rating follows every clip, so the participant knows the judgment is coming and makes it throughout. The measures are the EEG and the ratings."
+        "reasoning": "A film clip is shown on each trial and, after the clip, the participant rates how much of each of eight emotions the clip made them feel, and valence, arousal, liking and familiarity. The clip is a stimulus the experimenter presents and the instructed ratings are applied to what the clip caused, so the game is Respond based on rules, and the ratings are of a magnitude, so the rule asks the participant to estimate. Provisional ruling of 2026-12-18: a rating of the emotion that a presented item caused in the participant, given for each item, is an estimate, like a rating of how painful a delivered pulse was; Assess own state is for a state not tied to one presented item. Until 2026-12-18 the entry was coded Experience passively with a rating afterwards; that no longer holds, because the rating items were explained before the experiment and a rating follows every clip, so the participant knows the judgment is coming and makes it throughout. The measures are the EEG and the ratings."
       },
       "rules": {
         "competitor": {
@@ -401,7 +401,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -834,7 +834,7 @@
         "relation": "new_variant",
         "hedtsk_id": "hedtsk_affective_stimulus_rating",
         "hedvar_id": "hedvar_affective_stimulus_rating__film_clips",
-        "note": "Matched 2026-12-21 (provisional) to the Film Clip Rating form of the Affective Stimulus Rating Task, made that day for rated emotional material: the game is respond_to_rule with rule_asks estimate, a rating of the emotion each clip caused. From 2026-12-18 to 2026-12-21 the relation was new_task to hedtsk_affective_picture_viewing; before 2026-12-18 it was base_form of that task. The relation is new_variant since 2026-12-22 (provisional): the participant also rates liking and familiarity of the clip, which the Film Clip Rating form does not ask."
+        "note": "Matched 2026-12-21 (provisional) to the Film Clip Rating form of the Affective Stimulus Rating Task, made that day for rated emotional material: the game is respond_based_on_rules with rule_asks estimate, a rating of the emotion each clip caused. From 2026-12-18 to 2026-12-21 the relation was new_task to hedtsk_affective_picture_viewing; before 2026-12-18 it was base_form of that task. The relation is new_variant since 2026-12-22 (provisional): the participant also rates liking and familiarity of the clip, which the Film Clip Rating form does not ask."
       },
       "processes": [
         {
@@ -918,7 +918,7 @@
       ],
       "summary": "Between blocks of film clips the participant solves 20 arithmetic problems, one after another; a problem not finished within 4 s is skipped and the next one appears.",
       "game_type": {
-        "value": "solve_problem",
+        "value": "solve_puzzle",
         "basis": "inferred",
         "fit": "exact",
         "evidence": [
@@ -1071,7 +1071,7 @@
           "evidence": [],
           "reasoning": ""
         },
-        "what": {
+        "outcome_type": {
           "value": [],
           "basis": "",
           "fit": "",
@@ -1388,7 +1388,7 @@
         "EEG (32 channels, wireless NeuSen.W32, sampled at 250 or 1000 Hz)"
       ],
       "not_in_vocabulary": [],
-      "game_model_limits": "The rules of Solve a puzzle say that the result of an operation is worked out, but not that 20 problems come one after another between blocks of film clips, or that a problem not finished within 4 s is skipped; that is only in the procedure and the settings.",
+      "game_model_limits": "The rules of Solve puzzle say that the result of an operation is worked out, but not that 20 problems come one after another between blocks of film clips, or that a problem not finished within 4 s is skipped; that is only in the procedure and the settings.",
       "notes": "Not stated in the paper: the kind of problems (operation, size of numbers), how they were shown, how the answer was given, whether there was feedback, and whether 'completed' means answered correctly or answered at all. Whether a set of 20 problems came between every pair of blocks (six sets) is inferred from 'between two blocks'. The paper describes the data but reports no results for this task. Dataset files that differ from the paper: (1) README.md line 11 says each clip lasted 'typically 30-60 seconds'; the paper gives 34 to 129 s with a mean of about 66 s (and README.md lines 15-23 list per-category durations up to 129 s). (2) README.md lines 51, 61 and 73 and dataset_description.json line 7 give the authors as Yisi Liu, Olga Sourina and Minh Khoa Nguyen and the citation as Scientific Data 10(1), 809; the paper (same DOI) is by Chen, Wang, Huang, Hu, Shen and Zhang, Scientific Data 10:740. (3) README.md line 78 and .nemar/metadata.json line 6 say the EEG system was Biosemi; the paper says a wireless NeuSen.W32 system by Neuracle. (4) README.md line 77 (and participants.tsv) give a mean age of 22.94; the paper and README.md line 11 say 23.2. (5) README.md line 28 calls trigger 100 'Task/block start' and line 32 lists 201/202 block boundary markers; the paper's Table 2 has 100 as the start of the experiment and no 201 or 202. Timing: response deadline 4 s."
     }
   ]
