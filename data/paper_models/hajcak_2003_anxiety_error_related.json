@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Hajcak, G., McDonald, N., & Simons, R. F. (2003). Anxiety and error-related brain activity. Biological Psychology, 64(1-2), 77-90.",
     "doi": "10.1016/S0301-0511(03)00103-0",
@@ -209,19 +209,6 @@
           ],
           "reasoning": "The color-to-button mapping is reversed for half of the subjects, which is counterbalancing between subjects, not a change during play. The paper does not describe any change of mapping within a subject's session."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 2.3 Procedure",
-              "quote": "Word stimuli were presented for 200 ms at random intervals between 2000 and 2400 ms."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -236,9 +223,9 @@
           "reasoning": "Every word calls for a color response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -265,7 +252,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -558,6 +545,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The color words red, green and blue in red or green font on a black background, about 3 degrees wide, with a fixation cross below.",
       "combined_with": [
         {

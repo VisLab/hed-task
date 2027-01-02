@@ -52,14 +52,14 @@ from paper_models import (
     bare_answers,
     catalog_differences,
     check_file,
-    extra_answers,
-    game_answer_differences,
-    game_answer_lines,
+    extra_responses,
+    game_response_differences,
+    game_response_lines,
     gap_words,
     given_answers,
     same_line,
     unmatched_answers,
-    unmatched_game_answers,
+    unmatched_game_responses,
 )
 
 _VOCAB = "../tasks/"  # from papers/ to the directory of tasks/vocabulary.md
@@ -71,7 +71,7 @@ _RELATIONS = {
     "unclear": "Unclear",
     "": "Not stated",
 }
-_PART_ORDER = ["game_type", "rule", "answer", "motivator", "phases", "facet", "setting"]
+_PART_ORDER = ["game_type", "rule", "response", "motivator", "phases", "facet", "setting"]
 
 
 def load_models(data_dir: Path) -> list[dict]:
@@ -405,7 +405,7 @@ def _task_section(
         against = "that variant" if match["hedvar_id"] else "the base form"
         if diffs:
             parts.append(
-                f"The model differs from {against} on {count_phrase(len(diffs), 'answer')}; they are marked in the table below.\n\n"
+                f"The model differs from {against} on {count_phrase(len(diffs), 'response')}; they are marked in the table below.\n\n"
             )
         else:
             parts.append(f"The model does not differ from {against} on any answer.\n\n")
@@ -530,27 +530,27 @@ def _add_answers(entry: dict, form: dict | None, games: dict, add) -> None:
     given = given_answers(entry)
     blank = {"basis": "", "fit": "", "evidence": [], "reasoning": ""}
     if not given:
-        add("Answers", "no answer is asked", "", blank, False)
-    questions = {p["part"]: p["question"] for p in games["answers"]["parts"]}
+        add("Responses", "no response is asked", "", blank, False)
+    questions = {p["part"]: p["question"] for p in games["responses"]["parts"]}
     bare = bare_answers(entry)
-    listed = form["answers"] if form is not None else None
-    catalog = game_answer_lines(listed)
-    differing = game_answer_differences(bare, listed)
-    game_only, catalog_only = unmatched_game_answers(bare, listed)
-    ours_only, theirs_only = unmatched_answers(extra_answers(bare), extra_answers(listed))
+    listed = form["responses"] if form is not None else None
+    catalog = game_response_lines(listed)
+    differing = game_response_differences(bare, listed)
+    game_only, catalog_only = unmatched_game_responses(bare, listed)
+    ours_only, theirs_only = unmatched_answers(extra_responses(bare), extra_responses(listed))
     for n, (asked, values) in enumerate(zip(given, bare, strict=True), 1):
         label = answer_label(asked)
         beside = None  # the catalog's line for this answer, when it is one of the game's own
         if label == GAME_ANSWER:
-            line = game_answer_lines([values])[0]
+            line = game_response_lines([values])[0]
             alone = line in game_only
             beside = catalog[0] if differing else next((other for other in catalog if same_line(line, other)), None)
         else:
-            extra = extra_answers([values])[0]
+            extra = extra_responses([values])[0]
             alone = extra in ours_only
             if alone:
                 ours_only.remove(extra)
-        name = f"Answer {n}, {_links(label, lambda v: vocab_anchor('answer', 'label', v))}"
+        name = f"Response {n}, {_links(label, lambda v: vocab_anchor('response', 'label', v))}"
         for i, part in enumerate(ANSWER_PARTS[1:]):
             key = label if part == "form" else part
             if part == "options" and not any(asked[key][k] for k in ("value", "basis", "fit", "reasoning")):
@@ -558,7 +558,7 @@ def _add_answers(entry: dict, form: dict | None, games: dict, add) -> None:
             if part == "options":
                 ours = values[key] or "no number given"
             else:
-                ours = _links(values[key], lambda v, p=part: vocab_anchor("answer", p, v))
+                ours = _links(values[key], lambda v, p=part: vocab_anchor("response", p, v))
             if listed is None:
                 theirs = "not stated (not compared)"
             elif beside:
@@ -572,10 +572,10 @@ def _add_answers(entry: dict, form: dict | None, games: dict, add) -> None:
         if asked["note"].strip():
             add(f"{name}: note", _text(asked["note"].strip()), "-", blank, False)
     for label, when in theirs_only:
-        add(f"Answer: {vocab_label(label)}, {vocab_label(when)}", "not asked", "asked", blank, True)
+        add(f"Response: {vocab_label(label)}, {vocab_label(when)}", "not asked", "asked", blank, True)
     for line in catalog_only:
         parts = ", ".join(vocab_label(value) for value in line if value)
-        add(f"Answer: {vocab_label(GAME_ANSWER)}, {parts}", "not asked", "asked", blank, True)
+        add(f"Response: {vocab_label(GAME_ANSWER)}, {parts}", "not asked", "asked", blank, True)
 
 
 def _game_table(entry: dict, form: dict | None, games: dict, sources: dict[str, dict]) -> str:
@@ -633,6 +633,17 @@ def _game_table(entry: dict, form: dict | None, games: dict, sources: dict[str, 
             _plain(theirs),
             answer,
             form is not None and set(theirs) != set(_as_list(answer["value"])),
+        )
+
+    batch = entry["material_batch"]
+    theirs = form["material_batch"] if form is not None else ""
+    if batch["value"] or theirs:
+        add(
+            "Material batch",
+            f"`{batch['value']}`" if batch["value"] else "",
+            theirs,
+            batch,
+            bool(theirs) and theirs != batch["value"],
         )
 
     theirs = list(form["phases"]) if form is not None else []
@@ -760,7 +771,7 @@ def _gaps_page(models: list[dict]) -> str:
     headings = {
         "game_type": "Game types",
         "rule": "Game rules",
-        "answer": "Answers",
+        "response": "Responses",
         "motivator": "Game motivators",
         "phases": "Game phases",
         "facet": "Game facets",

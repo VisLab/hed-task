@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Clayson, P. E., Mcdonald, J. B., Park, B., Holbrook, A., Baldwin, S. A., Riesel, A., & Larson, M. J. (2025). Registered replication report of the construct validity of the error-related negativity (ERN): A multi-site study of task-specific ERN correlations with internalizing and externalizing symptoms. Psychophysiology, 62(1), e14496. (First published online 2023.)",
     "doi": "10.1111/psyp.14496",
@@ -260,19 +260,6 @@
           ],
           "reasoning": "One instruction is described for the whole task; no change of mapping between or within blocks is mentioned."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 8.3 Experimental tasks",
-              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
-            }
-          ],
-          "reasoning": "Each trial is one stimulus shown for 200 ms followed by an inter-trial interval."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -292,9 +279,9 @@
           "reasoning": "Every trial calls for the main response; there are no rare targets."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -321,7 +308,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -670,6 +657,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A horizontal row of five white arrowheads on a black background, the flankers pointing the same way as the central arrowhead or the opposite way; the whole array is 2 degrees of visual angle high and 10 degrees wide at 65 cm (the size of the central arrowhead alone is not given).",
       "combined_with": [
         {
@@ -1129,19 +1123,6 @@
           ],
           "reasoning": "One instruction is described for the whole task; no change of mapping between or within blocks is mentioned."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 8.3 Experimental tasks",
-              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
-            }
-          ],
-          "reasoning": "Each trial is one stimulus shown for 200 ms followed by an inter-trial interval."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1161,9 +1142,9 @@
           "reasoning": "Every trial calls for the main response; there are no rare targets."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1190,7 +1171,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1553,6 +1534,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The words 'red', 'green' and 'blue' printed in red or green on a black background.",
       "combined_with": [
         {
@@ -2031,19 +2019,6 @@
           ],
           "reasoning": "One instruction is described for the whole task; no change of mapping between or within blocks is mentioned."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, 8.3 Experimental tasks",
-              "quote": "Stimuli were presented for 200 ms, on a black background, followed by a jittered inter-t­ rial interval lasting between 600 and 1000 ms."
-            }
-          ],
-          "reasoning": "Each trial is one stimulus shown for 200 ms followed by an inter-trial interval."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -2058,9 +2033,9 @@
           "reasoning": "Go triangles, which call for the main response, are 80% of trials; by the vocabulary's note Go/No-Go is frequent with withhold_on_some."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -2087,7 +2062,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2465,6 +2440,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A green triangle on a black background, upright (go) or tilted by 10 degrees (no-go).",
       "combined_with": [
         {

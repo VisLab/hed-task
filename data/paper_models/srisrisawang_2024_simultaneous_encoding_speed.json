@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Srisrisawang, N., & Müller-Putz, G. R. (2024). Simultaneous encoding of speed, distance, and direction in discrete reaching: an EEG study. Journal of Neural Engineering, 21(6), 066042.",
     "doi": "10.1088/1741-2552/ada0ea",
@@ -214,27 +214,9 @@
             }
           ],
           "reasoning": "The moving cue shows the movement, its direction, extent and speed, and the participant then copies it."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.1.4, Experimental design",
-              "quote": "A trial (see figure 1(c)) began with the appearance of a 5 × 5 grid of dots and a white cue at the center of the screen."
-            },
-            {
-              "source": "paper",
-              "where": "Methods 2.1.4, Experimental design",
-              "quote": "Consequently, the screen turned blank for 2 s, indicating a trial break period (figure 1(c))."
-            }
-          ],
-          "reasoning": "Each reach out and back is one trial, from the appearance of the grid to the blank screen."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -590,6 +572,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A 5 x 5 grid of dots on a monitor with a white cue that moves from the center to a near or far dot (and back) and turns green or red as feedback; the right hand, holding a computer mouse with a marker on the index finger, moves inside a covered box where a camera tracks it; a stripe of fabric tape on the desk in front of the box is the resting place for the base of the hand and the tracking boundary.",
       "combined_with": [
         {

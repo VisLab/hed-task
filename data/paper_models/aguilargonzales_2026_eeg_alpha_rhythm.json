@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Aguilar Gonzales, C. B., Rosales, M. G., Mista, C. A., Arévalo, D., Tabernig, C. B., & Biurrun Manresa, J. A. (2026). EEG alpha rhythm modulation using sham neurofeedback during attentional control in a virtual reality environment. Cortex, 200, 14-35.",
     "doi": "10.1016/j.cortex.2026.03.020",
@@ -241,22 +241,9 @@
             }
           ],
           "reasoning": "Several objects sound at once and the participant is told to attend to one of them and to ignore the rest. The gaze rests on the same object. The instruction is the same in the control condition as in the two feedback conditions."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.3. Experimental procedure",
-              "quote": "Each condition consisted of four blocks of 2 min each."
-            }
-          ],
-          "reasoning": "Attention to the sound is kept up through each 2-min block, and nothing inside it marks a trial."
         }
       },
-      "answers": [
+      "responses": [
         {
           "own_state": {
             "value": "continuous",
@@ -284,7 +271,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -493,6 +480,7 @@
         },
         "trial_structure": {
           "value": [
+            "no_trial_boundaries",
             "blocked_trials"
           ],
           "basis": "inferred",
@@ -509,7 +497,7 @@
               "quote": "The order of conditions was randomized across participants"
             }
           ],
-          "reasoning": "A block is 2 minutes of unbroken attention with no trials. Each condition is run in its own four blocks."
+          "reasoning": "Attention to the sound is kept up through each 2-min block, and nothing inside it marks a trial. A block is 2 minutes of unbroken attention with no trials. Each condition is run in its own four blocks."
         },
         "feedback": {
           "value": [
@@ -679,6 +667,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A rendered living room with a ticking wall clock, a television showing a sea shore, a crackling fireplace and a church bell seen through the window, one in the direction of each wall, each with its own sound and a lavender light; a spoken instruction before each block names one of them.",
       "combined_with": [
         {
@@ -1052,22 +1047,8 @@
         ],
         "reasoning": "The paper calls the recording resting state and describes no stimulus, no instruction about attention and no answer; keeping the eyes open or closed at rest is the whole job."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.3. Experimental procedure",
-              "quote": "Before each experimental condition, participants underwent resting-state EEG measurements with opened and closed eyes (1.5 min each, with the VR headset mounted)."
-            }
-          ],
-          "reasoning": "Each eye state is one unbroken stretch of rest, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1242,6 +1223,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None described; the headset is on.",
       "combined_with": [
         {

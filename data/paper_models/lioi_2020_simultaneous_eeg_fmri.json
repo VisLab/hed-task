@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Lioi, G., Cury, C., Perronnet, L., Mano, M., Bannier, E., Lécuyer, A., & Barillot, C. (2020). Simultaneous EEG-fMRI during a neurofeedback task, a brain imaging dataset for multimodal data integration. Scientific Data, 7, 173.",
     "doi": "10.1038/s41597-020-0498-3",
@@ -256,22 +256,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "It is always the right hand and the same clench."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental Paradigm, XP1",
-              "quote": "Beforehand a motor localizer (motorloc) was performed where the subject was instructed to clench his right-hand every second during task, for a total duration of 5 min and 20 s (8 blocks, starting with rest)."
-            }
-          ],
-          "reasoning": "Each 20-s block of clenching, with the 20 s of rest that goes with it, is one trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -521,6 +508,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The words move right on the screen during movement blocks and a fixation cross during rest blocks, seen through a mirror while lying in the MR scanner.",
       "combined_with": [
         {
@@ -750,22 +744,9 @@
             }
           ],
           "reasoning": "A kinaesthetic imagery of a right-hand movement; the participant chooses the movement but must avoid movements of both hands."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental Paradigm, XP1",
-              "quote": "The experiment included six runs of a block-design alternating rest (20 s) and task (20 s)."
-            }
-          ],
-          "reasoning": "Each 20-s block of imagery with feedback, with the 20 s of rest that goes with it, is one trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1102,6 +1083,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The words imagine right, a white ball and a square target on a screen seen through a mirror in the MR scanner; a fixation cross in rest blocks. The ball moves vertically with the EEG alpha-band (8-12 Hz) laterality between C1 and C2, horizontally with the BOLD laterality between left and right motor-cortex regions, or both.",
       "combined_with": [
         {
@@ -1467,22 +1455,9 @@
             }
           ],
           "reasoning": "Kinaesthetic imagery of a hand movement. The paper says left hand here but right-hand imagery elsewhere (left motor cortex target, C3); see notes. Either way the imagined action is a movement."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "dataset_readme_xp2",
-              "where": "EXPERIMENTAL PARADIGM",
-              "quote": "The experimental protocol consisted of 5 EEG-fMRI runs with a 20s block design alternating rest and task."
-            }
-          ],
-          "reasoning": "Each 20-s block of imagery with feedback, with the 20 s of rest that goes with it, is one trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1837,6 +1812,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Instructions and a ball on a screen seen through a mirror in the MR scanner: for the 1d group a ball on a vertical gauge whose darkest top part is the target; for the 2d group a ball in a plane whose two axes are the EEG and the fMRI score. The EEG score is 8-30 Hz desynchronization relative to rest after a spatial filter set in MIpre; the fMRI score is the BOLD change in a motor region of interest relative to a background slice.",
       "combined_with": [
         {

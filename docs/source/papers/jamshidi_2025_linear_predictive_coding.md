@@ -10,7 +10,7 @@ Jamshidi, S., Espinoza, A. I., Heinzman, J. T., May, P., Uc, E. Y., Narayanan, N
 
 **Datasets:** NEMAR [on007020](https://nemar.org/dataexplorer/detail?dataset_id=on007020); OpenNeuro [ds007020](https://openneuro.org/datasets/ds007020)
 
-**Model file:** `data/paper_models/jamshidi_2025_linear_predictive_coding.json` (template version 0.9)
+**Model file:** `data/paper_models/jamshidi_2025_linear_predictive_coding.json` (template version 0.10)
 
 **Sources:**
 
@@ -53,8 +53,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold state</a> | Hold state | inferred | 2.3. EEG data collection and preprocessing: "Resting-state EEG signals were recorded using a 64-channel actiCAP system, (Brain Products GmbH, Gilching, Germany), sampled at 500 Hz."<br>README.md, EEG Acquisition Details (line 13): "Recording type: Resting-state EEG (eyes open)" (source: dataset readme)<br>README.md, EEG Acquisition Details (line 18): "Recording condition: “task-rest” (no task)" (source: dataset readme)<br>The paper and the dataset call the recording resting state, and the README says eyes open with no task; nothing is presented and nothing is answered, so keeping the resting state is the whole job, which is Hold state. The patients were outpatients recorded for a research protocol, so this is instructed rest and not Be observed. No fixation mark is mentioned, so it is not Fixate. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | inferred | Abstract, Methods: "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."<br>The rest runs without a break, and nothing in it marks a trial. |
-| Answers | no answer is asked |  | - |  |
+| Responses | no response is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Nothing is won or lost during a rest recording; neither the paper nor the README mentions a reward. |
 | Phases | none | none | inferred | Abstract, Methods: "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."<br>Each patient gives one unbroken rest recording with no parts within it. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a>, <a href="../tasks/vocabulary.html#facet-population-patients">patients</a> | not a catalog facet | stated | 2.1. Participants: "We recruited 94 PD patients from the University of Iowa Movement Disorders Clinic between 2017 and 2021."<br>3.1. Patient characteristics: "On average, the deceased group was older (median [range]: 72 [64–82] vs. 68 [57–82] years, p = 0.004)"<br>Table 1: "Clinical and demographic comparisons between Living (n = 72) and Deceased (n = 22) PD patients in this study."<br>All participants have Parkinson's disease, so patients applies. Ages range from 57 to 82 (medians 68 and 72), so adults and older adults were tested. |

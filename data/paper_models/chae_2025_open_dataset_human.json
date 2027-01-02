@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Chae, V. J., Grootswagers, T., Bode, S., & Feuerriegel, D. (2026). An open dataset of human electroencephalographic and behavioural responses to food images. Scientific Data, 13, 1562.",
     "doi": "10.1038/s41597-026-07920-x",
@@ -302,19 +302,6 @@
           ],
           "reasoning": "The attribute to judge changes from trial to trial in a random order, and the question prompt says which attribute applies on the trial. The prompt comes after the image, but it is the cue that says which judgment to make."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Food categorisation task with EEG recording",
-              "quote": "Each trial started with the presentation of a fixation cross for 1 s"
-            }
-          ],
-          "reasoning": "Each trial has its own fixation cross, image, prompt and response."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -329,9 +316,9 @@
           "reasoning": "Every food image is answered, so every stimulus is a target stimulus."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -368,7 +355,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -687,6 +674,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "120 colour photographs of single foods on a white background (91 from Food-pics, 29 from online searches, chosen to include less palatable or familiar but edible foods), shown at 6.6 x 3.5 degrees of visual angle, followed by a one- or three-word question and a yes/no key mapping.",
       "combined_with": [
         {
@@ -1041,19 +1035,6 @@
           ],
           "reasoning": "The paper does not say whether the three questions alternate on each image or come in separate runs. Nothing says the rule switches during play, so fixed was taken."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Healthiness, tastiness, and willingness to eat ratings",
-              "quote": "We randomised image presentation order for each participant, while ensuring that the same food image was not presented across two consecutive trials."
-            }
-          ],
-          "reasoning": "The ratings are given trial by trial."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1068,9 +1049,9 @@
           "reasoning": "Every image is rated, so every stimulus is a target stimulus."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "continuous",
             "basis": "stated",
             "fit": "exact",
@@ -1096,7 +1077,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1134,7 +1115,7 @@
           "note": "How healthy the food is."
         },
         {
-          "game_answer": {
+          "game_response": {
             "value": "continuous",
             "basis": "stated",
             "fit": "exact",
@@ -1160,7 +1141,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1198,7 +1179,7 @@
           "note": "How tasty the food is."
         },
         {
-          "game_answer": {
+          "game_response": {
             "value": "continuous",
             "basis": "stated",
             "fit": "exact",
@@ -1224,7 +1205,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1468,6 +1449,13 @@
           "reasoning": "Each image is rated on three attributes, and the rule against an image on two consecutive trials implies one question per trial."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The 120 food photographs of the categorisation task, each with the question How healthy is this food?, How tasty is this food? or How much would you like to eat this food?, and a continuous scale from Not at all to Very much.",
       "combined_with": [
         {
@@ -1692,19 +1680,6 @@
           ],
           "reasoning": "Both the attribute (healthiness or tastiness) and which end of it is go change between blocks, announced by an instruction before each block. The paper numbers the blocks but also says block order was randomised."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Food go/no-go task",
-              "quote": "A fixation cross was presented for 1 s between trials."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -1719,9 +1694,9 @@
           "reasoning": ""
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1748,7 +1723,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2027,6 +2002,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "60 of the 120 food photographs, chosen for each participant from their own Session 1 ratings: their 15 most and 15 least healthy foods and, from the rest, their 15 most and 15 least tasty foods.",
       "combined_with": [
         {
@@ -2344,19 +2326,6 @@
           ],
           "reasoning": "The same choice is asked on every trial."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paired food choice task",
-              "quote": "A fixation cross was presented for 1 s between each trial."
-            }
-          ],
-          "reasoning": "Each pair is a trial, with a fixation cross of 1 s between trials."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -2371,9 +2340,9 @@
           "reasoning": "Every pair is answered, so every stimulus is a target stimulus."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -2410,7 +2379,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2650,6 +2619,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "25 food photographs per participant, taken from those they rated over 50 for willingness to eat in Session 1 (topped up with the next highest rated if fewer than 25), shown in all 300 pairs.",
       "combined_with": [
         {

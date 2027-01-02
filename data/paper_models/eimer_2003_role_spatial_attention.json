@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Eimer, M., Holmes, A., & McGlone, F. P. (2003). The role of spatial attention in the processing of facial expression: An ERP study of rapid brain responses to six basic emotions. Cognitive, Affective, & Behavioral Neuroscience, 3(2), 97-110.",
     "doi": "10.3758/CABN.3.2.97",
@@ -166,19 +166,6 @@
           ],
           "reasoning": "The rule is the same for all 12 blocks of this half; the other rule belongs to the other half and is modeled as the other task."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Procedure",
-              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
-            }
-          ],
-          "reasoning": "One display per trial, shown for 300 ms."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -187,9 +174,9 @@
           "reasoning": "Every display calls for one of two responses; neither is a rare target."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -216,7 +203,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -562,6 +549,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Ekman and Friesen photographs of 10 individuals with an angry, disgusted, fearful, happy, sad, surprised or neutral expression, shown as an identical pair left and right of fixation, with two gray vertical lines (0.4 or 0.5 deg long) near fixation, on a black background.",
       "combined_with": [
         {
@@ -977,19 +971,6 @@
           ],
           "reasoning": "The rule is the same for all 12 blocks of this half; the other rule belongs to the other half and is modeled as the other task."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Procedure",
-              "quote": "All stimuli were presented simultaneously for 300 msec, and the interval between two successive stimulus presentations was 2,000 msec."
-            }
-          ],
-          "reasoning": "One display per trial, shown for 300 ms."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -998,9 +979,9 @@
           "reasoning": "Every display calls for one of two responses; neither is a rare target."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1027,7 +1008,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1400,6 +1381,13 @@
           "reasoning": "Short and long lines appear randomly and with equal probability on each side; if the two sides are drawn independently, half of the pairs are identical. The paper does not give the share of identical pairs."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The same displays as the emotion task: an identical pair of Ekman and Friesen face photographs (emotional or neutral) left and right of fixation and two gray vertical lines, each 0.4 or 0.5 deg long, close to fixation, on a black background.",
       "combined_with": [
         {

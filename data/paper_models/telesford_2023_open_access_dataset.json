@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Telesford, Q. K., Gonzalez-Moreira, E., Xu, T., Tian, Y., Colcombe, S. J., Cloud, J., Russ, B. E., Falchier, A., Nentwich, M., Madsen, J., Parra, L. C., Schroeder, C. E., Milham, M. P., & Franco, A. R. (2023). An open-access dataset of naturalistic viewing using simultaneous EEG-fMRI. Scientific Data, 10, 554.",
     "doi": "10.1038/s41597-023-02458-8",
@@ -509,22 +509,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper gives no instruction for this task. Being told only to look at the screen would be attend; being told nothing about the checkerboard would be none."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Checkerboard stimulus",
-              "quote": "Participants were shown a flickering radial checkerboard at a frequency of 12 Hz in 20-second trials following a 20-second rest period across five repetitions."
-            }
-          ],
-          "reasoning": "Each 20-s period of flicker is one trial, with 20 s of rest before it."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -770,6 +757,13 @@
           "reasoning": "Table 1 gives 200 s for every checkerboard run, which is five times 20 s of rest and 20 s of flicker."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A high-contrast radial checkerboard flickering at 12 Hz.",
       "combined_with": [
         {
@@ -997,22 +991,8 @@
         ],
         "reasoning": "The participant is told to rest with the eyes open and nothing is asked; the cross gives nothing to process."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Rest",
-              "quote": "Participants had one rest scan per session, and each scan had a duration of 10 minutes."
-            }
-          ],
-          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1225,6 +1205,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A white fixation cross in the center of a black screen.",
       "combined_with": [],
       "procedure": [
@@ -1385,27 +1372,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper gives no instruction for this run. Being told to watch would be attend; being told nothing about the animation would be none."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Inscapes",
-              "quote": "Inscapes is a computer-generated animation featuring abstract 3D shapes and moves in slow continuous transitions."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Inscapes",
-              "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
-            }
-          ],
-          "reasoning": "The animation moves without a break for the whole run, and nothing in it marks a trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1634,6 +1603,24 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "continuous_episode",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Inscapes",
+            "quote": "Inscapes is a computer-generated animation featuring abstract 3D shapes and moves in slow continuous transitions."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Inscapes",
+            "quote": "Participants were presented with an extended version of Inscapes that was 10 minutes long."
+          }
+        ],
+        "reasoning": "The animation moves without a break for the whole run, and nothing in it marks a trial."
+      },
       "material": "Inscapes, a computer animation of abstract 3D shapes in slow continuous transitions, in an extended ten-minute version.",
       "combined_with": [],
       "procedure": [
@@ -1819,22 +1806,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper says the participants viewed the videos but gives no instruction. Being told to watch would be attend; being told nothing about the videos would be none."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Naturalistic stimuli (Movies)",
-              "quote": "Videos varied between 258 s and 600 s."
-            }
-          ],
-          "reasoning": "Each video plays through without a break, and nothing in it marks a trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2090,6 +2064,19 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "continuous_episode",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Naturalistic stimuli (Movies)",
+            "quote": "Videos varied between 258 s and 600 s."
+          }
+        ],
+        "reasoning": "Each video plays through without a break, and nothing in it marks a trial."
+      },
       "material": "The Present (4 min 18 s), two 10-minute clips of Despicable Me (one English, one Hungarian), and videos 1, 2 and 5 of a database of monkey videos (5 minutes each).",
       "combined_with": [],
       "procedure": [
@@ -2371,19 +2358,6 @@
           ],
           "reasoning": "One instruction holds for the whole run."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Predictive eye estimation regression (PEER) calibration",
-              "quote": "Participants were told to direct their gaze at dots that appeared at predefined points on the screen."
-            }
-          ],
-          "reasoning": "Each dot has its own place and its own time."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -2398,9 +2372,9 @@
           "reasoning": "Every dot calls for a look."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -2421,7 +2395,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -2672,6 +2646,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Dots at predefined points on the screen.",
       "combined_with": [],
       "procedure": [

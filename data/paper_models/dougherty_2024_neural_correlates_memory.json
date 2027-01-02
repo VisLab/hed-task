@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Dougherty, M. R., Chang, W., Rudoler, J. H., Katerman, B. S., Halpern, D. J., Bruska, J. P., Diamond, N. B., & Kahana, M. J. (2024). Neural correlates of memory in a naturalistic spatiotemporal context. Journal of Experimental Psychology: Learning, Memory, and Cognition, 50(9), 1404-1420.",
     "doi": "10.1037/xlm0001341",
@@ -173,22 +173,8 @@
         ],
         "reasoning": "The job is to travel through the town to each named business; there is no memory test or response other than the travel."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "During this time, subjects navigated between each of the 17 target locations according to on-screen instructions generated in pseudorandom order without delivering items."
-            }
-          ],
-          "reasoning": "Each ride to a named business is one trial, which starts with the instruction on the screen and ends on arrival."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -401,6 +387,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A virtual town of 17 businesses with name banners, 13 unnamed buildings, a park and props; on-screen instructions naming the next business.",
       "combined_with": [
         {
@@ -647,24 +640,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "Each experimental session consisted of a series of delivery days (trials) during which subjects navigated to deliver items and subsequently recalled these items"
-            }
-          ],
-          "reasoning": "Each delivery day is one trial, made of a run of deliveries and the recall of that day's items."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -690,7 +670,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1021,6 +1001,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Concrete words naming items, each semantically related to the business it is delivered to and unrelated to the other items of the day, never repeated within a session; a virtual town of 17 businesses whose layout is fixed for each participant across sessions.",
       "combined_with": [
         {
@@ -1491,24 +1478,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "Following completion of the free recall task, subjects completed a cued recall task. One business at a time appeared on screen for 6 seconds, during which subjects attempted to recall the item they delivered at this location."
-            }
-          ],
-          "reasoning": "Each business shown is one trial, with 6 s to recall the item delivered there."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -1534,7 +1508,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1795,6 +1769,13 @@
           "reasoning": "One cue for each delivered item; a delivery day has 15."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The businesses of the just-completed delivery day as cues; the items delivered there as answers.",
       "combined_with": [
         {
@@ -2072,24 +2053,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Courier task, Game Play",
-              "quote": "Each session consisted of two identical blocks, each consisting of five delivery days and a 2-min cumulative free recall of the preceding five delivery days (see Figure 1B). A break of approximately 10 min separated these two blocks."
-            }
-          ],
-          "reasoning": "The single 2-min recall period that closes each block of five delivery days is one trial with a set start and end."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -2115,7 +2083,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2393,6 +2361,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "All items delivered in the preceding five delivery days.",
       "combined_with": [
         {

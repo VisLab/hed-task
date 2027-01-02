@@ -47,14 +47,14 @@ Read the "How to tell" sentence of each of the twenty
 The type follows from what the player does and what is scored, not from the construct
 the authors study. The questions that separate the types most often are these:
 
-- Is any answer scored against a correct one? If not, and nothing the player does is
+- Is any response scored against a correct one? If not, and nothing the player does is
   measured against a target, the game is Experience passively, Undergo conditioning,
   Recall from life, Assess own state, Regulate own state, Answer questionnaire, Hold state, Monitor own state, Be observed, or Imagine performing action. Monitor own state is among them even when a count of the player's own
   heartbeats is compared with a recording: the player attends to a signal of their own,
   not to something presented. If no option is correct but what the player gets counts, it is one of the games
-  of the third question. A game with no answer whose performance is measured (Make movement, Find way, Keep control, Play competitive game) is told apart by
+  of the third question. A game with no game response whose performance is measured (Make movement, Find way, Keep control, Play competitive game) is told apart by
   the last two questions.
-- Is the correct answer fixed by a rule and the stimulus in front of the player
+- Is the correct response fixed by a rule and the stimulus in front of the player
   (Respond based on rules), by material the player studied earlier (Study, then be
   tested), or must it be worked out (Solve puzzle)?
 - Is no option correct, and do the options differ in what they pay (Choose for payoff)? Do the moves of the players set what each of them gets (Play economic game), or do two or more players settle one result between them (Decide together)?

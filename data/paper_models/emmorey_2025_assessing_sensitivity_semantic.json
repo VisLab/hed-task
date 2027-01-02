@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Emmorey, K., Akers, E. M., Martinez, P. M., Midgley, K. J., & Holcomb, P. J. (2025). Assessing sensitivity to semantic and syntactic information in deaf readers: An ERP study. Neuropsychologia, 215, 109171.",
     "doi": "10.1016/j.neuropsychologia.2025.109171",
@@ -244,24 +244,6 @@
           ],
           "reasoning": "The same judgment is asked of all six sentence types, and no change of rule is described. The button for each answer differs between participants, not within one."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.3, Procedure",
-              "quote": "Each trial started with a white fixation cross for 500ms indicating that the sentence was about to be displayed and was followed by a 400ms blank screen interval"
-            },
-            {
-              "source": "paper",
-              "where": "Methods 2.3, Procedure",
-              "quote": "that a response was needed. The trial ended after the participant made their response."
-            }
-          ],
-          "reasoning": "The item judged is the sentence, and each sentence has its own start and end. The words within a sentence follow one another at a fixed rate without an answer to each, but they are the parts of one item."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -276,9 +258,9 @@
           "reasoning": "Every sentence is answered by its class, so every trial holds the stimulus that calls for the main response. The share of sentences with a violation is given as a setting."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -305,7 +287,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -636,6 +618,13 @@
           "reasoning": "A word every 800 ms: 600 ms of word and 200 ms of blank."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "English sentences of 6 to 12 words shown one word at a time in white on black: 120 from an earlier study (well formed, or with a verb that breaks the meaning, the agreement with the subject, or both) and 60 new ones (well formed, or with two words after the verb swapped).",
       "combined_with": [
         {

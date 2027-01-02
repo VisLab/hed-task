@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Hajcak, G., Holroyd, C. B., Moser, J. S., & Simons, R. F. (2005). Brain potentials associated with expected and unexpected good and bad outcomes. Psychophysiology, 42(2), 161-170.",
     "doi": "10.1111/j.1469-8986.2005.00278.x",
@@ -235,29 +235,11 @@
             }
           ],
           "reasoning": "The outcome is set in advance for the trial, so it does not depend on the door chosen and nothing is traded."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "the cue remained on the screen for 1000 ms; the doors appeared immediately following cue offset, and remained on the screen until participants responded."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, Method, Task",
-              "quote": "The interval between offset of the feedback stimulus and the following cue was 1000 ms."
-            }
-          ],
-          "reasoning": "Each guess is one trial, from its cue to its feedback."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -294,7 +276,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -669,6 +651,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A white digit cue (1, 2 or 3), a graphic of four doors in a row, and a green feedback symbol for a correct or an incorrect guess, all centred on a black background and about 2 degrees across (the extracted text garbles the degree sign).",
       "combined_with": [
         {
@@ -1100,29 +1089,11 @@
             }
           ],
           "reasoning": "The outcome is random at the rate the design sets for the block, so it does not depend on the balloon chosen and nothing is traded."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "On each trial of the task, participants saw an imperative stimulus (0.61 high, 5.01 wide, blue color against a black background) consisting of four circles in a row"
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "The interstimulus interval (ISI) between the offset of the feedback stimulus and the onset of the imperative stimulus was 0.5 s."
-            }
-          ],
-          "reasoning": "Each choice of a balloon is one trial that ends with its feedback."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1159,7 +1130,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1513,6 +1484,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Four blue circles in a row (0.6 by 5.0 degrees) on a black background, imagined as balloons; the same row with an asterisk at the chosen place; and a red feedback symbol above it for 3 cents or 0 cents.",
       "combined_with": [
         {
@@ -1934,19 +1912,6 @@
           ],
           "reasoning": "The target type was counterbalanced within subject, so the symbol that is the target probably differs between the two blocks; a change of which item is the target under the same rule is not a rule change."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, footnote 2",
-              "quote": "1 s duration, target type counterbalanced within subject; intertrial stimulus interval 5 0.5 s)."
-            }
-          ],
-          "reasoning": "Each symbol is shown for 1 s with 0.5 s between symbols; the paper calls them trials."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -1961,9 +1926,9 @@
           "reasoning": ""
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "inferred",
             "fit": "exact",
@@ -1984,7 +1949,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "assumed",
             "fit": "exact",
             "evidence": [
@@ -2236,6 +2201,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The two feedback symbols of the balloon task, one the target on 10% of trials and the other the standard.",
       "combined_with": [
         {

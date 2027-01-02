@@ -10,7 +10,7 @@ Hatlestad-Hall, C., Rygvold, T. W., &amp; Andersson, S. (2022). BIDS-structured 
 
 **Datasets:** NEMAR [on003775](https://nemar.org/dataexplorer/detail?dataset_id=on003775); OpenNeuro [ds003775](https://openneuro.org/datasets/ds003775)
 
-**Model file:** `data/paper_models/hatlestad_hall_2022_bids_structured_resting.json` (template version 0.9)
+**Model file:** `data/paper_models/hatlestad_hall_2022_bids_structured_resting.json` (template version 0.10)
 
 **Sources:**
 
@@ -69,8 +69,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold state</a> | Hold state | stated | 2.2. Experimental protocol outline: "Please close your eyes, and remain seated with your eyes closed for approximately four minutes. You will not see any patterns, hear any sounds, nor do you have to press any buttons during this segment"<br>Specifications Table, Description of data collection: "111 participants underwent an experimental, non-invasive long-term potentiation-like stimulation paradigm including a segment of four minutes of resting-state (with eyes closed) recording, from which the current data were extracted."<br>The participant is told to close the eyes and stay seated with them closed for four minutes, and that nothing will be seen or heard and no button pressed. Keeping that state is the whole job, which is Hold state; it is instructed rest, not Be observed, and no fixation mark is involved, so it is not Fixate. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | stated | README.md, Introduction (lines 13-14): "Each datafile comprises four minutes of uninterrupted EEG acquired while the subjects were resting with their eyes closed." (source: dataset readme)<br>README.md, Raw data files (lines 33-34): "The files contain no events; the whole continuous segment is resting-state data." (source: dataset readme)<br>The rest runs without a break, and nothing in it marks a trial. |
-| Answers | no answer is asked |  | - |  |
+| Responses | no response is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | 2.2. Experimental protocol outline: "Please close your eyes, and remain seated with your eyes closed for approximately four minutes. You will not see any patterns, hear any sounds, nor do you have to press any buttons during this segment"<br>The participant is only told what to do; nothing is won or lost, and the paper mentions no reward. |
 | Phases | none | none | inferred | README.md, Introduction (lines 13-14): "Each datafile comprises four minutes of uninterrupted EEG acquired while the subjects were resting with their eyes closed." (source: dataset readme)<br>1.2. Subject directories and raw data: "all raw EEG ﬁles are of equal length and sample frequency"<br>Each recording is one uninterrupted four-minute eyes-closed segment with no parts within it. The written instruction that opens it is not a phase of the rest itself. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-adolescents">adolescents</a>, <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | not a catalog facet | stated | 2.1. Subjects: "111 healthy control subjects (mean age = 37.6 years; range = 1771; SD = 14.0)"<br>Healthy volunteers aged 17 to 71 (the extracted text prints the range as 1771), mean 37.6; participants.tsv has one participant aged 17 and six aged 65 or over, so adolescents, young adults, adults and older adults were all tested. No patient group. |
@@ -126,5 +125,4 @@ The paper is a data descriptor for the eyes-closed rest segment only; the rest r
 
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
-- Resting-state EEG with eyes closed, four minutes near the end of the SRM session (dataset files task-resteyesc in the paper): 1 answers are `stated` only by a dataset file, not by the paper
 - Resting-state EEG with eyes closed, four minutes near the end of the SRM session (dataset files task-resteyesc in the paper): 0 differences from the base form of hedtsk_rest

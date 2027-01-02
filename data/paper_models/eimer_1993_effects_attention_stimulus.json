@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Eimer, M. (1993). Effects of attention and stimulus probability on ERPs in a Go/Nogo task. Biological Psychology, 35(2), 123-138.",
     "doi": "10.1016/0301-0511(93)90009-W",
@@ -252,24 +252,6 @@
           ],
           "reasoning": "After the twelfth of 24 blocks the go letter becomes the nogo letter and the nogo letter the go letter, which changes which response goes with which class. The paper does not say how subjects learned of the swap; an instruction between blocks is inferred, because the change falls at a block boundary and the order was balanced across subjects."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.1.2 Stimuli and apparatus",
-              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, 2.1.2 Stimuli and apparatus",
-              "quote": "The interval between letter offset and onset of the next arrow was 2 s."
-            }
-          ],
-          "reasoning": "Each trial is one arrow and one letter, with 2 s before the next arrow."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -289,9 +271,9 @@
           "reasoning": "A response is required on 44 of 60 trials, about 75 percent: most trials."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -328,7 +310,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -687,6 +669,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A central fixation point, a central arrow pointing left or right, and the uppercase letters M and W (1 by 1 degree, white on gray) 6 degrees left or right of fixation.",
       "combined_with": [
         {
@@ -1228,24 +1217,6 @@
           ],
           "reasoning": "After the twelfth of 24 blocks the go letter becomes the nogo letter and the nogo letter the go letter, which changes which response goes with which class. The paper does not say how subjects learned of the swap; an instruction between blocks is inferred, because the change falls at a block boundary and the order was balanced across subjects."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.1.2 Stimuli and apparatus",
-              "quote": "Each trial began with a 200 ms presentation of a centrally located arrow"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, 2.1.2 Stimuli and apparatus",
-              "quote": "The interval between letter offset and onset of the next arrow was 2 s."
-            }
-          ],
-          "reasoning": "Each trial is one arrow and one letter, with 2 s before the next arrow."
-        },
         "target_stimulus_rate": {
           "value": "balanced",
           "basis": "stated",
@@ -1260,9 +1231,9 @@
           "reasoning": "The go stimulus, which calls for the main response, is shown on half of the trials: neither the usual case nor the exception. In experiment I it is shown on about 75 percent of the trials (`frequent`)."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1299,7 +1270,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1698,6 +1669,13 @@
           "reasoning": "Experiment II is said to have the procedure of experiment I."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A central fixation point, a central arrow pointing left or right, and the uppercase letters M and W (1 by 1 degree, white on gray) 6 degrees left or right of fixation.",
       "combined_with": [
         {

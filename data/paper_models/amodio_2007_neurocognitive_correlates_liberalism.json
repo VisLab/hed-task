@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Amodio, D. M., Jost, J. T., Master, S. L., & Yee, C. M. (2007). Neurocognitive correlates of liberalism and conservatism. Nature Neuroscience, 10(10), 1246-1247.",
     "doi": "10.1038/nn1979",
@@ -184,19 +184,6 @@
           ],
           "reasoning": "Each participant has one assignment of go and no-go letters for the whole task; the swap is between participants, not within the task."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Supplementary Methods, Go/No-Go task",
-              "quote": "Each trial began with a fixation point, presented for 500 ms."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -211,9 +198,9 @@
           "reasoning": "The press is called for on most trials; the rule definition puts Go/No-Go under frequent with withhold_on_some."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -250,7 +237,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -584,6 +571,13 @@
           "reasoning": "Whether the 15 minutes include the break is not said; the value takes the sentence as written."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two capital letters, M and W, one of them the go letter and the other the no-go letter, shown singly in the center of a monitor, with the written messages 'Too slow!' and 'Incorrect' as feedback.",
       "combined_with": [
         {

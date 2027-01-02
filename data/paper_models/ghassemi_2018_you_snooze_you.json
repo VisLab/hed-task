@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Ghassemi, M. M., Moody, B. E., Lehman, L. H., Song, C., Li, Q., Sun, H., Mark, R. G., Westover, M. B., & Clifford, G. D. (2018). You Snooze, You Win: the PhysioNet/Computing in Cardiology Challenge 2018. Computing in Cardiology, 45, 1-4.",
     "doi": "10.22489/CinC.2018.049",
@@ -111,22 +111,8 @@
         ],
         "reasoning": "The recordings are clinical sleep studies: the patient sleeps, no stimulus is delivered and no task or instruction to keep a state is described, and what happened (stages, arousals, breathing events) is labelled afterwards by a scorer from the record. That is Be observed. It is not Hold state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Table 1",
-              "quote": "Recording time (h) 7.7 (0.7) 7.7 (0.7) 7.7 (0.7)"
-            }
-          ],
-          "reasoning": "The patient sleeps through the night while the recording runs on, and nothing marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -341,6 +327,13 @@
           "reasoning": "The length of a clinical overnight study, taken as the recording time; it is reported as measured, not set by the study. Time in bed and sleep time are results of the night, not its length, and are given in the note of the session part."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None presented: the patient sleeps through a night in the sleep laboratory while EEG, EOG, chin EMG, respiration, airflow, oxygen saturation and ECG are recorded; some patients wear CPAP for part or all of the night.",
       "combined_with": [
         {

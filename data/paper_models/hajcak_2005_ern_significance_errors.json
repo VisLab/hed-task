@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Hajcak, G., Moser, J. S., Yeung, N., & Simons, R. F. (2005). On the ERN and the significance of errors. Psychophysiology, 42(2), 151-160.",
     "doi": "10.1111/j.1469-8986.2005.00270.x",
@@ -249,19 +249,6 @@
           ],
           "reasoning": "The same direction-to-button rule holds throughout; no change of rule is described."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, Methods, Task",
-              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
-            }
-          ],
-          "reasoning": "Each trial is one display followed by a pause."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -276,9 +263,9 @@
           "reasoning": "Every trial calls for the main response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -305,7 +292,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -666,6 +653,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Rows of five white arrowheads on a black background (left- or right-pointing centre arrowhead with flankers pointing the same or the other way), about 1.3 by 9.2 degrees of visual angle, each preceded by a fixation mark and by a '5' or '100' point cue.",
       "combined_with": [
         {
@@ -1137,24 +1131,6 @@
           ],
           "reasoning": "The same direction-to-button rule holds throughout; no change of rule is described."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 2, Method, Task",
-              "quote": "The arrowhead version of a flanker task described in Experiment 1 was also utilized for this experiment."
-            },
-            {
-              "source": "paper",
-              "where": "Experiment 1, Methods, Task",
-              "quote": "The cue remained on the screen for 2 s, and the imperative stimulus appeared between 200 and 800 ms following cue offset and remained on the screen for 200 ms."
-            }
-          ],
-          "reasoning": "Each trial is one display followed by a pause."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1174,9 +1150,9 @@
           "reasoning": "Every trial calls for the main response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1213,7 +1189,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1624,6 +1600,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Rows of five white arrowheads on a black background, as in Experiment 1, without point cues.",
       "combined_with": [
         {

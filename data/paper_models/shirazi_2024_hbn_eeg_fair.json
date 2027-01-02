@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Shirazi, S. Y., Franco, A., Scopel Hoffmann, M., Esper, N. B., Truong, D., Delorme, A., Milham, M. P., & Makeig, S. (2024). HBN-EEG: The FAIR implementation of the Healthy Brain Network (HBN) electroencephalography dataset. bioRxiv.",
     "doi": "10.1101/2024.10.03.615261",
@@ -395,27 +395,8 @@
         ],
         "reasoning": "The participant keeps an instructed eye state and gaze while the recording runs; the voice prompts say only which state to hold and call for no response, which is Hold state. An eyes-open block with a fixation cross is rest, not a separate fixation game."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #1, Stimuli & Experimental Design",
-              "quote": "rest with eyes open for 20 s"
-            },
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #1, Stimuli & Experimental Design",
-              "quote": "rest with eyes closed for 40 s"
-            }
-          ],
-          "reasoning": "The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -663,6 +644,13 @@
           "reasoning": "From Langer 2017."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A fixation cross at the center of the screen and a recorded female voice asking the participant to open or close the eyes.",
       "combined_with": [
         {
@@ -916,27 +904,9 @@
             }
           ],
           "reasoning": "The only instruction given (Langer 2017) is to keep fixation; nothing is said about the disks. Shirazi 2024 says only that participants observed the sequence."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #2, Stimuli & Experimental Design",
-              "quote": "Each trial began with the presentation of the fixation spot for 500 ms, after which the foreground and surround stimuli were simultaneously presented for 2,400 ms."
-            },
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #2, Stimuli & Experimental Design",
-              "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
-            }
-          ],
-          "reasoning": "Each showing of the grating disks is one trial with its own fixation period, and an interval separates it from the next."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1221,6 +1191,13 @@
           "reasoning": "From Langer 2017."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Four peripheral vertical-grating disks around a central fixation spot, flickering at 25 Hz, shown on a gray background or within a static full-screen grating surround parallel or orthogonal to them.",
       "combined_with": [
         {
@@ -1673,22 +1650,9 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Movie Watching",
-              "quote": "The recorded event markers for each movie presentation include only the start and stop times."
-            }
-          ],
-          "reasoning": "Each film plays through without a break, and only its start and its end are marked."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1922,6 +1886,19 @@
           "reasoning": "From Langer 2017, which lists a different fourth clip; neither source gives the length of The Present. Langer 2017's clip lengths are assumed to hold for the three films the two papers share. Langer's listed lengths (with its fourth clip at 1:40) add up to 11:10, not the 12:50 it gives as the total, and 1:40 is under its stated minimum of 2 min, so the clip lengths are uncertain."
         }
       ],
+      "material_batch": {
+        "value": "continuous_episode",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Movie Watching",
+            "quote": "The recorded event markers for each movie presentation include only the start and stop times."
+          }
+        ],
+        "reasoning": "Each film plays through without a break, and only its start and its end are marked."
+      },
       "material": "Four short films with sound: an excerpt of Despicable Me, the Diary of a Wimpy Kid trailer, the educational video Fun with Fractals, and the animated short The Present.",
       "combined_with": [
         {
@@ -2215,24 +2192,6 @@
           "evidence": [],
           "reasoning": "The same left-right rule holds in every block."
         },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "subjects continuously viewed an annular pattern"
-            },
-            {
-              "source": "langer_2017",
-              "where": "Paradigm #4, Task Overview",
-              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks with infrequent and unpredictable target onsets"
-            }
-          ],
-          "reasoning": "From Langer 2017: the flickering display runs without a break and nothing marks a trial start; the changes are events inside it."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -2247,9 +2206,9 @@
           "reasoning": "Langer 2017 calls the target onsets infrequent; a change is under way about a third of the time."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -2286,7 +2245,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2478,11 +2437,24 @@
           "reasoning": "The device that played the warning voice is not stated."
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "subjects continuously viewed an annular pattern"
+            },
+            {
+              "source": "langer_2017",
+              "where": "Paradigm #4, Task Overview",
+              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks with infrequent and unpredictable target onsets"
+            }
+          ],
+          "reasoning": "From Langer 2017: the flickering display runs without a break and nothing marks a trial start; the changes are events inside it."
         },
         "feedback": {
           "value": [
@@ -2622,6 +2594,13 @@
           "reasoning": "From Langer 2017."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two overlaid gratings tilted left and right in a disk around a central dot, flickering at 20 and 25 Hz from a 50% contrast baseline; green smiley and red sad faces as feedback; a recorded warning voice.",
       "combined_with": [
         {
@@ -3057,29 +3036,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Sequence Learning",
-              "quote": "participants were asked to repeat the sequence using a"
-            },
-            {
-              "source": "paper",
-              "where": "Sequence Learning",
-              "quote": "sequence was repeated five times"
-            }
-          ],
-          "reasoning": "Each showing of the sequence, with the participant's reproduction of it, is one trial, done five times."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -3110,7 +3071,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -3414,6 +3375,13 @@
           "reasoning": "From Langer 2017."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Circles at 8 (or 6) equidistant places on an invisible ring around a central fixation dot, flashed one at a time in a fixed sequence of 10 (or 7).",
       "combined_with": [
         {
@@ -3764,19 +3732,6 @@
           "evidence": [],
           "reasoning": "One rule throughout."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Symbol Search",
-              "quote": "The test was presented to the participants in 15-row sequences"
-            }
-          ],
-          "reasoning": "The rows of a page are on the screen together, but each is answered on its own."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -3791,9 +3746,9 @@
           "reasoning": "Each row is a stimulus to be judged and is answered yes or no by its category, so every row counts as the target stimulus, as for Stroop or flanker in the rule's note. The proportion of rows that contain a matching symbol is not stated in either paper."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -3830,7 +3785,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -4139,6 +4094,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Pages of 15 rows, each with two target symbols, five search symbols and yes and no boxes, emulating the WISC-IV Symbol Search subtest.",
       "combined_with": [
         {

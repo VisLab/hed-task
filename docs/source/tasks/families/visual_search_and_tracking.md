@@ -27,7 +27,7 @@ These tasks are filed under another family and cross-listed here; the note says 
 
 | Task | Filed under | Note |
 |---|---|---|
-| [Rapid Serial Visual Presentation](../hedtsk_rapid_serial_visual_presentation.md) | [Oddball, vigilance and continuous performance tasks](oddball_and_vigilance.md) | Targets in a rapid stream; the attentional blink could argue for visual search and tracking |
+| [Rapid Serial Visual Presentation](../hedtsk_rapid_serial_visual_presentation.md) | [Oddball, vigilance and continuous performance tasks](oddball_and_vigilance.md) | Targets in a rapid series; the attentional blink could argue for visual search and tracking |
 
 ## Marked for review
 
@@ -39,7 +39,7 @@ the alternative or the doubt. Comments go to the
 
 | Task | Membership | Note |
 |---|---|---|
-| [Rapid Serial Visual Presentation](../hedtsk_rapid_serial_visual_presentation.md) | cross-listed | Targets in a rapid stream; the attentional blink could argue for visual search and tracking |
+| [Rapid Serial Visual Presentation](../hedtsk_rapid_serial_visual_presentation.md) | cross-listed | Targets in a rapid series; the attentional blink could argue for visual search and tracking |
 
 ```{toctree}
 :hidden:

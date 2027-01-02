@@ -114,7 +114,7 @@ class TestTaskFiles(PhaseFormTestCase):
         self.assertEqual(list(phase["rules"])[0], "asks")
         # words are written for a rule that is not at its default
         self.assertEqual(list(phase["words"]), ["asks", "competitor"])
-        self.assertEqual(form["rules_at_default"], {"temporal_structure": "discrete_trials"})
+        self.assertNotIn("rules_at_default", form)
         self.assertNotIn("stored_as_rules_today", form)
 
     def test_a_rule_of_the_game_is_stated_at_its_default_as_well(self):
@@ -232,7 +232,7 @@ class TestTaskFiles(PhaseFormTestCase):
         for form in task_file["variations"]:
             (phase,) = form["phases"]
             self.assertEqual(phase["rules"]["reference"], "held_in_mind")
-            self.assertEqual([a["when"] for a in phase["responses"]], ["answer_each_item"])
+            self.assertEqual([a["when"] for a in phase["responses"]], ["respond_each_item"])
         merged = [v["variant_id"] for t in self.tasks for v in t["variants"] if v["rules"].get("study_and_test") == "merged"]
         self.assertEqual(merged, [])
 
@@ -286,7 +286,7 @@ class TestNothingStoredIsDropped(PhaseFormTestCase):
             for record, var in zip(task["variants"], task_file["variations"], strict=True):
                 responses = [r for p in var["phases"] for r in p.get("responses") or []]
                 said = var.get("said_by_the_structure", {})
-                for answer in record["answers"]:
+                for answer in record["responses"]:
                     same = [r for r in responses if without_when(r) == without_when(answer)]
                     self.assertTrue(same, f"{var['id']}: answer {answer}")
                     when_kept = any(r.get("when") == answer["when"] for r in same) or said.get("when") == answer["when"]

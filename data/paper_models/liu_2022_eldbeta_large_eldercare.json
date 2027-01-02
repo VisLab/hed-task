@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Liu, B., Wang, Y., Gao, X., & Chen, X. (2022). eldBETA: A Large Eldercare-oriented Benchmark Database of SSVEP-BCI for the Aging Population. Scientific Data, 9, 252.",
     "doi": "10.1038/s41597-022-01372-9",
@@ -239,24 +239,6 @@
           ],
           "reasoning": "The rule is the same on every trial; only which square is the target changes."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental procedure",
-              "quote": "Each block consisted of nine trials that corresponded to the nine targets on the speller."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental procedure",
-              "quote": "At the beginning, one of the targets was cued and the border of the target was colored green for 4 s."
-            }
-          ],
-          "reasoning": "Each block has nine trials, each with its own cue, flicker and feedback."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -271,9 +253,9 @@
           "reasoning": "Every trial has a target, and each of the nine squares is the target once per block."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -310,7 +292,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -656,6 +638,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Nine squares in a 3 by 3 grid on a 60 Hz LCD monitor, each with a digit from 1 to 9 at its center, whose grayscale is modulated sinusoidally over the full luminance range at its own frequency (8 to 12 Hz in 0.5 Hz steps) and starting phase (0.5 pi apart); a green border marks the target, and a red rectangle shows the selected square.",
       "combined_with": [
         {

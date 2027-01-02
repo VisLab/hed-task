@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Liebherr, M., Corcoran, A. W., Alday, P. M., Coussens, S., Bellan, V., Howlett, C. A., Immink, M. A., Kohler, M., Schlesewsky, M., & Bornkessel-Schlesewsky, I. (2021). EEG and behavioral correlates of attentional processing while walking and navigating naturalistic environments. Scientific Reports, 11(1), 22325.",
     "doi": "10.1038/s41598-021-01772-8",
@@ -259,19 +259,6 @@
           ],
           "reasoning": "Within this entry the rule is always to count the deviants. The change to ignoring the tones comes between the two halves of the session and is modeled as a separate entry."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Materials",
-              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
-            }
-          ],
-          "reasoning": "Separate tones of 150 ms with 350 ms of silence between, two per second; nothing is said to the participant about each tone, but each tone is its own event."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -286,9 +273,9 @@
           "reasoning": ""
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -314,7 +301,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -675,6 +662,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two instrument notes, a French horn C6 and a piano C5, one frequent (standard) and one rare (deviant), heard through in-ear headphones.",
       "combined_with": [
         {
@@ -1089,22 +1083,9 @@
             }
           ],
           "reasoning": "The participant is told to ignore the tones."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Materials",
-              "quote": "Tones were presented binaurally via conventional in-ear headphones (Anko) for 150 ms, with an interstimulus interval of 350 ms."
-            }
-          ],
-          "reasoning": "Each tone is one item with its own onset, and a silent gap follows it."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1428,6 +1409,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two instrument notes, a French horn C6 and a piano C5, one frequent (standard) and one rare (deviant), heard through in-ear headphones.",
       "combined_with": [
         {

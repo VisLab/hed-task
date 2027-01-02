@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Zyma, I., Tukaev, S., Seleznov, I., Kiyono, K., Popov, A., Chernykh, M., & Shpenkov, O. (2019). Electroencephalograms during Mental Arithmetic Task Performance. Data, 4(1), 14.",
     "doi": "10.3390/data4010014",
@@ -135,7 +135,7 @@
       },
       "rules": {
         "what_is_produced": {
-          "value": "one_answer",
+          "value": "one_response",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
@@ -185,29 +185,11 @@
             }
           ],
           "reasoning": "Repeated subtraction: the result of operations the participant already knows."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Section 3.1, Experiment Design",
-              "quote": "in the rhythm they had determined."
-            },
-            {
-              "source": "paper",
-              "where": "Section 3.1, Experiment Design",
-              "quote": "Then the participants performed a mental arithmetic task ... for 4 min."
-            }
-          ],
-          "reasoning": "The two numbers are given once and the participant subtracts for 4 minutes: one stimulus with one long response, which is one trial."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -228,7 +210,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -498,6 +480,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A spoken subtraction problem: a 4-digit starting number and a 2-digit number to subtract repeatedly (for example 4753 and 17, or 3141 and 42).",
       "combined_with": [
         {
@@ -720,22 +709,8 @@
         ],
         "reasoning": "Nothing is presented and nothing is reported; keeping still and relaxed with eyes closed is the whole job."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Section 3.1, Experiment Design",
-              "quote": "EEG registration of the rest state with closed eyes was made (over the next 3 min)."
-            }
-          ],
-          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -909,6 +884,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None; eyes closed in a dark soundproof chamber.",
       "combined_with": [
         {

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Hajcak, G., & Foti, D. (2008). Errors are aversive: Defensive motivation and the error-related negativity. Psychological Science, 19(2), 103-108.",
     "doi": "not stated",
@@ -204,19 +204,6 @@
           ],
           "reasoning": "One rule is described for all blocks."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, task paragraph",
-              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
-            }
-          ],
-          "reasoning": "Separate trials with an intertrial interval."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -231,9 +218,9 @@
           "reasoning": "Every display calls for the main response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -260,7 +247,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -622,6 +609,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A row of five arrowheads, the central one pointing the same way as the flankers or the opposite way; a 105-dB white-noise burst as startle probe; written block messages.",
       "combined_with": [
         {
@@ -1130,24 +1124,6 @@
           ],
           "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. One rule is described for all blocks."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Footnote 1",
-              "quote": "To determine whether the inclusion of startle probes in the present study might have made errors unusually aversive and increased the ERN, we ran 36 participants in a paradigm that was identical except that no startle probes were presented."
-            },
-            {
-              "source": "paper",
-              "where": "Method, task paragraph",
-              "quote": "Compatible and incompatible trials were equally frequent, and all stimuli were presented for 200 ms with an intertrial interval that varied randomly from 500 to 1,000 ms."
-            }
-          ],
-          "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. Separate trials with an intertrial interval."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1167,9 +1143,9 @@
           "reasoning": "As in the main experiment; the paper says the paradigm was identical apart from the startle probes. Every display calls for the main response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -1206,7 +1182,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -1574,6 +1550,13 @@
           "reasoning": "Taken from the main experiment, as the paper says the paradigm was identical apart from the probes. The design acts on block accuracy: 75% or lower brings the accuracy message, above 90% the speed message."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A row of five arrowheads, the central one pointing the same way as the flankers or the opposite way; written block messages.",
       "combined_with": [
         {

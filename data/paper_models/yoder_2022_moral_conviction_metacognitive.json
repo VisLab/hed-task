@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Yoder, K. J., & Decety, J. (2022). Moral conviction and metacognitive ability shape multiple stages of information processing during social decision-making. Cortex, 151, 162-175.",
     "doi": "10.1016/j.cortex.2022.03.008",
@@ -251,19 +251,6 @@
           ],
           "reasoning": "The same rating is asked on every trial."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.2.3, Sociopolitical judgment task",
-              "quote": "On a third screen, participants were shown a photo taken from a protest."
-            }
-          ],
-          "reasoning": "Each trial is a sequence of screens with a rating at the end."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -278,9 +265,9 @@
           "reasoning": "Every photograph is rated, so every stimulus is a target stimulus."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "ordered_scale",
             "basis": "stated",
             "fit": "exact",
@@ -317,7 +304,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -707,6 +694,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The names of 30 sociopolitical issues of US college campuses chosen from the participant's earlier survey, a pie chart of the share of students said to support each issue, and 90 protest photographs (and their mirror images) with identifying details removed and signs altered, each framed by a colored border and the word for or against.",
       "combined_with": [
         {

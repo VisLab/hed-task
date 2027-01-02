@@ -10,7 +10,7 @@
     "phases",
     "combinations",
     "settings",
-    "answers"
+    "responses"
   ],
   "properties": {
     "game_types": {
@@ -177,14 +177,14 @@
         }
       }
     },
-    "answers": {
+    "responses": {
       "type": "object",
-      "description": "The list of the answers a task asks of the player: the parts of a line, their values, and which game types have a game answer.",
+      "description": "The list of the responses a task asks of the player: the parts of a line, their values, and which game types have a game response.",
       "additionalProperties": false,
       "required": [
         "definition",
         "parts",
-        "game_answer"
+        "game_response"
       ],
       "properties": {
         "definition": {
@@ -256,7 +256,7 @@
             }
           }
         },
-        "game_answer": {
+        "game_response": {
           "type": "object",
           "description": "Every game type under exactly one of the three keys.",
           "additionalProperties": false,
@@ -282,7 +282,7 @@
                 "required": [
                   "game_type"
                 ],
-                "description": "With `rule` and `is_not`: a game answer exactly when the rule has another value than `is_not`.",
+                "description": "With `rule` and `is_not`: a game response exactly when the rule has another value than `is_not`.",
                 "dependencies": {
                   "rule": [
                     "is_not"

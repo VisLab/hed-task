@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Reed, C. L., Siqi-Liu, A., Lydic, K., Lodge, M., Chitre, A., Denaro, C., Petropoulos, A., Joshi, J., Bukach, C. M., & Couperus, J. W. (2022). Selective contributions of executive function ability to the P3. International Journal of Psychophysiology, 176, 54-61.",
     "doi": "10.1016/j.ijpsycho.2022.03.004",
@@ -245,24 +245,6 @@
           ],
           "reasoning": "The rule, target or non-target, stays the same throughout. Which letter is the target changes from block to block; that is a change of the target under the same rule, recorded under manipulations."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.3.1 Visual oddball task",
-              "quote": "For each trial (Fig. 1), an uppercase letter was presented for 200 ms in the center of the screen"
-            },
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "For the visual oddball task, single letters (A, B, C, D, E) were presented in random order with probability 20% for each letter."
-            }
-          ],
-          "reasoning": "Each letter is a trial of its own, shown for 200 ms and answered; the figure shows a 1200-1400 ms screen with only the fixation point between letters."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -282,9 +264,9 @@
           "reasoning": "Eight targets and 32 non-targets in each block of 40."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -321,7 +303,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -619,6 +601,13 @@
           "reasoning": "A criterion for keeping a participant's data, not one the task acts on during the run."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The capital letters A, B, C, D and E, one at a time at the center of the screen over a white fixation point; one of them is the target in each block.",
       "combined_with": [
         {

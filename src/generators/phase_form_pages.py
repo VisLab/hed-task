@@ -173,7 +173,7 @@ class Terms:
         self.settings = {s["setting"]: s["definition"] for s in game_defs["settings"]}
         self.hows = {c["how"]: c["definition"] for c in game_defs["combinations"]}
         self.answers = {
-            p["part"]: {v["value"]: v["definition"] for v in p.get("values", [])} for p in game_defs["answers"]["parts"]
+            p["part"]: {v["value"]: v["definition"] for v in p.get("values", [])} for p in game_defs["responses"]["parts"]
         }
         self.stored_phases = {p["phase"]: p["definition"] for p in game_defs["phases"]}
         self.working = {t["key"]: t for t in phase_defs["terms"]}
@@ -298,7 +298,7 @@ class Terms:
             if value is None:
                 return "settings", True
             return (vocab_anchor("setting", value), True) if value in self.settings else (None, False)
-        for kind, group in (("answer", self.answers), ("motivator", self.motivators), ("facet", self.facets)):
+        for kind, group in (("response", self.answers), ("motivator", self.motivators), ("facet", self.facets)):
             if key in group:
                 if value is None:
                     return vocab_anchor(kind, key), True

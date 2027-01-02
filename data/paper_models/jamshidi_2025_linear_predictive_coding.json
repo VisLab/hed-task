@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Jamshidi, S., Espinoza, A. I., Heinzman, J. T., May, P., Uc, E. Y., Narayanan, N. S., & Dasgupta, S. (2025). Linear predictive coding electroencephalography algorithms predict mortality in Parkinson’s disease. Clinical Parkinsonism & Related Disorders, 13, 100409.",
     "doi": "10.1016/j.prdoa.2025.100409",
@@ -118,22 +118,8 @@
         ],
         "reasoning": "The paper and the dataset call the recording resting state, and the README says eyes open with no task; nothing is presented and nothing is answered, so keeping the resting state is the whole job, which is Hold state. The patients were outpatients recorded for a research protocol, so this is instructed rest and not Be observed. No fixation mark is mentioned, so it is not Fixate."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Abstract, Methods",
-              "quote": "2-minutes resting-state EEG from 94 PD patients was used for binary classification of 3-year mortality status (22 deceased)."
-            }
-          ],
-          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -346,6 +332,13 @@
           "reasoning": "The Introduction calls the recordings 2 min long, and the truncation is made from the recording end as a share of the original duration, so the 2 minutes are the whole recording as the paper describes it; the paper never says a longer recording was cut down."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None: the patient rests with eyes open.",
       "combined_with": [
         {

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Inzlicht, M., McGregor, I., Hirsh, J. B., & Nash, K. (2009). Neural markers of religious conviction. Psychological Science, 20(3), 385-392.",
     "doi": "10.1111/j.1467-9280.2009.02305.x",
@@ -226,19 +226,6 @@
           ],
           "reasoning": "One instruction is described for the whole task; no change of rule or mapping is mentioned."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Study 1, Method, Stroop task",
-              "quote": "On each trial, a fixation cross (‘‘1’’) appeared for 500 ms, and then the stimulus word appeared for 200 ms; the maximum response window was 800 ms."
-            }
-          ],
-          "reasoning": "Each trial has its own fixation cross, word and response window."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -253,9 +240,9 @@
           "reasoning": "Every word calls for a color response; there are no rare targets."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -276,7 +263,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -536,6 +523,13 @@
           "reasoning": "The length of the practice block is not stated."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Color words printed in a font color that matches or does not match the word.",
       "combined_with": [
         {
@@ -942,19 +936,6 @@
           ],
           "reasoning": "One instruction is described for the whole task; no change of rule or mapping is mentioned."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Study 1, Method, Stroop task",
-              "quote": "On each trial, a fixation cross (‘‘1’’) appeared for 500 ms, and then the stimulus word appeared for 200 ms; the maximum response window was 800 ms."
-            }
-          ],
-          "reasoning": "Each trial has its own fixation cross, word and response window."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -969,9 +950,9 @@
           "reasoning": "Every word calls for a color response; there are no rare targets."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -997,7 +978,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1272,6 +1253,13 @@
           "reasoning": "Whether Study 2 also had a practice block is not said; the paper says only that the task was the same as in Study 1 apart from the blocks."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Color words printed in a font color that matches or does not match the word.",
       "combined_with": [
         {

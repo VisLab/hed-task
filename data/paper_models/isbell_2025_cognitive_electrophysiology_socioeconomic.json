@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Isbell, E., Peters, A. N., Richardson, D. M., & Rodas De León, N. E. (2025). Cognitive Electrophysiology in Socioeconomic Context in Adulthood. Scientific Data, 12(1), 841.",
     "doi": "10.1038/s41597-025-05209-z",
@@ -310,27 +310,9 @@
             }
           ],
           "reasoning": "The participant is told to disregard the sounds; the vocabulary's `none` covers material the player is told to ignore."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Passive auditory oddball",
-              "quote": "In this task, the frequent (standard) tone appeared in 80% of trials, presented at 80 dB for 100 milliseconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Passive auditory oddball",
-              "quote": "Interstimulus intervals jittered between 450–550 milliseconds."
-            }
-          ],
-          "reasoning": "Each tone is one item with its own onset, and a silent gap follows it."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -648,6 +630,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Standard tones at 80 dB and rare deviant tones at 70 dB, each 100 ms, through headphones, while a silent Pingu cartoon plays on the monitor.",
       "combined_with": [
         {
@@ -966,29 +955,6 @@
           ],
           "reasoning": "The rule is the same throughout; which letter is the target changes from block to block, which is a change of target under the same rule and is recorded under manipulations."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Active visual oddball",
-              "quote": "On each trial, a single capitalized letter (A, B, C, D, or E) was presented."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Active visual oddball",
-              "quote": "Each letter was presented for 200 milliseconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Active visual oddball",
-              "quote": "The interstimulus interval was 1200–1400 milliseconds."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -1003,9 +969,9 @@
           "reasoning": ""
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1032,7 +998,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1337,6 +1303,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Single capital letters A to E in Geneva font on a medium gray background, one of which is the target in a given block.",
       "combined_with": [
         {
@@ -1702,29 +1675,6 @@
           ],
           "reasoning": "The rule is the same throughout; the target color is given per block, which is a change of target under the same rule and is recorded under manipulations."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Simple visual search",
-              "quote": "On each trial, 24 outlined squares (0.45 × 0.45°) with a gap (0.3° visual angle) on one side were presented in the left and right visual fields (i.e., 12 items per visual field)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Simple visual search",
-              "quote": "Each stimuli array was presented for 500 milliseconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Simple visual search",
-              "quote": "The interstimulus interval was 900–1100 milliseconds."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1744,9 +1694,9 @@
           "reasoning": "A blue and a pink square appear in every display, so the square of the target color is always there to be judged."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1773,7 +1723,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2089,6 +2039,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Displays of 24 outlined squares, 11 black squares with a left or right gap and one blue or pink square with a top or bottom gap in each visual field.",
       "combined_with": [
         {
@@ -2460,29 +2417,6 @@
           "evidence": [],
           "reasoning": "No change of rule is described."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Flanker",
-              "quote": "On each trial, a horizontal array of 5 arrowheads was presented, centered on a fixation point that was continuously visible throughout the task."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Flanker",
-              "quote": "Each array was presented for 200 milliseconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG tasks, Flanker",
-              "quote": "The interstimulus interval was 1200–1400 milliseconds."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -2502,9 +2436,9 @@
           "reasoning": "Every array has a central arrowhead to answer."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -2531,7 +2465,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2859,6 +2793,13 @@
           "reasoning": "The feedback message after a block depends on the block's error rate crossing these levels."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A horizontal row of five arrowheads pointing left or right, the central one the target, centered on a fixation point.",
       "combined_with": [
         {

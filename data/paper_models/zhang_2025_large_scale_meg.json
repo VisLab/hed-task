@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Zhang, G., Zhou, M., Zhen, S., Tang, S., Li, Z., & Zhen, Z. (2025). A large-scale MEG and EEG dataset for object recognition in naturalistic scenes. Scientific Data, 12, 857.",
     "doi": "10.1038/s41597-025-05174-7",
@@ -345,24 +345,6 @@
           ],
           "reasoning": "The same question is asked in every run of both experiments; no other rule is described."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, MEG experiment",
-              "quote": "Each trial of NOD-MEG lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 ± 200 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, EEG experiment",
-              "quote": "Each trial of NOD-EEG lasted approximately 1500 ms, with the stimulus presented for 800 ms, followed by a variable fixation period of 700 ± 200 ms."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -377,9 +359,9 @@
           "reasoning": "Every picture is answered by its category, so every picture calls for the main response. The share of pictures with an animate object is not given."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -406,7 +388,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -742,6 +724,13 @@
           "reasoning": "The number of sessions; how long a session lasted is not given."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Up to 57,000 colour photographs from ImageNet (ILSVRC2012), each showing an object of one of 1000 categories in a natural scene, near square, shown at 600 x 600 pixels (16 degrees of visual angle).",
       "combined_with": [],
       "procedure": [

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Dzianok, P., & Kublik, E. (2024). PEARL-Neuro Database: EEG, fMRI, health and lifestyle data of middle-aged people at risk of dementia. Scientific Data, 11(1), 276.",
     "doi": "10.1038/s41597-024-03106-5",
@@ -389,24 +389,6 @@
           ],
           "reasoning": "The same rule applies throughout; only congruency varies."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Multi-source interference task (MSIT)",
-              "quote": "The stimuli were displayed on the screen for 1,000 ms, and ISI varied between"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Multi-source interference task (MSIT)",
-              "quote": "A dark, blank screen was displayed during the interstimulus interval."
-            }
-          ],
-          "reasoning": "Each display is shown for 1 s and separated from the next by a blank interval."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -421,9 +403,9 @@
           "reasoning": "Every display calls for the main response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -460,7 +442,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -787,6 +769,13 @@
           "reasoning": "Three congruent displays are listed, and one of four sets of three incongruent displays was drawn for each individual experiment; the paper does not say whether that means each participant or each session (EEG and fMRI separately)."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Rows of three digits in gray on a dark background: congruent rows 100, 020, 003 and incongruent rows such as 221, 233, 131 in which the odd digit is not at its own key position and the two equal digits name another key.",
       "combined_with": [
         {
@@ -1202,29 +1191,11 @@
             }
           ],
           "reasoning": "For each probe the participant says whether it was in the string."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Sternberg memory task",
-              "quote": "the interval between the whole trials (understood as a memory set, retention, probes) was set in the range of 1300–2800 ms (increments of 100 ms"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Sternberg memory task",
-              "quote": "Three probes were presented after each memory set, and each included one letter from the consonant set"
-            }
-          ],
-          "reasoning": "Each letter string with its retention period and its three probes is one trial."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1251,7 +1222,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1592,6 +1563,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Strings of 4 or 8 consonants drawn from 16, shown in gray on a dark background with a plus sign in the middle of the string, followed by single-consonant probes.",
       "combined_with": [
         {
@@ -1864,27 +1842,8 @@
         ],
         "reasoning": "The participants were instructed to remain still and quiet with the eyes open or closed, and no task was given; keeping the instructed state is the whole job, which is Hold state."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Resting-state session",
-              "quote": "During the EEG session, subjects were instructed to remain still and quiet, firstly with the eyes open (for 4 minutes) and then with the eyes closed (for 6 minutes)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Resting-state session",
-              "quote": "During the fMRI session, a closed-eye condition was used that lasted for 12 minutes."
-            }
-          ],
-          "reasoning": "Each eye state is one unbroken stretch of rest, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2087,6 +2046,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None; a written instruction before each condition and a sound at the end.",
       "combined_with": [
         {

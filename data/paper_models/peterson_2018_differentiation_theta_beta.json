@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Peterson, S. M., & Ferris, D. P. (2018). Differentiation in theta and beta electrocortical activity between visual and physical perturbations to walking and standing balance. eNeuro, 5(4), e0207-18.2018.",
     "doi": "10.1523/ENEURO.0207-18.2018",
@@ -195,22 +195,9 @@
             }
           ],
           "reasoning": "Balance is disturbed by a pull at the waist or by a rotation of the view, and the participant corrects."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experiment design",
-              "quote": "Both perturbation types were presented using predefined pseudorandom sequences. Subjects were exposed to each perturbation for 10 min conditions of 150 perturbations each (75 per side)."
-            }
-          ],
-          "reasoning": "The participant stands or walks for 10 min at a stretch, and the perturbations come inside it."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -357,6 +344,7 @@
         },
         "trial_structure": {
           "value": [
+            "no_trial_boundaries",
             "blocked_trials"
           ],
           "basis": "inferred",
@@ -373,7 +361,7 @@
               "quote": "Subjects were exposed to pull and visual rotation perturbations during separate 10 min trials of standing and walking, leading to four total trials per subject."
             }
           ],
-          "reasoning": "Each combination of physical task and perturbation type has its own 10-minute block, as the paper states. That standing or walking runs without a break for those 10 minutes, with perturbations dropped into it and no trials the participant starts or ends, is not said in so many words; it follows from the description of 10-minute conditions of 150 perturbations each."
+          "reasoning": "The participant stands or walks for 10 min at a stretch, and the perturbations come inside it. Each combination of physical task and perturbation type has its own 10-minute block, as the paper states. That standing or walking runs without a break for those 10 minutes, with perturbations dropped into it and no trials the participant starts or ends, is not said in so many words; it follows from the description of 10-minute conditions of 150 perturbations each."
         },
         "feedback": {
           "value": [],
@@ -521,6 +509,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A treadmill-mounted balance beam 12.7 cm wide (room for a single foot); a headset showing a live webcam view of the room that is briefly rotated; motors on either side of the treadmill that pull a cable attached to the safety harness.",
       "combined_with": [
         {

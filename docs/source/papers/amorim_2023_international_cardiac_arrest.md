@@ -10,7 +10,7 @@ Amorim, E., Zheng, W.-L., Ghassemi, M. M., Aghaeeaval, M., Kandhare, P., Karukon
 
 **Datasets:** NEMAR [nm000289](https://nemar.org/dataexplorer/detail?dataset_id=nm000289); PhysioNet [i-care](https://physionet.org/content/i-care/2.1/)
 
-**Model file:** `data/paper_models/amorim_2023_international_cardiac_arrest.json` (template version 0.9)
+**Model file:** `data/paper_models/amorim_2023_international_cardiac_arrest.json` (template version 0.10)
 
 **Sources:**
 
@@ -51,8 +51,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-be-observed">Be observed</a> | inferred | Abstract: "Individuals aged 16 or older who were comatose after return of spontaneous circulation following a cardiac arrest who had continuous EEG monitoring were included."<br>Abstract: "Interventions: not applicable."<br>Methods, Clinical Data: "All comatose patients included were admitted to an ICU and underwent EEG monitoring (coma is defined as Glasgow Coma Scale &lt;9 or inability to follow commands)."<br>Discussion: "The EEG recordings included in this study were obtained during routine clinical care"<br>The patients are comatose and are recorded during routine intensive care; the paper names no intervention, stimulus, task or instruction. Their state takes its own course and what happened (epileptiform activity, background continuity, outcome) is labelled afterwards from the record. That is Be observed: not Hold state, which needs an instruction, and not Experience passively, since nothing is presented. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | inferred | Methods, Clinical Data: "The EEG monitoring is typically started within hours of cardiac arrest and continues for several hours to days depending on the patients’ condition"<br>The monitoring runs on for hours to days with nothing presented, so nothing marks a trial. |
-| Answers | no answer is asked | - |  |
+| Responses | no response is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-nothing-asked">nothing asked</a> | inferred | Methods, Clinical Data: "All comatose patients included were admitted to an ICU and underwent EEG monitoring (coma is defined as Glasgow Coma Scale &lt;9 or inability to follow commands)."<br>The patients are in a coma and nothing is asked of them, so there is nothing to try for; the vocabulary names a patient monitored on a ward as its example. |
 | Phases | none | inferred | The monitoring is one continuous recording, cut into hourly files only for storage; no phase of the vocabulary applies. |
 | Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a> | stated | Methods, Clinical Data: "All comatose patients included were admitted to an ICU and underwent EEG monitoring (coma is defined as Glasgow Coma Scale &lt;9 or inability to follow commands)."<br>Abstract: "Seven academic or teaching hospitals from the U.S. and Europe."<br>The patients are recorded at the bedside in an intensive care unit while under care. |

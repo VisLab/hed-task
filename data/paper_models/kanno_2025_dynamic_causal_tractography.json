@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Kanno, A., Kochi, R., Sakakura, K., Kitazawa, Y., Uda, H., Ueda, R., Sonoda, M., Lee, M.-H., Jeong, J.-W., Rothermel, R., Luat, A. F., & Asano, E. (2025). Dynamic Causal Tractography Analysis of Auditory Descriptive Naming: An Intracranial Study of 106 Patients. NeuroImage, 317, 121319.",
     "doi": "10.1016/j.neuroimage.2025.121319",
@@ -222,29 +222,6 @@
           ],
           "reasoning": "The same job, answer the question with a word, holds for every trial."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.4, Auditory descriptive naming task",
-              "quote": "Up to 100 trials were delivered, with the duration of each question ranging from 1.2 to 2.4 seconds (median: 1.8 seconds)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods 2.4, Auditory descriptive naming task",
-              "quote": "Once a patient was confirmed to have verbalized an answer, the examiner delivered the next question."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README.md, lines 5-8",
-              "quote": "Each EDF file is tagged for the auditory naming task with the following event codes:"
-            }
-          ],
-          "reasoning": "Questions are delivered one at a time, each answered before the next."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -259,9 +236,9 @@
           "reasoning": "Every question calls for the main response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -287,7 +264,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -547,6 +524,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Up to 100 spoken questions beginning with what, where, when or who, each 1.2 to 2.4 s long and designed to be answered with one or two nouns.",
       "combined_with": [
         {
@@ -894,19 +878,6 @@
           ],
           "reasoning": "The job is the same on every trial."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.8, Electrical stimulation mapping",
-              "quote": "During each trial, patients were asked to answer auditory questions beginning with 'what', 'when', 'where', or 'who'."
-            }
-          ],
-          "reasoning": "The paper speaks of each trial with its own question."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -921,9 +892,9 @@
           "reasoning": "Every question calls for an answer."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -944,7 +915,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1249,6 +1220,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Questions spoken by the neuropsychologist, beginning with what, when, where or who, limited to those the patient could answer in practice, given during trains of electrical stimulation of the cortex.",
       "combined_with": [
         {

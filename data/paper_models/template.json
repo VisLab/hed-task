@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "",
     "doi": "",
@@ -65,9 +65,9 @@
         "reasoning": ""
       },
       "rules": {},
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "",
             "basis": "",
             "fit": "",
@@ -238,6 +238,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "",
       "combined_with": [
         {

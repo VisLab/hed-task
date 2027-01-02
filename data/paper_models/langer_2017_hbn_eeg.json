@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Langer, N., Ho, E. J., Alexander, L. M., Xu, H. Y., Jozanovic, R. K., Henin, S., Petroni, A., Cohen, S., Marcelle, E. T., Parra, L. C., Milham, M. P., & Kelly, S. P. (2017). A resource for assessing information processing in the developing brain using EEG and eye tracking. Scientific Data, 4, 170040.",
     "doi": "10.1038/sdata.2017.40",
@@ -279,27 +279,8 @@
         ],
         "reasoning": "Nothing calls for a response."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #1, Stimuli & Experimental Design",
-              "quote": "rest with eyes open for 20 s"
-            },
-            {
-              "source": "paper",
-              "where": "Paradigm #1, Stimuli & Experimental Design",
-              "quote": "rest with eyes closed for 40 s"
-            }
-          ],
-          "reasoning": "The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -539,6 +520,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A fixation cross at the center of the screen and a recorded voice asking the participant to open or close the eyes.",
       "combined_with": [
         {
@@ -716,27 +704,9 @@
             }
           ],
           "reasoning": "The only instruction is about fixation. Nothing is said about the disks."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #2, Stimuli & Experimental Design",
-              "quote": "Each trial began with the presentation of the fixation spot for 500 ms, after which the foreground and surround stimuli were simultaneously presented for 2,400 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Paradigm #2, Stimuli & Experimental Design",
-              "quote": "After an inter-trial interval of 500 ms, the following trial was initiated."
-            }
-          ],
-          "reasoning": "Each showing of the grating disks is one trial with its own fixation period, and an interval separates it from the next."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -993,6 +963,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Four peripheral vertical-grating disks (radius 2 degrees) at 5 degrees eccentricity, at polar angles of 20 degrees above and 45 degrees below the horizontal meridian, flickering at 25 Hz with the upper disks in opposite phase to the lower, with or without a full-contrast grating surround that is parallel or orthogonal to them, around a central fixation spot.",
       "combined_with": [
         {
@@ -1212,16 +1189,9 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "Each clip plays through without a break, and nothing in it marks a trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1454,6 +1424,13 @@
           "reasoning": "The four lengths given for the clips add to 11:10, not to the stated total of 12:50."
         }
       ],
+      "material_batch": {
+        "value": "continuous_episode",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [],
+        "reasoning": "Each clip plays through without a break, and nothing in it marks a trial."
+      },
       "material": "Four age-appropriate clips with sound: in the paper an educational math clip, 'Fun with Fractals', the Diary of a Wimpy Kid trailer and a Despicable Me excerpt; in the dataset 'The Present' replaces the math clip.",
       "combined_with": [
         {
@@ -1682,29 +1659,6 @@
           "evidence": [],
           "reasoning": "The same left-right rule holds for all three blocks."
         },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "subjects continuously viewed an annular pattern"
-            },
-            {
-              "source": "paper",
-              "where": "Paradigm #4, Stimuli & Experimental Design",
-              "quote": "Beginning immediately at the end of each target, the 50% contrast baseline stimulus was presented for an inter-target interval of 2.8, 4.4 or 6 s. Also, immediately following target end, feedback was presented"
-            },
-            {
-              "source": "paper",
-              "where": "Paradigm #4, Task Overview",
-              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks with infrequent and unpredictable target onsets"
-            }
-          ],
-          "reasoning": "The flickering pattern is shown without a break and nothing marks the start of a trial; the contrast changes are events inside the stream, each with its own response and feedback, and are cut into epochs only in the analysis. The catalog codes the same shape as continuous (the gradual-onset continuous performance variant and the clock variant of sustained attention)."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -1719,9 +1673,9 @@
           "reasoning": "The authors call the target onsets infrequent and unpredictable. A change lasts 2.4 s and the next begins 2.8, 4.4 or 6 s after it ends, with 24 changes in a block of about 3.1 min, so a change is under way about a third of the time. Every change calls for a response; there are no non-target changes."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1758,7 +1712,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1941,11 +1895,29 @@
           "reasoning": "The left and right buttons are taken to be those of the mouse named in the instructions. The device that played the voice is not stated."
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "subjects continuously viewed an annular pattern"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Stimuli & Experimental Design",
+              "quote": "Beginning immediately at the end of each target, the 50% contrast baseline stimulus was presented for an inter-target interval of 2.8, 4.4 or 6 s. Also, immediately following target end, feedback was presented"
+            },
+            {
+              "source": "paper",
+              "where": "Paradigm #4, Task Overview",
+              "quote": "the change detection task which is performed continuously in long, uninterrupted blocks with infrequent and unpredictable target onsets"
+            }
+          ],
+          "reasoning": "The flickering pattern is shown without a break and nothing marks the start of a trial; the contrast changes are events inside the stream, each with its own response and feedback, and are cut into epochs only in the analysis. The catalog codes the same shape as continuous (the gradual-onset continuous performance variant and the clock variant of sustained attention)."
         },
         "feedback": {
           "value": [
@@ -2076,6 +2048,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two overlaid gratings tilted left and right in an annulus around a central fixation dot, flickering at 20 and 25 Hz from a 50% contrast baseline; smiley and sad faces as feedback; a recorded warning voice.",
       "combined_with": [
         {
@@ -2415,29 +2394,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #5, Stimuli & Experimental Design",
-              "quote": "after viewing each presentation, the participant attempted to reproduce the sequence to the best of their ability by sequentially clicking the different locations using a computer mouse."
-            },
-            {
-              "source": "paper",
-              "where": "Paradigm #5, Stimuli & Experimental Design",
-              "quote": "The same sequence was presented a total of 5 times"
-            }
-          ],
-          "reasoning": "Each showing of the sequence, with the participant's reproduction of it, is one trial, done five times."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -2463,7 +2424,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2779,6 +2740,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Circles at 8 (or 6) equidistant places on a ring around a yellow fixation dot, flashed one at a time in a fixed sequence of 10 (or 8); the possible places are marked by static circular outlines throughout.",
       "combined_with": [
         {
@@ -3083,24 +3051,6 @@
           "evidence": [],
           "reasoning": "One rule throughout."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Paradigm #6, Stimuli & Experimental Design",
-              "quote": "15 trials were presented at a time on the screen."
-            },
-            {
-              "source": "paper",
-              "where": "Paradigm #6, Stimuli & Experimental Design",
-              "quote": "Participants were instructed to indicate for each row"
-            }
-          ],
-          "reasoning": "The rows of a page are on the screen together, but each is answered on its own, one at a time."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -3115,9 +3065,9 @@
           "reasoning": "Every row calls for a yes or no click."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -3144,7 +3094,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -3444,6 +3394,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Pages of 15 rows, each with two target symbols and five search symbols and a yes and a no checkbox, from the WISC-IV Symbol Search subtest.",
       "combined_with": [
         {

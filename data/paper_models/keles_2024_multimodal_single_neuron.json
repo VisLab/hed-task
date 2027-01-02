@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Keles, U., Dubois, J., Le, K. J. M., Tyszka, J. M., Kahn, D. A., Reed, C. M., Chung, J. M., Mamelak, A. N., Adolphs, R., & Rutishauser, U. (2024). Multimodal single-neuron, intracranial EEG, and fMRI brain responses during movie watching in human patients. Scientific Data, 11, 214.",
     "doi": "10.1038/s41597-024-03029-1",
@@ -302,24 +302,11 @@
             }
           ],
           "reasoning": "An old/new judgment given with confidence on a single six-point scale; confidence is a manipulation and a measure the catalog task already lists."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task",
-              "quote": "In the movie watching phase, participants were instructed to watch the audio-visual movie."
-            }
-          ],
-          "reasoning": "The movie plays through without a break, and nothing in it marks a trial; the recognition test after it is laid out differently, one picture at a time."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "ordered_scale",
             "basis": "stated",
             "fit": "exact",
@@ -346,7 +333,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -639,6 +626,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "An 8-min edited excerpt, with sound, of the black-and-white Hitchcock television episode 'Bang! You're Dead' (1961), cut down from 30 min; at test, still frames from the excerpt (familiar) and from the parts of the full episode removed in the edit (novel).",
       "combined_with": [
         {
@@ -1067,18 +1061,11 @@
             }
           ],
           "reasoning": "Each of seven questions about events in the movie has four answers to choose from. The alternatives are answers about the events, not studied items."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "The movie plays through without a break, and nothing in it marks a trial; the seven questions come after it."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1115,7 +1102,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1366,6 +1353,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The same 8-min edited excerpt of 'Bang! You're Dead' with sound, projected at 16.5 x 12.6 degrees of visual angle; then seven of the 14 multiple-choice questions of Naci et al. (2014) about events in the movie.",
       "combined_with": [
         {

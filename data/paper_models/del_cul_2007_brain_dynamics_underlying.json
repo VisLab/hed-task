@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Del Cul, A., Baillet, S., & Dehaene, S. (2007). Brain dynamics underlying the nonlinear threshold for access to consciousness. PLoS Biology, 5(10), e260.",
     "doi": "10.1371/journal.pbio.0050260",
@@ -179,19 +179,6 @@
           ],
           "reasoning": "The same two questions, in the same order, follow every stimulus; no change of rule is described."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 2 caption",
-              "quote": "On each trial, a target numeral (16 ms) was presented at one of four possible location, and followed by a letter mask (250 ms)."
-            }
-          ],
-          "reasoning": "One target and one mask per trial, then the responses."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -206,9 +193,9 @@
           "reasoning": "The comparison is asked after every stimulus, and a digit is present on 512 of the 592 trials (about 86%), so the target is not rare."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -245,7 +232,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -309,7 +296,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -600,6 +587,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Single digits (1, 4, 6, 9) flashed for 16 ms at one of four parafoveal places, each followed by a mask of four letters (two M's and two E's) placed around the digit's place, on a black background on a 60-Hz screen; a horizontal visibility scale with a cursor for the rating.",
       "procedure": [
         {

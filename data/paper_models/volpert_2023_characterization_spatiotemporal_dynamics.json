@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Volpert, V., Xu, B., Tchechmedjiev, A., Harispe, S., Aksenov, A., Mesnildrey, Q., & Beuter, A. (2023). Characterization of spatiotemporal dynamics in EEG data during picture naming with optical flow patterns. Mathematical Biosciences and Engineering, 20(6), 11429-11463.",
     "doi": "10.3934/mbe.2023507",
@@ -191,19 +191,6 @@
           "evidence": [],
           "reasoning": "Only one job, naming, is described for all 270 trials."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Section 3.3, Optical flow patterns in EEG data",
-              "quote": "The EEG data for all 16 subjects and 270 trials are included in the analyses."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -212,9 +199,9 @@
           "reasoning": "Every trial shows a picture to be named."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -240,7 +227,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -484,6 +471,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Black-and-white line drawings from the Snodgrass and Vanderwart corpus, named in French; one item, chien (dog), recurs in 70 of the 270 trials.",
       "combined_with": [
         {

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Carretié, L., Hinojosa, J. A., Martín-Loeches, M., Mercado, F., & Tapia, M. (2004). Automatic attention to emotional stimuli: Neural correlates. Human Brain Mapping, 22(4), 290-299.",
     "doi": "10.1002/hbm.20037",
@@ -188,19 +188,6 @@
           ],
           "reasoning": "The same counting task runs in all 9 blocks."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Subjects and Methods, Stimuli and Procedure",
-              "quote": "Intertrial interval was 1,000 msec."
-            }
-          ],
-          "reasoning": "One picture every 1.2 s (200 ms on, 1,000 ms interval), not a rapid stream."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -215,9 +202,9 @@
           "reasoning": "The two frame colors come in random order, 50% each, so a change follows about half of the pictures."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -243,7 +230,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -663,6 +650,13 @@
           "reasoning": "The share of frame colors is set by the design for the combined counting job; the order is random, so the number of changes to count varies by block."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Four color photographs shown at the center of the screen - a wristwatch (standard), an opposite-gender nude (positive deviant), the open mouth of a snarling wolf (negative deviant) and a wheel (neutral deviant) - each surrounded by a thin green or red frame.",
       "combined_with": [
         {

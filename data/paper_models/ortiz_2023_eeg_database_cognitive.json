@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Ortiz, M., de la Ossa, L., Juan, J., Iáñez, E., Torricelli, D., Tornero, J., & Azorín, J. M. (2023). An EEG database for the cognitive assessment of motor imagery during walking with a lower-limb exoskeleton. Scientific Data, 10, 343.",
     "doi": "10.1038/s41597-023-02243-7",
@@ -228,27 +228,9 @@
             }
           ],
           "reasoning": "The participant imagines a movement, so moving is the nearest value. Its definition assumes the movement is imagined without happening; here the exoskeleton moves the legs through the imagined steps at the same time, and the authors say explicitly that this is not motor imagery in the usual sense but a focus on the gait under way. The proposed value is in not_in_vocabulary."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experience protocol",
-              "quote": "Sixteen trials while the subject wears the exoskeleton and performs different mental tasks."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experience protocol",
-              "quote": "24 seconds of MI task, with the exoskeleton moving and the subject focused on the kinesthetic imagination of the limbs movement."
-            }
-          ],
-          "reasoning": "Each walk in the exoskeleton is one trial, and its imagery period has its own start and end."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -551,6 +533,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A spoken command; the participant's own legs moved by a fully assisting lower-limb exoskeleton, on flat ground or on a ramp of 1 to 4 degrees.",
       "combined_with": [
         {
@@ -901,29 +890,11 @@
             }
           ],
           "reasoning": "The participant carries out a cumulative subtraction, the result of operations the participant already knows."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experience protocol",
-              "quote": "Sixteen trials while the subject wears the exoskeleton and performs different mental tasks."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experience protocol",
-              "quote": "22 seconds of a regressive mental count task, with the exoskeleton moving. The user had to perform a cumulative subtraction of a big number (e.g. 900) minus a smaller number (typically between 5 and 10, but it was adjusted for every subject)."
-            }
-          ],
-          "reasoning": "Each walk in the exoskeleton is one trial, and its counting period has its own start and end."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "inferred",
             "fit": "exact",
@@ -944,7 +915,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -1261,6 +1232,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A spoken command and a starting number with a step for counting down; the participant is walked by a fully assisting lower-limb exoskeleton on flat ground or a ramp.",
       "combined_with": [
         {
@@ -1391,7 +1369,7 @@
         "relation": "new_task",
         "hedtsk_id": "",
         "hedvar_id": "",
-        "note": "Recoded 2026-12-17 (provisional): the game is now solve_puzzle, as in hedtsk_mental_arithmetic, variant hedvar_mental_arithmetic__serial_subtraction (count down from a start in steps for a block of time), with the same answers to the rules attempts, problem_in_view and what_is_worked_out. Not named as a match because the catalog task has the participant give the result (what_is_produced one_answer) and here the count is silent and unscored, serving as a mental state during assisted walking; the vocabulary cannot code that difference, which is why the relation stays new_task."
+        "note": "Recoded 2026-12-17 (provisional): the game is now solve_puzzle, as in hedtsk_mental_arithmetic, variant hedvar_mental_arithmetic__serial_subtraction (count down from a start in steps for a block of time), with the same answers to the rules attempts, problem_in_view and what_is_worked_out. Not named as a match because the catalog task has the participant give the result (what_is_produced one_response) and here the count is silent and unscored, serving as a mental state during assisted walking; the vocabulary cannot code that difference, which is why the relation stays new_task."
       },
       "processes": [
         {

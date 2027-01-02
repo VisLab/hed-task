@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Mąka, S., Chrustowicz, M., Michałowski, J., & Okruszek, Ł. (2026). Discrepancy between self-report and neurophysiological markers of socio-affective responses in lonely individuals. Cerebral Cortex, 36(1), bhaf340.",
     "doi": "10.1093/cercor/bhaf340",
@@ -238,27 +238,9 @@
             }
           ],
           "reasoning": "The method named is cognitive reappraisal: to think about the picture in a different way, for example that the people in a sinking ship reach the lifeboats."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Emotion processing and regulation task",
-              "quote": "Each trial began with a 1-s cue instructing participants to either WATCH or REAPPRAISE the upcoming stimulus, followed by a 5-s presentation of the image."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and methods, Emotion processing and regulation task",
-              "quote": "A fixation cross was presented for 1–2 s as the intertrial interval following each trial."
-            }
-          ],
-          "reasoning": "Each picture is one trial, from its instruction word to its two ratings."
         }
       },
-      "answers": [
+      "responses": [
         {
           "own_state": {
             "value": "ordered_scale",
@@ -287,7 +269,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -342,7 +324,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -670,6 +652,13 @@
           "reasoning": "240 different images are listed for 240 trials, so each picture is shown once; the paper does not say so in words."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Negative and neutral photographs, social (people) and nonsocial, from the Nencki Affective Picture System, the International Affective Picture System and EmoMadrid, matched on valence, arousal, luminance and contrast within each category; the cue words WATCH and REAPPRAISE; and 9-point Self-Assessment Manikin scales of arousal and valence.",
       "combined_with": [
         {

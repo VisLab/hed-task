@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Stieger, J. R., Engel, S. A., & He, B. (2021). Continuous sensorimotor rhythm based brain computer interface learning in a large population. Scientific Data, 8, 98.",
     "doi": "10.1038/s41597-021-00883-1",
@@ -208,27 +208,9 @@
             }
           ],
           "reasoning": "The participant imagines the left or the right hand opening and closing."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Data Records",
-              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
-            }
-          ],
-          "reasoning": "Each target is one trial, which ends when the ball touches an edge or after 6 s."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -560,6 +542,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A computer monitor about 65 cm away shows a yellow bar at the left or right edge as the target and a pink ball as the cursor, which is moved by alpha power over the left and right motor cortex (C3, C4) decoded online by BCI2000.",
       "combined_with": [
         {
@@ -864,27 +853,9 @@
             }
           ],
           "reasoning": "The participant imagines both hands opening and closing; for the down direction the participant rests, which is the absence of imagery."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Data Records",
-              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
-            }
-          ],
-          "reasoning": "Each target is one trial, which ends when the ball touches an edge or after 6 s."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1216,6 +1187,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A computer monitor about 65 cm away shows a yellow bar at the top or bottom edge as the target and a pink ball as the cursor, which is moved by alpha power over the left and right motor cortex (C3, C4) decoded online by BCI2000.",
       "combined_with": [
         {
@@ -1520,27 +1498,9 @@
             }
           ],
           "reasoning": "The participant imagines the left hand, the right hand or both hands opening and closing; for the down direction the participant rests, which is the absence of imagery."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Data Records",
-              "quote": "A post-trial interval of 1 s (1000 samples) follows target selection or the timeout signal."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, BCI recordings",
-              "quote": "An inter-trial interval of 2 s followed the end of a trial, and then a new trial began."
-            }
-          ],
-          "reasoning": "Each target is one trial, which ends when the ball touches an edge or after 6 s."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1872,6 +1832,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A computer monitor about 65 cm away shows a yellow bar at the left, right, top or bottom edge as the target and a pink ball as the cursor, which is moved by alpha power over the left and right motor cortex (C3, C4) decoded online by BCI2000.",
       "combined_with": [
         {

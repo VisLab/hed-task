@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Kidder, A., Quek, G. L., & Grootswagers, T. (2025). Mapping object space dimensions: New insights from temporal dynamics. Imaging Neuroscience, 3, IMAG.a.1051.",
     "doi": "10.1162/IMAG.a.1051",
@@ -239,19 +239,6 @@
           ],
           "reasoning": "One rule with the same two target shapes is described for all runs, intact and silhouette."
         },
-        "temporal_structure": {
-          "value": "rapid_stream",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.3 Paradigm",
-              "quote": "Stimuli were presented at a rate of 5 Hz (200 ms/image) in a continuous stream using a rapid serial visual presentation (RSVP) paradigm"
-            }
-          ],
-          "reasoning": "Images follow one another at one place, five per second, faster than one response per item."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -271,9 +258,9 @@
           "reasoning": "Two to four targets come among 208 object pictures, which is one or two images in a hundred."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -300,7 +287,7 @@
             "reasoning": "Press or no press. One button is described for both target shapes."
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -657,6 +644,19 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "rapid_series",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, 2.3 Paradigm",
+            "quote": "Stimuli were presented at a rate of 5 Hz (200 ms/image) in a continuous stream using a rapid serial visual presentation (RSVP) paradigm"
+          }
+        ],
+        "reasoning": "Images follow one another at one place, five per second, faster than one response per item."
+      },
       "material": "Grayscale pictures of 52 objects (13 each of animal bodies, animal faces, manmade objects and natural objects, from stubby to spiky), 6.5 x 6.5 degrees of visual angle on a light gray background; a dark gray silhouette of each; a square and a triangle as targets; a fixation mark over the middle of the images.",
       "combined_with": [],
       "procedure": [

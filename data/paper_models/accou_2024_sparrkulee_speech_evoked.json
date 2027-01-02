@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Accou, B., Bollens, L., Gillis, M., Verheijen, W., Van hamme, H., & Francart, T. (2024). SparrKULee: A Speech-Evoked Auditory Response Repository from KU Leuven, Containing the EEG of 85 Participants. Data, 9, 94.",
     "doi": "10.3390/data9080094",
@@ -347,24 +347,11 @@
             }
           ],
           "reasoning": "One question about the content of the recording follows each recording. The paper does not say whether the question was open or multiple choice."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 1 caption",
-              "quote": "A trial was defined as an uninterrupted EEG measurement when a stimulus was playing. In this study, trials were approximately 15 min in length."
-            }
-          ],
-          "reasoning": "Each recording is one unbroken stretch of speech of about 15 minutes, and nothing inside it marks a trial; the question comes after it."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "assumed",
             "fit": "exact",
@@ -385,7 +372,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -770,6 +757,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Continuous Dutch speech: a reference children's audiobook narrated by a male speaker heard by everyone, other children's and adult audiobooks (some split into parts of about 15 min, some with speech-weighted noise at 5 dB SNR, a few pitch-shifted), and single-speaker popular-science podcasts from the series Universiteit van Vlaanderen, some shown with a video of the speaker; one content question after each recording.",
       "combined_with": [
         {
@@ -1163,22 +1157,8 @@
         ],
         "reasoning": "Nothing is presented and nothing is asked: the participant sits through silence. The paper says, for the EEG measurement in general, that the participants were told to sit still and keep their eyes open, which is taken to cover the rest recordings, and the events sidecar gives the instruction to sit quietly and relax, so this is instructed rest - Hold state - and not Be observed. The paper itself only names the recordings; the sidecar text was written for the NEMAR re-host."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "3.1 Raw Data",
-              "quote": "When the participant listened to silence, which happened at the start and end of the experiment, the task was restingState."
-            }
-          ],
-          "reasoning": "The participant sits in silence without a break, and nothing marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1354,6 +1334,13 @@
         }
       },
       "settings": [],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None: silence with the earphones in.",
       "combined_with": [
         {
@@ -1583,24 +1570,6 @@
           ],
           "reasoning": "The same job after every sentence; only the noise level changes."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2.1 Behavioral",
-              "quote": "After each sentence, participants were asked to indicate the heard sentence using a 5"
-            },
-            {
-              "source": "paper",
-              "where": "2.2.1 Behavioral",
-              "quote": "The test consisted of 3 lists (2 for training, 1 for evaluation) of 20 sentences following the adaptive procedure of Brand et al. [38]."
-            }
-          ],
-          "reasoning": "One sentence, then an answer."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1615,9 +1584,9 @@
           "reasoning": "Every sentence is answered."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1654,7 +1623,7 @@
             "reasoning": "Ten words and a blank for each of the five places in the sentence."
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1921,6 +1890,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Sentences of the Flemish matrix test: five words in a fixed order (name, verb, numeral, color, object), drawn from ten choices per position, heard in noise.",
       "combined_with": [
         {

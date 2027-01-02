@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Hoy, C. W., de Hemptinne, C., Wang, S. S., Harmer, C. J., Apps, M. A. J., Husain, M., Starr, P. A., & Little, S. (2024). Beta and theta oscillations track effort and previous reward in the human basal ganglia and prefrontal cortex during decision making. Proceedings of the National Academy of Sciences, 121(31), e2322869121.",
     "doi": "10.1073/pnas.2322869121",
@@ -237,29 +237,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "On each decision trial, participants made binary choices to accept or reject the decision by pressing the left or right arrow keys on a keyboard, with their right hand."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "The next offer appeared after an inter-trial interval with a uniform distribution between 1.6 and 1.8 s."
-            }
-          ],
-          "reasoning": "Each offer is one trial with its own answer to accept or reject it."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -296,7 +278,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -696,6 +678,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A picture of an apple tree whose number of apples (1 to 13) gives the points on offer and whose yellow mark on the trunk gives the grip force required (16 to 80% of maximum), followed by a display of which arrow key is accept.",
       "combined_with": [
         {

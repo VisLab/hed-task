@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Kaifosh, P., Reardon, T. R., & CTRL-labs at Reality Labs. (2025). A generic non-invasive neuromotor interface for human-computer interaction. Nature, 645, 702-711.",
     "doi": "10.1038/s41586-025-09255-w",
@@ -234,27 +234,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The prompt says which gesture to make each time."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Scalable sEMG recording platform",
-              "quote": "a prompter instructed participants to perform nine distinct gestures with a randomized order and intergesture interval."
-            },
-            {
-              "source": "paper",
-              "where": "Extended Data Fig. 4 caption, d",
-              "quote": "Gestures were separated by blank intervals in which no gesture was to be performed."
-            }
-          ],
-          "reasoning": "Each prompted gesture is one trial: its prompt reaches the line at a set time, and a blank interval separates it from the next."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -532,6 +514,13 @@
           "reasoning": "Said of all studies, not of this task alone."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Coloured lines (instantaneous gestures) and bars (held gestures) with word or arrow labels, scrolling from right to left towards an indicator line on a laptop screen.",
       "combined_with": [
         {
@@ -805,22 +794,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The text shown says what to write."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Generic sEMG decoder baselines, Handwriting",
-              "quote": "reflecting the latency for a participant to initiate writing after a prompt appeared and to advance to the next prompt once complete."
-            }
-          ],
-          "reasoning": "Each prompt is one trial, which ends when the participant has written it and goes on to the next."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1087,6 +1063,13 @@
           "reasoning": "The 11 min per session is from the dataset README only. The 2-3 h visit length is said of all studies, not of this task alone."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Prompts on a laptop screen, from single characters to full sentences: letters, numbers, punctuation, words, random alphanumeric strings and phrases from Simple English Wikipedia, a dialogue dataset and Reddit, sometimes with a dash after each word that calls for an index-finger swipe in place of a space.",
       "combined_with": [
         {
@@ -1359,27 +1342,9 @@
             }
           ],
           "reasoning": "The cursor-to-target task takes 300 trials and is the one whose acquisition times the paper reports, as the baseline for the decoder. The smooth pursuit task (four 1-min trials) has the challenge moving_target; it is described in the procedure."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Wrist corpus",
-              "quote": "Once a target was acquired, the rectangular target disappeared, and one of the remaining targets was prompted, initiating the next trial, in a random sequence."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Wrist corpus",
-              "quote": "Each trial consisted of a 1-min random target trajectory"
-            }
-          ],
-          "reasoning": "Each target to be reached is one trial; in the last part each minute of following a moving target is also a trial, although the following itself runs without a break."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1720,6 +1685,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A cursor (a circle) on a laptop screen, moved by the tracked wrist angles, and rectangular targets in a row, a column or a 5 x 5 grid, one highlighted at a time; for smooth pursuit, a target moving along a smooth random path.",
       "combined_with": [
         {

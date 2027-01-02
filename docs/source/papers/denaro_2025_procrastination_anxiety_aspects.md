@@ -10,7 +10,7 @@ Denaro, C. M., Hartley, A. A., Couperus, J. W., Bukach, C. M., &amp; Reed, C. L.
 
 **Datasets:** NEMAR [on007069](https://nemar.org/dataexplorer/detail?dataset_id=on007069); OpenNeuro [ds007069](https://openneuro.org/datasets/ds007069)
 
-**Model file:** `data/paper_models/denaro_2025_procrastination_anxiety_aspects.json` (template version 0.9)
+**Model file:** `data/paper_models/denaro_2025_procrastination_anxiety_aspects.json` (template version 0.10)
 
 **Sources:**
 
@@ -43,7 +43,7 @@ The participant watches a silent sand-art video while tones play through earbuds
 
 **Base form of [Mismatch Negativity Task](../tasks/hedtsk_mismatch_negativity.md).** An intensity deviant in a passive oddball through earphones, with a silent video watched meanwhile, as the catalog's procedure describes ('Participants typically ignore the sounds while reading or watching a silent video') and its base form codes as a combined passive game. The computed differences are facets of the video: its modality, type and the monitor that shows it.
 
-The model differs from the base form on 3 answers; they are marked in the table below.
+The model differs from the base form on 3 responses; they are marked in the table below.
 
 ### Game model
 
@@ -56,8 +56,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-experience-passively">Experience passively</a> | Experience passively | inferred | 2.2 Procedure: "In session 2, participants completed a passive auditory oddball task designed to optimally elicit the MMN while EEG data was collected"<br>2.2 Procedure: "During the experiment, participants watched a continuously visible silent video"<br>2.2 Procedure: "while a sequence of successive tones played in the background."<br>Abstract: "low-level processing indexed by the mismatch negativity (MMN) elicited from a passive auditory oddball task."<br>The paper calls the task a passive auditory oddball: the tones play in the background while the participant watches a silent video, nothing is asked about the tones and no response is recorded; the EEG response to them is the measure. That is Experience passively. Watching the video is a second game run throughout, recorded under combined_with. |
 | Rule: *What is the player told to do while it runs?* | <a href="../tasks/vocabulary.html#rule-experience-passively-instruction-none">none</a> | none | inferred | 2.2 Procedure: "During the experiment, participants watched a continuously visible silent video"<br>2.2 Procedure: "while a sequence of successive tones played in the background."<br>2.2 Procedure: "The paradigm was directly modeled after Kappenman et al."<br>README.md, line 3: "The task design can be found in the publication by Kappenman et al.(2021)." (source: dataset readme)<br>The paper does not give the instruction about the tones. It says they played in the background of a silent video and calls the task passive, and it says the paradigm copies Kappenman et al. (2021), where participants were told to ignore the tones. Either reading - told to ignore them or told nothing about them - is the value none. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | inferred | 2.2 Procedure: "sequential standard tones (80 dBA, with p = 0.8) or deviant tones (70 dBA, with p = 0.2) were presented in pseudorandom order for 100 ms, with a jittered SOA of 450–550 ms (rectangular distribution, average of 500 ms)."<br>Each tone is one item with its own onset, and a silent gap follows it. |
-| Answers | no answer is asked |  | - |  |
+| Responses | no response is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | 2.1 Participants: "Participants received either partial course credit or financial compensation."<br>2.2 Procedure: "During the experiment, participants watched a continuously visible silent video"<br>Course credit or pay is for taking part, not for performance; the participant watches a video while the tones play, and nothing is won or lost. |
 | Phases | none | none | inferred | 2.2 Procedure: "Fifteen standard tones established the auditory context for the standard tone and then both tones were presented in a random sequence, with the constraint that standard tones were presented 80 % of the time and deviant tones were presented 20 % of the time."<br>The opening fifteen standards set the auditory context; they are part of the one stream of tones, not a phase with its own job. |
 | Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>** | auditory (differs) | stated | 2.2 Procedure: "sequential standard tones (80 dBA, with p = 0.8) or deviant tones (70 dBA, with p = 0.2) were presented in pseudorandom order for 100 ms, with a jittered SOA of 450–550 ms (rectangular distribution, average of 500 ms)."<br>2.2 Procedure: "During the experiment, participants watched a continuously visible silent video"<br>Auditory for the tones; visual for the silent video watched throughout. |

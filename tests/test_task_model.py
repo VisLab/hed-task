@@ -49,13 +49,6 @@ class TestTheModelFile(TaskModelTestCase):
         for word in self.model["words"]:
             self.assertEqual(word["status"] == "open", not word["definition"], word["word"])
 
-    def test_the_vocabulary_repeats_the_definition_of_a_trial_word_for_word(self):
-        trial = next(word["definition"] for word in self.model["words"] if word["word"] == "trial")
-        games = load_json(DATA_DIR / "task_game_defs.json")
-        rule = next(r for r in games["rules_of_every_game"] if r["rule"] == "temporal_structure")
-        discrete = next(v["definition"] for v in rule["values"] if v["value"] == "discrete_trials")
-        self.assertEqual(discrete, "Play is a series of trials. " + trial)
-
     def test_the_parts_a_base_form_does_not_write_yet_are_listed(self):
         unlike = task_model.not_yet_the_same(self.model)
         self.assertIn("phase: responses is written only in variation_phase", unlike)

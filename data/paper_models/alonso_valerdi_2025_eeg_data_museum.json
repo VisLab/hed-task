@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Alonso-Valerdi, L. M., Rosado-Aíza, J. P., Domínguez-Morales, F. J., Pech-Canul, T. Y., Vázquez-Rodríguez, P. G., Navas-Reascos, G., & Ibarra-Zárate, D. I. (2025). EEG data of museum visitors experiencing visual and audiovisual simulations of Edzná, an archaeological site in Mexico. Data in Brief, 61, 111855.",
     "doi": "10.1016/j.dib.2025.111855",
@@ -142,22 +142,8 @@
         ],
         "reasoning": "The paper calls the first recording the resting state and a one-minute baseline; nothing is presented and nothing is reported, so it is an instructed rest, which is Hold state. The paper does not give the instruction itself; that the participant was asked to rest is inferred from the words resting state."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "4.7 Experimental procedure",
-              "quote": "Then, a one-minute baseline EEG recording"
-            }
-          ],
-          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -322,6 +308,13 @@
           "reasoning": "The text says one minute; Figure 5 prints Basal register 1 min."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None; the participant sits at rest.",
       "combined_with": [
         {
@@ -453,22 +446,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper gives no instruction for the simulation; being exposed to an experience meant for aesthetic appreciation is taken as attend."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Figure 5 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Experimental procedure."
-            }
-          ],
-          "reasoning": "Each version is one video of six minutes that plays through without a break, and nothing marks a trial."
         }
       },
-      "answers": [
+      "responses": [
         {
           "opinion_of_item": {
             "value": "ordered_scale",
@@ -507,7 +487,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -793,6 +773,19 @@
           "reasoning": "Table 3 lists six video scenes (Main Plaza 1 to 3, Great Acropolis 1 and 2, Small Acropolis), each with three sounds; the 18 playbacks are drawn from 9 distinct sounds counted from the table: Ocarina 1, Ocarina 2, Flute, Tunkul, Whistle, Edzna Whistle, Drum, Rattle and Voices."
         }
       ],
+      "material_batch": {
+        "value": "continuous_episode",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Figure 5 (the timings are printed in the figure; the extracted text holds only its caption)",
+            "quote": "Experimental procedure."
+          }
+        ],
+        "reasoning": "Each version is one video of six minutes that plays through without a break, and nothing marks a trial."
+      },
       "material": "A six-minute virtual-reality video of six scenes of the archaeological site of Edzna, shown silent (visual) or with three binaural ancient sounds per scene - ocarina, flute, tunkul, whistle, Edzna whistle, drum, rattle and voices (audiovisual).",
       "combined_with": [
         {

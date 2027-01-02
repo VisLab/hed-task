@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Wang, Y., Duan, W., Dong, D., Ding, L., & Lei, X. (2022). A test-retest resting, and cognitive state EEG dataset during multiple subject-driven states. Scientific Data, 9, 566.",
     "doi": "10.1038/s41597-022-01607-9",
@@ -425,22 +425,8 @@
         ],
         "reasoning": "The participant keeps still, relaxed and awake while looking at a point or with the eyes closed. Nothing is said about where to keep attention and nothing is answered during the recording."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Released EEG recordings, EEG resting state",
-              "quote": "During resting-state EEG recording, participants were instructed to view a fixation point for five minutes (Eyes Open) and then close eyes for another five minutes (Eyes Closed)."
-            }
-          ],
-          "reasoning": "Each eye state is one unbroken stretch of rest, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -650,6 +636,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A fixation point in the eyes-open part; nothing in the eyes-closed part.",
       "combined_with": [],
       "procedure": [
@@ -876,22 +869,9 @@
             }
           ],
           "reasoning": "No one event at one time and place is asked for, but neither is any memory accepted: the events must come from one set stretch of the day. The value is only the nearest; the missing one is proposed in not_in_vocabulary."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Released EEG recordings, EEG cognitive state",
-              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
-            }
-          ],
-          "reasoning": "The remembering goes on for five minutes, and nothing in it marks a trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1006,11 +986,19 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            }
+          ],
+          "reasoning": "The remembering goes on for five minutes, and nothing in it marks a trial."
         },
         "feedback": {
           "value": [],
@@ -1086,6 +1074,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Nothing is presented; what is recalled is the participant's own day from waking to arriving at the lab.",
       "combined_with": [],
       "procedure": [
@@ -1298,22 +1293,9 @@
             }
           ],
           "reasoning": "The authors speak of singing the lyrics, so words are imagined as said. The value does not cover the melody, which is what makes it singing; the missing value is proposed in not_in_vocabulary."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Released EEG recordings, EEG cognitive state",
-              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
-            }
-          ],
-          "reasoning": "The silent singing goes on for five minutes, and nothing in it marks a trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1428,11 +1410,19 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Released EEG recordings, EEG cognitive state",
+              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
+            }
+          ],
+          "reasoning": "The silent singing goes on for five minutes, and nothing in it marks a trial."
         },
         "feedback": {
           "value": [],
@@ -1508,6 +1498,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Nothing is presented; the songs are the participant's own favourites, sung from memory.",
       "combined_with": [],
       "procedure": [
@@ -1675,7 +1672,7 @@
       },
       "rules": {
         "what_is_produced": {
-          "value": "one_answer",
+          "value": "one_response",
           "basis": "inferred",
           "fit": "exact",
           "evidence": [
@@ -1735,24 +1732,11 @@
             }
           ],
           "reasoning": "Repeated subtraction, an operation the participant already knows."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Released EEG recordings, EEG cognitive state",
-              "quote": "They could repeat the task (e.g., they should sing the same song repeatedly in their head) for multiple times if they finished with less than five minutes."
-            }
-          ],
-          "reasoning": "The start number is given once and the participant counts down from it for five minutes: one stimulus with one long response, which is one trial; a question can interrupt it."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -1773,7 +1757,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_when_probed",
+            "value": "respond_when_probed",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2013,6 +1997,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The start number 5000 and the step 7, given once; no problems are presented after that.",
       "combined_with": [],
       "procedure": [

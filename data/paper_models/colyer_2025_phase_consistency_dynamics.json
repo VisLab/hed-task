@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Colyer, R. A., & Kahana, M. J. (2025). Phase consistency dynamics of memory encoding. The Journal of Neuroscience, 45(35), e2077242025.",
     "doi": "10.1523/JNEUROSCI.2077-24.2025",
@@ -292,29 +292,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
-            }
-          ],
-          "reasoning": "Each list is one trial with its own words, arithmetic and recall."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -340,7 +322,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -652,6 +634,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Common English words from a pool of 300, twelve unrelated words per list, and addition problems of three single digits.",
       "combined_with": [
         {
@@ -1066,29 +1055,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "Each session consisted of up to 25 lists of 12 words each, presented for 1,600 ms with a 0–250 ms uniform timing jitter added to the"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "Following this word encoding period, a 20 s self-paced math distractor was provided with problems of summing three single digit values, followed by a 30 s free recall period."
-            }
-          ],
-          "reasoning": "Each list is one trial with its own words, arithmetic and recall."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -1114,7 +1085,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1426,6 +1397,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Common English words from a pool of 300 in 25 semantic categories, twelve per list from three categories in same-category pairs (AABBCCBBAACC), and addition problems of three single digits.",
       "combined_with": [
         {

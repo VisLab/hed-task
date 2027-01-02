@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Amorim, E., Zheng, W.-L., Ghassemi, M. M., Aghaeeaval, M., Kandhare, P., Karukonda, V., Lee, J. W., Herman, S. T., Sivaraju, A., Gaspard, N., Hofmeijer, J., van Putten, M. J. A. M., Sameni, R., Reyna, M. A., Clifford, G. D., & Westover, M. B. (2023). The International Cardiac Arrest Research (I-CARE) Consortium Electroencephalography Database. Critical Care Medicine, 51(12), 1802-1811.",
     "doi": "10.1097/CCM.0000000000006074",
@@ -123,22 +123,8 @@
         ],
         "reasoning": "The patients are comatose and are recorded during routine intensive care; the paper names no intervention, stimulus, task or instruction. Their state takes its own course and what happened (epileptiform activity, background continuity, outcome) is labelled afterwards from the record. That is Be observed: not Hold state, which needs an instruction, and not Experience passively, since nothing is presented."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Clinical Data",
-              "quote": "The EEG monitoring is typically started within hours of cardiac arrest and continues for several hours to days depending on the patients’ condition"
-            }
-          ],
-          "reasoning": "The monitoring runs on for hours to days with nothing presented, so nothing marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -349,6 +335,13 @@
           "reasoning": "The length of the monitoring was set by clinical practice and the patient's course, not by the study; it is given as reported. The median start was 14 hours after return of spontaneous circulation."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None presented: a comatose patient lies in the intensive care unit while 19-channel 10-20 EEG, and in some patients ECG and other channels, are recorded during routine care.",
       "combined_with": [
         {

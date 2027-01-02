@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Pirrung, C. J. H., Singh, G., Hogeveen, J., Quinn, D., & Cavanagh, J. F. (2025). Hypoactivation of ventromedial frontal cortex in major depressive disorder: An MEG study of the Reward Positivity. Biological Psychiatry: Cognitive Neuroscience and Neuroimaging, 10(7), 750-758.",
     "doi": "10.1016/j.bpsc.2024.11.002",
@@ -258,29 +258,11 @@
             }
           ],
           "reasoning": "The options differ only in how often they are followed by correct feedback; the feedback has no amounts and nothing else is traded."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "All training trials began with a fixation cross displayed for 1000 ms."
-            },
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "The stimuli then appeared for a maximum of 4000 ms, and disappeared immediately after the choice was made."
-            }
-          ],
-          "reasoning": "Each pair of characters is one trial that ends with the choice and its feedback; the test phase runs in trials as well, without the feedback."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -317,7 +299,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -654,6 +636,13 @@
           "reasoning": "Fifteen pairings follows from six characters and agrees with 120 trials at eight each. The number of training trials, or whether training ran to a criterion, is not in the paper."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Six characters per participant from pseudo-randomly assigned character sets (Japanese Hiragana in Figure 1A), shown in pairs side by side; the words Correct and Incorrect as feedback.",
       "combined_with": [
         {

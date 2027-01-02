@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Veillette, J. P., Joshi, A., Li, Y., & Nusbaum, H. C. (2026). Listening with your heart: The heartbeat shapes auditory object formation by suppressing the early neural response to sound. bioRxiv.",
     "doi": "10.64898/2026.08.17.745255",
@@ -298,19 +298,6 @@
           ],
           "reasoning": "The same question follows every trial."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental design: Auditory stream segregation task",
-              "quote": "Each par\\cipant listened to 100, 10-second trials of repea\\ng ABA- tone sequences"
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -325,9 +312,9 @@
           "reasoning": "Every sequence is answered."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -354,7 +341,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -654,6 +641,13 @@
           "reasoning": "The frequencies of the pure tones."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Sequences of pure sine tones in a repeating high-low-high-rest (ABA-) pattern, with the low tone at 500 Hz and the high tone at a frequency chosen to keep the sequence ambiguous.",
       "combined_with": [
         {
@@ -937,7 +931,7 @@
           ],
           "reasoning": "The participant has to sense the heartbeat to compare the tones with it; an instruction to attend to the heartbeat is not quoted."
         },
-        "answer_asked": {
+        "response_asked": {
           "value": "compare_with_outside_signal",
           "basis": "stated",
           "fit": "exact",
@@ -949,24 +943,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental design: Heartbeat discrimination task",
-              "quote": "afer each 10-second trial, par\\cipants were explicitly asked to judge whether 22 they thought the tones played in synchrony with or delayed rela\\ve to their heartbeats."
-            }
-          ],
-          "reasoning": "Each 10-s train of tones with the judgment that follows it is one trial."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -993,7 +974,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1266,6 +1247,13 @@
           "reasoning": "The level is given with the main task, for all tones."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Trains of 500 Hz tones, one for each heartbeat, at one of two phases of the heart cycle; the participant's own heartbeat.",
       "combined_with": [
         {

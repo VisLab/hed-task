@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Müller, M. M., Malinowski, P., Gruber, T., & Hillyard, S. A. (2003). Sustained division of the attentional spotlight. Nature, 424(6946), 309-312.",
     "doi": "10.1038/nature01812",
@@ -182,24 +182,6 @@
           ],
           "reasoning": "The rule is the same in every block: press when the target symbol appears at both attended positions at once. What changes between blocks is which two positions are attended, announced verbally before the block. A change of which place holds the targets under the same rule is not a rule change (the note of this rule in the vocabulary), and the attended positions are listed under manipulations."
         },
-        "temporal_structure": {
-          "value": "rapid_stream",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Main text",
-              "quote": "Randomized sequences of five different symbols were presented at each location."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "The symbols were presented simultaneously at the 4 locations for 11 frames (180.95 ms) followed immediately by the next symbol array."
-            }
-          ],
-          "reasoning": "A new symbol array replaces the last every 181 ms within each 3.06-s trial, faster than one response per item, which is rapid_stream. Four streams run at once at four places, two of which are monitored; the value covers a stream at one place or several."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "inferred",
@@ -219,9 +201,9 @@
           "reasoning": "A trial holds about 17 symbol arrays and at most three target pairs, and a quarter of the trials hold none, so the array that calls for a press is a small minority."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -248,7 +230,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -657,6 +639,24 @@
           "reasoning": "The extracted text reads 3.28 for 3.2 degrees."
         }
       ],
+      "material_batch": {
+        "value": "rapid_series",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Main text",
+            "quote": "Randomized sequences of five different symbols were presented at each location."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Stimuli",
+            "quote": "The symbols were presented simultaneously at the 4 locations for 11 frames (180.95 ms) followed immediately by the next symbol array."
+          }
+        ],
+        "reasoning": "A new symbol array replaces the last every 181 ms within each 3.06-s trial, faster than one response per item, which is rapid_series. Four streams run at once at four places, two of which are monitored; the value covers a stream at one place or several."
+      },
       "material": "Four white rectangles (2.5 x 3.2 degrees) on a dark background along the horizontal midline at 4 and 9 degrees either side of a central white cross, flickering at 15.2, 8.7, 20.3 and 12.2 Hz, each overlaid with a red symbol from a set of five, the target being the digit 8.",
       "combined_with": [
         {

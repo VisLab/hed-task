@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Cavanagh, J. F., & Castellanos, J. (2016). Identification of canonical neural events during continuous gameplay of an 8-bit style video game. NeuroImage, 133, 1-13.",
     "doi": "10.1016/j.neuroimage.2016.02.075",
@@ -224,19 +224,6 @@
           ],
           "reasoning": "One standard and one oddball picture throughout; no change of rule is described."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Exemplar tasks",
-              "quote": "Images were centrally displayed for 500 ms with a 1000–2000 ms random inter-trial-interval marked by a fixation cross."
-            }
-          ],
-          "reasoning": "Each picture is shown for 500 ms and followed by a fixation interval."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -251,9 +238,9 @@
           "reasoning": ""
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -279,7 +266,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -534,6 +521,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two pixel-art spaceship pictures from the video game shown at the center of the screen: the player's Delton-class Starfighter as the standard and the enemy Glion Patroller as the oddball.",
       "combined_with": [
         {
@@ -828,24 +822,11 @@
             }
           ],
           "reasoning": "The outcome is drawn at random from one set of wins and losses, so it does not depend on the door chosen and nothing is traded."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Exemplar tasks",
-              "quote": "outcomes (see Fig. 2A) were presented for 500 ms and were immediately followed by a 1000 ms inter-trial-interval with a fixation cross."
-            }
-          ],
-          "reasoning": "Each pair of doors is one trial that ends with its outcome, and an interval with a fixation cross separates it from the next."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -872,7 +853,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1201,6 +1182,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two doors on the screen and an outcome screen showing a win of 75 credits or a loss of 60 credits.",
       "combined_with": [
         {
@@ -1438,27 +1426,9 @@
             }
           ],
           "reasoning": "The scene holds walls and enemies to avoid or shoot and stars and ammo boxes to collect, and the player deals with them as they come. There is no other side to beat and no score against it, so defeat_opponent does not fit."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Escape from Asteroid Axon",
-              "quote": "The video game was played for 30 consecutive minutes based on an external timer (one participant played for 45 min)."
-            },
-            {
-              "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "The participant navigates a Delton-class Starfighter through a continuous environment with hostile enemies and performance upgrades."
-            }
-          ],
-          "reasoning": "Play goes on for 30 minutes in an environment without breaks, and a round ends only when the health bar runs out."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1645,11 +1615,24 @@
           "reasoning": ""
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and methods, Escape from Asteroid Axon",
+              "quote": "The video game was played for 30 consecutive minutes based on an external timer (one participant played for 45 min)."
+            },
+            {
+              "source": "paper",
+              "where": "Fig. 1 caption",
+              "quote": "The participant navigates a Delton-class Starfighter through a continuous environment with hostile enemies and performance upgrades."
+            }
+          ],
+          "reasoning": "Play goes on for 30 minutes in an environment without breaks, and a round ends only when the health bar runs out."
         },
         "feedback": {
           "value": [
@@ -1742,6 +1725,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "An 8-bit style scrolling space shooter written in Java: the player's starfighter, walls, three kinds of enemy ships (drones, interceptors, patrollers), stars, ammo boxes, a health bar and an ammo magazine.",
       "combined_with": [
         {

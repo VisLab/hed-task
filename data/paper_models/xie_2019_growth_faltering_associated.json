@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Xie, W., Jensen, S. K. G., Wade, M., Kumar, S., Westerlund, A., Kakon, S. H., Haque, R., Petri, W. A., & Nelson, C. A. (2019). Growth faltering is associated with altered brain functional connectivity and cognitive outcomes in urban Bangladeshi children exposed to early adversity. BMC Medicine, 17(1), 199.",
     "doi": "10.1186/s12916-019-1431-5",
@@ -156,22 +156,9 @@
             }
           ],
           "reasoning": "No instruction is reported. Infants of 6 months cannot be instructed, and the screensaver serves to keep the child looking and still rather than to set a job. The 36-month-olds may have been told to watch, which would be attend, but the paper does not say so; the inference holds for the infant cohort only, and for the toddler cohort the answer is an assumption from the paper's silence."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG data collection and processing",
-              "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
-            }
-          ],
-          "reasoning": "The display runs without a break for 2 minutes, and nothing in it marks a trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -387,6 +374,19 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "continuous_episode",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, EEG data collection and processing",
+            "quote": "while children watched a screensaver with abstract shapes and soothing sounds for 2 min."
+          }
+        ],
+        "reasoning": "The display runs without a break for 2 minutes, and nothing in it marks a trial."
+      },
       "material": "A computer screensaver of moving abstract shapes with soothing sounds.",
       "combined_with": [
         {

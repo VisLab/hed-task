@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Kappenman, E. S., Farrens, J. L., Zhang, W., Stewart, A. X., & Luck, S. J. (2021). ERP CORE: An open resource for human event-related potential research. NeuroImage, 225, 117465.",
     "doi": "10.1016/j.neuroimage.2020.117465",
@@ -315,29 +315,6 @@
           "evidence": [],
           "reasoning": "No change of rule is described."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Stimuli and Tasks",
-              "quote": "Participants indicated the direction of the central arrowhead on each trial with a left- or right-hand buttonpress."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Flankers ERN and LRP",
-              "quote": "Each array was presented for 200 ms, separated by an ISI of 1200-1400 ms."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Eriksen flanker task",
-              "quote": "The arrowheads were displayed for 200 ms followed by the interstimulus image displayed from 1200-1400 ms."
-            }
-          ],
-          "reasoning": "The timing is in the supplement and the README; the paper's main text gives none."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -357,9 +334,9 @@
           "reasoning": "Every array has a central arrowhead to answer."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -396,7 +373,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -756,6 +733,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A row of five arrowheads: a central one pointing left or right, flanked on each side by two that point the same or the opposite way.",
       "combined_with": [
         {
@@ -1239,34 +1223,6 @@
           ],
           "reasoning": "The rule is the same throughout: each letter is answered as target or non-target. Which letter is the target changes from block to block, as the paper and the supplement say; that is a change of the target under the same rule, not a rule change, and it is recorded under manipulations. Neither says in so many words how the target letter was announced; the written instructions on the display and the reminder instructions after each break, which the supplement describes for all tasks, are the likely means."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Stimuli and Tasks",
-              "quote": "Participants responded whether the letter presented on each trial was the target or a non-target for that block."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Active visual oddball P3",
-              "quote": "On each trial, one of five uppercase letters (A, B, C, D, or E, Geneva font, each subtending 2.5 x 2.5° of visual angle) was presented for 200 ms in the center of the screen over the fixation point."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Active visual oddball P3",
-              "quote": "Successive stimuli were separated by an ISI of 12001400 ms."
-            },
-            {
-              "source": "dataset_sidecar_p3",
-              "where": "task-P3_events.json, value, Description",
-              "quote": "was presented for 200 ms in the center of the screen over a fixation point, with an ISI of 1200-1400 ms."
-            }
-          ],
-          "reasoning": "The timing is in the supplement and the sidecar; the paper's main text gives none."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -1286,9 +1242,9 @@
           "reasoning": ""
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1325,7 +1281,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1649,6 +1605,13 @@
           "reasoning": "Not in the paper's main text; in the supplement and the sidecar."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The capital letters A, B, C, D and E, one at a time at the center of the screen; one of them is the target in each block.",
       "combined_with": [
         {
@@ -2017,22 +1980,9 @@
             }
           ],
           "reasoning": "The vocabulary's `none` covers being told to ignore the stimuli."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Passive auditory oddball MMN",
-              "quote": "The stimuli were 1000 Hz pure auditory tones, 100 ms in duration (including 5 ms rise and fall times), separated by a silent ISI of 450-550 ms."
-            }
-          ],
-          "reasoning": "Each tone is one item with its own onset, and a silent gap follows it."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2374,6 +2324,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "1000 Hz pure tones of 100 ms, standards at 80 dB SPL and deviants at 70 dB SPL, played over two free-field speakers in front of the participant during a silent film of sand drawings.",
       "combined_with": [
         {
@@ -2725,29 +2682,6 @@
           "evidence": [],
           "reasoning": "No change of rule is described."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Stimuli and Tasks",
-              "quote": "an image of a face, car, scrambled face, or scrambled car was presented on each trial in the center of the screen"
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Face perception N170",
-              "quote": "Each stimulus subtended 3.32 x 3.78° of visual angle and was presented at the center of the screen for 300 ms, separated by an ISI of 1100-1300 ms during which only the fixation point was visible."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Face perception",
-              "quote": "displayed on a gray background for 300 ms followed by the interstimulus image for 1100-1300 ms."
-            }
-          ],
-          "reasoning": "The timing is in the supplement and the README; the paper's main text gives none."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -2762,9 +2696,9 @@
           "reasoning": "Every image calls for one of the two responses."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -2801,7 +2735,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -3129,6 +3063,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Cropped photographs of faces and cars, 40 of each, and phase-scrambled versions of them, on a gray background.",
       "combined_with": [
         {
@@ -3560,29 +3501,6 @@
           ],
           "reasoning": "The rule is the same throughout: report whether the gap in the square of the target color is at the top or the bottom. The supplement (and the README) say blue is the target for half of the task and pink for the other half, in an order counterbalanced across participants; the paper says the color is given at the beginning of a block. That is a change of the target under the same rule, not a rule change, and it is recorded under manipulations."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Stimuli and Tasks",
-              "quote": "responded on each trial whether the gap in the target color square was on the top or bottom."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Simple visual search N2pc",
-              "quote": "Each stimulus array was presented for 500 ms, separated by an ISI of 900-1100 ms. The fixation point was always visible."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Visual search",
-              "quote": "Each stimulus array was presented for 500 ms, separated by the interstimulus image of 900-1100 ms."
-            }
-          ],
-          "reasoning": "The timing is in the supplement and the README; the paper's main text gives none."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -3597,9 +3515,9 @@
           "reasoning": "Every display holds a target square."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -3636,7 +3554,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -4008,6 +3926,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Outlined squares with a gap on one side: 22 black with side gaps, and one blue and one pink with a top or bottom gap, in opposite visual fields.",
       "combined_with": [
         {
@@ -4512,34 +4437,6 @@
           "evidence": [],
           "reasoning": "No change of rule is described."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Stimuli and Tasks",
-              "quote": "On each trial, a red prime word was followed by a green target word."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The prime word on each trial was presented for 200 ms in red (x = 0.65, y = 0.33, 5.8 cd/m2), followed by an ISI of 900-1100 ms."
-            },
-            {
-              "source": "supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The target word was then presented for 200 ms in green (x = 0.32, y = 0.60, 13.6 cd/m2), followed by an intertrial interval (ITI) of 1400-1600 ms."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README, Word pair judgement",
-              "quote": "followed by an intertrial interval (ITI) of 1400-1600 ms."
-            }
-          ],
-          "reasoning": "The intervals are in the supplement and the README; the paper's main text gives none."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -4559,9 +4456,9 @@
           "reasoning": "Every target word is answered."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -4598,7 +4495,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -4926,6 +4823,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Word pairs: a red prime word and a green target word, associated or not; each target appears twice, once after an associated and once after an unassociated prime.",
       "combined_with": [
         {

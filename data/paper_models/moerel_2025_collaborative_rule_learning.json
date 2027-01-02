@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Moerel, D., Grootswagers, T., Quek, G. L., Smit, S., & Varlet, M. (2025). Collaborative rule learning promotes interbrain information alignment. PLoS Biology, 23(11), e3003479.",
     "doi": "10.1371/journal.pbio.3003479",
@@ -201,29 +201,11 @@
             }
           ],
           "reasoning": "The other player is the second participant of the pair, in the same room."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "First, participants saw all 16 images presented on the screen. They were asked to work together to sort the images into four groups of 4 stimuli, by dragging and dropping them to the parts of the screen labeled"
-            },
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "Both participants had to confirm they approved the selected groups before the second part of the categorization task commenced. The EEG data recorded during this first part were not analyzed."
-            }
-          ],
-          "reasoning": "The sorting is done once, so the whole of it is one trial, which starts when the images appear and ends when both partners approve the groups."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -250,7 +232,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -492,6 +474,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Sixteen grayscale images of lines that vary in four two-level dimensions (line thickness, wavy or straight, high or low contrast, circle or square outline), shown together on the screen with four areas labeled Group 1 to Group 4.",
       "combined_with": [
         {
@@ -795,24 +784,6 @@
           ],
           "reasoning": "The same four groups apply throughout and are shown again at the start of every block; nothing says the pair could change them."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "In this task, participants saw a stimulus for 100 ms, followed by a blank screen for 900 ms. The task of the participants was to categorize the image based on the four groups the pair previously made together"
-            },
-            {
-              "source": "paper",
-              "where": "Methods 4.3.1, Categorization task",
-              "quote": "If participants did not respond within 1,000 ms, the experiment would automatically continue. After the response time-out was reached, participants received feedback on whether they were correct, which was presented on the screen for 500 ms."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -827,9 +798,9 @@
           "reasoning": "Every trial calls for a categorization response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -866,7 +837,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1180,6 +1151,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The same 16 grayscale line images as in Part 1, one at a time at fixation behind a bullseye, followed by a screen of four group numbers in a random order that maps them onto four keys.",
       "combined_with": [
         {
@@ -1605,24 +1583,6 @@
           ],
           "reasoning": "The same 1-back rule applies throughout."
         },
-        "temporal_structure": {
-          "value": "rapid_stream",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
-              "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
-            },
-            {
-              "source": "paper",
-              "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
-              "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
-            }
-          ],
-          "reasoning": "Images follow at 2 Hz at one place, with no response to each item."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "inferred",
@@ -1642,9 +1602,9 @@
           "reasoning": "The paper does not call the targets rare; their rarity follows from the counts: one to three repeats in a stream of 164 to 172 images."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -1665,7 +1625,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1966,6 +1926,24 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "rapid_series",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+            "quote": "In this task (Fig 6A), participants saw a rapid stream of images, presented at 2 Hz, and looked for a presentation of the exact same image twice in a row. Each image was presented for 100 ms, followed by a blank screen of 400 ms, followed by the next image."
+          },
+          {
+            "source": "paper",
+            "where": "Methods 4.3.2, Transfer task (pre- and post-test)",
+            "quote": "participants were asked to count the number of targets (1-back repeats) in the stream. At the end of each stream, they were asked to report the number of targets."
+          }
+        ],
+        "reasoning": "Images follow at 2 Hz at one place, with no response to each item."
+      },
       "material": "The same 16 grayscale line images as in the categorization task, shown one at a time at fixation in streams with one to three immediate repeats.",
       "combined_with": [
         {

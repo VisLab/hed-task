@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Stoll, T. J., Vandjelovic, N. D., Polonenko, M. J., Li, N. R. S., Lee, A. K. C., & Maddox, R. K. (2025). The auditory brainstem response to natural speech is not affected by selective attention. PLoS Biology, 23(10), e3003407.",
     "doi": "10.1371/journal.pbio.3003407",
@@ -321,29 +321,11 @@
             }
           ],
           "reasoning": "Two multiple-choice comprehension questions follow each trial. The alternatives are answers about the story, not studied items."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 1, Experimental design",
-              "quote": "Subjects pressed a key to start each trial so that they could take breaks between trials whenever they felt it necessary."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 1, Experimental design",
-              "quote": "At the end of each trial, the subject was asked two multiple-choice comprehension questions, and the subject was given feedback whether their answers were correct."
-            }
-          ],
-          "reasoning": "Each 64-s stretch of the stories is one trial, which the participant starts with a key press and which ends with questions; within it the speech runs without a break."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -364,7 +346,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -706,6 +688,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two English audiobooks, The Alchemyst (male narrator) and A Wrinkle in Time (female narrator, pitch lowered halfway toward the male's), resynthesized as 'peaky' speech that sounds nearly natural, with pauses cut to 0.5 s, cut into 64-s segments and summed into both ears.",
       "combined_with": [
         {
@@ -1120,29 +1109,11 @@
             }
           ],
           "reasoning": "Three questions about the story follow each trial. The paper does not give the form of the three questions of this experiment; the paper says the design was the same as in Experiment 1, where the questions were multiple-choice comprehension questions."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 2, Stimuli",
-              "quote": "The stimuli were again split into 64 s epochs with 1 s cosine fade-in and fade-out, and the last 4 s of each trial was repeated as the first 4 s of the next trial and presented ordered so subjects could more easily follow along."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 2, Experimental design",
-              "quote": "Subjects also responded to three questions instead of two."
-            }
-          ],
-          "reasoning": "Each 64-s stretch of the stories is one trial, which the participant starts with a key press and which ends with questions; within it the speech runs without a break."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -1168,7 +1139,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -1515,6 +1486,13 @@
           "reasoning": "The trial order of Experiment 1 (Table 1) plays every segment twice, once attended and once ignored; the same order was used here."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The same two audiobooks as Experiment 1, unprocessed (the female voice at its natural pitch), high-pass filtered gently at 1 kHz, cut into 64-s segments, one story to each ear.",
       "combined_with": [
         {
@@ -1788,27 +1766,9 @@
             }
           ],
           "reasoning": "The participant is told to ignore all the sounds, which is the value none."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 3, Experimental design",
-              "quote": "On each trial, subjects were presented with two audiobooks simultaneously, one read by a male narrator and the other by a female narrator."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experiment 3, Stimuli",
-              "quote": "Stimuli varied in length and were zero-padded for equal trial length, totaling just over 90 min of audio presented to subjects over 32 trials."
-            }
-          ],
-          "reasoning": "Each pair of story segments is one trial, and all trials have the same length."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2045,6 +2005,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Four audiobooks from Forte and colleagues in two pairings, each pair a male-narrated and a female-narrated story played at once into both ears, two of them the 'target' and two the 'distractor' stories of that study; segments in random order, each repeated four times.",
       "combined_with": [
         {

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Duan, W., Xu, Z., Chen, D., Wang, J., Liu, J., Tan, Z., Xiao, X., Lv, P., Wang, M., Paller, K. A., Axmacher, N., & Wang, L. (2025). Electrophysiological signatures underlying variability in human memory consolidation. Nature Communications, 16, 2472.",
     "doi": "10.1038/s41467-025-57766-x",
@@ -291,29 +291,11 @@
             }
           ],
           "reasoning": "The object (with its sound) is the cue and the participant recalls its location by placing it; the answer is scored as the distance from the correct location, not chosen from a set."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental task",
-              "quote": "Trials were self-paced and terminated after the participant confirmed object placement by a button press."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental task",
-              "quote": "The interval between two sound onsets was about 5.5 s."
-            }
-          ],
-          "reasoning": "Each placement of an object is one trial that ends when the participant confirms the place; in the sleep phase the sounds come one at a time with nothing to answer."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "continuous",
             "basis": "stated",
             "fit": "exact",
@@ -339,7 +321,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -372,7 +354,7 @@
           "note": "The test before sleep. Each object was also placed during learning, with the correct place shown afterwards."
         },
         {
-          "game_answer": {
+          "game_response": {
             "value": "continuous",
             "basis": "stated",
             "fit": "exact",
@@ -398,7 +380,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -833,6 +815,13 @@
           "reasoning": "The loudness of the cue sounds is not stated."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Fifty objects in small squares (2.3 cm) placed on a grid on a monitor (13.6 cm square), each paired with a characteristic sound of the object, such as a goblet with the sound of breaking; during sleep, the sounds of 25 of the objects (chosen at random with pre-sleep accuracy matched to the uncued objects), 25 guitar strums as control sounds, and low white noise throughout.",
       "combined_with": [
         {

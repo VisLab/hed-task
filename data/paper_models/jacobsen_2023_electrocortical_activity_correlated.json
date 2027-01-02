@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Jacobsen, N. A., & Ferris, D. P. (2023). Electrocortical activity correlated with locomotor adaptation during split-belt treadmill walking. The Journal of Physiology, 601(17), 3921-3944.",
     "doi": "10.1113/JP284505",
@@ -216,22 +216,9 @@
             }
           ],
           "reasoning": "The belts are split once, at a time the participant cannot predict, and stay split for 15 minutes: the gait is pushed off its usual symmetric pattern, the correction is a slow adaptation over hundreds of strides, and removing the split produces after-effects in the opposite direction. That is sustained_disturbance. disturbances describes pushes that come and go and are corrected each time; hold_steady fits the tied-belt walking before the split but not the condition the study is about."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experiment design",
-              "quote": "Participants completed a split-belt walking paradigm (Fig. 2), walking for 40 min with the following conditions: 15 min of pre-adaptation, 15 min of adaptation, and 10 min of post-adaptation."
-            }
-          ],
-          "reasoning": "The walking goes on through each period, and a change of belt speed does not mark a trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -375,11 +362,19 @@
           "reasoning": "Leg movement was recorded with motion capture. The split-belt treadmill, with force plates under each belt, is both what presents the change and what records the steps; stationary_movement_device covers it."
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Experiment design",
+              "quote": "Participants completed a split-belt walking paradigm (Fig. 2), walking for 40 min with the following conditions: 15 min of pre-adaptation, 15 min of adaptation, and 10 min of post-adaptation."
+            }
+          ],
+          "reasoning": "The walking goes on through each period, and a change of belt speed does not mark a trial."
         },
         "feedback": {
           "value": [],
@@ -544,6 +539,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "An instrumented split-belt treadmill with one belt under each foot and force plates under each belt, a handrail to be used only if necessary, and earplugs to mask the sound of the belts.",
       "combined_with": [
         {

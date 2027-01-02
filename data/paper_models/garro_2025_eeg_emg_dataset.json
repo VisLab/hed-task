@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Garro, F., Fenoglio, E., Ceroni, I., Forsiuk, I., Canepa, M., Mozzon, M., Bruschi, A., Zippo, F., Laffranchi, M., De Michieli, L., Buccelli, S., Chiappalone, M., & Semprini, M. (2025). An EEG-EMG dataset from a standardized reaching task for biomarker research in upper limb assessment. Scientific Data, 12(1), 831.",
     "doi": "10.1038/s41597-025-05042-4",
@@ -174,22 +174,9 @@
             }
           ],
           "reasoning": "Which of the three targets lights up says where to reach on each trial; the participant has no choice."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental protocol",
-              "quote": "Each trial concluded when the subject returned to the designated rest position, defined as placing their hand on their knee. The next trial was manually triggered by the experimenter once the participant was ready."
-            }
-          ],
-          "reasoning": "Each reach is one trial, which ends when the hand is back on the knee."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -492,6 +479,13 @@
           "reasoning": "The totals are 10 trials times 3 targets times 3 conditions; the README gives the same total."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A vertical panel of nine physical targets (three heights by three lateral positions) within a full arm's reach, each with an LED and a touch-sensitive cover; the three central targets are used. A rest position with the hand on the knee. In two conditions, the Float shoulder exoskeleton supporting the right arm against gravity.",
       "combined_with": [
         {

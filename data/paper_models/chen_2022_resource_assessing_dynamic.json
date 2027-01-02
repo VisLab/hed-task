@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Chen, K., Wang, R., Huang, J., Gao, F., Yuan, Z., Qi, Y., & Wu, H. (2022). A resource for assessing dynamic binary choices in the adult brain using EEG and mouse-tracking. Scientific Data, 9, 416.",
     "doi": "10.1038/s41597-022-01538-5",
@@ -229,19 +229,6 @@
           ],
           "reasoning": "The three aspects are presented in random order and the question names the aspect to rate. The paper does not say whether the three questions alternate from picture to picture or come in separate passes (see notes); if they came in passes the answer would be changes_by_block."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "Participants needed to rate the taste of the target food presented at the center of the screen by a five-point Likert scale"
-            }
-          ],
-          "reasoning": "Each rating is a trial of its own."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -256,9 +243,9 @@
           "reasoning": "Every picture is rated, so every stimulus is a target stimulus."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "ordered_scale",
             "basis": "stated",
             "fit": "exact",
@@ -285,7 +272,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -318,7 +305,7 @@
           "note": "How much the participant likes the taste of the food."
         },
         {
-          "game_answer": {
+          "game_response": {
             "value": "ordered_scale",
             "basis": "stated",
             "fit": "exact",
@@ -355,7 +342,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -388,7 +375,7 @@
           "note": "How healthy the food is."
         },
         {
-          "game_answer": {
+          "game_response": {
             "value": "ordered_scale",
             "basis": "stated",
             "fit": "exact",
@@ -425,7 +412,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -645,6 +632,13 @@
           "reasoning": "The same 320 pictures were used for the ratings and the choice task; the paper does not give the number of rating trials directly."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The 320 food photographs of the choice task, one at a time at the center of the screen, with a five-point scale.",
       "combined_with": [
         {
@@ -916,29 +910,6 @@
           ],
           "reasoning": "The same choice is asked on every trial."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "The participant could click the start box once they were ready."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "Upon click, the selected picture would be highlighted in blue for 1000 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Session 2: Food choice task",
-              "quote": "up for 800 to 1500 ms (mean = 1150 ms)."
-            }
-          ],
-          "reasoning": "Each pair is a trial: start box, pair, click, highlight, fixation cross."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -953,9 +924,9 @@
           "reasoning": "Every pair is answered, so every stimulus is a target stimulus."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -992,7 +963,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1252,6 +1223,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Pairs of food photographs from Food-Pics Extended, shown on a black background in the upper left and upper right corners of a monitor, with a grey start box at the bottom center.",
       "combined_with": [
         {
@@ -1584,19 +1562,6 @@
           "evidence": [],
           "reasoning": "The same classification is asked throughout."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 3: Image choice task",
-              "quote": "There were 320 trials in total."
-            }
-          ],
-          "reasoning": "Each trial starts with a click on the start box and ends with the choice."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1611,9 +1576,9 @@
           "reasoning": "Every trial calls for the classification response; animate and inanimate objects are equally frequent."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1640,7 +1605,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1905,6 +1870,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Pictures of 80 animate and 80 inanimate objects made by the authors, shown at the center of a black screen, with the two category labels in the upper corners and a grey start box at the bottom center.",
       "combined_with": [
         {
@@ -2258,19 +2230,6 @@
           "evidence": [],
           "reasoning": "As in the image choice task, from which the procedure is carried over: The same classification is asked throughout."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Usage Notes",
-              "quote": "There are three types of EEG event markers in all three binary choice tasks. The first is the trial index marker. Its value ranges from “0000” to “0319”, corresponding to the fixation starting from the first trial to the 320th trial"
-            }
-          ],
-          "reasoning": "The trial index marker is stated for all three choice tasks, so the word task is run as discrete trials. As in the image choice task, from which the procedure is carried over: Each trial starts with a click on the start box and ends with the choice."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -2285,9 +2244,9 @@
           "reasoning": "As in the image choice task, from which the procedure is carried over: Every trial calls for the classification response; animate and inanimate objects are equally frequent."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -2324,7 +2283,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -2610,6 +2569,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Eighty animate and 80 inanimate Chinese written nouns, the names of the image-task pictures, matched on word frequency and number of strokes, shown at the center of a black screen with the two category labels in the upper corners.",
       "combined_with": [
         {
@@ -2932,22 +2898,8 @@
         ],
         "reasoning": "The participant is asked to look at the fixation cross and has nothing to answer or report; keeping the eyes on the cross is the whole job, which is Hold state."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Session 1: Resting-state",
-              "quote": "In each trial, participants were asked to look at the fixation cross at the center of the screen for 7 s, followed by a blank lasting for 1 s."
-            }
-          ],
-          "reasoning": "The paper divides the rest into trials of a 7-s cross and a 1-s blank screen, and the blank marks the end of each one."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -3167,6 +3119,13 @@
           "reasoning": "50 trials of 7 s plus 1 s each make 400 s per block."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A fixation cross at the center of the screen, alternating with a blank screen.",
       "combined_with": [
         {

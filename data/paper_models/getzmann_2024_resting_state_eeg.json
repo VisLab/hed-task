@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Getzmann, S., Gajewski, P. D., Schneider, D., & Wascher, E. (2024). Resting-state EEG data before and after cognitive activity across the adult lifespan and a 5-year follow-up. Scientific Data, 11, 988.",
     "doi": "10.1038/s41597-024-03797-w",
@@ -179,22 +179,8 @@
         ],
         "reasoning": "The participant is recorded at rest with the eyes closed or open for 3 minutes each, with nothing to answer, and no stimulus described; keeping that state is the whole job, which is Hold state. The paper describes rest as remaining still and relaxed without an assigned task, and the dataset README says the participants were to sit quietly and relaxed, so this is instructed rest, not Be observed. No fixation mark is mentioned, so it is not Fixate."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Before the start of the cognitive test battery, the rs-EEG activity is measured for 3 minutes with eyes closed (EC), and 3 minutes with eyes open (EO)."
-            }
-          ],
-          "reasoning": "Each eye state is one unbroken stretch of rest, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -381,6 +367,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None: the participant sits with eyes closed, then with eyes open.",
       "combined_with": [
         {

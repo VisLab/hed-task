@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Diesburg, D. A., Greenlee, J. D. W., & Wessel, J. R. (2021). Cortico-subcortical β burst dynamics underlying movement cancellation in humans. eLife, 10, e70270.",
     "doi": "10.7554/eLife.70270",
@@ -208,19 +208,6 @@
           "evidence": [],
           "reasoning": "One mapping of side to button is described for the whole task."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral paradigm",
-              "quote": "Participants had 2 s to respond to the tone, after which the task proceeded to a 2 s inter-trial interval."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -240,9 +227,9 @@
           "reasoning": "A go tone on every trial; the stop signal is added on one third of them."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -279,7 +266,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -596,6 +583,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two sine tones through in-ear headphones: a 500 Hz go tone in the left or the right ear and a 1500 Hz stop tone in both ears.",
       "combined_with": [
         {
@@ -970,13 +964,6 @@
           "evidence": [],
           "reasoning": "Identical to the main task."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [],
-          "reasoning": "Identical to the main task: a tone every 4 s, 2 s to respond."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -991,9 +978,9 @@
           "reasoning": "Every trial calls for a press."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1020,7 +1007,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1241,6 +1228,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A 500 Hz sine tone through in-ear headphones, in the left or the right ear.",
       "combined_with": [
         {

@@ -31,25 +31,31 @@
       "statement": "Every phase says what the response is and what format the response has, in every game.",
       "status": "provisional",
       "since": "2027-01-01",
-      "note": "Not so in the task files yet: a phase writes `responses` where answers are asked (539 phases), `act` in free words where a movement or a judgment is the response (42), and nothing otherwise (161)."
+      "note": "Not so in the task files yet: a phase writes `responses` where a response is picked or said (539 phases), `act` in free words where a movement or a judgment is the response (42), and nothing otherwise (161)."
     },
     {
-      "statement": "A rapid run of items followed by a report is one trial whose stimulus is the rapid run. How play is laid out in time has two answers - divided into trials, or not - and a rapid run of items is a way the material is presented.",
+      "statement": "A rapid series of items followed by a report is one trial whose stimulus is the rapid series. A rapid series of items is a way the material is presented: the value `rapid_series` of how much of the material comes at one time.",
       "status": "provisional",
       "since": "2027-01-01",
-      "note": "Not so in the vocabulary yet: `rapid_stream` is a third answer of the rule `temporal_structure` (10 catalog variations, 13 tasks of papers), and `presented` has no value for a rapid run."
+      "note": "Carried out 2027-01-01: the stored record states `material_batch: rapid_series` on a line of its own (11 catalog records, 13 tasks of papers), and a task page writes the line under what is presented."
+    },
+    {
+      "statement": "No rule says how play is laid out in time. Trials are the normal case. A form with no trials says so by its game - rest, meditation and being observed, where nothing is asked - or by the value `no_trial_boundaries` of the trial structure, under how the phase is run: a display that never stops, unbroken control, acting whenever the player chooses. One long stimulus is a continuous episode of what is presented.",
+      "status": "provisional",
+      "since": "2027-01-01",
+      "note": "Carried out 2027-01-01: the rule `temporal_structure`, asked of every game since 2026-12-31, is out of the vocabulary and the records (570 catalog variations, 331 tasks of papers). 11 catalog records and 22 tasks of papers state `no_trial_boundaries`."
     },
     {
       "statement": "How much of the material comes at one time - single items, paired items, multiple items, a continuous episode - is said in what is presented, in every game. One long film that is only watched is a continuous episode, and a series of short clips is single items.",
       "status": "provisional",
       "since": "2027-01-01",
-      "note": "Not so in the vocabulary yet: the line (`material_batch`) is asked only in the game `study_then_be_tested`, and a film in another game is told from a series of clips only by the rule `temporal_structure`."
+      "note": "In the game `study_then_be_tested` the stored rule `studied_material` says it. In another game the stored record states the line `material_batch` only where the material does not come as single items: `rapid_series` (11 catalog records, 13 tasks of papers) and `continuous_episode` (8 tasks of papers). Not so yet: a catalog form of another game that presents one long film, or several items at a time, does not state the line."
     },
     {
       "statement": "A task page shows the answer to every rule of a phase, also an answer that is the default of its rule. Whether a default is stored with each variation is another matter.",
       "status": "provisional",
       "since": "2027-01-01",
-      "note": "Carried out on the pages: a phase of a task file states every rule of its game, and a page marks an answer that is the default of its rule with `(default)`. One answer is still left out: `discrete_trials`, the default of the rule that every game has (`temporal_structure`), because trials are the normal case; a task file keeps that answer under `rules_at_default` (542 variations)."
+      "note": "Carried out on the pages: a phase of a task file states every rule of its game, and a page marks an answer that is the default of its rule with `(default)`."
     },
     {
       "statement": "The model of a task of a paper is to have the same shape as a form of the catalog.",
@@ -58,7 +64,7 @@
       "note": "An aim. The files under data/paper_models/ have the shape of the stored record."
     },
     {
-      "statement": "The stored record (task_details.json) has another shape - one list of rules, one list of answers and one sentence about the material for a whole form - and is to be brought into line with this file.",
+      "statement": "The stored record (task_details.json) has another shape - one list of rules, one list of responses and one sentence about the material for a whole form - and is to be brought into line with this file.",
       "status": "provisional",
       "since": "2026-12-31"
     }
@@ -482,7 +488,8 @@
       "stored_as": [
         "variation.task_facets",
         "variation.material",
-        "variation.rules"
+        "variation.rules",
+        "variation.material_batch"
       ],
       "has": [
         "sensory_presentation",
@@ -490,21 +497,21 @@
         "material_batch",
         "material"
       ],
-      "note": "Stored once for the whole form; the phase is worked out, and a form with more than one presenting phase has a hand entry."
+      "note": "Stored once for the whole form; the phase is worked out, and a form with more than one presenting phase has a hand entry. How much comes at one time is the stored rule `studied_material` in the game `study_then_be_tested` and the stored line `material_batch` in another game."
     },
     {
       "part": "responses",
       "level": "phase",
       "how_many": "none or more",
-      "definition": "Each answer the participant is asked for in the phase: its form, the number of options, when the answer is given, and whether the participant was told beforehand.",
-      "values": "the parts of an answer of task_game_defs.json",
+      "definition": "Each response of the phase in which the participant picks or says something: its form, the number of options, when the response is given, and whether the participant was told beforehand.",
+      "values": "the parts of a response of task_game_defs.json",
       "status": "provisional",
       "written_today": {
         "variation_phase": "responses"
       },
       "source": "stored",
       "stored_as": [
-        "variation.answers"
+        "variation.responses"
       ],
       "note": "Stored as one list for the whole form."
     },
@@ -512,7 +519,7 @@
       "part": "act",
       "level": "phase",
       "how_many": "none or one",
-      "definition": "What the participant does in the phase, where no answer is asked for.",
+      "definition": "What the participant does in the phase, where nothing is picked or said.",
       "values": "words",
       "status": "provisional",
       "written_today": {
@@ -524,7 +531,7 @@
       "part": "io_device",
       "level": "phase",
       "how_many": "none or one",
-      "definition": "What the participant sees or hears the task on and answers with.",
+      "definition": "What the participant sees or hears the task on and responds with.",
       "values": "the facet task_io_device of task_facet_defs.json",
       "status": "provisional",
       "written_today": {
@@ -565,12 +572,6 @@
       "place": "variation",
       "kind": "left_from_the_stored_record",
       "definition": "Stored rule answers that no phase states and that the phases do not say."
-    },
-    {
-      "key": "rules_at_default",
-      "place": "variation",
-      "kind": "left_from_the_stored_record",
-      "definition": "The stored answer to a rule that every game has (`temporal_structure`), where that answer is the default of the rule. No phase states the answer: trials are the normal case. A rule of the game itself is stated in a phase at its default as well (2027-01-01)."
     },
     {
       "key": "material_as_stored",
@@ -622,21 +623,19 @@
       "word": "trial",
       "definition": "A trial is one round of play that starts when a cue or a stimulus is given. Most tasks repeat the trial many times. A typical trial has a cue, a stimulus, a response, feedback and a rest, or a subset of these steps. The rest belongs to the trial before the rest. A trial may be long. Twenty seconds of clenching the hand followed by twenty seconds of rest is one trial. A stimulus followed by one long response is one trial, even when the trial is given only once. An example is a letter that is named, after which the player says words beginning with the letter for a minute. The stimulus of a trial may be many items shown in rapid succession. An example is twenty letters shown in two seconds, after which the player reports the two digits among the letters. Trials may follow one another with or without a pause or a rest.",
       "status": "provisional",
-      "note": "Since 2027-01-01, in place of the wording of 2026-12-31. The answer `discrete_trials` of the rule `temporal_structure` repeats this definition word for word; tests/test_task_model.py holds the two together.",
-      "also_in": "task_game_defs.json, the rule `temporal_structure`, answer `discrete_trials`"
+      "note": "Since 2027-01-01, in place of the wording of 2026-12-31."
     },
     {
       "word": "item",
       "definition": "One presented stimulus, not a whole stream or list.",
       "status": "provisional",
-      "also_in": "task_game_defs.json, the answer part `when`"
+      "also_in": "task_game_defs.json, the response part `when`"
     },
     {
       "word": "answer",
-      "definition": "A response in which the participant picks or says something: a choice among categories, a rating, a number, a recalled list. A phase may ask for more than one answer.",
+      "definition": "What a model says to a rule question or a motivator question: one of the values of the rule or of the motivator. A default answer is the usual value of a rule.",
       "status": "provisional",
-      "also_in": "task_game_defs.json, the section `answers`",
-      "note": "Fits only the games in which something is asked. Whether the word stays beside `response` is open."
+      "note": "Since 2027-01-01 (provisional): the word is no longer used for what the participant gives, which is a response. The section `responses` of task_game_defs.json, the label `game_response` and the values `respond_each_item`, `respond_later` and `respond_when_probed` were named with `answer` before. A goal, written in the player's own plain words, may still say answer."
     },
     {
       "word": "stimulus",
@@ -661,7 +660,7 @@
       "word": "response format",
       "definition": "The shape of a response: one of a set of categories, a step on an ordered scale, a number, free words, a performed movement, a covert response that nothing shows, or none. How the response is made - by hand, by voice, by the eyes - is not the format and stays with the device.",
       "status": "provisional",
-      "note": "Since 2027-01-01. The first four formats are the values of the `form` of an answer in task_game_defs.json; `continuous` is a fifth value there. The formats for a performed movement, a covert response and no response are not in the vocabulary yet and have no settled names."
+      "note": "Since 2027-01-01. The first four formats are the values of the `form` of a response in task_game_defs.json; `continuous` is a fifth value there. The formats for a performed movement, a covert response and no response are not in the vocabulary yet and have no settled names."
     },
     {
       "word": "target",
@@ -676,18 +675,16 @@
       "note": "Since 2027-01-01. `Block` for short: the vocabulary names `blocked_trials`, `changes_by_block`, `block_feedback` and `block_duration` all mean a trial block. The term is `trial_block` (provisional, 2027-01-01). A stretch of minutes with no trials in it, such as one long stretch of regulating a signal, is not a trial block."
     },
     {
-      "word": "stream",
-      "definition": "Stimuli that follow one another with no pause set aside for a response to each. The participant may respond to some stimuli as they pass, or after the last one.",
+      "word": "rapid_series",
+      "definition": "Items that follow one another with no pause set aside for a response to each item. The player may respond to some items as they pass, or after the last item.",
       "status": "provisional",
-      "note": "Since 2027-01-01. The definition stands; the term `stream` is to be replaced and the new term is not chosen. A rapid run of items is a way the material is presented, not a way play is laid out in time. The vocabulary uses the word `stream` in the value `rapid_stream` of the rule `temporal_structure` and in nine definitions, in some of them loosely for any run of stimuli, also where each stimulus has time for a response."
+      "note": "Since 2027-01-01. The term replaces `stream` (provisional, 2027-01-01). A rapid series of items is a way the material is presented, not a way play is laid out in time. Where each item has time for a response, as in Oddball or Continuous Performance, the items are a series of items and not a rapid series."
     }
   ],
   "open": [
     "What becomes of the way of combining `chained` (the outcome of one game is the starting point of the next), now that a later phase can have another game and say what the phase uses. In most forms that state `chained` today the second game follows each choice inside a trial and is not a stretch of its own.",
-    "Which answers are given for a phase and which for the whole form. How play is laid out in time, the pace of the trials and the device are stored once for a form.",
+    "Which answers are given for a phase and which for the whole form. The pace of the trials and the device are stored once for a form.",
     "One name for each part and rule that the task page and the stored record name differently (the terms of task_phase_defs.json that have a `stored_as`; `does` and `description`; `compares` and `comparison`).",
-    "The term for a rapid run of items, which replaces `stream` and becomes a value of what is presented.",
-    "Whether the rule `temporal_structure` stays. Its answer `continuous` covers five situations: nothing is asked for a long stretch (rest, meditation, being recorded), one long stimulus (a film, a story), unbroken control (driving, tracking), acting whenever the participant chooses (free lever pressing), and a display that never stops with events to respond to. Settled so far (provisional, 2027-01-01): a form of the game `hold_state` needs no such line, because holding a state already means that nothing is asked and there are no trials; one long stimulus is said in what is presented, as a continuous episode. Left: unbroken control, acting whenever the participant chooses, and a display that never stops.",
-    "Whether the word `answer` stays beside `response`, and the names of the response formats that the vocabulary does not have (a performed movement, a covert response, none). The rule `response_demand` (respond, hold back, cancel, covert) overlaps with the format and needs another look."
+    "The names of the response formats that the vocabulary does not have (a performed movement, a covert response, none). The rule `response_demand` (respond, hold back, cancel, covert) overlaps with the format and needs another look."
   ]
 }

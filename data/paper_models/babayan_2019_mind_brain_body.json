@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Babayan, A., Erbey, M., Kumral, D., Reinelt, J. D., Reiter, A. M. F., Röbbig, J., Schaare, H. L., Uhlig, M., Anwander, A., Bazin, P.-L., Horstmann, A., Lampe, L., Nikulin, V. V., Okon-Singer, H., Preusser, S., Pampel, A., Rohr, C. S., Sacher, J., Thöne-Otto, A., ... Villringer, A. (2019). A mind-brain-body dataset of MRI, EEG, cognition, emotion, and peripheral physiology in young and old adults. Scientific Data, 6, 180308.",
     "doi": "10.1038/sdata.2018.308",
@@ -238,22 +238,8 @@
         ],
         "reasoning": "The participant is told to stay awake with the eyes closed or open; nothing calls for a response and nothing is reported, so keeping that state is the whole job, which is Hold state. The cross of the eyes-open blocks only gives the eyes a place to rest; an eyes-open rest block with a fixation point is the Rest task, not Fixate, and nothing says that gaze was monitored."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, EEG, Resting-state EEG",
-              "quote": "A 16-min rs-EEG was recorded"
-            }
-          ],
-          "reasoning": "The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -468,6 +454,13 @@
           "reasoning": "The whole rest recording; the EEG session around it took about 1.5 hours."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None for processing: a black cross on a white screen during the eyes-open blocks.",
       "combined_with": [
         {

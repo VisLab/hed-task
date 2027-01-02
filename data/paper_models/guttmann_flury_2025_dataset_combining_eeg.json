@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Guttmann-Flury, E., Sheng, X., & Zhu, X. (2025). Dataset combining EEG, eye-tracking, and high-speed video for ocular activity analysis across BCI paradigms. Scientific Data, 12, 587.",
     "doi": "10.1038/s41597-025-04861-9",
@@ -208,27 +208,9 @@
             }
           ],
           "reasoning": "The imagined action is a grasp with the whole hand."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #1: Motor Imagery",
-              "quote": "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #1: Motor Imagery",
-              "quote": "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."
-            }
-          ],
-          "reasoning": "Each cue is one trial, from its fixation cross to the rest period that follows it."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -524,6 +506,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A white fixation cross at the center of the screen and a red rectangle shown on its left or its right to say which hand to imagine grasping with.",
       "combined_with": [
         {
@@ -836,27 +825,9 @@
             }
           ],
           "reasoning": "The side on which the rectangle appears says which hand to use on each trial."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #1: Motor Imagery",
-              "quote": "Each trial begins with a white fixation cross displayed at the screen’s center for 2 seconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #1: Motor Imagery",
-              "quote": "Following the task, the trial concludes with the disappearance of the fixation cross and red rectangle cue, transitioning into a random relaxation period lasting 1-1.5 seconds."
-            }
-          ],
-          "reasoning": "Each cue is one trial, from its fixation cross to the rest period that follows it."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1172,6 +1143,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A white fixation cross at the center of the screen and a red rectangle shown on its left or its right to say which hand to grasp with.",
       "combined_with": [
         {
@@ -1539,24 +1517,6 @@
           ],
           "reasoning": "The rule is the same on every trial; only the cued checkerboard changes."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #3: SSVEP",
-              "quote": "Each trial begins with a 2-second presentation of a red arrow indicating the gaze direction, followed by a brief 0.5-second black screen interval."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #3: SSVEP",
-              "quote": "Participants then fixate on the target stimulus for 4.5 seconds before a random rest period of 1-1.5 seconds with a black screen."
-            }
-          ],
-          "reasoning": "Each trial has its own cue, fixation period and rest."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -1571,9 +1531,9 @@
           "reasoning": "Every trial has a target; the four frequencies are equally often the target."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1620,7 +1580,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1955,6 +1915,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Four black-and-white checkerboards, one in each quadrant of the monitor, flickering at 10, 13, 12 and 11 Hz, and a red arrow that points to the one to fixate.",
       "combined_with": [
         {
@@ -2294,29 +2261,6 @@
           ],
           "reasoning": "The target letter changes from trial to trial, but the rule (count the highlights of the current target) stays the same."
         },
-        "temporal_structure": {
-          "value": "rapid_stream",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #4: P3004L",
-              "quote": "Following a brief black screen interval, a 3-complete sequence (3CS) of flashing letters unfolds, lasting 4 seconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #4: P3004L",
-              "quote": "Typically, each image reveals six symbols, and six such images form a sequence."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Paradigm #4: P3004L",
-              "quote": "A sequence is constructed using the following Algorithm 1, which generates six valid images."
-            }
-          ],
-          "reasoning": "Three sequences of six images each, 18 highlights in all, unfold in 4 s, about one every 0.22 s, at changing groups of places across the matrix: faster than one response per item. The value covers a stream at one place or several."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "inferred",
@@ -2336,9 +2280,9 @@
           "reasoning": "Each sequence has six images and each symbol is in one of them, so the target lights up in one image of six (about 17%), three times in the 18 images of a trial."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -2359,7 +2303,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -2778,6 +2722,29 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "rapid_series",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Paradigm #4: P3004L",
+            "quote": "Following a brief black screen interval, a 3-complete sequence (3CS) of flashing letters unfolds, lasting 4 seconds."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Paradigm #4: P3004L",
+            "quote": "Typically, each image reveals six symbols, and six such images form a sequence."
+          },
+          {
+            "source": "paper",
+            "where": "Methods, Paradigm #4: P3004L",
+            "quote": "A sequence is constructed using the following Algorithm 1, which generates six valid images."
+          }
+        ],
+        "reasoning": "Three sequences of six images each, 18 highlights in all, unfold in 4 s, about one every 0.22 s, at changing groups of places across the matrix: faster than one response per item. The value covers a stream at one place or several."
+      },
       "material": "A matrix of the 26 Latin letters, the digits 1 to 9 and a hyphen, gray on a dark background, whose symbols turn white in checkerboard groups of six; the word being spelled in the upper-left quadrant; a green ellipse around the target letter.",
       "combined_with": [
         {

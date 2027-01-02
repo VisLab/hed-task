@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Kochi, R., Kanno, A., Uda, H., Hatano, K., Endo, H., Cools, M., Rothermel, R., Luat, A. F., & Asano, E. (2026). Whole-Brain Dynamic Causal Tractography Atlas of Auditory and Visual Speech Networks Derived From Intracranial Neurophysiologic Data. Neurology, 106(2), e214448.",
     "doi": "10.1212/WNL.0000000000214448",
@@ -228,34 +228,6 @@
           ],
           "reasoning": "The same job holds on every trial; no change of rule is described."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Tasks",
-              "quote": "In the picture task, up to 60 grayscale images ... were shown on a monitor, and patients named each aloud."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Tasks",
-              "quote": "Response time was measured from stimulus to response onset. Trials without appropriate responses were excluded."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README.md, line 3",
-              "quote": "contains intracranial EEG recordings from 108 individuals who performed an picture‑naming task"
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README.md, line 7",
-              "quote": "501 – response onset"
-            }
-          ],
-          "reasoning": "Up to 60 pictures are shown one at a time, each named aloud, and trials are excluded one by one, so the task is a series of discrete trials."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -270,9 +242,9 @@
           "reasoning": "Every item calls for the main response, a spoken name."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -293,7 +265,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -547,6 +519,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Up to 60 grayscale images of nameable objects and animals (the paper's example is a cat), shown one at a time on a monitor.",
       "combined_with": [
         {
@@ -887,24 +866,6 @@
           ],
           "reasoning": "The same job holds on every trial; no change of rule is described."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Tasks",
-              "quote": "In the auditory task, up to 100 spoken prompts ... elicited brief noun responses."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Tasks",
-              "quote": "Stimulus and response timings were identified using a photosensor and microphone; response time was defined as the interval from stimulus offset to response onset."
-            }
-          ],
-          "reasoning": "Up to 100 spoken prompts are given, each with its own stimulus offset, response onset and response time, so the task is a series of discrete trials."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -919,9 +880,9 @@
           "reasoning": "Every item calls for the main response, a spoken name."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -942,7 +903,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1188,6 +1149,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Up to 100 spoken questions (the paper's example is 'What flies in the sky?') designed to be answered with a brief noun.",
       "combined_with": [
         {

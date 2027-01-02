@@ -28,7 +28,7 @@ material and equipment. That is also what a game is. Describing a task as a game
 - does it come in stages?
 - how is it delivered?
 
-The game model for a task describes the underlying task structure, by providing standardized answers to standardized questions about the model game. The answers come from closed lists, so they can be compared. For example, the Stroop Task and the Eriksen Flanker Task turn out to be the same kind of game, differing by a single rule. Two experiments that both call themselves "Stroop" turn out to differ in how the answer is given. A task with no standard name can still be described
+The game model for a task describes the underlying task structure, by providing standardized answers to standardized questions about the model game. The answers come from closed lists, so they can be compared. For example, the Stroop Task and the Eriksen Flanker Task turn out to be the same kind of game, differing by a single rule. Two experiments that both call themselves "Stroop" turn out to differ in how the response is given. A task with no standard name can still be described
 completely. None of this can be read from a task name.
 
 The model exists to compare tasks by what the participant does and by how the task affects the participant's state. Both can be read from the game model of the task. The cognitive
@@ -149,8 +149,8 @@ the process model.
 ### Settings
 
 The settings name the quantities a study chooses when it runs the form: a set size, the
-probability of a target, the proportion of congruent trials. How many options an answer
-is picked from is said with the response, not here. The model of a task in the catalog
+probability of a target, the proportion of congruent trials. How many options a response
+is picked from is said with that response, not here. The model of a task in the catalog
 lists the names of the settings that studies vary, with no numbers, because the numbers
 differ from study to study. The model of the task in one paper gives the values.
 
@@ -248,7 +248,8 @@ the words "the ink color of the word", and the rule `competitor` is
 
 Most rule questions belong to a game type. A few belong to a kind of phase, whatever the
 game: a phase in which something is kept in memory says for how long and what fills the
-interval. One question is asked of every game: how play is laid out in time.
+interval. No rule asks how play is laid out in time: trials are the normal case, and a
+form with no trials says so by its game or by [how the phase is run](#how-the-phase-is-run).
 
 ### What is presented
 
@@ -256,8 +257,9 @@ What is presented says what the player is given in the phase:
 
 - through which **sense**: `visual_presentation`, `auditory_presentation`;
 - what **kind of material**: `words`, `faces`, `tones`;
-- **how much at a time**: single items, paired items, several items, or a continuous
-  episode such as a story or a film;
+- **how much at a time**: single items, paired items, several items, a continuous
+  episode such as a story or a film, or a rapid series of items that follow one another
+  with no pause set aside for a response to each;
 - one sentence that **describes the material**: "Color words (RED, BLUE) printed in ink
   of a matching or a different color."
 
@@ -270,15 +272,15 @@ The response is what the player does in the phase that the task records or depen
 naming a color, saying the words remembered, tapping in time with clicks, imagining a
 movement.
 
-Where the player picks or says something, the phase lists the answers, one line for
-each. A line says which answer it is - the game's own answer, or one beyond it, such as
-a rating of confidence - and the form the answer takes: one of a set of categories, a
+Where the player picks or says something, the phase lists the responses, one line for
+each. A line says which response it is - the game's own response, or one beyond it, such as
+a rating of confidence - and the form the response takes: one of a set of categories, a
 step on a scale, a place on a line with no fixed steps, a number, or a free response. It
-may also say how many categories or scale steps there are, when the answer is asked (on
+may also say how many categories or scale steps there are, when the response is asked (on
 each item, after the material has ended, or when the player is stopped and asked), and
 whether the player was told beforehand that it would be asked. The Confidence-Accuracy
-Paradigm of the Interoceptive Detection Task has two lines: the game's own answer, a
-count of heartbeats given as a `number`, and a `confidence_in_own_answer` given as a
+Paradigm of the Interoceptive Detection Task has two lines: the game's own response, a
+count of heartbeats given as a `number`, and a `confidence_in_own_response` given as a
 mark on a line (`continuous`); both are asked on each item and announced in advance.
 
 Where the response is a movement or something that nothing shows, the phase says what
@@ -293,7 +295,9 @@ Two lines say how the phase is run:
 - the **device**: what the player sees or hears the task on and responds with, such as
   `computer_screen` and `microphone`;
 - the **trial structure**: who sets the pace of the trials, whether there is a deadline,
-  and how the conditions are mixed, such as `fixed_time_trials` or `self_paced_trials`.
+  and how the conditions are mixed, such as `fixed_time_trials` or `self_paced_trials`. A
+  phase in which play runs on and nothing marks a trial, such as a drive or a display
+  that never stops, says `no_trial_boundaries`.
 
 Both are [facets](#game-facets). How a response is made - by hand, by voice, by the
 eyes - is said by the device and not by the response.
@@ -358,7 +362,7 @@ The form in which the Stroop Task was first published.
 
 - **Compares:** incongruent words against congruent and neutral words.
 - **Phase 1**, `perform_game`:
-  - **Game:** Respond based on rules. The answer depends only on the stimulus in front
+  - **Game:** Respond based on rules. The response depends only on the stimulus in front
     of the player and the rule.
   - **Goal:** respond to one feature of each item and ignore the rest.
   - **Rules:** `asks` is `classify` (default): the ink color of the word. `competitor`
@@ -367,7 +371,7 @@ The form in which the Stroop Task was first published.
     that is instructed and does not change.
   - **Presented:** `visual_presentation`; `words`. Color words (RED, BLUE) printed in
     ink of a matching or a different color.
-  - **Response:** the game's own answer, one of a set of `categories`, given on each
+  - **Response:** the game's own response, one of a set of `categories`, given on each
     item and announced in advance.
   - **Run:** `computer_screen` and `microphone`; `fixed_time_trials`.
 - **Whole form:** `incentive` is `instructions_only`. Setting: `proportion_congruent`.
@@ -388,7 +392,7 @@ In the catalog this is the variation Standard IGT of the Deck Gambling Task.
     cue to them.
   - **Presented:** `visual_presentation`; `value_amounts` and `game_objects`. Four decks
     of cards, each draw showing a money win and sometimes a loss.
-  - **Response:** the game's own answer, one of 4 `categories`, given on each item.
+  - **Response:** the game's own response, one of 4 `categories`, given on each item.
   - **Run:** `keys_or_buttons` and `computer_screen`; `self_paced_trials`.
 - **Whole form:** `incentive` is `outcome`; `sign` is `both`; `earned_by` is `choice`;
   `outcome_type` is `money`; `real` is `paid` or `hypothetical`, because the task is
@@ -444,7 +448,7 @@ tested.
   - **Goal:** say whether each item was studied or is new.
   - **Rules:** the form of the test is `old_new`.
   - **Presented:** the studied words mixed with new words.
-  - **Response:** the game's own answer, one of 2 `categories`, announced in advance.
+  - **Response:** the game's own response, one of 2 `categories`, announced in advance.
   - **Run:** as in phase 1.
 - **Whole form:** `incentive` is `instructions_only`.
 
@@ -460,7 +464,7 @@ A variation of the Operation Span Task, with one phase.
   - **Presented:** `visual_presentation`; `math_expressions` and `letters`;
     `single_items`. Simple equations to verify, each followed by a letter to remember,
     in sets of three to seven pairs.
-  - **Response:** the game's own answer, a series of picks given in order after the
+  - **Response:** the game's own response, a series of picks given in order after the
     material has ended.
   - **Run:** `mouse` and `computer_screen`; `fixed_time_trials`.
 - **Whole form:** `incentive` is `instructions_only`.
@@ -481,7 +485,7 @@ Task, the Eriksen Flanker Task and the Go/No-Go Task), each with one phase:
 | Rule: must the player hold back? | `always_respond` (default) | `always_respond` (default) | `withhold_on_some` |
 | Presented: sense | `visual_presentation` | `visual_presentation` | `visual_presentation` |
 | Presented: kind of material | `words` | `symbols` | `letters` |
-| Response: game answer | `categories` | `categories`, 2 options | `categories`, 2 options |
+| Response: game response | `categories` | `categories`, 2 options | `categories`, 2 options |
 | Run: device | `computer_screen`, `microphone` | `computer_screen`, `keys_or_buttons` | `computer_screen`, `keys_or_buttons` |
 | Run: trial structure | `fixed_time_trials` | `fixed_time_trials`, `deadline_trials` | `fixed_time_trials`, `deadline_trials` |
 | Motivators: incentive | `instructions_only` | `instructions_only` | `instructions_only` |
@@ -500,10 +504,10 @@ The model is provisional, and the task pages are not yet all the way there:
 - The game is written once for a task. A form whose phases have different games cannot
   yet say so phase by phase.
 - A base form writes fewer lines than a variation does.
-- The response is written where an answer is asked or a movement is made; the other
+- The response is written where the player picks or says something or a movement is made; the other
   phases say nothing about the response.
-- How much of the material comes at one time is written only in the game Study, then be
-  tested.
+- How much of the material comes at one time is written in the game Study, then be
+  tested. In another game only a rapid series of items is written so far.
 - The model of the task of a paper does not have this shape yet.
 
 How far the vocabulary has been filled in, and what the vocabulary cannot yet say, is on

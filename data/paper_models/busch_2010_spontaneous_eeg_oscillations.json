@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Busch, N. A., & VanRullen, R. (2010). Spontaneous EEG oscillations reveal periodic sampling of visual attention. Proceedings of the National Academy of Sciences of the United States of America, 107(37), 16048-16053.",
     "doi": "10.1073/pnas.1004801107",
@@ -183,19 +183,6 @@
           ],
           "reasoning": "The response rule (press for any light, at either side) never changes. The side to attend changes from run to run, which is a change of where attention goes, not of what is done with the stimuli."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Stimuli and Procedure",
-              "quote": "The interstimulus intervals varied randomly from 1,500 to 1,900 ms."
-            }
-          ],
-          "reasoning": "Each flash is a trial, answered on its own, with 1.5 to 1.9 s between flashes; that is slower than one response per item."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -210,9 +197,9 @@
           "reasoning": "Eight of the nine trials of a run hold a target."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -239,7 +226,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -579,6 +566,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A central fixation cross on a black screen, a central arrow pointing left or right at the start of each run, and a tiny near-threshold point of light flashed 5.7 degrees left or right of fixation.",
       "combined_with": [
         {

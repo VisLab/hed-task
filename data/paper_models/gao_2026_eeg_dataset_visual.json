@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Gao, J., Liu, Y., Li, Z., Huang, K., Wang, F., Xu, J., Zhao, L., Li, T., & Fu, Y. (2026). An EEG Dataset for Visual Imagery-Based Brain–Computer Interface. Scientific Data, 13, 194.",
     "doi": "10.1038/s41597-025-06512-5",
@@ -148,22 +148,9 @@
             }
           ],
           "reasoning": "What is imagined is the picture just seen, not a movement or speech; the value thinking covers imagining a picture."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental paradigm",
-              "quote": "Each trial lasted 17 seconds and followed a structured sequence"
-            }
-          ],
-          "reasoning": "Each picture with the imagery and the rest that follow it is one trial of 17 s."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -446,6 +433,13 @@
           "reasoning": "All 12 blocks cannot fit in 37 to 56 min: 400 trials of 17 s are about 113 min, and with 11 rests of 2 to 4 min about 135 to 157 min. One category of four blocks fits: 120 trials of 17 s are 34 min and 160 trials are 45 min, plus three rests of 2 to 4 min, about 40 to 46 min and 51 to 57 min. So the stated duration is read as that of one category's recording, with three such recordings per session; the dataset README's three runs per session agrees."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Ten color images (440 x 330 pixels, white background, matched for luminance and contrast) in three categories: geometric figures (circle, square, pentagram), animals (dog, fish, bird) and everyday objects (cup, chair, watch, scissors); a fixation cross, a visual mask, a black screen and a 'Rest' cue.",
       "combined_with": [
         {

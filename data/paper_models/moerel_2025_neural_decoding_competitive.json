@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Moerel, D., Grootswagers, T., Chin, J. L. L., Ciardo, F., Nijhuis, P., Quek, G. L., Smit, S., & Varlet, M. (2025). Neural decoding of competitive decision-making in Rock-Paper-Scissors. Social Cognitive and Affective Neuroscience, 20(1), nsaf101.",
     "doi": "10.1093/scan/nsaf101",
@@ -189,24 +189,11 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "Nothing is sent from one player to the other; the outcome follows from the two moves alone. As in the catalog's Prisoner's Dilemma, which also sends nothing, the default none is taken."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli and experiment",
-              "quote": "Each game consisted of three phases: Decision (2s), Response (2s) and Feedback (1s)"
-            }
-          ],
-          "reasoning": "Each game is one trial of 5 s, from the decision to its feedback."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -233,7 +220,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -534,6 +521,13 @@
           "reasoning": "The dataset README gives 1 hour for the experiment."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Cartoon pictures of a fist (Rock), an open hand (Paper) and a V of two fingers (Scissors), about 8.2 degrees wide, on a mid-grey screen, with short text prompts and a feedback screen showing both players' moves and the outcome.",
       "combined_with": [
         {

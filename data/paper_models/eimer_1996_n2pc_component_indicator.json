@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Eimer, M. (1996). The N2pc component as an indicator of attentional selectivity. Electroencephalography and Clinical Neurophysiology, 99(3), 225-234.",
     "doi": "10.1016/0013-4694(96)95711-9",
@@ -278,19 +278,6 @@
           ],
           "reasoning": "The letter-to-hand mapping stays the same for a participant throughout the six form blocks; the switch to the color task between halves is a change of task entry."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In each trial, an array of four stimuli was presented for 150 ms, with stimuli above and below and left and right of the fixation cross."
-            }
-          ],
-          "reasoning": "One array per trial."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -305,9 +292,9 @@
           "reasoning": "Every array holds a target that calls for a response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -334,7 +321,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -690,6 +677,13 @@
           "reasoning": "Both letters appear equally often at each of the four places, and each letter has one response hand, so half of the horizontal-target trials are compatible."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Arrays of four items around a fixation cross: a letter M or W as target and three identical arrangements of two long and two short vertical bars as non-targets.",
       "combined_with": [
         {
@@ -1060,19 +1054,6 @@
           ],
           "reasoning": "The color-to-hand mapping stays the same for a participant throughout the six color blocks."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In each trial, an array of four stimuli was presented for 150 ms, with stimuli above and below and left and right of the fixation cross."
-            }
-          ],
-          "reasoning": "One array per trial."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -1087,9 +1068,9 @@
           "reasoning": "Every array holds a target that calls for a response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1116,7 +1097,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1471,6 +1452,13 @@
           "reasoning": "Both colors appear equally often at each of the four places, and each color has one response hand."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Arrays of four squares around a fixation cross: one blue or green target square and three yellow non-target squares.",
       "combined_with": [
         {
@@ -1830,19 +1818,6 @@
           ],
           "reasoning": "The mapping stays the same within the task's six blocks, as in experiment 1."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In each trial, an array of four stimuli was presented for 150 ms, with stimuli above and below and left and right of the fixation cross."
-            }
-          ],
-          "reasoning": "One array per trial."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -1857,9 +1832,9 @@
           "reasoning": "Every array holds a target that calls for a response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -1896,7 +1871,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -2252,6 +2227,13 @@
           "reasoning": "Two of the six equiprobable array types are target-only; each target identity appears left and right equally often with one response hand."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two-item arrays left and right of fixation: the letter M or W with a vertical-bar arrangement on the other side, or two identical letters.",
       "combined_with": [
         {
@@ -2631,19 +2613,6 @@
           ],
           "reasoning": "The mapping stays the same within the task's six blocks, as in experiment 1."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In each trial, an array of four stimuli was presented for 150 ms, with stimuli above and below and left and right of the fixation cross."
-            }
-          ],
-          "reasoning": "One array per trial."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -2658,9 +2627,9 @@
           "reasoning": "Every array holds a target that calls for a response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -2697,7 +2666,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -3052,6 +3021,13 @@
           "reasoning": "Two of the six equiprobable array types are target-only; each target identity appears left and right equally often with one response hand."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two-item arrays left and right of fixation: a blue or green square with a yellow square on the other side, or two squares of the same target color.",
       "combined_with": [
         {
@@ -3410,19 +3386,6 @@
           ],
           "reasoning": "The rule is the same in all six blocks of this condition; the other condition's rule applies in the other half, which is a separate task entry."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In each trial, an array of four stimuli was presented for 150 ms, with stimuli above and below and left and right of the fixation cross."
-            }
-          ],
-          "reasoning": "One array per trial."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -3437,9 +3400,9 @@
           "reasoning": "Every array holds a location word, the target."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -3466,7 +3429,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -3826,6 +3789,13 @@
           "reasoning": "Each location word appears left and right equally often in random order."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two uppercase German words left and right of fixation: the location word LINKS or RECHTS and the color word WEISS or BRAUN.",
       "combined_with": [
         {
@@ -4169,19 +4139,6 @@
           ],
           "reasoning": "The rule is the same in all six blocks of this condition; the other condition's rule applies in the other half, which is a separate task entry."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experiment 1, 2.1.2 Stimuli, apparatus and procedure",
-              "quote": "In each trial, an array of four stimuli was presented for 150 ms, with stimuli above and below and left and right of the fixation cross."
-            }
-          ],
-          "reasoning": "One array per trial."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -4196,9 +4153,9 @@
           "reasoning": "Every array holds a location word, the target."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -4235,7 +4192,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -4605,6 +4562,13 @@
           "reasoning": "Each location word appears left and right equally often in random order."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two uppercase German words left and right of fixation: the location word LINKS or RECHTS and the color word WEISS or BRAUN.",
       "combined_with": [
         {

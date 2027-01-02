@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Thapa, B. R., Boggess, J., & Bae, J. (2025). A large electroencephalogram database of freewill reaching and grasping tasks for brain machine interfaces. Scientific Data, 12, 1760.",
     "doi": "10.1038/s41597-025-06039-9",
@@ -167,27 +167,9 @@
             }
           ],
           "reasoning": "The participant freely picks one of the four cups, with no cue and no payoff."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental Paradigm",
-              "quote": "Each trial starts with a 'start' audio cue and ends with an 'end' audio cue, and lasts a total of 12 seconds."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental Paradigm",
-              "quote": "A 7-second break starts with the 'end' cue and ends with the next 'start' cue for the next trial, and the sequence continues until the run ends."
-            }
-          ],
-          "reasoning": "Each reach is one trial, which opens with a start sound and closes with an end sound."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -484,6 +466,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Four real cups on transparent shelves on a desk, numbered counterclockwise from the participant's view (two filled with water, two empty, one of each on the left and the right), a red square marking where the chosen cup goes, two white rectangles where the hands rest, and two recorded audio cues, 'start' and 'end', from loudspeakers on the left.",
       "combined_with": [
         {

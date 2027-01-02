@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Sivakumar, V., Seely, J., Du, A., Bittner, S. R., Berenzweig, A., Bolarinwa, A., Gramfort, A., & Mandel, M. I. (2024). emg2qwerty: A large dataset with baselines for touch typing using surface electromyography. Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track.",
     "doi": "10.52202/079017-2899",
@@ -179,22 +179,9 @@
             }
           ],
           "reasoning": "The prompted text says which keys to press."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Section 4, Data Collection Setup",
-              "quote": "During each session, the participant is prompted with a sequence of text that they type on an Apple Magic Keyboard (US English)."
-            }
-          ],
-          "reasoning": "Each prompted text, a run of words or a sentence, is one trial, typed before the next one; the paper does not say how one prompt gives way to the next."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -438,6 +425,13 @@
           "reasoning": "A participant was kept only above a level of typing skill, which is a performance criterion acting on inclusion."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Text prompts of random dictionary words and of sentences from English Wikipedia, filtered for offensive terms and reduced to lower case and basic punctuation, typed on an Apple Magic Keyboard (US English).",
       "combined_with": [
         {

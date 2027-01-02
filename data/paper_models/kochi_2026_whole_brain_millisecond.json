@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Kochi, R., Kanno, A., Uda, H., Hatano, K., Sonoda, M., Endo, H., Cools, M., Rothermel, R., Luat, A. F., & Asano, E. (2026). Whole-brain millisecond-scale effective connectivity of auditory and visual naming. NeuroImage, 340, 122236.",
     "doi": "10.1016/j.neuroimage.2026.122236",
@@ -249,24 +249,6 @@
           ],
           "reasoning": "The same job, answer the question with a noun, holds for every trial."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.5, Tasks",
-              "quote": "For the auditory condition, up to 100 spoken questions (e.g., ...) required brief noun responses."
-            },
-            {
-              "source": "paper",
-              "where": "Methods 2.6, Time-frequency analysis",
-              "quote": "iEEG recordings were aligned to stimulus onset, stimulus offset, and response onset during auditory naming, and to stimulus and response onsets during visual naming."
-            }
-          ],
-          "reasoning": "The questions come one at a time, each with its own onset, offset and response, to which the recordings are aligned."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -281,9 +263,9 @@
           "reasoning": "Every question calls for the main response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -304,7 +286,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -541,6 +523,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Up to 100 spoken questions, each describing a thing and answered with a brief noun (for example 'What flies in the sky?').",
       "combined_with": [
         {
@@ -893,24 +882,6 @@
           ],
           "reasoning": "The same job, name the picture, holds for every trial."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.5, Tasks",
-              "quote": "In the visual condition, up to 60 grayscale pictures (e.g., ...) were presented on a screen for overt naming, with response latency defined from stimulus onset to response onset."
-            },
-            {
-              "source": "paper",
-              "where": "Methods 2.6, Time-frequency analysis",
-              "quote": "iEEG recordings were aligned to stimulus onset, stimulus offset, and response onset during auditory naming, and to stimulus and response onsets during visual naming."
-            }
-          ],
-          "reasoning": "Pictures come one at a time, each with its own onset and response, to which the recordings are aligned."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -925,9 +896,9 @@
           "reasoning": "Every picture calls for the main response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -948,7 +919,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1213,6 +1184,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Up to 60 grayscale pictures of nameable things (for example a dog).",
       "combined_with": [
         {

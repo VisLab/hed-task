@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Cavanagh, J. F., Rieger, R. E., Wilson, J. K., Gill, D., Fullerton, L., Brandt, E., & Mayer, A. R. (2020). Joint analysis of frontal theta synchrony and white matter following mild traumatic brain injury. Brain Imaging and Behavior, 14, 2210-2223.",
     "doi": "10.1007/s11682-019-00171-y",
@@ -360,24 +360,6 @@
           ],
           "reasoning": "One set of instructed cue-probe mappings holds in all five blocks; nothing in the paper says the mapping changed between blocks or during play. The cue is the first element of the target sequence within this one rule, held in mind over the delay; it does not switch to a new rule."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and method, Dot pattern expectancy task",
-              "quote": "Trials were separated by an inter-trial interval (ITI) selected from a uniform distribution of 750-1000 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and method, Dot pattern expectancy task",
-              "quote": "Participants then completed 5 blocks with 50 trials per block."
-            }
-          ],
-          "reasoning": "Each trial is a cue-probe pair with its own start and end, separated from the next by an inter-trial interval."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -392,9 +374,9 @@
           "reasoning": "The target sequence, an X after an A that calls for the right press, is the most common trial type at 70% of trials."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -431,7 +413,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -802,6 +784,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Braille-like dot patterns shown on a screen: an A cue or one of five B cues, followed by an X probe or one of five Y probes.",
       "combined_with": [
         {

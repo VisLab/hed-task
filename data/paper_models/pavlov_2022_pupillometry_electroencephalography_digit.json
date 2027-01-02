@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Pavlov, Y. G., Kasanov, D., Kosachenko, A. I., Kotyusov, A. I., & Busch, N. A. (2022). Pupillometry and electroencephalography in the digit span task. Scientific Data, 9, 325.",
     "doi": "10.1038/s41597-022-01414-2",
@@ -296,29 +296,11 @@
             }
           ],
           "reasoning": "The digits are recalled aloud in the order of presentation."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "The retrieval was followed by an inter-trial interval (ITI) of 5 s."
-            }
-          ],
-          "reasoning": "Each run of digits with its recall is one trial, and an interval of 5 s separates it from the next."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -344,7 +326,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -403,7 +385,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -740,6 +722,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Digits 0 to 9 spoken in Russian by a recorded female voice from two loudspeakers beside the monitor; the instruction 'Memorize' on the screen; a fixation cross.",
       "combined_with": [
         {
@@ -1123,27 +1112,9 @@
             }
           ],
           "reasoning": "The participant is told to just listen to the digits; listening is covered by attend."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Each trial began with an exclamation mark for 0.5 s along with a recorded voice command"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "In the control condition (passive listening), presentation of the digits and the delay period was followed immediately by an ITI of the same duration."
-            }
-          ],
-          "reasoning": "Each run of digits is one trial, and an interval separates it from the next."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1426,6 +1397,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Digits 0 to 9 spoken in Russian by a recorded female voice from two loudspeakers beside the monitor; the instruction 'Just listen' on the screen; a fixation cross.",
       "combined_with": [
         {
@@ -1662,22 +1640,8 @@
         ],
         "reasoning": "The participant is told to close the eyes and sit still; nothing is presented and nothing is answered. Keeping that instructed state is the whole job, which is Hold state."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task and procedure",
-              "quote": "Before the WM task, we recorded 4 minutes of resting state EEG."
-            }
-          ],
-          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1869,6 +1833,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None: the eyes are closed and nothing is presented.",
       "combined_with": [
         {

@@ -10,7 +10,7 @@ Schalk, G., McFarland, D. J., Hinterberger, T., Birbaumer, N., &amp; Wolpaw, J. 
 
 **Datasets:** NEMAR [on004362](https://nemar.org/dataexplorer/detail?dataset_id=on004362); OpenNeuro [ds004362](https://openneuro.org/datasets/ds004362)
 
-**Model file:** `data/paper_models/schalk_2004_bci2000_general_purpose.json` (template version 0.9)
+**Model file:** `data/paper_models/schalk_2004_bci2000_general_purpose.json` (template version 0.10)
 
 **Sources:**
 
@@ -48,7 +48,7 @@ A target appears at the left or right edge of the screen, and the participant op
 
 **New variant of [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md).** The catalog has no task of cued, executed limb movements recorded for their brain activity; Finger Tapping is the nearest Make movement task, as in the Guttmann-Flury (2025) model. Here a screen target picks the fist, both fists or both feet, the hand is opened and closed until the target goes, and the measure is the EEG, not tapping rate or timing. It is the executed twin of the imagery runs.
 
-The model differs from the base form on 5 answers; they are marked in the table below.
+The model differs from the base form on 5 responses; they are marked in the table below.
 
 ### Game model
 
@@ -63,8 +63,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-make-movement-movement-repeated-movement">repeated movement</a> (default) | repeated movement | stated | Experiment Protocol, Task 1: "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes." (source: dataset readme)<br>Experiment Protocol, Task 3: "A target appears on either the top or the bottom of the screen. The subject opens and closes either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes." (source: dataset readme)<br>Opening and closing a fist, or the feet, over and over until the target goes is the same simple movement repeated. |
 | Rule: *What sets the timing of the movement?* | **<a href="../tasks/vocabulary.html#rule-make-movement-pacing-cued-start">cued start</a>** | self paced (differs) | stated | Experiment Protocol, Task 1: "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes." (source: dataset readme)<br>The target's appearance starts the movement and its disappearance ends it; nothing sets the rate of opening and closing, so the participant moves at their own speed. The README does not say whether a rate was instructed. |
 | Rule: *What decides which movement or target?* | **<a href="../tasks/vocabulary.html#rule-make-movement-selection-cued">cued</a>** | fixed (differs) | stated | Experiment Protocol, Task 1: "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes." (source: dataset readme)<br>Experiment Protocol, Task 3: "A target appears on either the top or the bottom of the screen. The subject opens and closes either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes." (source: dataset readme)<br>The side of the target picks the fist (left or right), or its place picks both fists or both feet (top or bottom). |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Experiment Protocol, Task 1: "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes." (source: dataset readme)<br>Each target is one trial: the participant moves until it disappears and then relaxes. |
-| Answers | no answer is asked |  | - |  |
+| Responses | no response is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | **<a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a>** | instructed emphasis (differs) | assumed | Neither the paper nor the dataset files mention payment, a reward, a score or an emphasis on speed; nothing is won or lost. |
 | Phases | none | none | inferred | No practice, calibration or other phase is described in either source. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | open (not compared) | stated | Experiment Protocol, Task 1: "A target appears on either the left or the right side of the screen. The subject opens and closes the corresponding fist until the target disappears. Then the subject relaxes." (source: dataset readme)<br>The cue is a target on the screen. |
@@ -140,7 +139,7 @@ A target appears at the left or right edge of the screen, and the participant im
 
 **Base form of [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md).** Cued imagery of opening and closing a hand with no feedback is the base form; the Task 4 runs add imagery of both feet and of both fists, and several body parts are cued across the runs, which is the version Other Body Parts. The cue is a target at a screen edge rather than an arrow, and the imagery runs alternate with runs where the same movements are really made (the comparison condition the catalog names). The differences the checker finds are in the facets only: the target is taken as a shape, not a symbol; the screen is named; and the two targets are mixed within a run while the kinds of run are blocked.
 
-The model differs from the base form on 2 answers; they are marked in the table below.
+The model differs from the base form on 2 responses; they are marked in the table below.
 
 ### Game model
 
@@ -153,8 +152,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-imagine-performing-action">Imagine performing action</a> | Imagine performing action | stated | Experiment Protocol, Task 2: "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes." (source: dataset readme)<br>Experiment Protocol, Task 4: "A target appears on either the top or the bottom of the screen. The subject imagines opening and closing either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes." (source: dataset readme)<br>Section III-B3, User Application Module: "In the user evaluation application, the user is instructed to perform specific movements or movement imagery when a specific target appears on the screen and the signal features associated with this movement or imagery are evaluated."<br>Section III-B3, User Application Module: "an application for evaluating prospective users [37]"<br>References, [37]: "Mu and beta rhythm topographies during motor imagery and actual movements"<br>The participant imagines a movement on a cue without making it, and the EEG during the imagery is what is recorded. The paper says only that the user evaluation application asks for movements or movement imagery on a target; the imagined movements are from the README. |
 | Rule: *What kind of action does the player imagine?* | <a href="../tasks/vocabulary.html#rule-imagine-performing-action-imagined-action-moving">moving</a> (default) | moving | stated | Experiment Protocol, Task 2: "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes." (source: dataset readme)<br>Experiment Protocol, Task 4: "A target appears on either the top or the bottom of the screen. The subject imagines opening and closing either both fists (if the target is on top) or both feet (if the target is on the bottom) until the target disappears. Then the subject relaxes." (source: dataset readme)<br>value, Levels: ""TASK2T1": "onset of the imagined motion of opening and closing the left fist when target appears on left side of screen"" (source: dataset sidecar)<br>The imagined action is opening and closing a fist, both fists or both feet. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Experiment Protocol, Task 2: "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes." (source: dataset readme)<br>Each target is one trial: the participant imagines the movement until it disappears and then relaxes. |
-| Answers | no answer is asked |  | - |  |
+| Responses | no response is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Neither the paper nor the dataset files mention payment, a reward, a score or an emphasis on speed; nothing is won or lost. |
 | Phases | none | none | inferred | No practice, calibration or other phase is described in either source. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a> | visual | stated | Experiment Protocol, Task 2: "A target appears on either the left or the right side of the screen. The subject imagines opening and closing the corresponding fist until the target disappears. Then the subject relaxes." (source: dataset readme)<br>The cue is a target on the screen. |
@@ -236,8 +234,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold state</a> | Hold state | inferred | Experiment Protocol: "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:" (source: dataset readme)<br>value, Levels: ""BASE1T0": "baseline (eyes open)", "BASE2T0": "baseline (eyes closed)"" (source: dataset sidecar)<br>Each baseline run has a set eye state and no target or task, so the participant holds an instructed state while the recording runs. The instruction itself is not given; that eyes were to be open in one run and closed in the other implies one was given. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | inferred | Experiment Protocol: "Each subject performed 14 experimental runs: two one-minute baseline runs (one with eyes open, one with eyes closed), and three two-minute runs of each of the four following tasks:" (source: dataset readme)<br>Each baseline is one unbroken minute of rest, and nothing in it marks a trial. |
-| Answers | no answer is asked |  | - |  |
+| Responses | no response is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | Neither the paper nor the dataset files mention payment, a reward, a score or an emphasis on speed; nothing is won or lost. |
 | Phases | none | none | inferred | Nothing beyond the two runs is described. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | not a catalog facet | stated | Age column (source: dataset participants)<br>Experiment Protocol: "This data set consists of over 1500 one- and two-minute EEG recordings, obtained from 109 volunteers, as described below." (source: dataset readme)<br>The Age column of participants.tsv runs from 19 to 67 years for the 95 participants with a numeric age, so all three adult groups were tested. The README calls them volunteers and names no diagnosis. |
@@ -289,7 +286,7 @@ The paper does not mention the baseline runs; this entry is modeled from the dat
 What `python src/paper_models.py check` reports for this file. Notes do not make a model invalid.
 
 - Executed fist or feet movement, Tasks 1 and 3 (dataset label motion): 2 answers are still `assumed`
-- Executed fist or feet movement, Tasks 1 and 3 (dataset label motion): 6 answers are `stated` only by a dataset file, not by the paper
+- Executed fist or feet movement, Tasks 1 and 3 (dataset label motion): 5 answers are `stated` only by a dataset file, not by the paper
 - Executed fist or feet movement, Tasks 1 and 3 (dataset label motion): 5 differences from the base form of hedtsk_rhythmic_movement
 - Executed fist or feet movement, Tasks 1 and 3 (dataset label motion):   rule pacing: 'cued_start', catalog 'self_paced'
 - Executed fist or feet movement, Tasks 1 and 3 (dataset label motion):   rule selection: 'cued', catalog 'fixed'
@@ -297,7 +294,7 @@ What `python src/paper_models.py check` reports for this file. Notes do not make
 - Executed fist or feet movement, Tasks 1 and 3 (dataset label motion):   facet task_io_device: ['computer_screen'], catalog ['keys_or_buttons']
 - Executed fist or feet movement, Tasks 1 and 3 (dataset label motion):   facet trial_structure: ['blocked_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['blocked_trials']
 - Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion): 2 answers are still `assumed`
-- Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion): 4 answers are `stated` only by a dataset file, not by the paper
+- Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion): 3 answers are `stated` only by a dataset file, not by the paper
 - Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion): 2 differences from the base form of hedtsk_motor_imagery
 - Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion):   facet stimulus_type: ['shapes'], catalog ['symbols']
 - Imagined fist or feet movement, Tasks 2 and 4 (dataset label motion):   facet trial_structure: ['blocked_trials', 'fixed_time_trials', 'interleaved_trials'], catalog ['fixed_time_trials']

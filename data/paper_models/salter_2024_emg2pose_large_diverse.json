@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Salter, S., Warren, R., Schlager, C., Spurr, A., Han, S., Bhasin, R., Cai, Y., Walkington, P., Bolarinwa, A., Wang, R., Danielson, N., Merel, J., Pnevmatikakis, E., & Marshall, J. (2024). emg2pose: A large and diverse benchmark for surface electromyographic hand pose estimation. Advances in Neural Information Processing Systems 37 (NeurIPS 2024), Datasets and Benchmarks Track, 55703-55728.",
     "doi": "10.52202/079017-1770",
@@ -183,22 +183,9 @@
             }
           ],
           "reasoning": "The gesture to make is shown as a movement in the video and copied, with verbal instructions from the research assistant; it is not named by a symbol or chosen by the participant."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Section 3.2, Dataset",
-              "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
-            }
-          ],
-          "reasoning": "The participant follows a video of movements through a stage of about a minute, and nothing marks where one gesture ends and the next starts."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -344,6 +331,7 @@
         },
         "trial_structure": {
           "value": [
+            "no_trial_boundaries",
             "blocked_trials"
           ],
           "basis": "inferred",
@@ -355,7 +343,7 @@
               "quote": "Participants followed a standardized data collection protocol across a diverse set of 45-120 s stages in which participants were prompted to perform either a mix of 3-5 similar gestures in random orderings (e.g. specific finger counting orderings such as ascending or descending) or unconstrained freeform movements"
             }
           ],
-          "reasoning": "Each stage is an unbroken recording of 45 to 60 s in which the gestures follow one another with no trials marked; one kind of gesture is held for a stage, so the stages are blocks."
+          "reasoning": "The participant follows a video of movements through a stage of about a minute, and nothing marks where one gesture ends and the next starts. Each stage is an unbroken recording of 45 to 60 s in which the gestures follow one another with no trials marked; one kind of gesture is held for a stage, so the stages are blocks."
         },
         "feedback": {
           "value": [],
@@ -530,6 +518,13 @@
           "reasoning": "The hand as a whole is moved through this range while gesturing, to sample many postures."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Videos of example hand movements with verbal instructions from a research assistant; for the object stages a cup, a soft toy, blocks and chess pieces.",
       "combined_with": [
         {
@@ -911,22 +906,9 @@
             }
           ],
           "reasoning": "The movements are freeform and unprompted: the participant chooses them."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Appendix B.2.1, Data Collection Protocol",
-              "quote": "Stages lasted 45 to 60s, while freeform stages lasted 60 to 120s."
-            }
-          ],
-          "reasoning": "The participant moves the hands freely for 60 to 120 s, and nothing marks a trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1066,6 +1048,7 @@
         },
         "trial_structure": {
           "value": [
+            "no_trial_boundaries",
             "blocked_trials"
           ],
           "basis": "inferred",
@@ -1077,7 +1060,7 @@
               "quote": "Stages lasted 45 to 60s, while freeform stages lasted 60 to 120s."
             }
           ],
-          "reasoning": "Each freeform stage is an unbroken recording of 60 to 120 s with no trials; each stage is a block of its own."
+          "reasoning": "The participant moves the hands freely for 60 to 120 s, and nothing marks a trial. Each freeform stage is an unbroken recording of 60 to 120 s with no trials; each stage is a block of its own."
         },
         "feedback": {
           "value": [],
@@ -1180,6 +1163,13 @@
           "reasoning": "Said of all stages."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A video of example freeform movements, by the paper's general statement, and verbal instructions from a research assistant.",
       "combined_with": [
         {

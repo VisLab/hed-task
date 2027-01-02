@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Valdebenito-Oyarzo, G., Martínez-Molina, M. P., Soto-Icaza, P., Zamorano, F., Figueroa-Vargas, A., Larraín-Valenzuela, J., Stecher, X., Salinas, C., Bastin, J., Valero-Cabré, A., Polania, R., & Billeke, P. (2024). The parietal cortex has a causal role in ambiguity computations in humans. PLoS Biology, 22(1), e3002452.",
     "doi": "10.1371/journal.pbio.3002452",
@@ -223,29 +223,11 @@
             }
           ],
           "reasoning": "The risk is of winning nothing, not of losing money."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task",
-              "quote": "participants completed 240 trials in 10-trial blocks"
-            },
-            {
-              "source": "paper",
-              "where": "Fig 1 caption",
-              "quote": "After a decision was made with a variable waiting time, feedback was provided."
-            }
-          ],
-          "reasoning": "Each choice between two options is one trial that ends with its feedback."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -272,7 +254,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -691,6 +673,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two colored bars in the center of the screen whose lengths show the two options' probabilities, a number above each bar for its money reward, a gray mask over part of both bars on ambiguity trials, and a green or red circle as the outcome.",
       "combined_with": [
         {

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Braboszcz, C., Cahn, B. R., Levy, J., Fernandez, M., & Delorme, A. (2017). Increased gamma brainwave amplitude compared to control in three different meditation traditions. PLoS ONE, 12(1), e0170647.",
     "doi": "10.1371/journal.pone.0170647",
@@ -225,7 +225,7 @@
           ],
           "reasoning": "The block the paper compares is the practitioner's own practice, the 10 minutes after the breath focus; the catalog variant matched to this entry is the Practitioner's Own Practice. The first 10 minutes are attention on the breath (a bodily signal) for every participant, and the control group keeps to the breath for all 20 minutes, so the value describes the practitioner groups in the second half of the block and not the whole entry."
         },
-        "answer_asked": {
+        "response_asked": {
           "value": "none",
           "basis": "stated",
           "fit": "exact",
@@ -237,22 +237,9 @@
             }
           ],
           "reasoning": "Nothing is asked of the participant during the block; ratings of the block come in a questionnaire afterwards."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Procedure",
-              "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
-            }
-          ],
-          "reasoning": "The meditation runs on through the 20-min session, and nothing in it marks a trial."
         }
       },
-      "answers": [
+      "responses": [
         {
           "own_state": {
             "value": "ordered_scale",
@@ -286,7 +273,7 @@
             "reasoning": "Methods give 1 to 10; Results speak of a 0-10 scale."
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -356,7 +343,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -426,7 +413,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -681,6 +668,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None presented: eyes closed in a dark, soundproof room; spoken instructions over an intercom at the start and after 10 minutes.",
       "combined_with": [
         {
@@ -1027,22 +1021,9 @@
             }
           ],
           "reasoning": "The participant is told to remember events over a period of life, with examples such as daily childhood life and travels, and not one event at a particular time and place; any memory of the right kind is accepted."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Procedure",
-              "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
-            }
-          ],
-          "reasoning": "The remembering runs on through the 20-min session, and nothing in it marks a trial."
         }
       },
-      "answers": [
+      "responses": [
         {
           "own_state": {
             "value": "ordered_scale",
@@ -1076,7 +1057,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1146,7 +1127,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1315,11 +1296,19 @@
           "reasoning": "No response is made, so no response device is used. The intercom carries spoken instructions from the experimenter; it is not a task device in the vocabulary's sense, and how the sound was played in the recording room is not stated."
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Materials and Methods, Procedure",
+              "quote": "Participants performed two sessions of 20 minutes, one of “Meditation” (MED) and the other one of “Instructed Mind Wandering” (IMW)."
+            }
+          ],
+          "reasoning": "The remembering runs on through the 20-min session, and nothing in it marks a trial."
         },
         "feedback": {
           "value": [],
@@ -1407,6 +1396,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None presented during the block; beforehand the participant is given a list of example events to remember, such as daily childhood life and travels.",
       "combined_with": [
         {

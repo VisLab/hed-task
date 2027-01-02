@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Chenot, Q., Hamery, C., Truninger, M., Langer, N., De boissezon, X., & Scannella, S. (2024). Investigating the relationship between resting-state EEG microstates and executive functions: A null finding. Cortex, 178, 1-17.",
     "doi": "10.1016/j.cortex.2024.05.019",
@@ -244,22 +244,8 @@
         ],
         "reasoning": "The participant is told to relax, keep still and stay awake while spontaneous activity is recorded; nothing is presented to be judged and no response is scored. Keeping that state is the whole job, which is Hold state. The sound that announces each switch of eye state tells the participant what state to hold next, not something to answer. No fixation mark is mentioned, so it is not Fixate."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.4 Neurophysiological measures",
-              "quote": "The sampling rate was 512 Hz and the total duration of the RS acquisition lasted 5 min."
-            }
-          ],
-          "reasoning": "The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -512,6 +498,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None to process: an auditory cue announces each switch between eyes open and eyes closed.",
       "combined_with": [
         {

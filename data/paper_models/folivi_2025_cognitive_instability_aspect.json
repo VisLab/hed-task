@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Folivi, F., Denaro, C. M., Hartley, A. A., Bukach, C. M., Couperus, J. W., & Reed, C. L. (2025). The cognitive instability aspect of impulsivity predicts the ERN: An ERP study. International Journal of Psychophysiology, 214, 113206.",
     "doi": "10.1016/j.ijpsycho.2025.113206",
@@ -227,24 +227,6 @@
           "evidence": [],
           "reasoning": "No change of rule is described; the paper is silent and the usual form is taken."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Procedure",
-              "quote": "In each trial, a black central arrow­ head target (1◦ of visual angle) with two black arrowhead flankers on either side of the target was presented for 200 ms over a continuously visible central white fixation point (0.15◦ visual angle), with a jittered SOA of 1200–1400 ms using a rectangular distribution (average of 1300 ms)."
-            },
-            {
-              "source": "paper",
-              "where": "Figure 1 (the timings are printed in the figure; the extracted text holds only its caption)",
-              "quote": "Example trial sequence from the Visual Flanker Task (modified from Kappenman et al. (Kappenman et al., 2021)) used to elicit the error-related negativity (ERN)."
-            }
-          ],
-          "reasoning": "Each trial is one 200 ms array with a jittered interval to the next."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -259,9 +241,9 @@
           "reasoning": "Every array has a central target to answer."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -288,7 +270,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -630,6 +612,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A row of five black arrowheads over a white fixation point: a central one pointing left or right, flanked on each side by two that point the same or the opposite way.",
       "combined_with": [
         {

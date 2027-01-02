@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Gregory, S. E. A., Wang, H., & Kessler, K. (2022). EEG alpha and theta signatures of socially and non-socially cued working memory in virtual reality. Social Cognitive and Affective Neuroscience, 17(6), 531-540.",
     "doi": "10.1093/scan/nsab123",
@@ -329,29 +329,11 @@
             }
           ],
           "reasoning": "Each trial has two tests. The first, a single greyscale item shown at its own or another item's former location, is a same-or-changed judgment about where the item was, which same_changed covers. The second, a written yes-or-no question about the state of one item (was the bowl full), is not covered by any value: it is not old_new (the item is not judged studied or not), not same_changed (no display is compared), and not cued_recall (nothing is recalled and produced). Nor is it source_attribution, which asks about the context an item was studied in (a list, a voice, a location), while the status question asks about a feature of the item itself. The value takes the first test; the gap is named in not_in_vocabulary."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Procedure",
-              "quote": "a fixation cross was presented for 1000 ms (inter-trial interval) and then replaced by the cue looking/pointing at the table (1500 ms)."
-            },
-            {
-              "source": "paper",
-              "where": "Fig. 1 caption",
-              "quote": "the cue remained on screen for the entire trial"
-            }
-          ],
-          "reasoning": "Each set of four items is one trial, from its cue to the two questions about it."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -388,7 +370,7 @@
             "reasoning": "Same place or different place."
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -416,7 +398,7 @@
           "note": "Whether the item is in the place where it was shown."
         },
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -448,7 +430,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -783,6 +765,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Four rendered kitchen items (bowl, cup, plate, teapot), each in one of two states, shown in colour on one side of a virtual table and probed in greyscale, below a cue that is either a human avatar (eight identities) or a cylindrical stick.",
       "combined_with": [
         {
@@ -1364,24 +1353,11 @@
             }
           ],
           "reasoning": "The participant says whether the probe item was one of the five studied, which is a judgment of whether an item was studied."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Behavioural",
-              "quote": "we ran an online follow-up to test the effects of the two cues in a simpler memory task; participants indicated if a probe item had been one of five items presented at encoding (see Supplementary materials)."
-            }
-          ],
-          "reasoning": "Each set of five items with its probe is one trial."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1408,7 +1384,7 @@
             "reasoning": "In the set or not."
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1639,6 +1615,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Five items per encoding display and one probe item, preceded by a gaze cue from a human avatar or a stick cue; what the items were is not stated in the paper.",
       "combined_with": [
         {

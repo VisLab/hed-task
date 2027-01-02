@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Frank, M. J., Woroch, B. S., & Curran, T. (2005). Error-related negativity predicts reinforcement learning and conflict biases. Neuron, 47(4), 495-501.",
     "doi": "10.1016/j.neuron.2005.06.020",
@@ -178,24 +178,11 @@
             }
           ],
           "reasoning": "The participant learns which character of each pair is followed by positive feedback more often; amounts do not differ and nothing else is traded."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental Procedures, Task Procedures",
-              "quote": "On each trial, the stimulus events consisted of a fixation period (randomly sampled from the interval 250–750 ms, green plus sign), followed by stimulus pair presentation for 750 ms, followed by a blank screen for 350 ms, followed by visual feedback for 600 ms."
-            }
-          ],
-          "reasoning": "Each pair of characters is one trial that ends with the choice and its feedback; the test phase runs in trials as well, without the feedback."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -222,7 +209,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -634,6 +621,13 @@
           "reasoning": "The 90 is inferred: six characters give 15 pairings (3 training pairs and 12 novel ones), each shown six times. The number of training blocks, and any maximum, is not stated."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Japanese Hiragana characters in white on black, 44 pt, shown in pairs left and right of center; a yellow smiley face or a red cross-out symbol as feedback.",
       "combined_with": [
         {

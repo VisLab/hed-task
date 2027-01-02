@@ -2,7 +2,7 @@
 
 *The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
 
-The player is given a set questionnaire - about themselves, another person, the task or a topic - and answers each item in the fixed format of the questionnaire, with no time pressure and no answer that is correct. Game type <a href="../vocabulary.html#game-answer-questionnaire">answer_questionnaire</a>; 1 task, 2 variations.
+The player is given a set questionnaire - about themselves, another person, the task or a topic - and answers each item in the fixed format of the questionnaire, with no time pressure and no response that is correct. Game type <a href="../vocabulary.html#game-answer-questionnaire">answer_questionnaire</a>; 1 task, 2 variations.
 
 ## Tasks
 

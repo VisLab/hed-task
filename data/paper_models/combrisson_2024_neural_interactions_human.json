@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Combrisson, E., Basanisi, R., Gueguen, M. C., Rheims, S., Kahane, P., Bastin, J., & Brovelli, A. (2024). Neural interactions in the human frontal cortex dissociate reward and punishment learning. eLife, 12, RP92938.",
     "doi": "10.7554/elife.92938",
@@ -186,29 +186,11 @@
             }
           ],
           "reasoning": "Both options of a pair have the same two outcomes; what differs is how often each gives the better one."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral task and set-up",
-              "quote": "On each trial, one pair was randomly presented."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Behavioral task and set-up",
-              "quote": "The chosen cue was colored in red for 250 ms and then the outcome was displayed on the screen after 1000 ms."
-            }
-          ],
-          "reasoning": "Each choice between two symbols is one trial that ends with its outcome."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -245,7 +227,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -633,6 +615,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Abstract symbols from the Agathodaimon alphabet in four new pairs per session, two pairs leading to +1 euro or nothing and two to -1 euro or nothing, with 0.75/0.25 probabilities within a pair.",
       "combined_with": [
         {

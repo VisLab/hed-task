@@ -1172,7 +1172,7 @@
       "definition": "Amount. For Prisoner's Dilemma Task / Multiplayer/Public Goods Version.",
       "status": "promoted",
       "issue": "single use",
-      "discussion": "Promoted on 2026-12-23: the form `number` of the line `game_answer` says that the move is an amount.",
+      "discussion": "Promoted on 2026-12-23: the form `number` of the line `game_response` says that the move is an amount.",
       "seen_in": [
         "Prisoner's Dilemma Task :: Continuous PD",
         "Prisoner's Dilemma Task :: Multiplayer/Public Goods Version"
@@ -1642,7 +1642,7 @@
       "definition": "Confidence at test. For Heartbeat Detection Task / Confidence-Accuracy Paradigm.",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-23: the label `confidence_in_own_answer` of the list of answers says it; the rule `inserted_judgment` left the vocabulary that day.",
+      "discussion": "Promoted on 2026-12-23: the label `confidence_in_own_response` of the list of answers says it; the rule `inserted_judgment` left the vocabulary that day.",
       "seen_in": [
         "Heartbeat Detection Task :: Confidence-Accuracy Paradigm"
       ],
@@ -1654,7 +1654,7 @@
       "definition": "A rotating clock hand to read off.",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-23: the form `continuous` of the line `game_answer`, whose definition names the clock position, says it.",
+      "discussion": "Promoted on 2026-12-23: the form `continuous` of the line `game_response`, whose definition names the clock position, says it.",
       "seen_in": [
         "Intentional Binding Task"
       ],
@@ -1678,7 +1678,7 @@
       "definition": "Heartbeat locked tones. For Heartbeat Detection Task / Heartbeat Discrimination (Whitehead).",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-23: the `answer_asked` value `compare_with_outside_signal` of `monitor_own_state`, whose definition names a tone in time with the signal of the body, says it.",
+      "discussion": "Promoted on 2026-12-23: the `response_asked` value `compare_with_outside_signal` of `monitor_own_state`, whose definition names a tone in time with the signal of the body, says it.",
       "seen_in": [
         "Heartbeat Detection Task :: Heartbeat Discrimination (Whitehead)"
       ],
@@ -1949,7 +1949,7 @@
       "definition": "Rate. For Facial Emotion Recognition Task / Dimensional Ratings.",
       "status": "promoted",
       "issue": "single use",
-      "discussion": "Promoted on 2026-12-23: the form `continuous` or `ordered_scale` of the line `game_answer` says that the answer is a rating, and the `rule_asks` value `evaluate` says what is asked.",
+      "discussion": "Promoted on 2026-12-23: the form `continuous` or `ordered_scale` of the line `game_response` says that the answer is a rating, and the `rule_asks` value `evaluate` says what is asked.",
       "seen_in": [
         "Facial Emotion Recognition Task :: Dimensional Ratings"
       ],
@@ -2041,12 +2041,12 @@
       "promote_when": "Used in a second task."
     },
     {
-      "candidate_id": "cand_respond_based_on_rules__temporal_structure__rapid_stream",
+      "candidate_id": "cand_respond_based_on_rules__temporal_structure__rapid_series",
       "kind": "rule_value",
       "definition": "A fast stream at one place.",
       "status": "promoted",
       "issue": "single use",
-      "discussion": "Promoted by hand on 2026-11-12 as an established concept: Rapid serial presentation; a standard method, and the NEMAR data has many. Now `respond_based_on_rules.temporal_structure: rapid_stream` in task_game_defs.json.",
+      "discussion": "Promoted by hand on 2026-11-12 as an established concept: Rapid serial presentation; a standard method, and the NEMAR data has many. Now `respond_based_on_rules.temporal_structure: rapid_series` in task_game_defs.json.",
       "seen_in": [
         "Rapid Serial Visual Presentation Task"
       ],
@@ -2070,7 +2070,7 @@
       "definition": "Pick from alternatives.",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-15 as the solve_puzzle rule value `answer_form: choose_among_options`, when solve_puzzle gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. The rule `answer_form` left the vocabulary on 2026-12-23: picking from given options is now the form `categories` of the line `game_answer`.",
+      "discussion": "Promoted on 2026-12-15 as the solve_puzzle rule value `answer_form: choose_among_options`, when solve_puzzle gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. The rule `answer_form` left the vocabulary on 2026-12-23: picking from given options is now the form `categories` of the line `game_response`.",
       "seen_in": [
         "False Belief Task :: Adult False Belief with Reaction Time",
         "False Belief Task :: Competitive False Belief (Deception)",
@@ -2084,7 +2084,7 @@
       "definition": "Draw a line through items in order.",
       "status": "candidate",
       "issue": "small game type",
-      "discussion": "The rule `answer_form` left the vocabulary on 2026-12-23: the candidate would now be a form of the line `game_answer`, a series of picks given in order, which the Trail Making Task writes as `categories` with a note.",
+      "discussion": "The rule `answer_form` left the vocabulary on 2026-12-23: the candidate would now be a form of the line `game_response`, a series of picks given in order, which the Trail Making Task writes as `categories` with a note.",
       "seen_in": [
         "Trail Making Task"
       ],
@@ -2096,7 +2096,7 @@
       "definition": "Gaze prediction. For False Belief Task / Anticipatory Looking.",
       "status": "candidate",
       "issue": "small game type",
-      "discussion": "The rule `answer_form` left the vocabulary on 2026-12-23: the candidate would now be a form of the line `game_answer`, an answer given by looking; today the form has an empty list, because nothing is asked of the player.",
+      "discussion": "The rule `answer_form` left the vocabulary on 2026-12-23: the candidate would now be a form of the line `game_response`, an answer given by looking; today the form has an empty list, because nothing is asked of the player.",
       "seen_in": [
         "False Belief Task :: Anticipatory Looking"
       ],
@@ -2120,7 +2120,7 @@
       "definition": "Produce as many answers as possible.",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-15 as the solve_puzzle rule value `answer_form: many_answers`, when solve_puzzle gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. The rule `answer_form` left the vocabulary on 2026-12-23: as many answers as possible is now the value `many_answers` of the rule `what_is_produced`.",
+      "discussion": "Promoted on 2026-12-15 as the solve_puzzle rule value `answer_form: many_responses`, when solve_puzzle gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. The rule `answer_form` left the vocabulary on 2026-12-23: as many answers as possible is now the value `many_responses` of the rule `what_is_produced`.",
       "seen_in": [
         "Verbal Fluency Task"
       ],
@@ -2132,7 +2132,7 @@
       "definition": "Produce one word.",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-15 as the solve_puzzle rule value `answer_form: single_answer`, when solve_puzzle gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. That the answer is a word is material (stimulus_type), not the form of the answer. The rule `answer_form` left the vocabulary on 2026-12-23: one word is now the value `one_answer` of the rule `what_is_produced`, with the form `free_response` of the line `game_answer`.",
+      "discussion": "Promoted on 2026-12-15 as the solve_puzzle rule value `answer_form: single_answer`, when solve_puzzle gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. That the answer is a word is material (stimulus_type), not the form of the answer. The rule `answer_form` left the vocabulary on 2026-12-23: one word is now the value `one_response` of the rule `what_is_produced`, with the form `free_response` of the line `game_response`.",
       "seen_in": [
         "Remote Associates Task"
       ],
@@ -2144,7 +2144,7 @@
       "definition": "Propose and test. For Wason Selection Task / Wason 2-4-6 Task (Related).",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-15 as the solve_puzzle rule value `attempts: try_and_feedback`, when solve_puzzle gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. The rule `answer_form` left the vocabulary on 2026-12-23: the value `try_and_feedback` of the rule `attempts` still says it, and what is proposed on each try is a line `game_answer` of its own.",
+      "discussion": "Promoted on 2026-12-15 as the solve_puzzle rule value `attempts: try_and_feedback`, when solve_puzzle gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. The rule `answer_form` left the vocabulary on 2026-12-23: the value `try_and_feedback` of the rule `attempts` still says it, and what is proposed on each try is a line `game_response` of its own.",
       "seen_in": [
         "Wason Selection Task :: Wason 2-4-6 Task (Related)"
       ],
@@ -2156,7 +2156,7 @@
       "definition": "Choose which cards to turn over.",
       "status": "promoted",
       "issue": "small game type",
-      "discussion": "Promoted on 2026-12-15 as the solve_puzzle rule value `answer_form: choose_among_options`, when solve_puzzle gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. Choosing cards is choosing among the options given. The rule `answer_form` left the vocabulary on 2026-12-23: picking cards is now the form `categories` of the line `game_answer`; that more than one card may be picked is said only in its note.",
+      "discussion": "Promoted on 2026-12-15 as the solve_puzzle rule value `answer_form: choose_among_options`, when solve_puzzle gained the rules answer_form, attempts, problem_in_view and what_is_worked_out. Choosing cards is choosing among the options given. The rule `answer_form` left the vocabulary on 2026-12-23: picking cards is now the form `categories` of the line `game_response`; that more than one card may be picked is said only in its note.",
       "seen_in": [
         "Wason Selection Task"
       ],
@@ -2168,7 +2168,7 @@
       "definition": "Answer aloud.",
       "status": "rejected",
       "issue": "small game type",
-      "discussion": "Rejected on 2026-12-15: answering aloud is the response device (task_io_device microphone), not the form of the answer; solve_puzzle gained the rules answer_form, attempts, problem_in_view and what_is_worked_out that day. The rule `answer_form` left the vocabulary on 2026-12-23: an answer in the player's own words is now the form `free_response` of the line `game_answer`, and speaking is still the response device.",
+      "discussion": "Rejected on 2026-12-15: answering aloud is the response device (task_io_device microphone), not the form of the answer; solve_puzzle gained the rules answer_form, attempts, problem_in_view and what_is_worked_out that day. The rule `answer_form` left the vocabulary on 2026-12-23: an answer in the player's own words is now the form `free_response` of the line `game_response`, and speaking is still the response device.",
       "seen_in": [
         "False Belief Task",
         "Trail Making Task :: Oral Trail Making Test"
@@ -2364,7 +2364,7 @@
       "definition": "Rate the chance of recognizing an item not recalled (feeling of knowing).",
       "status": "promoted",
       "issue": "single use",
-      "discussion": "Promoted by hand on 2026-11-12 as an established concept: Feeling of knowing. Now `study_then_be_tested.inserted_judgment: after_failed_recall` in task_game_defs.json. The rule `inserted_judgment` left the vocabulary on 2026-12-23: a feeling of knowing is now a line `prediction_of_own_memory`, asked `answer_later`.",
+      "discussion": "Promoted by hand on 2026-11-12 as an established concept: Feeling of knowing. Now `study_then_be_tested.inserted_judgment: after_failed_recall` in task_game_defs.json. The rule `inserted_judgment` left the vocabulary on 2026-12-23: a feeling of knowing is now a line `prediction_of_own_memory`, asked `respond_later`.",
       "seen_in": [
         "Feeling-of-Knowing Task"
       ],
@@ -2376,7 +2376,7 @@
       "definition": "Predict later memory while studying (judgment of learning).",
       "status": "promoted",
       "issue": "single use",
-      "discussion": "Promoted by hand on 2026-11-12 as an established concept: Judgment of learning; without it the rule has only `none`. Now `study_then_be_tested.inserted_judgment: at_study` in task_game_defs.json. The rule `inserted_judgment` left the vocabulary on 2026-12-23: a judgment of learning is now a line `prediction_of_own_memory`, asked `answer_each_item`.",
+      "discussion": "Promoted by hand on 2026-11-12 as an established concept: Judgment of learning; without it the rule has only `none`. Now `study_then_be_tested.inserted_judgment: at_study` in task_game_defs.json. The rule `inserted_judgment` left the vocabulary on 2026-12-23: a judgment of learning is now a line `prediction_of_own_memory`, asked `respond_each_item`.",
       "seen_in": [
         "Judgment-of-Learning Task"
       ],
@@ -2400,7 +2400,7 @@
       "definition": "During interval. For Think/No-Think Task / TNT with Intrusion Reporting.",
       "status": "promoted",
       "issue": "single use",
-      "discussion": "Promoted on 2026-12-23: the line `own_state` with the form `categories`, asked `answer_each_item`, says whether the partner came to mind on a suppression trial; the rule `inserted_judgment` left the vocabulary that day.",
+      "discussion": "Promoted on 2026-12-23: the line `own_state` with the form `categories`, asked `respond_each_item`, says whether the partner came to mind on a suppression trial; the rule `inserted_judgment` left the vocabulary that day.",
       "seen_in": [
         "Think/No-Think Task :: TNT with Intrusion Reporting"
       ],
@@ -2628,7 +2628,7 @@
       "definition": "Continuous reproduction. For Change Detection Task / Continuous Report / Precision Task.",
       "status": "promoted",
       "issue": "single use",
-      "discussion": "Promoted on 2026-12-23: the form `continuous` of the line `game_answer` says it.",
+      "discussion": "Promoted on 2026-12-23: the form `continuous` of the line `game_response` says it.",
       "seen_in": [
         "Change Detection Task :: Continuous Report / Precision Task"
       ],

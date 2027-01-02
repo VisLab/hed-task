@@ -507,7 +507,7 @@
     {
       "facet": "task_io_device",
       "question": "What equipment delivers the task and collects the response?",
-      "description": "The equipment the task is delivered on and the response is collected through: the screen and keys of a computer task, a touchscreen tablet, a microphone for spoken answers, an eye tracker, a pen and paper. A task lists every device it has been run with. Values come from HED's IO-device tree plus Writing-device.",
+      "description": "The equipment the task is delivered on and the response is collected through: the screen and keys of a computer task, a touchscreen tablet, a microphone for spoken responses, an eye tracker, a pen and paper. A task lists every device it has been run with. Values come from HED's IO-device tree plus Writing-device.",
       "values": [
         {
           "value": "keys_or_buttons",
@@ -575,7 +575,7 @@
         },
         {
           "value": "microphone",
-          "definition": "Records spoken answers.",
+          "definition": "Records spoken responses.",
           "hed_tags": [
             "Microphone"
           ],
@@ -631,7 +631,7 @@
         },
         {
           "value": "examiner",
-          "definition": "A person presents the items and records the answers, with no equipment between examiner and participant.",
+          "definition": "A person presents the items and records the responses, with no equipment between examiner and participant.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },
@@ -694,8 +694,16 @@
     {
       "facet": "trial_structure",
       "question": "How is the run of trials delivered?",
-      "description": "How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant; whether a response must come within a set time; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports. Whether play is laid out in trials at all is the rule `temporal_structure`, not this facet.",
+      "description": "How the run of trials is delivered to the participant: one trial after another at a pace the program sets, or waiting for the participant; whether a response must come within a set time; conditions kept apart in blocks or mixed together; difficulty fixed or tracking performance. A task lists every form the literature reports. A form in which play runs on with nothing that marks a trial states `no_trial_boundaries`.",
       "values": [
+        {
+          "value": "no_trial_boundaries",
+          "definition": "Play runs on and nothing marks the start or the end of a trial: a display that never stops in which events come to respond to, unbroken control such as driving or tracking, acting whenever the player chooses, a steady stimulation with nothing to respond to. A block of steady play that alternates with rest has trials, and so has one stimulus with one long response. Rest, meditation and being observed do not state the value: the game already says that nothing is asked.",
+          "hed_tags": [
+            "Continuous"
+          ],
+          "hed_note": "Temporal attribute."
+        },
         {
           "value": "fixed_time_trials",
           "definition": "The program sets the pace: each trial moves on at a set time or at a deadline, whether or not the participant responds.",
@@ -730,7 +738,7 @@
         },
         {
           "value": "adaptive_trials",
-          "definition": "What is presented on a trial is set from the participant's earlier responses: difficulty that follows performance, as in a staircase, or a stimulus adjusted so that two answers stay equally likely.",
+          "definition": "What is presented on a trial is set from the participant's earlier responses: difficulty that follows performance, as in a staircase, or a stimulus adjusted so that two responses stay equally likely.",
           "hed_tags": [],
           "hed_note": "No standard tag; catalog only."
         },

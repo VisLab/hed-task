@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Redwan, S. M., Uddin, M. P., Ulhaq, A., Sharif, M. I., & Krishnamoorthy, G. (2024). Power spectral density-based resting-state EEG classification of first-episode psychosis. Scientific Reports, 14, 15154.",
     "doi": "10.1038/s41598-024-66110-0",
@@ -125,22 +125,8 @@
         ],
         "reasoning": "The paper calls the recording resting-state, a task-negative state with no stimulus, and the participants are patients and controls tested in a laboratory system, so the rest was asked of them; an instructed rest is Hold state. The paper never gives the instruction itself or the eye state, so the instruction is inferred, not stated. Nothing in the paper suggests sleep or an uninstructed clinical recording, which would be Be observed."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, Electroencephalography (EEG)",
-              "quote": "To obtain resting data, EEG was recorded for 5 min using an Elekta Neuromag Vectorview system with a low-impedance 60-channel cap following the 10-10 system."
-            }
-          ],
-          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -399,6 +385,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None; nothing is presented.",
       "combined_with": [
         {

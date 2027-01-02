@@ -2,7 +2,7 @@
 
 *The base form and the variations are shown in the phase form, which is provisional (2026-12-30): every name and every definition may change.*
 
-The player keeps their attention on something going on in themselves - the breath, the heartbeat, a feeling, or whatever thoughts arise - and brings attention back whenever the mind wanders. The player may be asked for an answer about what the player sensed, such as a count of heartbeats, or may be asked for nothing. Game type <a href="../vocabulary.html#game-monitor-own-state">monitor_own_state</a>; 2 tasks, 11 variations.
+The player keeps their attention on something going on in themselves - the breath, the heartbeat, a feeling, or whatever thoughts arise - and brings attention back whenever the mind wanders. The player may be asked for a response about what the player sensed, such as a count of heartbeats, or may be asked for nothing. Game type <a href="../vocabulary.html#game-monitor-own-state">monitor_own_state</a>; 2 tasks, 11 variations.
 
 ## Tasks
 

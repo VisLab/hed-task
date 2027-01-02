@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Touryan, J., Apker, G., Lance, B. J., Kerick, S. E., Ries, A. J., & McDowell, K. (2014). Estimating endogenous changes in task performance from EEG. Frontiers in Neuroscience, 8, 155.",
     "doi": "10.3389/fnins.2014.00155",
@@ -257,22 +257,9 @@
             }
           ],
           "reasoning": "Lateral perturbations at random intervals push the car off course and the participant corrects. There is no traffic or scenery, so nothing else has to be dealt with."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Calibration",
-              "quote": "The calibration task consisted of a single 15 min block and was designed for the acquisition of EEG baseline activity."
-            }
-          ],
-          "reasoning": "The drive is one unbroken block of 15 minutes, and the pushes to the car come inside it."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -411,11 +398,19 @@
           "reasoning": "The driver steers with a steering wheel, which vehicle_controls covers; the pedals were present but the speed was computer controlled, which the rule controlled_dimensions records. The kind of screen is not stated; the driving task's description mentions 'the screen', and computer_screen is inferred."
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Calibration",
+              "quote": "The calibration task consisted of a single 15 min block and was designed for the acquisition of EEG baseline activity."
+            }
+          ],
+          "reasoning": "The drive is one unbroken block of 15 minutes, and the pushes to the car come inside it."
         },
         "feedback": {
           "value": [
@@ -513,6 +508,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A simulated straight highway with no traffic or scenery, seen from the driver's seat of a car that drives itself at a constant speed in the right-hand lane and is pushed left or right at random.",
       "combined_with": [
         {
@@ -782,22 +784,9 @@
             }
           ],
           "reasoning": "The task is the calibration task with speed control added, so the random lateral perturbations remain; there is no traffic or scenery. Keeping the posted speed is also a set value to hold (hold_steady), but the rule takes one value and the perturbations are what is arranged to push the car off course. That the participant also controls speed is said by the rule controlled_dimensions."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Driving",
-              "quote": "The driving task consisted of 6 blocks of 10 min each with breaks of approximately one minute between blocks."
-            }
-          ],
-          "reasoning": "Each 10-min block is one unbroken drive, and the pushes to the car and the speed signs come inside it."
         }
       },
-      "answers": [
+      "responses": [
         {
           "own_state": {
             "value": "ordered_scale",
@@ -825,7 +814,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -884,7 +873,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1066,11 +1055,19 @@
           "reasoning": "A steering wheel and accelerator and brake pedals are stated, which vehicle_controls covers; the paper says only 'the screen', so computer_screen is inferred."
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Driving",
+              "quote": "The driving task consisted of 6 blocks of 10 min each with breaks of approximately one minute between blocks."
+            }
+          ],
+          "reasoning": "Each 10-min block is one unbroken drive, and the pushes to the car and the speed signs come inside it."
         },
         "feedback": {
           "value": [
@@ -1192,6 +1189,13 @@
           "reasoning": "Stated for the calibration task; the driving task is described as the same task with speed control added."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The calibration task's empty, straight simulated highway with random left or right perturbations, plus speed-limit signs of 25 or 45 mph at regular intervals and a digital speedometer at the bottom of the screen.",
       "combined_with": [
         {
@@ -1536,19 +1540,6 @@
           ],
           "reasoning": "Within a block the target class stays the same. It changes between blocks with an instruction before each block; that change is recorded as a manipulation, not as switching on cue during play."
         },
-        "temporal_structure": {
-          "value": "rapid_stream",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, RSVP",
-              "quote": "The images were presented at 5 Hz (200 ms per image)"
-            }
-          ],
-          "reasoning": "Five images per second at one place."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -1563,9 +1554,9 @@
           "reasoning": "Target probability is 0.01 to 0.11 per block."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1592,7 +1583,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1651,7 +1642,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1710,7 +1701,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1979,6 +1970,19 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "rapid_series",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, RSVP",
+            "quote": "The images were presented at 5 Hz (200 ms per image)"
+          }
+        ],
+        "reasoning": "Five images per second at one place."
+      },
       "material": "Colour photographs (512 x 662 pixels, about 9 degrees of visual angle) of indoor and outdoor scenes containing only inanimate objects, some with an object of the target class (stair, container, poster, chair, door); a blank screen with the word 'blink' every 10 s.",
       "combined_with": [
         {

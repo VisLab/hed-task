@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Bukach, C. M., Bukach, N., Reed, C. L., & Couperus, J. W. (2021). Open science as a path to education of new psychophysiologists. International Journal of Psychophysiology, 165, 76-83.",
     "doi": "10.1016/j.ijpsycho.2021.04.001",
@@ -311,24 +311,6 @@
           "evidence": [],
           "reasoning": "No change of rule is described in any source."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "sidecar_n170",
-              "where": "task-FacePerception_events.json, value, Levels",
-              "quote": "\"1\": \"faces\", ... \"41\": \"cars\", ... \"101\": \"scrambled faces\", ... \"141\": \"scrambled cars\""
-            },
-            {
-              "source": "erp_core_supplement",
-              "where": "Stimuli and Tasks, Face perception N170",
-              "quote": "was presented at the center of the screen for 300 ms, separated by an ISI of 1100-1300 ms during which only the fixation point was visible."
-            }
-          ],
-          "reasoning": "Each image is a trial of its own, separated by a fixation screen. The dataset README says the task design is that of Kappenman et al. (2021) and its supplement, and the paper says PURSUE used the ERP CORE experiment code; the value is the ERP CORE one, and neither the paper nor the dataset files state it of the PURSUE recordings."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -348,9 +330,9 @@
           "reasoning": "Every image calls for one of the two responses."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -387,7 +369,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -668,6 +650,13 @@
           "reasoning": "The sidecar has 40 codes in each of the four categories, which agrees with the 40 exemplars per category of ERP CORE. The dataset README says the task design is that of Kappenman et al. (2021) and its supplement, and the paper says PURSUE used the ERP CORE experiment code; the value is the ERP CORE one, and neither the paper nor the dataset files state it of the PURSUE recordings."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Photographs of faces and cars, 40 of each in the sidecar's codes, and scrambled versions of them.",
       "combined_with": [
         {
@@ -1054,24 +1043,6 @@
           "evidence": [],
           "reasoning": "No change of rule is described in any source."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "erp_core_supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The prime word on each trial was presented for 200 ms in red (x = 0.65, y = 0.33, 5.8 cd/m2), followed by an ISI of 900-1100 ms."
-            },
-            {
-              "source": "erp_core_supplement",
-              "where": "Stimuli and Tasks, Word pair judgment N400",
-              "quote": "The target word was then presented for 200 ms in green (x = 0.32, y = 0.60, 13.6 cd/m2), followed by an intertrial interval (ITI) of 1400-1600 ms."
-            }
-          ],
-          "reasoning": "Each word pair is a trial, followed by an intertrial interval. The dataset README says the task design is that of Kappenman et al. (2021) and its supplement, and the paper says PURSUE used the ERP CORE experiment code; the value is the ERP CORE one, and neither the paper nor the dataset files state it of the PURSUE recordings."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1091,9 +1062,9 @@
           "reasoning": "Every target word is answered."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -1130,7 +1101,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -1416,6 +1387,13 @@
           "reasoning": "The dataset README says the task design is that of Kappenman et al. (2021) and its supplement, and the paper says PURSUE used the ERP CORE experiment code; the value is the ERP CORE one, and neither the paper nor the dataset files state it of the PURSUE recordings."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Word pairs: a red prime and a green target, related or unrelated in meaning; the sidecar codes two of each (111/112, 121/122 for primes; 211/212, 221/222 for targets).",
       "combined_with": [
         {

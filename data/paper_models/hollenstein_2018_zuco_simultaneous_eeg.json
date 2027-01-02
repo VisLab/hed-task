@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Hollenstein, N., Rotsztejn, J., Troendle, M., Pedroni, A., Zhang, C., & Langer, N. (2018). ZuCo, a simultaneous EEG and eye-tracking resource for natural sentence reading. Scientific Data, 5, 180291.",
     "doi": "10.1038/sdata.2018.291",
@@ -275,7 +275,7 @@
               "quote": "As a control condition, the subjects had to rate the quality of the described movies in 47 of the 400 sentences."
             }
           ],
-          "reasoning": "Every question is answered. That only 47 of the 400 sentences are followed by one is said by the time of the answer, answer_when_probed."
+          "reasoning": "Every question is answered. That only 47 of the 400 sentences are followed by one is said by the time of the answer, respond_when_probed."
         },
         "rule_asks": {
           "value": "evaluate",
@@ -326,19 +326,6 @@
           ],
           "reasoning": "The same question is asked each time."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task 1: Normal reading (Sentiment)",
-              "quote": "Please read the following sentences. After you read each sentence, press 1 to continue. Press 6 to start the task."
-            }
-          ],
-          "reasoning": "One sentence at a time, ended by a key press."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "inferred",
@@ -353,9 +340,9 @@
           "reasoning": "47 of the 400 sentences call for the rating."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "ordered_scale",
             "basis": "stated",
             "fit": "exact",
@@ -387,7 +374,7 @@
             "reasoning": "The numbers 1 to 5."
           },
           "when": {
-            "value": "answer_when_probed",
+            "value": "respond_when_probed",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -659,6 +646,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "400 single sentences from movie reviews in the Stanford Sentiment Treebank (140 positive, 137 negative, 123 neutral), 17.7 words long on average, shown whole in black Arial on a light grey background.",
       "combined_with": [
         {
@@ -1083,24 +1077,11 @@
             }
           ],
           "reasoning": "A multiple-choice question about the content of the previous sentence, answered with a number key (the example has three answers). The alternatives are answers about the content, not studied items."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Task 2: Normal reading (Wikipedia)",
-              "quote": "Please read the following sentences. After you read each sentence, press 1 to continue. Press 6 to start the task."
-            }
-          ],
-          "reasoning": "Each sentence is one trial, which ends when the participant presses the key for the next one."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1142,7 +1123,7 @@
             "reasoning": "Both examples the paper gives have three answers; the number is not stated for all questions."
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1401,6 +1382,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "300 sentences about notable people from the Wikipedia relation extraction corpus, each containing a labeled relation such as nationality or job title, 21.3 words long on average, shown whole.",
       "combined_with": [
         {
@@ -1788,19 +1776,6 @@
           ],
           "reasoning": "The participant does the same thing throughout: says whether the sentence contains the relation named for the block. Which relation it is changes from block to block, nine relation types in all, and a definition screen at the start of each block says which applies. That is a change of the target under the same rule, not a rule change, and it is recorded under manipulations."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli & Experimental Design",
-              "quote": "During all three tasks, the sentences were presented one at a time at the same position on the screen."
-            }
-          ],
-          "reasoning": "One sentence at a time, each ended by the answer."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1815,9 +1790,9 @@
           "reasoning": "The relation was absent from 72 of 407 sentences, so a yes is called for on about 82 percent of them."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1844,7 +1819,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2137,6 +2112,13 @@
           "reasoning": "Blocks are of one relation and about 40 sentences were selected per relation; the block length itself is not stated."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "407 sentences about notable people from the Wikipedia relation extraction corpus, about 40 for each of nine relation types (award, education, employer, founder, job_title, nationality, political_affiliation, visited, wife), 20.1 words long on average; 72 lack the relation of their block.",
       "combined_with": [
         {

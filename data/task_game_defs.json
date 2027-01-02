@@ -4,7 +4,7 @@
       "game_type": "respond_based_on_rules",
       "name": "Respond based on rules",
       "what_the_player_does": "A stimulus appears; the player applies a rule they were given and responds.",
-      "boundary": "The answer depends only on the stimulus in front of the player and the rule, not on material studied earlier.",
+      "boundary": "The response depends only on the stimulus in front of the player and the rule, not on material studied earlier.",
       "rules": [
         {
           "rule": "competitor",
@@ -110,7 +110,7 @@
             },
             {
               "value": "withhold_on_some",
-              "definition": "The player responds to some items and makes no response to the others: go and no-go trials, or a press at each target of a stream."
+              "definition": "The player responds to some items and makes no response to the others: go and no-go trials, or a press at each target of a rapid series of items."
             },
             {
               "value": "cancel_on_signal",
@@ -118,7 +118,7 @@
             },
             {
               "value": "covert_response",
-              "definition": "The player makes no overt response to any single item: the items are counted silently or only attended, and a report, if any, comes once after the stream or block. Withholding a press on no-go trials while pressing on go trials is `withhold_on_some`."
+              "definition": "The player makes no overt response to any single item: the items are counted silently or only attended, and a report, if any, comes once after the rapid series or the block. Withholding a press on no-go trials while pressing on go trials is `withhold_on_some`."
             },
             {
               "value": "respond_opposite",
@@ -161,15 +161,15 @@
             },
             {
               "value": "estimate",
-              "definition": "Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The answer may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude."
+              "definition": "Say how much, how long or when: judge a magnitude of what was presented, such as a duration, a time, a likelihood or how visible a target was. The response may be given on a continuous scale, as a number, in ordered steps, or by reproducing the magnitude."
             },
             {
               "value": "evaluate",
-              "definition": "Give an opinion of the item or items, for which no answer is correct: how much an item is liked, how attractive, how acceptable. The opinion may be given on a scale, as yes or no, or by picking or ranking the preferred items among those presented."
+              "definition": "Give an opinion of the item or items, for which no response is correct: how much an item is liked, how attractive, how acceptable. The opinion may be given on a scale, as yes or no, or by picking or ranking the preferred items among those presented."
             },
             {
               "value": "describe",
-              "definition": "Give an account of what the stimulus shows or what happened in it, with no categories given and no single correct answer; the account is scored for what it contains, such as how often moving shapes are given intentions. Picking which given category fits is classify; naming the item is identify."
+              "definition": "Give an account of what the stimulus shows or what happened in it, with no categories given and no single correct response; the account is scored for what it contains, such as how often moving shapes are given intentions. Picking which given category fits is classify; naming the item is identify."
             }
           ]
         },
@@ -224,7 +224,7 @@
           "values": [
             {
               "value": "frequent",
-              "definition": "The target stimulus occurs on most or all trials, or makes up most of a stream."
+              "definition": "The target stimulus occurs on most or all trials, or makes up most of a series of items."
             },
             {
               "value": "balanced",
@@ -232,7 +232,7 @@
             },
             {
               "value": "rare",
-              "definition": "The target stimulus occurs on a minority of trials, or now and then in a stream (Oddball, Continuous Performance)."
+              "definition": "The target stimulus occurs on a minority of trials, or now and then in a series of items (Oddball, Continuous Performance)."
             }
           ]
         }
@@ -241,21 +241,21 @@
     {
       "game_type": "solve_puzzle",
       "name": "Solve puzzle",
-      "what_the_player_does": "The player works out an answer or a sequence of moves.",
-      "boundary": "The answer has to be worked out; it cannot be read off the stimulus by a rule.",
+      "what_the_player_does": "The player works out a response or a sequence of moves.",
+      "boundary": "The response has to be worked out; it cannot be read off the stimulus by a rule.",
       "rules": [
         {
           "rule": "what_is_produced",
           "question": "What does the player produce?",
-          "default": "one_answer",
+          "default": "one_response",
           "values": [
             {
-              "value": "one_answer",
-              "definition": "One answer per problem: the word that links three words, the result of a sum, the piece that completes a matrix, where a character will look. The form of the answer - picked from options, a number, the player's own words - is in the list of answers."
+              "value": "one_response",
+              "definition": "One response per problem: the word that links three words, the result of a sum, the piece that completes a matrix, where a character will look. The form of the response - picked from options, a number, the player's own words - is in the list of responses."
             },
             {
-              "value": "many_answers",
-              "definition": "As many different answers as possible within a limit (all the words that start with a letter)."
+              "value": "many_responses",
+              "definition": "As many different responses as possible within a limit (all the words that start with a letter)."
             },
             {
               "value": "move_sequence",
@@ -265,16 +265,16 @@
         },
         {
           "rule": "attempts",
-          "question": "Does the player get feedback on tries before the final answer?",
+          "question": "Does the player get feedback on tries before the final response?",
           "default": "single_attempt",
           "values": [
             {
               "value": "single_attempt",
-              "definition": "The player works the problem out and answers."
+              "definition": "The player works the problem out and responds."
             },
             {
               "value": "try_and_feedback",
-              "definition": "The player proposes an answer or a test, is told whether it fits, and tries again (proposing number triples for a hidden rule)."
+              "definition": "The player proposes a response or a test, is told whether it fits, and tries again (proposing number triples for a hidden rule)."
             }
           ]
         },
@@ -337,8 +337,8 @@
     {
       "game_type": "answer_questionnaire",
       "name": "Answer questionnaire",
-      "what_the_player_does": "The player is given a set questionnaire - about themselves, another person, the task or a topic - and answers each item in the fixed format of the questionnaire, with no time pressure and no answer that is correct.",
-      "boundary": "The items belong to a set questionnaire and are answered as one block at the player's own pace; if the items are stimuli presented as trials of the experiment, such as faces rated one by one, the game is Respond based on rules. No item has a correct answer; a test with correct answers is not a questionnaire. A single rating asked during another game is not a questionnaire; that rating is recorded as an extra answer of the other game.",
+      "what_the_player_does": "The player is given a set questionnaire - about themselves, another person, the task or a topic - and answers each item in the fixed format of the questionnaire, with no time pressure and no response that is correct.",
+      "boundary": "The items belong to a set questionnaire and are answered as one block at the player's own pace; if the items are stimuli presented as trials of the experiment, such as faces rated one by one, the game is Respond based on rules. No item has a correct response; a test with correct responses is not a questionnaire. A single rating asked during another game is not a questionnaire; that rating is recorded as an extra response of the other game.",
       "rules": [
         {
           "rule": "about",
@@ -351,7 +351,7 @@
             },
             {
               "value": "self_now",
-              "definition": "How the player is at the moment of answering."
+              "definition": "How the player is at the moment of responding."
             },
             {
               "value": "self_in_general",
@@ -564,7 +564,7 @@
             },
             {
               "value": "content_question",
-              "definition": "Answer a question about the content of the material: what happened, what was said, who did what. The answer may be open, yes or no, or picked from alternatives. Picking the studied item from a set is `forced_choice`, and saying whether an item was studied is `old_new`."
+              "definition": "Answer a question about the content of the material: what happened, what was said, who did what. The response may be open, yes or no, or picked from alternatives. Picking the studied item from a set is `forced_choice`, and saying whether an item was studied is `old_new`."
             },
             {
               "value": "externalized_free_recall",
@@ -582,7 +582,7 @@
       "game_type": "recall_from_life",
       "name": "Recall from life",
       "what_the_player_does": "The player is given a cue and asked to remember an event or a fact from their own life; what they recall is described and scored, or held in mind while the recording runs.",
-      "boundary": "The player remembers something from their own life, not something the experimenter gave them to learn. If the experimenter presented the material, even days earlier, the game is Study, then be tested. The answer is about the past; if the player is asked how they are right now, the game is Assess own state. The player is asked to remember, not to imagine; if the player is asked to picture a future event or a fictitious one, the game is Imagine performing action.",
+      "boundary": "The player remembers something from their own life, not something the experimenter gave them to learn. If the experimenter presented the material, even days earlier, the game is Study, then be tested. The response is about the past; if the player is asked how they are right now, the game is Assess own state. The player is asked to remember, not to imagine; if the player is asked to picture a future event or a fictitious one, the game is Imagine performing action.",
       "rules": [
         {
           "rule": "what_is_recalled",
@@ -884,7 +884,7 @@
     {
       "game_type": "decide_together",
       "name": "Decide together",
-      "what_the_player_does": "Two or more players settle one answer, choice or product between them by exchanging proposals, in talk or by signals.",
+      "what_the_player_does": "Two or more players settle one response, choice or product between them by exchanging proposals, in talk or by signals.",
       "boundary": "No player has an outcome of their own: the result belongs to all of them, and what the result is, is settled in the exchange. If each player's part is fixed beforehand by a score, a beat or a rule and the others only set the timing, the game is Make movement. If the moves set a separate outcome for each player, the game is Play economic game. A person who does not act back is material, not a partner. A task with content of its own that is answered jointly, such as a list a group recalls together, keeps its own game as the main game and has Decide together as a combined game.",
       "rules": [
         {
@@ -1113,7 +1113,7 @@
       "game_type": "imagine_performing_action",
       "name": "Imagine performing action",
       "what_the_player_does": "On a cue, the player imagines performing an action - moving, speaking, or picturing a scene or an event - and makes no movement or sound.",
-      "boundary": "The player imagines the action and makes no movement or sound; if the movement is really made, the game is Make movement. The player imagines and does not work anything out; working out a sum or a count in the head is calculating, not imagining, and the game is Solve puzzle. The player usually imagines on a cue each time. Imagining that is kept up through a whole recording from one instruction, with no cue for each act, such as singing a song silently, is still Imagine performing action; Hold state covers only rest and fixation, where the player is given nothing to imagine or to attend to. If the player is asked to describe or rate what the player imagined, the game is still Imagine performing action, and the description or rating is recorded as an extra answer.",
+      "boundary": "The player imagines the action and makes no movement or sound; if the movement is really made, the game is Make movement. The player imagines and does not work anything out; working out a sum or a count in the head is calculating, not imagining, and the game is Solve puzzle. The player usually imagines on a cue each time. Imagining that is kept up through a whole recording from one instruction, with no cue for each act, such as singing a song silently, is still Imagine performing action; Hold state covers only rest and fixation, where the player is given nothing to imagine or to attend to. If the player is asked to describe or rate what the player imagined, the game is still Imagine performing action, and the description or rating is recorded as an extra response.",
       "rules": [
         {
           "rule": "imagined_action",
@@ -1217,14 +1217,14 @@
       "game_type": "assess_own_state",
       "name": "Assess own state",
       "what_the_player_does": "The player assesses how they are at this moment - what they feel or experience - and reports that state.",
-      "boundary": "The answer is about the player's state now and cannot be checked against a correct value. Recalling one's life, judging when or how long something was, sensing a bodily signal that is recorded, and giving an opinion of an item are other games.",
+      "boundary": "The response is about the player's state now and cannot be checked against a correct value. Recalling one's life, judging when or how long something was, sensing a bodily signal that is recorded, and giving an opinion of an item are other games.",
       "rules": []
     },
     {
       "game_type": "regulate_own_state",
       "name": "Regulate own state",
       "what_the_player_does": "The player is told to change a state of their own - to make a feeling weaker or stronger, or to hide the feeling - by a method the experimenter names, usually while something that causes the feeling is presented; the state that results is rated by the player or measured.",
-      "boundary": "The player is told to change a state of their own; if the player is asked only to look or to listen, the game is Experience passively. Trials on which the player is asked only to look, mixed in for comparison, are part of the same game. The player changes the state and does not only watch the state; if the player is asked to keep attention on their own body or mind, the game is Monitor own state. If the player is asked to rate the state afterwards, the game is still Regulate own state, and the rating is recorded as an extra answer.",
+      "boundary": "The player is told to change a state of their own; if the player is asked only to look or to listen, the game is Experience passively. Trials on which the player is asked only to look, mixed in for comparison, are part of the same game. The player changes the state and does not only watch the state; if the player is asked to keep attention on their own body or mind, the game is Monitor own state. If the player is asked to rate the state afterwards, the game is still Regulate own state, and the rating is recorded as an extra response.",
       "rules": [
         {
           "rule": "direction",
@@ -1277,8 +1277,8 @@
     {
       "game_type": "monitor_own_state",
       "name": "Monitor own state",
-      "what_the_player_does": "The player keeps their attention on something going on in themselves - the breath, the heartbeat, a feeling, or whatever thoughts arise - and brings attention back whenever the mind wanders. The player may be asked for an answer about what the player sensed, such as a count of heartbeats, or may be asked for nothing.",
-      "boundary": "The player attends to a signal of their own body or mind, not to something the experimenter presents. If the player is asked to attend to tones or pictures and to give no answer, the game is Experience passively; if the player is asked to count or judge tones or pictures, the game is Respond based on rules. An answer about the signal may be asked or not; counting one's own heartbeats and reporting the count is still Monitor own state. The player is told where to keep their attention; if nothing is said about attention, as in rest, the game is Hold state. If the player is asked only to say how the player feels at this moment, with no signal to keep attention on, the game is Assess own state. If the player is asked for a rating after the block, such as how well the player kept their attention, the game is still Monitor own state, and the rating is recorded as an extra answer.",
+      "what_the_player_does": "The player keeps their attention on something going on in themselves - the breath, the heartbeat, a feeling, or whatever thoughts arise - and brings attention back whenever the mind wanders. The player may be asked for a response about what the player sensed, such as a count of heartbeats, or may be asked for nothing.",
+      "boundary": "The player attends to a signal of their own body or mind, not to something the experimenter presents. If the player is asked to attend to tones or pictures and to give no response, the game is Experience passively; if the player is asked to count or judge tones or pictures, the game is Respond based on rules. A response about the signal may be asked or not; counting one's own heartbeats and reporting the count is still Monitor own state. The player is told where to keep their attention; if nothing is said about attention, as in rest, the game is Hold state. If the player is asked only to say how the player feels at this moment, with no signal to keep attention on, the game is Assess own state. If the player is asked for a rating after the block, such as how well the player kept their attention, the game is still Monitor own state, and the rating is recorded as an extra response.",
       "rules": [
         {
           "rule": "attention_on",
@@ -1312,13 +1312,13 @@
           ]
         },
         {
-          "rule": "answer_asked",
-          "question": "What answer about the signal is the player asked for?",
+          "rule": "response_asked",
+          "question": "What response about the signal is the player asked for?",
           "default": "none",
           "values": [
             {
               "value": "none",
-              "definition": "No answer is asked; the player only keeps attention on the signal."
+              "definition": "No response is asked; the player only keeps attention on the signal."
             },
             {
               "value": "count",
@@ -1340,7 +1340,7 @@
       "game_type": "experience_passively",
       "name": "Experience passively",
       "what_the_player_does": "The player takes in what is presented without making a conscious judgment or choice about it; the player's reaction is measured rather than reported by the player.",
-      "boundary": "No conscious judgment or choice about what is presented is asked while it runs, and no answer is scored against a correct one as a main measure. A report that was not announced may follow. When the player is told in advance that a judgment or report will be asked, at the end or on each item, the game is not Experience passively. One case is left out of that rule: a rating asked only after a block or a run, about the block as a whole, with nothing asked item by item (the average pain of the stimuli of a block, how focused the player was), is an extra answer, and the game is still Experience passively. A second job done meanwhile is a combined game.",
+      "boundary": "No conscious judgment or choice about what is presented is asked while it runs, and no response is scored against a correct one as a main measure. A report that was not announced may follow. When the player is told in advance that a judgment or report will be asked, at the end or on each item, the game is not Experience passively. One case is left out of that rule: a rating asked only after a block or a run, about the block as a whole, with nothing asked item by item (the average pain of the stimuli of a block, how focused the player was), is an extra response, and the game is still Experience passively. A second job done meanwhile is a combined game.",
       "rules": [
         {
           "rule": "instruction",
@@ -1368,7 +1368,7 @@
       "game_type": "undergo_conditioning",
       "name": "Undergo conditioning",
       "what_the_player_does": "The player is given a cue or a setting that is followed, time after time, by a pleasant or unpleasant event such as food or a shock, and comes to react to the cue as a sign that the event is coming; that reaction is measured rather than reported by the player.",
-      "boundary": "The event comes whatever the player does. If the player can act to get the event or to avoid the event, the game is Choose for payoff. There is always a cue or a setting that goes with the event; an event given with no cue is not this game. If the player is also asked for a rating, such as how likely the event is, the game is still Undergo conditioning, and the rating is recorded as an extra answer.",
+      "boundary": "The event comes whatever the player does. If the player can act to get the event or to avoid the event, the game is Choose for payoff. There is always a cue or a setting that goes with the event; an event given with no cue is not this game. If the player is also asked for a rating, such as how likely the event is, the game is still Undergo conditioning, and the rating is recorded as an extra response.",
       "rules": [
         {
           "rule": "what_is_paired",
@@ -1425,28 +1425,7 @@
       "rules": []
     }
   ],
-  "rules_of_every_game": [
-    {
-      "rule": "temporal_structure",
-      "question": "How is play laid out in time?",
-      "default": "discrete_trials",
-      "note": "Asked of every game. `continuous` means nothing marks the start or the end of a trial (a rest recording, a film, a drive). A run of trials with no pause between them, as in N-Back, is `discrete_trials`, and so is a block of tapping or clenching that alternates with rest. How fast the items come is the setting `presentation_rate`, and whether the program or the participant sets the pace is the facet `trial_structure`; neither is an answer to this rule.",
-      "values": [
-        {
-          "value": "discrete_trials",
-          "definition": "Play is a series of trials. A trial is one round of play that starts when a cue or a stimulus is given. Most tasks repeat the trial many times. A typical trial has a cue, a stimulus, a response, feedback and a rest, or a subset of these steps. The rest belongs to the trial before the rest. A trial may be long. Twenty seconds of clenching the hand followed by twenty seconds of rest is one trial. A stimulus followed by one long response is one trial, even when the trial is given only once. An example is a letter that is named, after which the player says words beginning with the letter for a minute. The stimulus of a trial may be many items shown in rapid succession. An example is twenty letters shown in two seconds, after which the player reports the two digits among the letters. Trials may follow one another with or without a pause or a rest."
-        },
-        {
-          "value": "continuous",
-          "definition": "Play runs on, nothing marks the start or the end of a trial, and nothing is given to be answered at a set moment: one rest recording, one film, one drive, a display that never stops in which events come to respond to. A block of steady play that alternates with rest is `discrete_trials`, and so is one stimulus with one long response."
-        },
-        {
-          "value": "rapid_stream",
-          "definition": "Items follow one another rapidly, at one place or several, faster than one response per item."
-        }
-      ]
-    }
-  ],
+  "rules_of_every_game": [],
   "motivators": [
     {
       "key": "incentive",
@@ -1631,7 +1610,7 @@
     },
     {
       "setting": "number_of_actions",
-      "definition": "Number of different actions the task asks the player to make or to imagine, such as the two hands of a motor imagery task or the gestures of a movement task. For a game with a game answer, the number of options is in the list of answers."
+      "definition": "Number of different actions the task asks the player to make or to imagine, such as the two hands of a motor imagery task or the gestures of a movement task. For a game with a game response, the number of options is in the list of responses."
     },
     {
       "setting": "list_length",
@@ -1655,7 +1634,7 @@
     },
     {
       "setting": "number_of_targets",
-      "definition": "Targets per display or stream."
+      "definition": "Targets per display or per rapid series of items."
     },
     {
       "setting": "reward_probability",
@@ -1667,7 +1646,7 @@
     },
     {
       "setting": "presentation_rate",
-      "definition": "Items per second in a stream; for recorded speech, its speaking rate or how much it was slowed or sped up."
+      "definition": "Items per second in a rapid series; for recorded speech, its speaking rate or how much it was slowed or sped up."
     },
     {
       "setting": "proportion_congruent",
@@ -1778,16 +1757,16 @@
       "definition": "The length of time the player is asked to produce, to reproduce or to judge other lengths of time against. The timing of the trial is given by the other duration settings."
     }
   ],
-  "answers": {
-    "definition": "The answers a task asks of the player, one line for each answer. A line starts with the label of the answer as its key and the form the answer is given in as the value of that key, such as `game_answer`: `categories`. The label says which answer the line is. The other keys say how many categories or scale steps the answer is picked from, when the answer is asked, and whether the player was told beforehand that the answer would be asked. A job that a rule or a combined game already states - the judgment made at study, the answers of a combined game - is not repeated in the list.",
+  "responses": {
+    "definition": "The responses a task asks of the player, one line for each response. A line starts with the label of the response as its key and the form the response is given in as the value of that key, such as `game_response`: `categories`. The label says which response the line is. The other keys say how many categories or scale steps the response is picked from, when the response is asked, and whether the player was told beforehand that the response would be asked. A job that a rule or a combined game already states - the judgment made at study, the responses of a combined game - is not repeated in the list.",
     "parts": [
       {
         "part": "label",
-        "question": "Which answer is this? The label is the key of the line, and the form is its value.",
+        "question": "Which response is this? The label is the key of the line, and the form is its value.",
         "values": [
           {
-            "value": "game_answer",
-            "definition": "The game's own answer: the answer that the game type and its rules describe, such as the category in Respond based on rules, the recalled items in Study, then be tested, or the option picked in Choose for payoff. What kind of answer the game answer is, is read from the game type and its rules. Every other label is written only for an answer beyond the game's own."
+            "value": "game_response",
+            "definition": "The game's own response: the response that the game type and its rules describe, such as the category in Respond based on rules, the recalled items in Study, then be tested, or the option picked in Choose for payoff. What kind of response the game response is, is read from the game type and its rules. Every other label is written only for a response beyond the game's own."
           },
           {
             "value": "own_state",
@@ -1795,100 +1774,100 @@
           },
           {
             "value": "opinion_of_item",
-            "definition": "What the player thinks of an item, with no correct answer: how much a picture is liked, how attractive a face is. In: a liking rating of each tune, asked after a memory test of the tunes. Out: how sad a tune made the player feel, which is `own_state`."
+            "definition": "What the player thinks of an item, with no correct response: how much a picture is liked, how attractive a face is. In: a liking rating of each tune, asked after a memory test of the tunes. Out: how sad a tune made the player feel, which is `own_state`."
           },
           {
             "value": "expectation",
             "definition": "What the player expects to come next: whether a shock will follow the cue, which outcome a choice will bring. In: a rating on each trial of how likely the shock is. Out: how well the player expects to remember a word later, which is `prediction_of_own_memory`."
           },
           {
-            "value": "confidence_in_own_answer",
-            "definition": "How sure the player is of the answer the player has just given. In: a confidence rating after each count of heartbeats. Out: a rating of how sure the player is that another player's answer was right, which is the game answer of that task."
+            "value": "confidence_in_own_response",
+            "definition": "How sure the player is of the response the player has just given. In: a confidence rating after each count of heartbeats. Out: a rating of how sure the player is that another player's response was right, which is the game response of that task."
           },
           {
             "value": "clarity_of_own_perception",
-            "definition": "How clearly the player saw, heard or felt the stimulus that the player has just answered about. In: a visibility rating after each masked target has been named. Out: a visibility rating that is the only answer of the trial, which is the game answer of that task."
+            "definition": "How clearly the player saw, heard or felt the stimulus that the player has just responded to. In: a visibility rating after each masked target has been named. Out: a visibility rating that is the only response of the trial, which is the game response of that task."
           },
           {
             "value": "prediction_of_own_memory",
-            "definition": "How well the player expects to remember something later: a judgment of learning for each studied pair, a feeling of knowing for each answer that could not be recalled. Out: how sure the player is of an answer already given, which is `confidence_in_own_answer`."
+            "definition": "How well the player expects to remember something later: a judgment of learning for each studied pair, a feeling of knowing for each response that could not be recalled. Out: how sure the player is of a response already given, which is `confidence_in_own_response`."
           },
           {
             "value": "content_presented",
-            "definition": "What was shown or said: a question about a story, a description of a film. This label is for questions that are not the game's own answer, such as questions the player was not told about. Questions the player was told about are the game answer of Study, then be tested."
+            "definition": "What was shown or said: a question about a story, a description of a film. This label is for questions that are not the game's own response, such as questions the player was not told about. Questions the player was told about are the game response of Study, then be tested."
           }
         ]
       },
       {
         "part": "form",
-        "question": "In what form is the answer given?",
+        "question": "In what form is the response given?",
         "values": [
           {
             "value": "categories",
-            "definition": "The answer is one of a set of allowed answers that the player knows in full, however the answer is given - by key, by voice or by pointing: a key for each colour, a colour name said aloud, yes or no, old or new, one of four pictures, one of three options to bet on. Pressing for a target and not pressing otherwise is two categories; the rule `response_demand` says that one of the two is given by not pressing. A single key pressed to every stimulus, where only the time of the press is measured, is one category."
+            "definition": "The response is one of a set of allowed responses that the player knows in full, however the response is given - by key, by voice or by pointing: a key for each colour, a colour name said aloud, yes or no, old or new, one of four pictures, one of three options to bet on. Pressing for a target and not pressing otherwise is two categories; the rule `response_demand` says that one of the two is given by not pressing. A single key pressed to every stimulus, where only the time of the press is measured, is one category."
           },
           {
             "value": "ordered_scale",
-            "definition": "The answer is one step on a scale of ordered steps, such as 1 to 9, or five faces from sad to happy."
+            "definition": "The response is one step on a scale of ordered steps, such as 1 to 9, or five faces from sad to happy."
           },
           {
             "value": "continuous",
-            "definition": "The answer is a place on a line, a time or an amount with no fixed steps: a slider position, the clock position in Intentional Binding, a key held for as long as an interval is judged to have lasted."
+            "definition": "The response is a place on a line, a time or an amount with no fixed steps: a slider position, the clock position in Intentional Binding, a key held for as long as an interval is judged to have lasted."
           },
           {
             "value": "number",
-            "definition": "The answer is a count or a figure that the player types or says, with no fixed set of allowed values: a count of heartbeats, the result of a sum. A count given by pressing one of four keys marked 1 to 4 is `categories`."
+            "definition": "The response is a count or a figure that the player types or says, with no fixed set of allowed values: a count of heartbeats, the result of a sum. A count given by pressing one of four keys marked 1 to 4 is `categories`."
           },
           {
             "value": "free_response",
-            "definition": "The answer is words, a drawing or a movement with no fixed set to pick from: recalled words, the name of a pictured object, a description, a sequence of moves."
+            "definition": "The response is words, a drawing or a movement with no fixed set to pick from: recalled words, the name of a pictured object, a description, a sequence of moves."
           }
         ]
       },
       {
         "part": "options",
-        "question": "How many categories or scale steps is the answer picked from?",
-        "definition": "How many categories or scale steps the answer is picked from. A whole number, written only when the form is `categories` or `ordered_scale`, and left out when the form of the task does not fix the number."
+        "question": "How many categories or scale steps is the response picked from?",
+        "definition": "How many categories or scale steps the response is picked from. A whole number, written only when the form is `categories` or `ordered_scale`, and left out when the form of the task does not fix the number."
       },
       {
         "part": "when",
-        "question": "When is the answer asked?",
-        "note": "The time is read against the material or the event that the answer is about.",
+        "question": "When is the response asked?",
+        "note": "The time is read against the material or the event that the response is about.",
         "values": [
           {
-            "value": "answer_each_item",
-            "definition": "The answer is asked on each item, as the item is presented or straight after: each trial, each stimulus, each questionnaire statement, each studied pair. An answer about an answer just given, such as a confidence rating, is asked on each item when the rating follows each answer. An item is one presented stimulus, not a whole stream or list: an answer given after a stream or a list has ended is `answer_later`."
+            "value": "respond_each_item",
+            "definition": "The response is asked on each item, as the item is presented or straight after: each trial, each stimulus, each questionnaire statement, each studied pair. A response about a response just given, such as a confidence rating, is asked on each item when the rating follows each response. An item is one presented stimulus, not a whole rapid series or list: a response given after a rapid series or a list has ended is `respond_later`."
           },
           {
-            "value": "answer_later",
-            "definition": "The answer is asked after the material or the stretch of activity that the answer is about has ended: after a studied list, a rapid stream, a story or a film, or at the end of a block, a run or the session. The test of Study, then be tested is answered later, however short the delay and however many questions the test has."
+            "value": "respond_later",
+            "definition": "The response is asked after the material or the stretch of activity that the response is about has ended: after a studied list, a rapid series of items, a story or a film, or at the end of a block, a run or the session. The test of Study, then be tested is `respond_later`, however short the delay and however many questions the test has."
           },
           {
-            "value": "answer_when_probed",
-            "definition": "The answer is asked at moments during the run that the experimenter chooses, not on every item and not only at the end: a thought probe that stops the stream now and then."
+            "value": "respond_when_probed",
+            "definition": "The response is asked at moments during the run that the experimenter chooses, not on every item and not only at the end: a thought probe that stops play now and then."
           }
         ]
       },
       {
         "part": "told",
-        "question": "Was the player told beforehand that the answer would be asked?",
+        "question": "Was the player told beforehand that the response would be asked?",
         "values": [
           {
             "value": "told_in_advance",
-            "definition": "The instructions given before the items said that this answer would be asked. An answer given on each item by keys or a scale that the player has to be taught before the first item is `told_in_advance` when the source describes the task, even if the source does not quote the instructions; in a paper model the basis is then `inferred`."
+            "definition": "The instructions given before the items said that this response would be asked. A response given on each item by keys or a scale that the player has to be taught before the first item is `told_in_advance` when the source describes the task, even if the source does not quote the instructions; in a paper model the basis is then `inferred`."
           },
           {
             "value": "not_told_in_advance",
-            "definition": "The answer was asked without the instructions having mentioned the answer beforehand: a surprise memory test, a rating the instructions never mentioned. A rating asked after every block and never mentioned in the instructions is `not_told_in_advance` each time."
+            "definition": "The response was asked without the instructions having mentioned the response beforehand: a surprise memory test, a rating the instructions never mentioned. A rating asked after every block and never mentioned in the instructions is `not_told_in_advance` each time."
           },
           {
             "value": "not_stated",
-            "definition": "The source does not say whether the player was told. Written in place of a guess, for an answer asked later or when probed."
+            "definition": "The source does not say whether the player was told. Written in place of a guess, for a response asked later or when probed."
           }
         ]
       }
     ],
-    "game_answer": {
+    "game_response": {
       "always": [
         "respond_based_on_rules",
         "study_then_be_tested",
@@ -1902,7 +1881,7 @@
       "sometimes": [
         {
           "game_type": "monitor_own_state",
-          "rule": "answer_asked",
+          "rule": "response_asked",
           "is_not": "none"
         },
         {

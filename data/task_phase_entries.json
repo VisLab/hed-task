@@ -1,5 +1,5 @@
 {
-  "about": "The hand entries of the phase form (provisional, 2026-12-30). The phase form of a task is computed from its stored record in task_details.json and from these entries; nothing here changes a stored record. An entry holds what was read from a description: the named rule of a form and the phrases under it, phases that are not stored, the sentence of what is presented in a phase, the phase an answer line belongs to, and what is not written (gaps). Every entry is a best guess. See data/README.md for the keys.",
+  "about": "The hand entries of the phase form (provisional, 2026-12-30). The phase form of a task is computed from its stored record in task_details.json and from these entries; nothing here changes a stored record. An entry holds what was read from a description: the named rule of a form and the phrases under it, phases that are not stored, the sentence of what is presented in a phase, the phase an response line belongs to, and what is not written (gaps). Every entry is a best guess. See data/README.md for the keys.",
   "tasks": {
     "hedtsk_artificial_grammar_learning": {
       "base_phases": [
@@ -677,7 +677,7 @@
     },
     "hedtsk_rapid_serial_visual_presentation": {
       "goals": {
-        "perform_game_1": "find the targets in a rapid stream of items and report them"
+        "perform_game_1": "find the targets in a rapid series of items and report them"
       }
     },
     "hedtsk_acceptability_judgment": {
@@ -733,7 +733,7 @@
           "phase": "perform_game",
           "rules": {},
           "facets": "none",
-          "answers": "not_written",
+          "responses": "not_written",
           "run": false
         },
         {
@@ -1048,13 +1048,13 @@
           "rules": "game",
           "facets": "stored",
           "material": "The displays that came back, changed in the identities of the distractors, in their number or in the place of the target.",
-          "answers": "stored"
+          "responses": "stored"
         }
       ],
       "gaps": [
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "One answer line and one set of rules are stored for the form. That they hold in both phases is read from the description ('searches them as before')."
+          "text": "One response line and one set of rules are stored for the form. That they hold in both phases is read from the description ('searches them as before')."
         }
       ],
       "goals": {
@@ -1077,7 +1077,7 @@
           "phase": "perform_game",
           "rules": {},
           "facets": "none",
-          "answers": "not_written",
+          "responses": "not_written",
           "run": false
         },
         {
@@ -1167,11 +1167,11 @@
             ]
           },
           "material": "A sheet of the digits, with the key taken away.",
-          "answers": [
+          "responses": [
             {
-              "game_answer": "categories",
+              "game_response": "categories",
               "options": 9,
-              "when": "answer_each_item",
+              "when": "respond_each_item",
               "told": "not_told_in_advance"
             }
           ],
@@ -1185,7 +1185,7 @@
         },
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "One answer line is stored for the form. The answer at the test is written from the description: one of the nine symbols for each digit, not told in advance. How the test is run (device, trial structure) is not written."
+          "text": "One response line is stored for the form. The response at the test is written from the description: one of the nine symbols for each digit, not told in advance. How the test is run (device, trial structure) is not written."
         },
         {
           "kind": "term_stretched",
@@ -1226,7 +1226,7 @@
         {
           "phase": "take_test",
           "material": "Nothing is presented: the words of both lists are recalled without a cue.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -1571,14 +1571,14 @@
             "retention_interval": null,
             "interval_filler": null
           },
-          "answers": [
+          "responses": [
             0
           ]
         },
         {
           "phase": "take_test",
           "material": "Nothing is presented: every word of every list is recalled without a cue.",
-          "answers": [
+          "responses": [
             1
           ]
         }
@@ -1609,7 +1609,7 @@
             "interval_filler": null
           },
           "material": "The first list: 15 unrelated words read aloud five times; after each reading the words are said in any order.",
-          "answers": [
+          "responses": [
             0
           ]
         },
@@ -1621,14 +1621,14 @@
             "interval_filler": null
           },
           "material": "The second list, read aloud once; its words are then said in any order.",
-          "answers": [
+          "responses": [
             0
           ]
         },
         {
           "phase": "take_test",
           "material": "Nothing is presented: the words of the first list are recalled again, straight after the second list.",
-          "answers": [
+          "responses": [
             0
           ]
         },
@@ -1641,7 +1641,7 @@
         {
           "phase": "take_test",
           "material": "Nothing is presented: the words of the first list are recalled after the wait.",
-          "answers": [
+          "responses": [
             0
           ]
         },
@@ -1649,7 +1649,7 @@
           "phase": "take_test",
           "test_form": "old_new",
           "material": "A recognition list that mixes the words of the first list with others, read aloud.",
-          "answers": [
+          "responses": [
             1
           ]
         }
@@ -1660,7 +1660,7 @@
       "gaps": [
         {
           "kind": "phase_read_from_description",
-          "text": "The last phase, the recognition list, and its form `old_new` are read from the note of the second stored answer; one `test_form`, `free_recall`, is stored."
+          "text": "The last phase, the recognition list, and its form `old_new` are read from the note of the second stored response line; one `test_form`, `free_recall`, is stored."
         },
         {
           "kind": "stored_once_placed_by_reading",
@@ -1668,7 +1668,7 @@
         },
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "One answer line is stored for the recalls of all four phases that have one."
+          "text": "One response line is stored for the recalls of all four phases that have one."
         },
         {
           "kind": "not_said_by_the_description",
@@ -1695,7 +1695,7 @@
             "interval_filler": null
           },
           "material": "The first list: 15 words read aloud in the learning rounds; after each reading the words are said in any order.",
-          "answers": [
+          "responses": [
             0
           ]
         },
@@ -1713,7 +1713,7 @@
         {
           "phase": "take_test",
           "material": "Nothing is presented: the words of the first list are recalled after the wait.",
-          "answers": [
+          "responses": [
             0
           ]
         },
@@ -1721,7 +1721,7 @@
           "phase": "take_test",
           "test_form": "old_new",
           "material": "A recognition list that mixes words of the first list, words of the interfering list and new words, read aloud.",
-          "answers": [
+          "responses": [
             1
           ]
         }
@@ -1740,7 +1740,7 @@
         },
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "One answer line is stored for the recalls."
+          "text": "One response line is stored for the recalls."
         },
         {
           "kind": "not_said_by_the_description",
@@ -1766,7 +1766,7 @@
             "interval_filler": null
           },
           "material": "A shorter list of words read aloud, or the list read fewer times; after each reading the words are said in any order.",
-          "answers": [
+          "responses": [
             0
           ]
         },
@@ -1784,7 +1784,7 @@
         {
           "phase": "take_test",
           "material": "Nothing is presented: the words of the first list are recalled after the wait.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -1799,7 +1799,7 @@
         },
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "One answer line is stored for the recalls."
+          "text": "One response line is stored for the recalls."
         },
         {
           "kind": "not_said_by_the_description",
@@ -1823,14 +1823,14 @@
             "cycles": null
           },
           "material": "An interfering list, read aloud first; its words are then said in any order.",
-          "answers": [
+          "responses": [
             0
           ]
         },
         {
           "phase": "perform_game",
           "material": "The main word list, read aloud; after each reading its words are said in any order.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -1842,7 +1842,7 @@
         },
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "One answer line is stored for the recalls of both lists."
+          "text": "One response line is stored for the recalls of both lists."
         }
       ],
       "goals": {
@@ -2062,7 +2062,7 @@
         "update_expectation_1": "A way to make the reward less desirable.",
         "take_test_1": "The response options, with no reward given."
       },
-      "answers": {
+      "responses": {
         "perform_game_1": [
           0
         ],
@@ -2078,7 +2078,7 @@
         },
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "One answer line is stored for the form. That it holds in the first and the third phase is read from the description."
+          "text": "One response line is stored for the form. That it holds in the first and the third phase is read from the description."
         },
         {
           "kind": "not_said_by_the_description",
@@ -2098,7 +2098,7 @@
         {
           "phase": "perform_game",
           "material": "Response options whose responses are followed by a reward.",
-          "answers": [
+          "responses": [
             0
           ]
         },
@@ -2106,7 +2106,7 @@
           "phase": "update_expectation",
           "what": "outcome_given_freely",
           "material": "The response options, with the reward also delivered when the participant does not respond.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -2118,7 +2118,7 @@
         },
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "One answer line is stored for the form. That it holds in both phases is read from the description."
+          "text": "One response line is stored for the form. That it holds in both phases is read from the description."
         }
       ],
       "goals": {
@@ -2131,7 +2131,7 @@
         {
           "phase": "perform_game",
           "material": "Response options, each followed by its own outcome.",
-          "answers": [
+          "responses": [
             0
           ]
         },
@@ -2144,7 +2144,7 @@
           "phase": "take_test",
           "tested_on": "new_material_or_conditions",
           "material": "The cues that were paired with the outcomes, while the participant responds freely.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -2660,21 +2660,21 @@
         {
           "phase": "take_test",
           "material": "A target face among two other faces, in the studied views.",
-          "answers": [
+          "responses": [
             0
           ]
         },
         {
           "phase": "take_test",
           "material": "A target face among two other faces, in new views and lighting.",
-          "answers": [
+          "responses": [
             0
           ]
         },
         {
           "phase": "take_test",
           "material": "A target face among two other faces, with noise added to the images.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -2686,7 +2686,7 @@
         },
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "One answer line is stored for the three tests."
+          "text": "One response line is stored for the three tests."
         }
       ],
       "goals": {
@@ -2710,21 +2710,21 @@
         {
           "phase": "take_test",
           "material": "A target car among distractor cars: the first of the three tests of the face version.",
-          "answers": [
+          "responses": [
             0
           ]
         },
         {
           "phase": "take_test",
           "material": "A target car among distractor cars: the second of the three tests of the face version.",
-          "answers": [
+          "responses": [
             0
           ]
         },
         {
           "phase": "take_test",
           "material": "A target car among distractor cars: the third of the three tests of the face version.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -2736,7 +2736,7 @@
         },
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "One answer line is stored for the three tests."
+          "text": "One response line is stored for the three tests."
         }
       ],
       "goals": {
@@ -2952,7 +2952,7 @@
         {
           "phase": "take_test",
           "material": "The cue word of each pair of one of the two lists.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -3412,14 +3412,14 @@
       "phases": [
         {
           "phase": "perform_game",
-          "answers": [
+          "responses": [
             0
           ]
         },
         {
           "phase": "take_test",
           "material": "The card sets, with no feedback.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -3440,7 +3440,7 @@
         "perform_game_1": "Cue cards linked to rain or sunshine.",
         "take_test_1": "Card combinations never seen in training, or the trained cards with their outcome links reversed."
       },
-      "answers": {
+      "responses": {
         "perform_game_1": [
           0
         ],
@@ -3457,7 +3457,7 @@
       "gaps": [
         {
           "kind": "record_disagrees_with_description",
-          "text": "After the predictions the participant rates how strongly the cause produces the outcome. That stretch is stored as a combined game (`study_then_be_tested`, `inserted`) and is copied as stored; the stretch is not written as a phase, and the rating has no line in the stored list of answers."
+          "text": "After the predictions the participant rates how strongly the cause produces the outcome. That stretch is stored as a combined game (`study_then_be_tested`, `inserted`) and is copied as stored; the stretch is not written as a phase, and the rating has no line in the stored list of responses."
         }
       ],
       "goals": {
@@ -3468,7 +3468,7 @@
       "presented": {
         "take_test_1": "New pairings of the symbols, with no feedback."
       },
-      "answers": {
+      "responses": {
         "perform_game_1": [
           0
         ],
@@ -3485,7 +3485,7 @@
       "presented": {
         "take_test_1": "New pairings of the symbols."
       },
-      "answers": {
+      "responses": {
         "perform_game_1": [
           0
         ],
@@ -4101,12 +4101,12 @@
           "rules": {},
           "material": "The cue words one at a time, each marked to recall its partner or to keep its partner from coming to mind, over several repetitions.",
           "facets": "none",
-          "answers": []
+          "responses": []
         },
         {
           "phase": "take_test",
           "material": "The cue word of every pair, including pairs never shown in the second phase.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -4149,7 +4149,7 @@
           "phase": "perform_game",
           "rules": {},
           "material": "The cues one at a time, each marked to recall the partner or to suppress the partner.",
-          "answers": [
+          "responses": [
             1
           ],
           "facets": "none"
@@ -4157,7 +4157,7 @@
         {
           "phase": "take_test",
           "material": "The cue word of every pair.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -4200,12 +4200,12 @@
           "rules": {},
           "material": "The cues one at a time, each marked to recall the partner or to suppress the partner.",
           "facets": "none",
-          "answers": []
+          "responses": []
         },
         {
           "phase": "take_test",
           "material": "The cue of every pair.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -4284,7 +4284,7 @@
         "update_expectation_1": "The statement that the reward in one second-stage state is now worthless.",
         "take_test_1": "The first-stage options again."
       },
-      "answers": {
+      "responses": {
         "perform_game_1": [
           0,
           1
@@ -4300,7 +4300,7 @@
         },
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "Two answer lines are stored. That only the first choice is asked in the test is read from the description."
+          "text": "Two response lines are stored. That only the first choice is asked in the test is read from the description."
         }
       ],
       "goals": {
@@ -4315,7 +4315,7 @@
           "phase": "perform_game",
           "rules": {},
           "facets": "none",
-          "answers": "not_written",
+          "responses": "not_written",
           "run": false
         },
         {
@@ -4622,7 +4622,7 @@
       }
     },
     "hedvar_wisconsin_card_sorting__pst_with_volatility": {
-      "answers": {
+      "responses": {
         "perform_game_1": [
           0
         ],
@@ -4766,7 +4766,7 @@
           "phase": "perform_game",
           "learns": true,
           "material": "The levels of the n-back task, each carried out so that the participant has experienced how hard the level is.",
-          "answers": "not_written"
+          "responses": "not_written"
         },
         {
           "phase": "perform_game"
@@ -4802,7 +4802,7 @@
         {
           "phase": "take_test",
           "material": "The first word of each pair.",
-          "answers": [
+          "responses": [
             0,
             2
           ]
@@ -4811,7 +4811,7 @@
           "phase": "take_test",
           "test_form": "forced_choice",
           "material": "For each pair that was not recalled, the first word with several alternatives.",
-          "answers": [
+          "responses": [
             1
           ]
         }
@@ -4823,7 +4823,7 @@
         },
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "The rating of each pair that could not be recalled is written as an extra answer of the first test, where its stored note places it, and not as a phase of its own."
+          "text": "The rating of each pair that could not be recalled is written as an extra response of the first test, where its stored note places it, and not as a phase of its own."
         }
       ],
       "goals": {
@@ -4839,7 +4839,7 @@
           "phase": "take_test",
           "facets": "stored",
           "material": "General-knowledge questions.",
-          "answers": [
+          "responses": [
             0,
             2
           ]
@@ -4848,7 +4848,7 @@
           "phase": "take_test",
           "test_form": "forced_choice",
           "material": "Each question that could not be answered, with several alternatives.",
-          "answers": [
+          "responses": [
             1
           ]
         }
@@ -4868,7 +4868,7 @@
         },
         {
           "kind": "term_stretched",
-          "text": "Both phases are `take_test`, used here for answers from what the participant knew before the session."
+          "text": "Both phases are `take_test`, used here for responses from what the participant knew before the session."
         },
         {
           "kind": "phase_read_from_description",
@@ -4893,7 +4893,7 @@
         {
           "phase": "take_test",
           "material": "The first word of each pair.",
-          "answers": [
+          "responses": [
             0,
             1,
             3,
@@ -4904,7 +4904,7 @@
           "phase": "take_test",
           "test_form": "forced_choice",
           "material": "The pairs that were not recalled, in a recognition test with several alternatives.",
-          "answers": [
+          "responses": [
             2
           ]
         }
@@ -4916,7 +4916,7 @@
         },
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "The rating, the tip-of-the-tongue report and the partial report are written as answers of the first test, where their stored notes place them, and not as a phase of their own."
+          "text": "The rating, the tip-of-the-tongue report and the partial report are written as responses of the first test, where their stored notes place them, and not as a phase of their own."
         }
       ],
       "goals": {
@@ -4939,7 +4939,7 @@
         {
           "phase": "take_test",
           "material": "The first word of each pair.",
-          "answers": [
+          "responses": [
             0,
             2
           ]
@@ -4948,7 +4948,7 @@
           "phase": "take_test",
           "test_form": "forced_choice",
           "material": "The pairs that were not recalled, in a recognition test with several alternatives, each followed by feedback.",
-          "answers": [
+          "responses": [
             1
           ]
         }
@@ -4975,7 +4975,7 @@
         {
           "phase": "perform_game",
           "learns": true,
-          "answers": [
+          "responses": [
             1
           ]
         },
@@ -4985,7 +4985,7 @@
         {
           "phase": "take_test",
           "material": "The first word of each pair.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -4993,7 +4993,7 @@
       "gaps": [
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "The rating after each pair is written as an extra answer of the learning phase. In some versions the rating comes after a delay; that is said only in the sentences."
+          "text": "The rating after each pair is written as an extra response of the learning phase. In some versions the rating comes after a delay; that is said only in the sentences."
         }
       ],
       "goals": {
@@ -5007,7 +5007,7 @@
         {
           "phase": "perform_game",
           "learns": true,
-          "answers": [
+          "responses": [
             1
           ]
         },
@@ -5017,7 +5017,7 @@
         {
           "phase": "take_test",
           "material": "The first word of each pair.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -5025,7 +5025,7 @@
       "gaps": [
         {
           "kind": "stored_once_placed_by_reading",
-          "text": "The one estimate asked after the whole list is written as an extra answer of the learning phase, asked later (`when: answer_later`), and not as a phase of its own."
+          "text": "The one estimate asked after the whole list is written as an extra response of the learning phase, asked later (`when: respond_later`), and not as a phase of its own."
         }
       ],
       "goals": {
@@ -5040,7 +5040,7 @@
           "phase": "perform_game",
           "learns": true,
           "material": "Cue-target word pairs, each followed by a rating.",
-          "answers": [
+          "responses": [
             1
           ]
         },
@@ -5055,7 +5055,7 @@
         {
           "phase": "take_test",
           "material": "The first word of each pair.",
-          "answers": [
+          "responses": [
             0
           ]
         }
@@ -5063,7 +5063,7 @@
       "gaps": [
         {
           "kind": "phase_read_from_description",
-          "text": "The second learning phase is read from the description. Which pairs the participant chooses, and for how long, is a response of that phase that the stored list of answers does not have; that response is not written."
+          "text": "The second learning phase is read from the description. Which pairs the participant chooses, and for how long, is a response of that phase that the stored list of responses does not have; that response is not written."
         }
       ],
       "goals": {
@@ -5225,7 +5225,7 @@
       "gaps": [
         {
           "kind": "not_said_by_the_description",
-          "text": "The description names no rating; the one stored answer line is written as stored. What is measured after the threat is a recording (skin conductance or a brain response), not an answer of the player, so nothing is written as a response to the threat."
+          "text": "The description names no rating; the one stored response line is written as stored. What is measured after the threat is a recording (skin conductance or a brain response), not a response of the player, so nothing is written as a response to the threat."
         },
         {
           "kind": "one_trial_not_settled",
@@ -5256,7 +5256,7 @@
       "gaps": [
         {
           "kind": "game_differs_from_task",
-          "text": "This is one of the eight variations whose game differs from the game of their task (hed-task `MODEL.md:36`): the player moves an arm and gives no answer. It is written under the game of the task, as stored."
+          "text": "This is one of the eight variations whose game differs from the game of their task (hed-task `MODEL.md:36`): the player moves an arm and gives no response. It is written under the game of the task, as stored."
         }
       ],
       "goals": {
@@ -5328,85 +5328,85 @@
     },
     "hedvar_rapid_serial_visual_presentation__original_form": {
       "words": {
-        "rule_asks": "which one or two letters were in the stream, typed at the end",
-        "competitor": "the digits of the stream"
+        "rule_asks": "which one or two letters were in the series, typed at the end",
+        "competitor": "the digits of the series"
       },
       "goals": {
-        "perform_game_1": "find the targets in a rapid stream of items and report them"
+        "perform_game_1": "find the targets in a rapid series of items and report them"
       }
     },
     "hedvar_rapid_serial_visual_presentation__emotion_induced_blindness": {
       "words": {
-        "rule_asks": "the target picture of the stream",
-        "competitor": "the other pictures of the stream, among them an emotionally arousing one shortly before the target"
+        "rule_asks": "the target picture of the series",
+        "competitor": "the other pictures of the series, among them an emotionally arousing one shortly before the target"
       },
       "goals": {
-        "perform_game_1": "find the targets in a rapid stream of items and report them"
+        "perform_game_1": "find the targets in a rapid series of items and report them"
       }
     },
     "hedvar_rapid_serial_visual_presentation__rapid_scene_categorization": {
       "words": {
         "rule_asks": "whether a scene of the named category appeared",
-        "competitor": "the other scenes of the stream"
+        "competitor": "the other scenes of the series"
       },
       "goals": {
-        "perform_game_1": "find the targets in a rapid stream of items and report them"
+        "perform_game_1": "find the targets in a rapid series of items and report them"
       }
     },
     "hedvar_rapid_serial_visual_presentation__rsvp_image_triage_bci": {
       "words": {
         "rule_asks": "that a picture is a target",
-        "competitor": "the other pictures of the stream",
+        "competitor": "the other pictures of the series",
         "response_demand": "no press of any kind: the brain response recorded by EEG marks which pictures were targets"
       },
       "goals": {
-        "perform_game_1": "watch a rapid stream for target images, pressing nothing"
+        "perform_game_1": "watch a rapid series for target images, pressing nothing"
       }
     },
     "hedvar_rapid_serial_visual_presentation__whole_report_rsvp": {
       "words": {
-        "rule_asks": "every item of a short stream of four to eight, reported after the stream",
-        "competitor": "the items just before and after each item of the stream, all of which are also to be reported"
+        "rule_asks": "every item of a short series of four to eight, reported after the series",
+        "competitor": "the items just before and after each item of the series, all of which are also to be reported"
       },
       "goals": {
-        "perform_game_1": "report every item of a short rapid stream"
+        "perform_game_1": "report every item of a short rapid series"
       }
     },
     "hedvar_rapid_serial_visual_presentation__rsvp_with_task_switch": {
       "words": {
         "rule_asks": "the name of the first target and whether the second target was present",
-        "competitor": "the other items of the stream",
-        "rule_stability": "the judgment changes between the two targets within one stream: the first is named, and the second is reported as present or absent"
+        "competitor": "the other items of the series",
+        "rule_stability": "the judgment changes between the two targets within one series: the first is named, and the second is reported as present or absent"
       },
       "goals": {
-        "perform_game_1": "find the targets in a rapid stream of items and report them"
+        "perform_game_1": "find the targets in a rapid series of items and report them"
       }
     },
     "hedvar_rapid_serial_visual_presentation__detection_vs_identification": {
       "words": {
         "rule_asks": "whether the second target was there, or which item it was",
-        "competitor": "the other items of the stream"
+        "competitor": "the other items of the series"
       },
       "goals": {
-        "perform_game_1": "find the targets in a rapid stream of items and report them"
+        "perform_game_1": "find the targets in a rapid series of items and report them"
       }
     },
     "hedvar_rapid_serial_visual_presentation__cross_modal_attentional_blink": {
       "words": {
         "rule_asks": "the two targets, the first in one sense and the second in another",
-        "competitor": "the other items of the stream"
+        "competitor": "the other items of the series"
       },
       "goals": {
-        "perform_game_1": "find the targets in a rapid stream of items and report them"
+        "perform_game_1": "find the targets in a rapid series of items and report them"
       }
     },
     "hedvar_rapid_serial_visual_presentation__emotional_attentional_blink": {
       "words": {
         "rule_asks": "the two targets, which are emotional words or faces",
-        "competitor": "the other items of the stream"
+        "competitor": "the other items of the series"
       },
       "goals": {
-        "perform_game_1": "find the targets in a rapid stream of items and report them"
+        "perform_game_1": "find the targets in a rapid series of items and report them"
       }
     },
     "hedvar_motor_imagery__with_neurofeedback": {
@@ -5844,7 +5844,7 @@
         "perform_game_1": "find the one word that goes with all three given words"
       },
       "words": {
-        "attempts": "One answer for each item, with no feedback on tries. The participant may give up on an item, and the unsolved items are sometimes tried again after a break."
+        "attempts": "One response for each item, with no feedback on tries. The participant may give up on an item, and the unsolved items are sometimes tried again after a break."
       }
     },
     "hedvar_tower__original_form": {
@@ -6592,12 +6592,12 @@
         "response_demand": "a press for each target as it appears, and nothing for any other picture"
       },
       "goals": {
-        "perform_game_1": "press each time a target appears in a rapid stream of pictures"
+        "perform_game_1": "press each time a target appears in a rapid series of pictures"
       }
     },
     "hedvar_continuous_recognition__original_form": {
       "words": {
-        "rule_asks": "whether the item is the same as one shown earlier in the stream",
+        "rule_asks": "whether the item is the same as one shown earlier in the series",
         "reference": "every item shown so far"
       },
       "goals": {

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Gifford, A. T., Dwivedi, K., Roig, G., & Cichy, R. M. (2022). A large and rich EEG dataset for modeling human visual object recognition. NeuroImage, 264, 119754.",
     "doi": "10.1016/j.neuroimage.2022.119754",
@@ -238,19 +238,6 @@
           ],
           "reasoning": "The same target throughout."
         },
-        "temporal_structure": {
-          "value": "rapid_stream",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.3 Experimental paradigm",
-              "quote": "each of the 20 images was presented centrally with a visual angle of 7° for 100 ms and a stimulus onset asynchrony (SOA) of 200 ms"
-            }
-          ],
-          "reasoning": "Twenty images at five per second at one place."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -265,9 +252,9 @@
           "reasoning": "A target appears in 6 of the 56 sequences of a run."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -294,7 +281,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -653,6 +640,19 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "rapid_series",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, 2.3 Experimental paradigm",
+            "quote": "each of the 20 images was presented centrally with a visual angle of 7° for 100 ms and a stimulus onset asynchrony (SOA) of 200 ms"
+          }
+        ],
+        "reasoning": "Twenty images at five per second at one place."
+      },
       "material": "Square photographs from the THINGS database of single objects on natural backgrounds, shown at 500 x 500 pixels and 7 degrees of visual angle: 16,540 training images (10 per object concept for 1654 concepts) and 200 test images (1 per concept for 200 other concepts), with the concepts of the two sets balanced over 27 higher-level categories; 10 images of Buzz Lightyear as targets; a bull's eye fixation target throughout.",
       "combined_with": [
         {
@@ -915,22 +915,8 @@
         ],
         "reasoning": "The participants were instructed to fixate the target, blink little and not move, and had nothing to answer; keeping that state is the whole job, which is Hold state."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 2.3 Experimental paradigm",
-              "quote": "Additionally, we collected five minutes of resting state data at the beginning and end of each of the four recording sessions, where we instructed participants to fixate a central bull’s eye fixation target presented on a gray background, to blink as little as possible, and to refrain from other facial or bodily movements."
-            }
-          ],
-          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1128,6 +1114,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A central bull's eye fixation target on a gray background.",
       "combined_with": [
         {

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Amodio, D. M., Master, S. L., Yee, C. M., & Taylor, S. E. (2008). Neurocognitive components of the behavioral inhibition and activation systems: Implications for theories of self-regulation. Psychophysiology, 45(1), 11-19.",
     "doi": "10.1111/j.1469-8986.2007.00609.x",
@@ -114,22 +114,8 @@
         ],
         "reasoning": "The participant only keeps the eyes open or closed while the EEG is recorded; nothing calls for a response."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, Baseline EEG assessment",
-              "quote": "Eight 1-min intervals of EEG were recorded as participants sat in a comfortable chair."
-            }
-          ],
-          "reasoning": "Each 1-min interval is one unbroken stretch of rest, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -348,6 +334,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "No task stimuli; spoken instructions over an intercom say when to open and close the eyes.",
       "combined_with": [
         {
@@ -626,24 +619,6 @@
           ],
           "reasoning": "Each participant has one letter-to-response assignment for the whole task; the paper describes no swap. The other assignment is given to other participants, not changed within a session."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Go/No-Go task",
-              "quote": "On each trial of the Go/No-Go task, either the letter ‘‘M’’ or ‘‘W’’ was presented in the center of a computer monitor screen"
-            },
-            {
-              "source": "paper",
-              "where": "Go/No-Go task",
-              "quote": "The intertrial interval was 1 s."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -658,9 +633,9 @@
           "reasoning": "The go response is called for on 80% of trials; by the note to the rule, Go/No-Go is frequent with withhold_on_some."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -687,7 +662,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1029,6 +1004,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The capital letters M and W, one per trial, at the center of a computer screen after a fixation point; text feedback after late or wrong responses.",
       "combined_with": [
         {

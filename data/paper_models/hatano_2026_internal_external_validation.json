@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Hatano, K., Kuroda, N., Uda, H., Sakakura, K., Cools, M. J., Luat, A. F., Osawa, S.-I., Nemoto, H., Ukishiro, K., Endo, H., Nakasato, N., Takayama, Y., Iijima, K., Iwasaki, M., & Asano, E. (2026). Internal and external validation of comprehensive high-frequency activity biomarkers for epilepsy surgery. Clinical Neurophysiology, 190, 2111981.",
     "doi": "10.1016/j.clinph.2026.2111981",
@@ -164,22 +164,8 @@
         ],
         "reasoning": "The recording is clinical extraoperative video-iEEG monitoring in which the patient sleeps; the paper describes no task, stimulus or instruction, and the non-REM sleep segment is picked from the record afterwards by the investigators. That is Be observed. It is not Hold state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods 2.6, HFA characterization",
-              "quote": "We extracted the earliest, least artifactual iEEG segment obtained during non-REM sleep, including stage 2 and slow-wave sleep, from each participant (20 min at Detroit Medical Center and 5 min in"
-            }
-          ],
-          "reasoning": "The patient sleeps while the recording runs on, and nothing marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -419,6 +405,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None presented: the patient sleeps during in-hospital monitoring while subdural and/or depth iEEG and video are recorded.",
       "combined_with": [
         {

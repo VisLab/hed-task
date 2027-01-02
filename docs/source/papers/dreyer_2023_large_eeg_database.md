@@ -10,7 +10,7 @@ Dreyer, P., Roc, A., Pillette, L., Rimbert, S., &amp; Lotte, F. (2023). A large 
 
 **Datasets:** NEMAR [nm000250](https://nemar.org/dataexplorer/detail?dataset_id=nm000250); Zenodo [10.5281/zenodo.8089820](https://doi.org/10.5281/zenodo.8089820)
 
-**Model file:** `data/paper_models/dreyer_2023_large_eeg_database.json` (template version 0.9)
+**Model file:** `data/paper_models/dreyer_2023_large_eeg_database.json` (template version 0.10)
 
 **Sources:**
 
@@ -71,8 +71,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold state</a> | Hold state | stated | Methods, Protocol: "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."<br>Methods, Protocol: "During this task participants were instructed to relax and not to move."<br>The participant is told to relax and not to move while the recording runs; nothing calls for a response. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | stated | Methods, Protocol: "Then, two EEG baselines (resting state) were recorded with successively opened and closed-eyes (3 min for each condition)."<br>Each eye state is one unbroken stretch of rest, and nothing in it marks a trial. |
-| Answers | no answer is asked |  | - |  |
+| Responses | no response is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | Nothing is won or lost; the participant rests as instructed. |
 | Phases | none | none | inferred | Two rest blocks; no learning, calibration or test phase. |
 | Facet: Task I/O device | <a href="../tasks/vocabulary.html#facet-task-io-device-computer-screen">computer screen</a> | open (not compared) | stated | Methods, EEG data acquisition: "Participants sat comfortably in a chair in front of a computer screen"<br>Data Records, OV-Scenarios: "displays a fixation cross for a given duration (3 min in our experiment)"<br>The baseline scenario shows a fixation cross on the computer screen. |
@@ -139,7 +138,7 @@ On each trial a red arrow points left or right and the participant imagines movi
 
 **Variant "With Neurofeedback" of [Motor Imagery Task](../tasks/hedtsk_motor_imagery.md).** Cued left- or right-hand imagery in fixed 8-s trials with a bar that grows with the decoder output, after two calibration runs: the With Neurofeedback variant (Graz protocol). The differences the checker finds are small additions: a warning sound before the arrow, the bar as a shape, left and right mixed within runs, and a sham bar built from another participant's data in the calibration runs.
 
-The model differs from that variant on 3 answers; they are marked in the table below.
+The model differs from that variant on 3 responses; they are marked in the table below.
 
 ### Game model
 
@@ -152,8 +151,7 @@ and *no value fits* means the answer was left empty.
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-imagine-performing-action">Imagine performing action</a> | Imagine performing action | stated | Methods, Protocol: "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements."<br>Methods, Protocol: "encourage users to perform kinesthetic imagination"<br>Methods, Protocol: "explained the importance of not generating any muscular activity during the MI task"<br>The participant imagines a hand movement on a cue and must not move; nothing outward is produced and the decoder output only drives the bar, which is Imagine performing action. |
 | Rule: *What kind of action does the player imagine?* | <a href="../tasks/vocabulary.html#rule-imagine-performing-action-imagined-action-moving">moving</a> (default) | moving | stated | Methods, Protocol: "instructions were provided regarding the course of the session and the mental tasks to perform, i.e., imagine right or left hand movements."<br>Methods, Protocol: "leave them free to choose their mental imagery strategy"<br>The imagined action is a movement of the left or the right hand; the kind of hand movement is left to the participant. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Methods, Run procedure: "During each run, participants performed 40 trials (20 per MI-task, presented in a random order) each trial lasting 8 s."<br>Methods, Run procedure: "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."<br>Each cued imagery period is one trial of 8 s, from the green cross to the black screen. |
-| Answers | no answer is asked |  | - |  |
+| Responses | no response is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | inferred | No payment or reward for performance is mentioned. The instruction to make the bar as long as possible is a goal shown through feedback, not an outcome that is won or lost; the trial-wise accuracy was shown only to the experimenters. |
 | Phases | <a href="../tasks/vocabulary.html#phase-calibration">calibration</a>, <a href="../tasks/vocabulary.html#phase-closed-loop-use">closed loop use</a> | calibration, closed loop use | stated | Methods, Protocol: "divided into two steps: (1) data acquisition, to train the system and (2) user-training, with real-time BCI feedback"<br>Methods, Protocol: "The first two runs were used as calibration to provide the system with examples of EEG patterns associated with each of the MI tasks."<br>Fig. 4 caption: "The classifier was trained after Run 2, on the data collected during the two first runs. Then the user training began with real online feedback."<br>Runs 1 and 2 record data on which the frequency band, the spatial filters and the classifier are trained, with a sham bar that does not follow the participant's signal: calibration. Runs 3 to 6 show a bar driven by the classifier as the EEG is recorded: closed_loop_use. |
 | Facet: Stimulus modality | **<a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a>** | visual (differs) | stated | Methods, Run procedure: "First a green cross appeared (t = 0 s) on the screen, then an acoustic signal (t = 2 s) announced the appearance of a red arrow (t = 3 s)."<br>Methods, Run procedure: "From t = 4.25 s, the visual feedback was continuously provided (blue bar varying in length)." |

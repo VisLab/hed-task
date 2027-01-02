@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Corriveau, A., Kidder, A., Teichmann, L., Wardle, S. G., & Baker, C. I. (2023). Sustained neural representations of personally familiar people and places during cued recall. Cortex, 158, 71-82.",
     "doi": "10.1016/j.cortex.2022.08.014",
@@ -201,22 +201,9 @@
             }
           ],
           "reasoning": "No particular occasion is asked for. The authors allow that different details came to mind on different trials and say that the instructions could have been more detailed, so any memory of the named person or place was accepted."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.5. Memory recall task",
-              "quote": "Participants were instructed to visualize the speciﬁc person or place cued as vividly as possible for 4000 msec, until the words “Get Ready” were presented on the screen, which indicated that the next trial was about to begin."
-            }
-          ],
-          "reasoning": "Each pair of names with the recall that follows is one trial, and the words Get Ready announce the next one."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -515,6 +502,13 @@
           "reasoning": "The two names are what must be kept until the digit says which one to recall."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Written names of 6 people (2 family members, 2 friends, 2 coworkers) and 6 places (2 home, 2 public, 2 work) that the participant supplied and knows well, and the digits 1 and 2.",
       "combined_with": [],
       "procedure": [

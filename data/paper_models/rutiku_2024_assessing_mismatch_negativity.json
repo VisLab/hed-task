@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Rutiku, R., Fiscone, C., Massimini, M., & Sarasso, S. (2024). Assessing mismatch negativity (MMN) and P3b within-individual sensitivity — A comparison between the local–global paradigm and two specialized oddball sequences. European Journal of Neuroscience, 59(5), 842-859.",
     "doi": "10.1111/ejn.16302",
@@ -207,22 +207,9 @@
             }
           ],
           "reasoning": "The participant is told to ignore the sounds."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2.1 Optimum-1 (for MMN)",
-              "quote": "All sounds were separated by a fixed ISI of 500 ms."
-            }
-          ],
-          "reasoning": "Each chord is one item with its own onset, and a silent gap of 500 ms follows it."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -530,6 +517,13 @@
           "reasoning": "One unbroken run."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Three-partial chords of 50 ms, a standard alternating with deviants of four kinds (pitch, loudness, duration, direction), and a silent movie with Italian subtitles.",
       "combined_with": [
         {
@@ -840,19 +834,6 @@
           ],
           "reasoning": "One instruction holds for the run; only the spacing of the deviants changes."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2.2 Learning-oddball (for P3b)",
-              "quote": "All sounds were separated by a randomly chosen ISI between 800 and 1200 ms."
-            }
-          ],
-          "reasoning": "One sound at a time, each with its own onset, about one a second."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -867,9 +848,9 @@
           "reasoning": ""
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -895,7 +876,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1195,6 +1176,13 @@
           "reasoning": "One unbroken run."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Three-partial chords of 50 ms: a frequent standard and a rare chord of higher pitch.",
       "combined_with": [],
       "procedure": [
@@ -1549,19 +1537,6 @@
           ],
           "reasoning": "The rule is always to count the rare groups. Which group is rare changes between blocks, which is a change of target and not of rule."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2.3 The local-global paradigm",
-              "quote": "The groups or “quintlets” were in turn separated by a variable interval of 800 to 1100 ms (in 50-ms steps)."
-            }
-          ],
-          "reasoning": "The item is the group of five, and the groups are separated by about a second. Within a group the sounds come fast, but no sound is answered on its own."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -1581,9 +1556,9 @@
           "reasoning": ""
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -1609,7 +1584,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1924,6 +1899,13 @@
           "reasoning": "The length of the whole run of eight blocks. The first four took about 15 minutes; no length is given for a single block."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Groups of five three-partial chords of 50 ms made from two chords, A and B: five equal chords, or four equal chords and a different fifth.",
       "combined_with": [],
       "procedure": [

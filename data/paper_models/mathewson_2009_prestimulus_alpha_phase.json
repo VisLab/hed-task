@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Mathewson, K. E., Gratton, G., Fabiani, M., Beck, D. M., & Ro, T. (2009). To see or not to see: Prestimulus alpha phase predicts visual awareness. The Journal of Neuroscience, 29(9), 2725-2732.",
     "doi": "10.1523/JNEUROSCI.3963-08.2009",
@@ -202,19 +202,6 @@
           ],
           "reasoning": "The same report is asked on every trial of every block."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli and procedures",
-              "quote": "Each trial began with a black fixation cross presented at the center of the monitor for 247 ms."
-            }
-          ],
-          "reasoning": "Each trial starts with its own fixation cross and ends with the response window."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "stated",
@@ -229,9 +216,9 @@
           "reasoning": "The target appears on three quarters of the trials (target-plus-mask and target-only) and a response is called for on all of them, so the target is not rare."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -268,7 +255,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -617,6 +604,13 @@
           "reasoning": "Participants were kept for analysis only when their detection rate left enough detected and undetected trials; the criterion was applied after testing, not during it."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A small dark gray disk shown at the center for one frame, followed after a blank by a dark gray annulus that surrounds the disk's location (metacontrast mask), on a light gray background, after a black fixation cross.",
       "combined_with": [
         {

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Onton, J., Delorme, A., & Makeig, S. (2005). Frontal midline EEG dynamics during working memory. NeuroImage, 27(2), 341-356.",
     "doi": "10.1016/j.neuroimage.2005.04.014",
@@ -198,29 +198,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and task",
-              "quote": "Trials began with a 5-s presentation of a central fixation cross"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Subjects and task",
-              "quote": "After a self-selected, variable delay, the subject initiated the next trial by pressing either response button, triggering the reappearance of the fixation cross."
-            }
-          ],
-          "reasoning": "Each set of eight letters with its probe is one trial, which the participant starts with a button press."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -247,7 +229,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -548,6 +530,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Consonant letters shown one at a time at fixation: black letters to memorize, green letters to ignore, and a red probe letter.",
       "combined_with": [
         {

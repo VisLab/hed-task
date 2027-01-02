@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Cavanagh, J. F., Mueller, A. A., Brown, D. R., Janowich, J. R., Story-Remer, J. H., Wegele, A., & Richardson, S. P. (2017). Cognitive states influence dopamine-driven aberrant learning in Parkinson's disease. Cortex, 90, 115-124.",
     "doi": "10.1016/j.cortex.2017.02.021",
@@ -415,19 +415,6 @@
           ],
           "reasoning": "Nothing says the color mapping changed."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.2 Cost of conflict task",
-              "quote": "The inter-trial interval consisted of a fixation cross for 1000 msec."
-            }
-          ],
-          "reasoning": "Trials separated by a 1000 ms fixation cross."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -442,9 +429,9 @@
           "reasoning": "Every stimulus calls for one of the two responses."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -481,7 +468,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -937,6 +924,13 @@
           "reasoning": "Duration of this task, not of the whole visit."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Four shapes (A, B, C, D, randomly assigned) shown in yellow or blue on the left or right of the screen, with points feedback (green +1, red 0); a different set of shapes in each visit.",
       "combined_with": [
         {
@@ -1460,29 +1454,11 @@
             }
           ],
           "reasoning": "The shapes of a pair differ only in how often they pay."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.3 Value of volition task",
-              "quote": "All training trials began with an inter-trial-interval of 1000 msec."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.3 Value of volition task",
-              "quote": "Then, the stimulus pairs were presented for a maximum of 4000 msec, and disappeared immediately after the choice was made."
-            }
-          ],
-          "reasoning": "Each pair of shapes is one trial with its own instruction, choice and feedback; the test phase runs in trials as well, without the feedback."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1519,7 +1495,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1956,6 +1932,13 @@
           "reasoning": "Duration of this task, not of the whole visit."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Eight colored shapes in four pairs, a Choose or Match instruction screen, a square outline marking the shape to select on Match trials, and green 1 or red 0 feedback; a different set of shapes in each visit.",
       "combined_with": [
         {

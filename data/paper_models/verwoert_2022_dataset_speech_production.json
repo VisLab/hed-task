@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Verwoert, M., Ottenhoff, M. C., Goulis, S., Colon, A. J., Wagner, L., Tousseyn, S., van Dijk, J. P., Kubben, P. L., & Herff, C. (2022). Dataset of Speech Production in intracranial Electroencephalography. Scientific Data, 9(1), 434.",
     "doi": "10.1038/s41597-022-01542-9",
@@ -134,27 +134,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The word shown says what to say."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "was presented on the screen for a duration of 2 seconds during which the participant read the word aloud once"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "After the word, a fixation cross was displayed for 1 second."
-            }
-          ],
-          "reasoning": "Each word is one trial, and a fixation cross separates it from the next."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -400,6 +382,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Single Dutch words drawn at random from the IFA corpus, plus the numbers one to ten written as words, shown one at a time on a laptop screen.",
       "combined_with": [],
       "procedure": [

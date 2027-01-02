@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Cavanagh, J. F., Bismark, A. W., Frank, M. J., & Allen, J. J. B. (2019). Multiple dissociations between comorbid depression and anxiety on reward and punishment processing: Evidence from computationally informed EEG. Computational Psychiatry, 3, 1-17.",
     "doi": "10.1162/cpsy_a_00024",
@@ -247,29 +247,11 @@
             }
           ],
           "reasoning": "The participant learns which character of each pair is followed by correct feedback more often; amounts do not differ and nothing else is traded."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "All training trials began with a jittered intertrial interval (ITI) between 300 and 700 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Material and methods, Task",
-              "quote": "Trials in the test phase began with an ITI of 500 ms."
-            }
-          ],
-          "reasoning": "Each pair of characters is one trial that ends with the choice and its feedback; the test phase runs in trials as well, without the feedback."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -296,7 +278,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -631,6 +613,13 @@
           "reasoning": "The test count is stated. Table 1 gives a number of trials that varies between participants without saying which phase it counts; since the test is fixed at 120, it is taken to be the number of training trials, which suggests training ran to a criterion that the paper does not give."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Japanese Hiragana characters shown in pairs, the assignment of character sets pseudo-random; the words correct or incorrect as feedback.",
       "combined_with": [
         {
@@ -1031,22 +1020,8 @@
         ],
         "reasoning": "The participant is told to keep the eyes open or closed for each one-minute span and is given nothing else to do or answer; keeping the instructed state is the whole job, which is Hold state. There is an instruction, so it is not Be observed. The source is the dataset README only."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "dataset_readme_on003478",
-              "where": "README.md, line 3",
-              "quote": "Task included in DMDX programming language, with instructions for eyes open & eyes closed  Triggers included for instrucgted one minute spans for open or closed, e.g. : OCCOCO or COOCOC"
-            }
-          ],
-          "reasoning": "The rest runs on through the recording, and a change between eyes open and eyes closed does not mark a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1227,6 +1202,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None; on-screen instructions (DMDX) say when to open or close the eyes.",
       "combined_with": [
         {

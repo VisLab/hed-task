@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Vogel, E. K., & Machizawa, M. G. (2004). Neural activity predicts individual differences in visual working memory capacity. Nature, 428(6984), 748-751.",
     "doi": "10.1038/nature02447",
@@ -248,24 +248,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods",
-              "quote": "At the beginning of each trial, a central arrow cue instructed the subjects to remember the items in either the left or the right hemifield."
-            }
-          ],
-          "reasoning": "Each pair of displays is one trial, from its arrow to the answer."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -292,7 +279,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -612,6 +599,13 @@
           "reasoning": "The share of change trials is a trial type whose share the design sets; neither answer is a rare target, so target_probability was not used."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Small colored squares (about 0.65 by 0.65 degrees) in seven colors, placed at random in two 4 by 7.3 degree regions to the left and right of a central fixation cross on a grey background, preceded by a central arrow pointing left or right.",
       "combined_with": [
         {

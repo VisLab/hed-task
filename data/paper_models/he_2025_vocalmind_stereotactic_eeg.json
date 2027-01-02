@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "He, T., Wei, M., Wang, R., Wang, R., Du, S., Cai, S., Tao, W., & Li, H. (2025). VocalMind: A Stereotactic EEG Dataset for Vocalized, Mimed, and Imagined Speech in Tonal Language. Scientific Data, 12, 657.",
     "doi": "10.1038/s41597-025-04741-2",
@@ -177,22 +177,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The text shown on each trial says what to say."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 2 caption",
-              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
-            }
-          ],
-          "reasoning": "Each word or sentence is one trial with its own time window."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -467,6 +454,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "20 Mandarin words covering the four tones and 100 sentences of 5 to 8 characters from the WenetSpeech corpus, shown as text on a screen; the sentence text turns green when it is time to speak.",
       "combined_with": [
         {
@@ -793,22 +787,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The text shown on each trial says what to mouth."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 2 caption",
-              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
-            }
-          ],
-          "reasoning": "Each word or sentence is one trial with its own time window."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1082,6 +1063,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "20 Mandarin words covering the four tones and 100 sentences of 5 to 8 characters from the WenetSpeech corpus, shown as text on a screen; the sentence text turns green when it is time to speak.",
       "combined_with": [
         {
@@ -1374,22 +1362,9 @@
             }
           ],
           "reasoning": "The participant imagines saying the displayed word or sentence; the authors call it speech motor imagery."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Fig. 2 caption",
-              "quote": "Each word is presented for 3 seconds, and each sentence includes a 1-second preparation cue followed by a 5-second task period."
-            }
-          ],
-          "reasoning": "Each word or sentence is one trial with its own time window."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1663,6 +1638,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "20 Mandarin words covering the four tones and 100 sentences of 5 to 8 characters from the WenetSpeech corpus, shown as text on a screen; the sentence text turns green when it is time to speak.",
       "combined_with": [
         {

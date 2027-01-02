@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Kahana, M. J., Lohnas, L. J., Healey, M. K., Aka, A., Broitman, A. W., Crutchley, P., Crutchley, E., Alm, K. H., Katerman, B. S., Miller, N. E., Kuhn, J. R., Li, Y., Long, N. M., Miller, J., Paron, M. D., Pazdera, J. K., Pedisich, I., Rudoler, J. H., & Weidemann, C. T. (2024). The Penn Electrophysiology of Encoding and Retrieval Study. Journal of Experimental Psychology: Learning, Memory, and Cognition, 50(9), 1421-1443.",
     "doi": "10.1037/xlm0001319",
@@ -396,24 +396,11 @@
             }
           ],
           "reasoning": "Recall in any order, spoken. The externalized instructions given to a subset in Experiment 3 are a manipulation."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 2",
-              "quote": "In addition to immediate free recall trials, as in Experiments 1 and 3, this experiment introduced delayed free recall and continual distractor-free recall, with distractor intervals of varying duration."
-            }
-          ],
-          "reasoning": "Each list is one trial: its words are shown one at a time and then recalled."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -439,7 +426,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -839,6 +826,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Single English words from a pool of 1,638, sixteen per list, shown on a screen in a color, font and case that cue the encoding judgment; in Experiment 2, arithmetic problems of the form A + B + C = ?.",
       "combined_with": [
         {
@@ -1341,24 +1335,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiments 1 and 3",
-              "quote": "Half of the sessions were randomly chosen to include a ﬁnal free recall test before recognition (in ﬁnal-free recall [FFR], subjects attempt to recall as many words as they can remember from all 16 lists)."
-            }
-          ],
-          "reasoning": "The single 5-min recall period near the end of a session is one trial with a set start and end."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -1384,7 +1365,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1691,6 +1672,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The words of all lists studied in the session.",
       "combined_with": [
         {
@@ -1991,24 +1979,11 @@
             }
           ],
           "reasoning": "Yes or no to each word, spoken as pess or po."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Lessons Learned, Measuring Recognition",
-              "quote": "conﬁdence ratings after subjects made their recognition responses."
-            }
-          ],
-          "reasoning": "Each test word is one trial with its own answer and confidence rating."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -2035,7 +2010,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2073,7 +2048,7 @@
           "note": ""
         },
         {
-          "confidence_in_own_answer": {
+          "confidence_in_own_response": {
             "value": "ordered_scale",
             "basis": "inferred",
             "fit": "exact",
@@ -2099,7 +2074,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2377,6 +2352,13 @@
           "reasoning": "The paper says only that a percentage of the studied items was tested; it names the new words (lures) but not their number."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Words studied in the session's lists and new words (lures).",
       "combined_with": [
         {
@@ -2754,29 +2736,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 4",
-              "quote": "Each session consisted of 24 trials, with each trial containing a list of 24 individually presented words followed by a 24-s distractor period (see Figure 1C)."
-            },
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 4",
-              "quote": "A free recall test followed the postlist distractor on each list."
-            }
-          ],
-          "reasoning": "Each list is one trial: its words are shown one at a time and then, after arithmetic, recalled."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -2802,7 +2766,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -3188,6 +3152,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "576 English words from the PEERS pool, 24 per list, the same words in a new order in each of sessions 1-23 and new words in session 24; arithmetic problems A + B + C = ?.",
       "combined_with": [
         {
@@ -3605,29 +3576,11 @@
             }
           ],
           "reasoning": "The single word is said without a cue; with one item, free recall and serial recall coincide, and the paper calls the trials immediate recall."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 5",
-              "quote": "These 576 immediate recall trials occurred in 24 blocks of 24 items, each preceded by a countdown, thus mimicking the 24-list structure of Experiment 4."
-            },
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 5",
-              "quote": "After reading each word, they waited 1 s (or longer) before saying it aloud."
-            }
-          ],
-          "reasoning": "Each word is one trial: it is read, held for at least 1 s and said aloud."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "inferred",
             "fit": "exact",
@@ -3653,7 +3606,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -3987,6 +3940,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The 576 words of Experiment 4, shown one at a time, the same words in every session.",
       "combined_with": [
         {
@@ -4374,24 +4334,11 @@
             }
           ],
           "reasoning": "Recall in any order, under externalized instructions: subjects also say any other word that comes to mind."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Method, PEERS Experiment 5",
-              "quote": "We administered this long-delay recall task at the start of Sessions 6 through 10, giving subjects 10 min to recall as many of the 576 words as they could remember."
-            }
-          ],
-          "reasoning": "The single 10-min recall period of a session is one trial with a set start and end."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "stated",
             "fit": "exact",
@@ -4417,7 +4364,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -4708,6 +4655,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The 576 words read aloud in the earlier sessions.",
       "combined_with": [
         {

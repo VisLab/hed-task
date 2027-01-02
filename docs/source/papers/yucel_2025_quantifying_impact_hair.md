@@ -10,7 +10,7 @@ Yücel, M. A., Anderson, J. E., Rogers, D., Hajirahimi, P., Farzam, P., Gao, Y.,
 
 **Datasets:** NEMAR [on006377](https://nemar.org/dataexplorer/detail?dataset_id=on006377); OpenNeuro [ds006377](https://openneuro.org/datasets/ds006377)
 
-**Model file:** `data/paper_models/yucel_2025_quantifying_impact_hair.json` (template version 0.9)
+**Model file:** `data/paper_models/yucel_2025_quantifying_impact_hair.json` (template version 0.10)
 
 **Sources:**
 
@@ -60,8 +60,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Catalog form | Basis | Evidence |
 |---|---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-hold-state">Hold state</a> | Hold state | stated | Methods, Experimental paradigms: "During the resting-state measurement, participants were instructed to remain as still and mentally idle as possible."<br>The participant is told to keep still and mentally idle; nothing is presented and nothing is reported, so the whole job is to hold an instructed state. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | continuous | stated | Methods, Experimental paradigms: "Participants completed the following tasks: two runs of 3-min resting state and one run of a 6-min ball-squeezing task."<br>The rest runs without a break, and nothing in it marks a trial. |
-| Answers | no answer is asked |  | - |  |
+| Responses | no response is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a> | instructions only | assumed | The paper mentions no reward or payment tied to the rest runs; the participant rests because asked to. |
 | Phases | none | none | inferred | Each run is one unbroken rest period. |
 | Facet: Population | <a href="../tasks/vocabulary.html#facet-population-young-adults">young adults</a>, <a href="../tasks/vocabulary.html#facet-population-adults">adults</a>, <a href="../tasks/vocabulary.html#facet-population-older-adults">older adults</a> | not a catalog facet | stated | Methods, Study population: "We recruited 115 participants (63 female, 51 male, 1 not reported; mean age = 26.4 years, s.d. = 10.3 years)"<br>Fig. 3 (age bins)<br>column Age (source: participants tsv)<br>The paper gives a mean age of 26.4 years (s.d. 10.3), and the age bins of Fig. 3 run from 18 to 74 years. The Age column of participants.tsv runs from 18 to 74, with 12 participants aged 31 to 59 and 4 aged 60 or over, so all three adult groups were tested. Participants reported no neurological or psychiatric disorder, so patients does not apply. |
@@ -124,7 +123,7 @@ The participant sits in front of a screen holding a rubber ball in each hand. A 
 
 **New variant of [Rhythmic Movement Task](../tasks/hedtsk_rhythmic_movement.md).** The nearest catalog task is the Finger Tapping Task, the simple repeated motor task used to map motor cortex, which the paper calls a widely used motor task in fNIRS. Here the whole hand squeezes a rubber ball instead of a finger tapping a key, a word cue names the hand on each trial, and left and right trials are interleaved in fixed-time trials rather than blocks. The hand-grasping execution task of hed-task data/paper_models/guttmann_flury_2025_dataset_combining_eeg.json is matched the same way.
 
-The model differs from the base form on 5 answers; they are marked in the table below.
+The model differs from the base form on 5 responses; they are marked in the table below.
 
 ### Game model
 
@@ -139,8 +138,7 @@ and *no value fits* means the answer was left empty.
 | Rule: *What movement is made?* | <a href="../tasks/vocabulary.html#rule-make-movement-movement-repeated-movement">repeated movement</a> (default) | repeated movement | stated | Methods, Experimental paradigms: "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."<br>Methods, Experimental paradigms: "They continued the squeezing motion until instructed to stop."<br>The same squeeze of a ball is made over and over through each 5-s period. |
 | Rule: *What sets the timing of the movement?* | **<a href="../tasks/vocabulary.html#rule-make-movement-pacing-cued-start">cued start</a>** | self paced (differs) | stated | Methods, Experimental paradigms: "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."<br>Methods, Experimental paradigms: "They continued the squeezing motion until instructed to stop."<br>A cue on the screen starts each run of squeezes and an instruction stops it; within it the participant squeezes at a self-selected frequency. |
 | Rule: *What decides which movement or target?* | **<a href="../tasks/vocabulary.html#rule-make-movement-selection-cued">cued</a>** | fixed (differs) | stated | Methods, Experimental paradigms: "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."<br>Methods, Experimental paradigms: "Each run consisted of 15 trials for both the left-hand and right-hand ball-squeezing conditions, presented in a fully randomized order."<br>The cue of each trial names the hand, left or right, in random order. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-discrete-trials">discrete trials</a> (default) | discrete trials | stated | Methods, Experimental paradigms: "Each stimulus lasted 5 s, with rest intervals varying randomly between 5 and 15 s."<br>Methods, Experimental paradigms: "Each run consisted of 15 trials for both the left-hand and right-hand ball-squeezing conditions, presented in a fully randomized order."<br>Each cued squeezing period is one trial of 5 s, with a rest before the next. |
-| Answers | no answer is asked |  | - |  |
+| Responses | no response is asked |  | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | **<a href="../tasks/vocabulary.html#motivator-incentive-instructions-only">instructions only</a>** | instructed emphasis (differs) | assumed | No reward, payment tied to performance, or speed instruction is mentioned; the participant squeezes because asked to. |
 | Phases | none | none | inferred | The run is one series of cued squeezing periods and rests, with no separate part described. |
 | Facet: Stimulus modality | <a href="../tasks/vocabulary.html#facet-stimulus-modality-visual">visual</a>, <a href="../tasks/vocabulary.html#facet-stimulus-modality-auditory">auditory</a> | open (not compared) | stated | Methods, Experimental paradigms: "At the start of the task, participants squeezed a ball in either their left or right hand at a self-selected frequency in response to visual cues presented on the screen, which included written words with accompanying audio signal."<br>The cues are written words on the screen with an accompanying audio signal. |

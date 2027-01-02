@@ -6,7 +6,7 @@ Files written, all under docs/source/tasks/ (a generated path):
                     of the five parts of the model: the game types, the rules of each
                     game type with their defaults and values, the motivator questions,
                     the phases, and the eleven facets with their values, definitions and
-                    HED tags; then the settings, the list of answers, the ways of
+                    HED tags; then the settings, the list of responses, the ways of
                     combining games and the working names of the phase form
 - by_facet.md       one section per facet, one line per value: the tasks whose base
                     form carries the value, then the variants that state it
@@ -383,17 +383,17 @@ def _answers_section(games: dict, phase: PhasePages | None = None) -> str:
         games: The loaded data/task_game_defs.json.
         phase: The rendered phase form of the catalog, or None.
     """
-    answers = games["answers"]
-    parts = [f"## Answers\n\n{answers['definition']}\n\n"]
+    answers = games["responses"]
+    parts = [f"## Responses\n\n{answers['definition']}\n\n"]
     for p in answers["parts"]:
         # the label is itself a key and the form its value, so neither part has a key of its own
         key = "" if p["part"] in ("label", "form") else f" Key `{p['part']}`."
         text = " ".join(p[key] for key in ("definition", "note") if p.get(key))
         parts.append(
-            f'<span id="{vocab_anchor("answer", p["part"])}"></span>**{p["question"]}**{key}{" " + text if text else ""}\n\n'
+            f'<span id="{vocab_anchor("response", p["part"])}"></span>**{p["question"]}**{key}{" " + text if text else ""}\n\n'
         )
         if p.get("values"):
-            anchors = [vocab_anchor("answer", p["part"], v["value"]) for v in p["values"]]
+            anchors = [vocab_anchor("response", p["part"], v["value"]) for v in p["values"]]
             rows = [
                 [_target(anchor, v["value"]), cell(v["definition"])] for anchor, v in zip(anchors, p["values"], strict=True)
             ]
@@ -403,12 +403,12 @@ def _answers_section(games: dict, phase: PhasePages | None = None) -> str:
     def link(game_type: str) -> str:
         return f'<a href="#{vocab_anchor("game", game_type)}">{names[game_type]}</a>'
 
-    who = answers["game_answer"]
+    who = answers["game_response"]
     sometimes = [
         link(case["game_type"]) + (f" (when the rule `{case['rule']}` is not `{case['is_not']}`)" if case.get("rule") else "")
         for case in who["sometimes"]
     ]
-    parts.append("**Which game types have a game answer?**\n\n")
+    parts.append("**Which game types have a game response?**\n\n")
     parts.append(f"- Always: {'; '.join(link(g) for g in who['always'])}.\n")
     parts.append(f"- Sometimes: {'; '.join(sometimes)}.\n")
     parts.append(f"- Never: {'; '.join(link(g) for g in who['never'])}.\n\n")

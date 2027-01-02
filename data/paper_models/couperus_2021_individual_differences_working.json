@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Couperus, J. W., Lydic, K. O., Hollis, J. E., Roy, J. L., Lowe, A. R., Bukach, C. M., & Reed, C. L. (2021). Individual differences in working memory and the N2pc. Frontiers in Human Neuroscience, 15, 620413.",
     "doi": "10.3389/fnhum.2021.620413",
@@ -242,19 +242,6 @@
           ],
           "reasoning": "The rule is the same throughout: report the gap of the square of the target color, with the same mapping. The target color changes once, at the half; that is a change of the target under the same rule, recorded under manipulations."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Tasks, Visual Search Task",
-              "quote": "In total, the task contained 230 trials, with a participant-mediated break provided every 40 trials."
-            }
-          ],
-          "reasoning": "Each display is a trial of its own."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -269,9 +256,9 @@
           "reasoning": "A pink and a blue square are in every display, so every display holds the target."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -308,7 +295,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -619,6 +606,13 @@
           "reasoning": "The paper does not name the task whose accuracy was used; the exclusion follows the exclusions for the ERP data, so it is read as accuracy on the visual search task recorded with the EEG."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Outlined squares with a gap in one side on a gray background: 22 black with left or right gaps, and one blue and one pink with a top or bottom gap, in opposite visual fields, around a white fixation point.",
       "combined_with": [
         {

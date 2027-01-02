@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Jacques, C., Jonas, J., Colnat-Coulbois, S., & Rossion, B. (2026). Concurrent category-selective neural activity across the ventral occipitotemporal cortex supports a nonhierarchical view of human visual recognition. eLife, 15, RP109640 (Reviewed Preprint v1).",
     "doi": "10.7554/eLife.109640.1",
@@ -200,19 +200,6 @@
           ],
           "reasoning": "The same job in every sequence."
         },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
-            }
-          ],
-          "reasoning": "The cross is on screen throughout a sequence and changes at unannounced moments."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "inferred",
@@ -227,9 +214,9 @@
           "reasoning": "Brief changes of 500 ms in a 70 s sequence; how many is not stated."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "assumed",
             "fit": "exact",
@@ -256,7 +243,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -413,11 +400,19 @@
           "reasoning": "The images are shown on a screen with a 120 Hz refresh rate. How the color changes of the fixation cross were reported (a button, a key, or not at all) is not stated, so no response device is listed."
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, Procedure",
+              "quote": "During a sequence, participants were instructed to fixate a small black cross which was presented continuously at the center of the stimuli and to detect brief (500 ms) color-changes (black to red) of this fixation-cross."
+            }
+          ],
+          "reasoning": "The cross is on screen throughout a sequence and changes at unannounced moments."
         },
         "feedback": {
           "value": [],
@@ -594,6 +589,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Grayscale photographs of 200 non-face objects from 14 categories and of 50 faces, varying in size, viewpoint, lighting and background, shown at the center of the screen with a small black fixation cross on top.",
       "combined_with": [
         {

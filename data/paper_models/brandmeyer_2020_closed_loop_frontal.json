@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Brandmeyer, T., & Delorme, A. (2020). Closed-Loop Frontal Midlineθ Neurofeedback: A Novel Approach for Training Focused-Attention Meditation. Frontiers in Human Neuroscience, 14, 246.",
     "doi": "10.3389/fnhum.2020.00246",
@@ -298,7 +298,7 @@
           ],
           "reasoning": "The central strategy is focus on the breath: the air at the nostrils, the rise and fall of the abdomen, or silent counting of breaths. All three are attention on a signal of the participant's own body."
         },
-        "answer_asked": {
+        "response_asked": {
           "value": "none",
           "basis": "inferred",
           "fit": "exact",
@@ -310,22 +310,9 @@
             }
           ],
           "reasoning": "No answer about the breath is asked during or after a block; the silent counting of breaths is one of the strategies for keeping attention and is not reported."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental Protocol",
-              "quote": "Each Neurofeedback training session consisted of six 5-min training blocks, separated by short 2–3 min breaks."
-            }
-          ],
-          "reasoning": "Each training block runs for 5 min without a break, and nothing inside it marks a trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -639,6 +626,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A 400 x 400 pixel square at the center of an 800 x 600 CRT screen, whose color runs from black (low frontal theta) to saturated blue (high frontal theta), updated four times a second.",
       "combined_with": [
         {
@@ -1096,19 +1090,6 @@
           ],
           "reasoning": "Each n-back condition is a run of 280 letters under one rule."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, N-back Task",
-              "quote": "Stimuli were presented on the screen for a duration of 1 s, after which a fixation cross was presented for 500 ms."
-            }
-          ],
-          "reasoning": "One letter per trial, each followed by a fixation cross."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "inferred",
@@ -1123,9 +1104,9 @@
           "reasoning": "The proportion of targets is not stated, but letters are drawn at random from four, so about one letter in four matches the letter n back: a minority of trials."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1162,7 +1143,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1429,6 +1410,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The letters A, B, C and D, black on a gray background, drawn at random one at a time.",
       "combined_with": [
         {
@@ -1779,19 +1767,6 @@
           ],
           "reasoning": "One rule for the whole run."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, SART Task",
-              "quote": "The inter-stimulus interval was 2 s irrespective of the button press and a fixation cross was present at all times except when the digits were presented."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1811,9 +1786,9 @@
           "reasoning": "The main response is the press, and it is called for on every digit but 3, that is on about nine digits in ten; a withheld press is not a response. The vocabulary note on target_stimulus_rate codes Go/No-Go as frequent with response_demand withhold_on_some, which is this design. The rareness of the no-go digit is recorded under the setting target_probability. The catalog record of the SART has rare."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1840,7 +1815,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2100,6 +2075,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "White digits 0 to 9 on a gray background, about a fifth of the screen high, in random order with no digit twice in a row.",
       "combined_with": [
         {
@@ -2427,19 +2409,6 @@
           ],
           "reasoning": "The rule is the same within each block of 50 trials and changes between blocks (large letters in blocks 1 and 3, small letters in blocks 2 and 4), announced by instructions at the start of each block. Which level is judged is a change of the rule, not of the target."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Executive Functioning Tasks, Local Global Task",
-              "quote": "After each subject’s response, there was a delay of 1 s before the next stimulus was presented."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -2454,9 +2423,9 @@
           "reasoning": "Every figure calls for a classification."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -2483,7 +2452,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2721,6 +2690,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Compound letters on a computer screen: a large H or T, 8 cm high, made of small Hs or Ts, 0.8 cm high; congruent (same letter at both levels) or incongruent.",
       "combined_with": [
         {

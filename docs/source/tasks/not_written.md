@@ -13,7 +13,7 @@ variation, and the rest is counted from what the pages show.
 | Kind | What it means | Sentences | Variations | One example |
 |---|---|---|---|---|
 | `not_said_by_the_description` | The description does not say something that a phase needs - what is presented, what the player responds, what is judged, what the player is trying to do - so that line is left out. | 42 | 33 | <a href="hedtsk_affective_stimulus_rating.html#variation-rating-after-a-self-control-prime">Rating after a Self-Control Prime</a> |
-| `stored_once_placed_by_reading` | One answer line, one line of facets or one rule answer is stored for the whole form; the phase it is written in is read from the description. | 23 | 19 | <a href="hedtsk_contextual_cueing.html#variation-transfer-of-contextual-cueing">Transfer of Contextual Cueing</a> |
+| `stored_once_placed_by_reading` | One response line, one line of facets or one rule answer is stored for the whole form; the phase it is written in is read from the description. | 23 | 19 | <a href="hedtsk_contextual_cueing.html#variation-transfer-of-contextual-cueing">Transfer of Contextual Cueing</a> |
 | `phase_read_from_description` | A phase that the stored record does not have is read from the description. | 18 | 18 | <a href="hedtsk_symbol_substitution.html#variation-paired-associate-variant">Paired-Associate Variant</a> |
 | `format_cannot_say` | Something true of the form has no place in the task file: two versions of one form, a phase that only one condition has, rounds that differ from one another. | 11 | 11 | <a href="hedtsk_affective_stimulus_rating.html#variation-rating-after-a-self-control-prime">Rating after a Self-Control Prime</a> |
 | `record_disagrees_with_description` | The stored record and the description say different things; the record is written as stored. | 8 | 7 | <a href="hedtsk_artificial_grammar_learning.html#variation-sequential-agl">Sequential AGL</a> |
@@ -39,6 +39,6 @@ Every term a task page shows has a definition in the [game vocabulary](vocabular
 
 ## Terms used by one task only
 
-110 terms of the 418 in use are shown on the page of one task only. In the
+110 terms of the 417 in use are shown on the page of one task only. In the
 [game vocabulary](vocabulary.md), the column "In use" marks each of them that has a row there with the
 words "one task only".

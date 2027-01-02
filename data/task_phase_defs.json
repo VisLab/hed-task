@@ -31,7 +31,7 @@
             "test",
             "transfer"
           ],
-          "definition": "What was learned or kept in an earlier phase, or what the player knew before the session, is called on, and nothing new is to be learned: the player answers from it, or the player's reaction to it is recorded."
+          "definition": "What was learned or kept in an earlier phase, or what the player knew before the session, is called on, and nothing new is to be learned: the player responds from it, or the player's reaction to it is recorded."
         },
         {
           "value": "perform_for_calibration",
@@ -238,6 +238,10 @@
             "continuous_episode"
           ],
           "definition": "A whole story, talk or film."
+        },
+        {
+          "value": "rapid_series",
+          "definition": "Items that follow one another with no pause set aside for a response to each item. The player may respond to some items as they pass, or after the last item."
         }
       ],
       "not_a_batch": [
@@ -247,7 +251,8 @@
       "said_by_test_form": {
         "sequence_order": "serial_recall",
         "items_with_context": "source_attribution"
-      }
+      },
+      "stored_line": "material_batch"
     },
     {
       "key": "io_device",
@@ -301,7 +306,7 @@
     },
     {
       "kind": "stored_once_placed_by_reading",
-      "definition": "One answer line, one line of facets or one rule answer is stored for the whole form; the phase it is written in is read from the description."
+      "definition": "One response line, one line of facets or one rule answer is stored for the whole form; the phase it is written in is read from the description."
     },
     {
       "kind": "record_disagrees_with_description",

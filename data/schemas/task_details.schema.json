@@ -59,8 +59,8 @@
         "rules": {
           "$ref": "#/definitions/rules"
         },
-        "answers": {
-          "$ref": "#/definitions/answers"
+        "responses": {
+          "$ref": "#/definitions/responses"
         },
         "motivators": {
           "$ref": "#/definitions/motivators"
@@ -129,6 +129,10 @@
           "items": {
             "$ref": "#/definitions/reference"
           }
+        },
+        "material_batch": {
+          "type": "string",
+          "description": "How much of the material comes to the player at one time, where the material does not come as single items: a value of `material_batch` in data/task_phase_defs.json, such as `rapid_series`. Not stated in the game study_then_be_tested, where the rule studied_material says it (checked in src/generate_docs.py)."
         }
       }
     },
@@ -181,7 +185,7 @@
       "required": [
         "variant_id",
         "name",
-        "answers"
+        "responses"
       ],
       "description": "A variation of the task: an attested form that whole studies use. The task record holds the base form, what defines the task; a variation states what it has beyond the base form and must not contradict it. A variation written in the older style states only what differs from the task record, in a note. A named edition that changes only its items, length or norms is not a variation but one of the task's aliases.",
       "properties": {
@@ -212,8 +216,8 @@
         "rules": {
           "$ref": "#/definitions/rules"
         },
-        "answers": {
-          "$ref": "#/definitions/answers"
+        "responses": {
+          "$ref": "#/definitions/responses"
         },
         "motivators": {
           "$ref": "#/definitions/motivators"
@@ -252,6 +256,10 @@
         },
         "candidates": {
           "$ref": "#/definitions/candidates"
+        },
+        "material_batch": {
+          "type": "string",
+          "description": "How much of the material comes to the player at one time, where the material does not come as single items: a value of `material_batch` in data/task_phase_defs.json, such as `rapid_series`. Not stated in the game study_then_be_tested, where the rule studied_material says it (checked in src/generate_docs.py)."
         }
       },
       "anyOf": [
@@ -747,9 +755,9 @@
         }
       }
     },
-    "answers": {
+    "responses": {
       "type": "array",
-      "description": "The answers the task asks of the player, one line for each answer (the shape is decided, the values are provisional). Every variation has the list; an empty list says that no answer is asked. The values are those of the `answers` section of data/task_game_defs.json.",
+      "description": "The responses the task asks of the player, one line for each response (the shape is decided, the values are provisional). Every variation has the list; an empty list says that no response is asked. The values are those of the `responses` section of data/task_game_defs.json.",
       "items": {
         "type": "object",
         "additionalProperties": false,
@@ -758,7 +766,7 @@
           "told"
         ],
         "properties": {
-          "game_answer": {
+          "game_response": {
             "type": "string",
             "pattern": "^[a-z][a-z0-9_]*$"
           },
@@ -774,7 +782,7 @@
             "type": "string",
             "pattern": "^[a-z][a-z0-9_]*$"
           },
-          "confidence_in_own_answer": {
+          "confidence_in_own_response": {
             "type": "string",
             "pattern": "^[a-z][a-z0-9_]*$"
           },
@@ -793,7 +801,7 @@
           "options": {
             "type": "integer",
             "minimum": 1,
-            "description": "How many categories or scale steps the answer is picked from; only with the forms categories and ordered_scale, and left out when the form of the task does not fix the number."
+            "description": "How many categories or scale steps the response is picked from; only with the forms categories and ordered_scale, and left out when the form of the task does not fix the number."
           },
           "when": {
             "type": "string",
@@ -809,11 +817,11 @@
             "description": "One sentence for what the other keys cannot say."
           }
         },
-        "description": "Exactly one of the label keys: the label says which answer the line is, and the value is the form of the answer.",
+        "description": "Exactly one of the label keys: the label says which response the line is, and the value is the form of the response.",
         "oneOf": [
           {
             "required": [
-              "game_answer"
+              "game_response"
             ]
           },
           {
@@ -833,7 +841,7 @@
           },
           {
             "required": [
-              "confidence_in_own_answer"
+              "confidence_in_own_response"
             ]
           },
           {

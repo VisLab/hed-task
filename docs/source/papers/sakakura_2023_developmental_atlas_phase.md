@@ -10,7 +10,7 @@ Sakakura, K., Kuroda, N., Sonoda, M., Mitsuhashi, T., Firestone, E., Luat, A. F.
 
 **Datasets:** NEMAR [on004551](https://nemar.org/dataexplorer/detail?dataset_id=on004551); OpenNeuro [ds004551](https://openneuro.org/datasets/ds004551)
 
-**Model file:** `data/paper_models/sakakura_2023_developmental_atlas_phase.json` (template version 0.9)
+**Model file:** `data/paper_models/sakakura_2023_developmental_atlas_phase.json` (template version 0.10)
 
 **Sources:**
 
@@ -52,8 +52,7 @@ and *no value fits* means the answer was left empty.
 | Part | This study | Basis | Evidence |
 |---|---|---|---|
 | Game type | <a href="../tasks/vocabulary.html#game-be-observed">Be observed</a> | inferred | Methods, Extraoperative video-iEEG: "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz"<br>Methods, Patients: "iEEG contained an artifact-free 20 min slow-wave sleep epoch at least two hours apart from clinical seizure events"<br>Discussion: "Conversely, our study did not provide any of the participating patients with a pre-sleep visual task or a post-sleep behavioral test."<br>The recording is clinical bedside monitoring in which the patient sleeps; the study gave no task before or after sleep, delivered no stimulus and gave no instruction to keep a state, and the slow-wave sleep epoch was picked from the record afterwards by visual inspection. That is Be observed. It is not Hold state, which needs an instruction to keep a state, and not Experience passively, since nothing is presented. |
-| Rule: *How is play laid out in time?* | <a href="../tasks/vocabulary.html#rule-every-game-temporal-structure-continuous">continuous</a> | inferred | Methods, Extraoperative video-iEEG: "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz"<br>The patient sleeps while the recording runs on, and nothing marks a trial. |
-| Answers | no answer is asked | - |  |
+| Responses | no response is asked | - |  |
 | Motivator: *Is there an incentive or motivating factor beyond being asked?* | <a href="../tasks/vocabulary.html#motivator-incentive-nothing-asked">nothing asked</a> | inferred | Discussion: "Conversely, our study did not provide any of the participating patients with a pre-sleep visual task or a post-sleep behavioral test."<br>Nothing is won or lost and nothing is asked of the sleeping patient; there is nothing to try for, which is nothing_asked. |
 | Phases | none | inferred | The analysed epoch is one continuous stretch of sleep; no phase of the vocabulary applies. |
 | Facet: Experimental environment | <a href="../tasks/vocabulary.html#facet-experimental-environment-clinical-setting">clinical setting</a> | stated | Methods, Extraoperative video-iEEG: "Following implantation, iEEG data was continuously recorded at the bedside with a sampling rate of 1000 Hz"<br>Methods, Extraoperative video-iEEG: "Intracranial EEG recording aimed to determine the boundaries of the presumed epileptogenic zone and functionally important cortices."<br>The recording is made at the bedside in the hospital, during the presurgical evaluation of patients under care, which is the definition of clinical_setting. |

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Huang, G., Hu, Z., Chen, W., Zhang, S., Liang, Z., Li, L., Zhang, L., & Zhang, Z. (2022). M3CV: A multi-subject, multi-session, and multi-task database for EEG-based biometrics challenge. NeuroImage, 264, 119666.",
     "doi": "10.1016/j.neuroimage.2022.119666",
@@ -212,22 +212,8 @@
         ],
         "reasoning": "The participant keeps an instructed state, eyes closed, with nothing presented and nothing to report, which is Hold state. The paper names the run but does not quote the instruction; recording with the eyes closed in a resting-state run implies an instruction to close them."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (1) Resting-state",
-              "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
-            }
-          ],
-          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -389,6 +375,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None: nothing is presented.",
       "combined_with": [
         {
@@ -562,22 +555,8 @@
         ],
         "reasoning": "The participant is told to keep the eyes on a point and blink as little as possible, with nothing presented and nothing to report: Hold state."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (1) Resting-state",
-              "quote": "Runs 01 and 14 were resting-state EEG signals with eyes-closed (EC), while Runs 02 and 15 were resting-state EEG signals with eyes-open (EO). Each lasting for 1 min."
-            }
-          ],
-          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -739,6 +718,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "An unlit LED in the centre of the visual field, used only as a point to look at.",
       "combined_with": [
         {
@@ -958,22 +944,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what the participant was told during these runs. Attend is the default; it would be none if the participant was told nothing about the stimuli."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (2) Transient-state sensory",
-              "quote": "EEG elicited by visual, auditory, and somatosensory stimuli were recorded in Runs 04 and 11. For each run, 30 trials of VEP, AEP, and SEP were arranged in random order. Each stimulus lasted 50 milliseconds, and the interstimulus interval (ISI) was set at 2-4 s. On average, each run lasted 4.5 min."
-            }
-          ],
-          "reasoning": "Each flash, tone or vibration is one trial, with 2 to 4 s before the next."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1265,6 +1238,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Flashes of a 3-W LED behind a 2-cm circular shield, 1000-Hz pure tones in headphones, and pulses of a disk vibration motor on the left hand, each lasting 50 ms.",
       "combined_with": [
         {
@@ -1473,22 +1453,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what the participant was told during this run. Attend is the default; it would be none if the participant was told nothing about the stimulation."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
-              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
-            }
-          ],
-          "reasoning": "The flicker runs without a break for the whole run, and nothing marks a trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1613,11 +1580,19 @@
           "reasoning": "The flicker comes from an LED in front of the eyes, a light source that is itself the stimulus."
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            }
+          ],
+          "reasoning": "The flicker runs without a break for the whole run, and nothing marks a trial."
         },
         "feedback": {
           "value": [],
@@ -1726,6 +1701,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A 3-W LED behind a 2-cm circular shield, flickering at 10 Hz.",
       "combined_with": [
         {
@@ -1886,22 +1868,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what the participant was told during this run. Attend is the default; it would be none if the participant was told nothing about the stimulation."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
-              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
-            }
-          ],
-          "reasoning": "The train of tone bursts runs without a break for the whole run, and nothing marks a trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2026,11 +1995,19 @@
           "reasoning": "Headphones deliver the tones."
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            }
+          ],
+          "reasoning": "The train of tone bursts runs without a break for the whole run, and nothing marks a trial."
         },
         "feedback": {
           "value": [],
@@ -2125,6 +2102,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A train of 1000-Hz pure tones at 45.38 Hz in headphones.",
       "combined_with": [
         {
@@ -2285,22 +2269,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper does not say what the participant was told during this run. Attend is the default; it would be none if the participant was told nothing about the stimulation."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
-              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
-            }
-          ],
-          "reasoning": "The vibration runs without a break for the whole run, and nothing marks a trial."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2425,11 +2396,19 @@
           "reasoning": "The disk vibration motor on the hand applies stimulation to the body: stimulator."
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "stated",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "2.2 Experimental paradigm, (3) Steady-state sensory",
+              "quote": "They were 10 Hz (Herrmann, 2001) and 1 min for SSVEP in Run 05, 45.38 Hz (Galambos et al., 1981) and 2 min for SSAEP in Run 09, and 22.04 Hz (Snyder, 1992) and 2 min for SSAEP in Run 12."
+            }
+          ],
+          "reasoning": "The vibration runs without a break for the whole run, and nothing marks a trial."
         },
         "feedback": {
           "value": [],
@@ -2529,6 +2508,13 @@
           "reasoning": "The same motor serves both runs, and the paper places it on the left hand for the SEP; it names no site for the SSSEP run itself."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A 1027 disk vibration motor (rated power 3 W) on the left hand, driven at 22.04 Hz.",
       "combined_with": [
         {
@@ -2784,19 +2770,6 @@
           ],
           "reasoning": "One rule for the whole run."
         },
-        "temporal_structure": {
-          "value": "rapid_stream",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (4) Visual Oddball",
-              "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
-            }
-          ],
-          "reasoning": "Six hundred squares in about two minutes, each 80 ms, a rate of several per second with no response to each: a rapid stream at one place."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -2811,9 +2784,9 @@
           "reasoning": "5% of the squares are red."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -2834,7 +2807,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -3088,6 +3061,19 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "rapid_series",
+        "basis": "stated",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "2.2 Experimental paradigm, (4) Visual Oddball",
+            "quote": "Each square lasted 80 ms with the ISI 200 ms. Six hundred trials of stimuli were arranged in 2 min, in which target stimuli had a possibility of 5% (30 trials of target stimulation and 570 trials of nontarget stimulation)."
+          }
+        ],
+        "reasoning": "Six hundred squares in about two minutes, each 80 ms, a rate of several per second with no response to each: a rapid stream at one place."
+      },
       "material": "Red (target) and white (nontarget) squares of 300 x 300 pixels at the centre of a black 240-Hz screen.",
       "combined_with": [
         {
@@ -3370,22 +3356,9 @@
             }
           ],
           "reasoning": "The cue on each trial says which hand or the ankle."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (5) Motor Execution",
-              "quote": "Executed movement was performed in Runs 03, 06, 10, and 13. During these runs, the subjects were instructed to respond to a visual cue by gripping their left hand (LH) or right hand (RH), or by lifting their right ankle (FT) for a duration of 3 s, i.e., until the cue offset. No feedback was provided during the online recording."
-            }
-          ],
-          "reasoning": "Each cued movement is one trial, which lasts as long as its 3-s cue."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -3640,6 +3613,13 @@
           "reasoning": "The 80 per movement is stated by the paper; the 20 per run is the dataset README's and follows from 80 over four runs."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Three white squares of 300 x 300 pixels on the screen, used as cues for the three movements.",
       "combined_with": [
         {
@@ -3880,27 +3860,9 @@
             }
           ],
           "reasoning": "The participant is told to attend, covertly, to one cued square among six that flicker at once, and to let the others pass: one source attended among several."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
-              "quote": "Six white squares flashed simultaneously at different frequencies in Run 08. First, the target square turned red for 200 ms. After 500 ms, all squares with the frequency of 7 Hz, 8 Hz, 9 Hz, 11 Hz, 13 Hz, and 15 Hz began to flash and lasted 10 s."
-            },
-            {
-              "source": "paper",
-              "where": "2.2 Experimental paradigm, (6) SSVEP with selective attention",
-              "quote": "In total, there were 12 trials arranged in Run 08."
-            }
-          ],
-          "reasoning": "Each 10-s period of flicker is one trial, which starts with the marking of its target square."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -4139,6 +4101,13 @@
           "reasoning": "The introduction says 12 trials for each of six classes; the methods say 12 trials in all, and Table 2 says 12 segments."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Six white squares of 300 x 300 pixels flickering at 7, 8, 9, 11, 13 and 15 Hz; one turns red for 200 ms to mark the target.",
       "combined_with": [
         {

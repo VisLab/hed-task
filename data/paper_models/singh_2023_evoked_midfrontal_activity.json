@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Singh, A., Cole, R. C., Espinoza, A. I., Wessel, J. R., Cavanagh, J. F., & Narayanan, N. S. (2023). Evoked mid-frontal activity predicts cognitive dysfunction in Parkinson’s disease. Journal of Neurology, Neurosurgery & Psychiatry, 94, 945-953.",
     "doi": "10.1136/jnnp-2022-330154",
@@ -312,19 +312,6 @@
           ],
           "reasoning": "One color-to-key mapping is described for all four blocks."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Simon task",
-              "quote": "There were 120 congruent and 120 incongruent trials presented randomly in 4 blocks of 60."
-            }
-          ],
-          "reasoning": "The task is run as trials, one stimulus each."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -339,9 +326,9 @@
           "reasoning": "Every stimulus calls for a response by its color."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -368,7 +355,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -626,6 +613,13 @@
           "reasoning": "120 congruent of 240 trials."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Four unique shapes in yellow, red, cyan or blue, shown on the left or the right of the screen.",
       "combined_with": [
         {
@@ -940,19 +934,6 @@
           ],
           "reasoning": "One arrow-to-key mapping is described for all four blocks."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Oddball task",
-              "quote": "Participants completed four blocks of 60 trials each, for a total of 240 trials."
-            }
-          ],
-          "reasoning": "Trials, each with a cue and an arrow."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -972,9 +953,9 @@
           "reasoning": "The stimulus that calls for the main response is the arrow, which comes on every trial. The rare events are the distractor sounds, whose share is the setting target_probability."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1001,7 +982,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1267,6 +1248,13 @@
           "reasoning": "The rare items are distractors, not targets; the setting gives how often the rare item appears."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A white arrow pointing left or right on a black screen, preceded by a standard tone and visual cue, or by a novel sine-wave sound or a novel visual cue.",
       "combined_with": [
         {
@@ -1614,19 +1602,6 @@
           ],
           "reasoning": "Short and long intervals are mixed, but the rule is the same; the length of the interval is a manipulation."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Interval-timing task",
-              "quote": "All participants performed four blocks of 40 trials of randomly intermixed short and long intervals."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1641,9 +1616,9 @@
           "reasoning": "The box that starts the interval comes on every trial."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "continuous",
             "basis": "stated",
             "fit": "exact",
@@ -1669,7 +1644,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1968,6 +1943,13 @@
           "reasoning": "The paper gives only the 7-s interval; the 3-s short interval is from the dataset README."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A text instruction (Short interval or Long interval, per the dataset README), then a solid box in the centre of the screen; per the README, distractor vowels at random times.",
       "combined_with": [
         {
@@ -2201,22 +2183,8 @@
         ],
         "reasoning": "Sitting at rest with eyes open, nothing presented and nothing to respond to, is Hold state. The source is the dataset README only."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "dataset_readme_rest",
-              "where": "README.md, lines 4-6",
-              "quote": "Resting-state EEG was collected from patients sitting in a quiet room with their eyes open for two minutes."
-            }
-          ],
-          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2380,6 +2348,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None; a quiet room.",
       "combined_with": [
         {

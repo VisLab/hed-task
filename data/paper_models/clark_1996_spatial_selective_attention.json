@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Clark, V. P., & Hillyard, S. A. (1996). Spatial selective attention affects early extrastriate but not striate components of the visual evoked potential. Journal of Cognitive Neuroscience, 8(5), 387-402.",
     "doi": "10.1162/jocn.1996.8.5.387",
@@ -230,24 +230,6 @@
           ],
           "reasoning": "The rule is the same in every run: press for the smaller checkerboard at the attended place and ignore the other side. What changes between runs is which side is attended, announced before the run. A change of which item or place is the target under the same rule is not a rule change (the note of this rule in the vocabulary), and the attended side is listed under manipulations. The Mueller 2003 model is coded the same way."
         },
-        "temporal_structure": {
-          "value": "rapid_stream",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli",
-              "quote": "The intervals between successive stimulus onsets varied randomly between 150 and 450 msec."
-            },
-            {
-              "source": "paper",
-              "where": "Introduction",
-              "quote": "stimuli were presented at rapid rates to attended and unattended visual field positions"
-            }
-          ],
-          "reasoning": "Flashes follow one another every 150 to 450 ms and only the rare targets are answered, so the stimuli come faster than one response per item and there are no trial boundaries, which is rapid_stream. The single stream jumps at random between two places, one attended and one ignored; the value covers a stream at one place or several."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -267,9 +249,9 @@
           "reasoning": "Targets are 10% of the flashes on each side, and only those on the attended side, 5% of all flashes, call for a press."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -296,7 +278,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -705,6 +687,24 @@
           "reasoning": "The degree sign is garbled in the extracted text (2.3 ~, 2.4 o)."
         }
       ],
+      "material_batch": {
+        "value": "rapid_series",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Methods, Stimuli",
+            "quote": "The intervals between successive stimulus onsets varied randomly between 150 and 450 msec."
+          },
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "stimuli were presented at rapid rates to attended and unattended visual field positions"
+          }
+        ],
+        "reasoning": "Flashes follow one another every 150 to 450 ms and only the rare targets are answered, so the stimuli come faster than one response per item and there are no trial boundaries, which is rapid_series. The single stream jumps at random between two places, one attended and one ignored; the value covers a stream at one place or several."
+      },
       "material": "Small white-on-dark circular checkerboards flashed one at a time at two marked locations in the upper left and upper right visual field: frequent standards and rare targets with slightly smaller checks and radius.",
       "combined_with": [
         {

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Hatlestad-Hall, C., Rygvold, T. W., & Andersson, S. (2022). BIDS-structured resting-state electroencephalography (EEG) data extracted from an experimental paradigm. Data in Brief, 45, 108647.",
     "doi": "10.1016/j.dib.2022.108647",
@@ -192,27 +192,8 @@
         ],
         "reasoning": "The participant is told to close the eyes and stay seated with them closed for four minutes, and that nothing will be seen or heard and no button pressed. Keeping that state is the whole job, which is Hold state; it is instructed rest, not Be observed, and no fixation mark is involved, so it is not Fixate."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "dataset_readme",
-              "where": "README.md, Introduction (lines 13-14)",
-              "quote": "Each datafile comprises four minutes of uninterrupted EEG acquired while the subjects were resting with their eyes closed."
-            },
-            {
-              "source": "dataset_readme",
-              "where": "README.md, Raw data files (lines 33-34)",
-              "quote": "The files contain no events; the whole continuous segment is resting-state data."
-            }
-          ],
-          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -435,6 +416,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None: the participant sits with eyes closed; a written instruction on the screen opens the segment.",
       "combined_with": [
         {

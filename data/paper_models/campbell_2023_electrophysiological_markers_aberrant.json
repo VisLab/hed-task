@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Campbell, E. M., Singh, G., Claus, E. D., Witkiewitz, K., Costa, V. D., Hogeveen, J., & Cavanagh, J. F. (2023). Electrophysiological Markers of Aberrant Cue-Specific Exploration in Hazardous Drinkers. Computational Psychiatry, 7(1), 47-59.",
     "doi": "10.5334/cpsy.96",
@@ -211,24 +211,11 @@
             }
           ],
           "reasoning": ""
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "Each trial comprised i) a jittered duration fixation cross (600–800 ms)"
-            }
-          ],
-          "reasoning": "Each choice is one trial, from its fixation cross to its feedback."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -260,7 +247,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -621,6 +608,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Photographs of alcoholic and non-alcoholic drinks shown three at a time at the top, left and right of the screen; 50 new pictures, half of them alcohol, are brought in during the run.",
       "combined_with": [
         {
@@ -1092,19 +1086,6 @@
           ],
           "reasoning": "One question, how pleasant, is asked of every picture."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Beverage image set and participant ratings",
-              "quote": "Six images from each category were presented (a total of 36 images)."
-            }
-          ],
-          "reasoning": "The pictures are shown and rated one at a time; how long each was shown is not stated."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1119,9 +1100,9 @@
           "reasoning": "Every picture is rated, so every stimulus is a target stimulus."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "ordered_scale",
             "basis": "stated",
             "fit": "exact",
@@ -1148,7 +1129,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -1382,6 +1363,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Photographs found by web image search in six categories: puppies, nature scenes, babies, alcoholic drinks, neutral objects (such as a chair) and unpleasant things (such as garbage).",
       "combined_with": [
         {

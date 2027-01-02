@@ -70,7 +70,7 @@ ENTRY_KEYS = {
     "test_material",
     "phases",
     "presented",
-    "answers",
+    "responses",
     "order",
     "said",
     "kept",
@@ -94,7 +94,7 @@ SPEC_KEYS = {
     "cycles",
     "facets",
     "material",
-    "answers",
+    "responses",
     "run",
 }
 
@@ -191,9 +191,10 @@ class PhaseForm:
             by_id[phase_id]["uses"] = used(use, [spec["id"] for spec in plan])
         for phase_id, sentence in hand.get("presented", {}).items():
             by_id[phase_id]["material"] = sentence
-        for phase_id, wanted in hand.get("answers", {}).items():
-            by_id[phase_id]["answers"] = wanted
+        for phase_id, wanted in hand.get("responses", {}).items():
+            by_id[phase_id]["responses"] = wanted
         phases = [self._phase(spec, game, var, hand, state) for spec in plan]
+        self._stored_batch(phases, var)
 
         ids = [p["id"] for p in phases]
         order: list = ids
@@ -210,7 +211,7 @@ class PhaseForm:
         flat = [i for e in order for i in (e["repeat"] if isinstance(e, dict) else [e])]
         if sorted(flat) != sorted(ids):
             raise ValueError(f"{var['variant_id']}: the order {flat} does not name the phases {ids}")
-        unplaced = [i for i in range(len(var["answers"])) if not state.placed[i]]
+        unplaced = [i for i in range(len(var["responses"])) if not state.placed[i]]
         if unplaced:
             self.notes.append(f"{var['variant_id']}: stored answer lines written in no phase: {unplaced}")
 
@@ -221,7 +222,7 @@ class PhaseForm:
             if "study_and_test" not in state.used and "study_and_test" not in hand.get("kept", []):
                 said["study_and_test"] = rules["study_and_test"]
             if state.when_said:
-                said["when"] = "answer_later"
+                said["when"] = "respond_later"
             for name in hand.get("said", []):
                 said[name] = rules[name]
             if "cycles" not in state.used and rules["cycles"] == "one" and "cycles" not in hand.get("kept", []):
@@ -303,7 +304,7 @@ class PhaseForm:
         rules = var.get("rules") or {}
         if game != STUDY_GAME or rules["retention_interval"] == "seconds" or rules["study_and_test"] == "merged":
             return [{"phase": PERFORM}]
-        test = {"phase": TEST, "answers": list(range(len(var["answers"])))}
+        test = {"phase": TEST, "responses": list(range(len(var["responses"])))}
         if "test_material" in hand:
             test["material"] = hand["test_material"]
         learn = {"phase": PERFORM, "learns": True}
@@ -368,8 +369,8 @@ class PhaseForm:
             judged = [self.judged[rules["study_job"]]]
         if judged:
             out["judged_property"] = judged
-        game_answers = [a for a in var["answers"] if "game_answer" in a]
-        if game_answers and game_answers[0]["told"] == "not_told_in_advance":
+        game_responses = [a for a in var["responses"] if "game_response" in a]
+        if game_responses and game_responses[0]["told"] == "not_told_in_advance":
             # whether a test was announced is said once, by `told` on the game answer
             state.said["study_instruction"] = rules["study_instruction"]
         else:
@@ -403,6 +404,41 @@ class PhaseForm:
             shown = [RULE_LINE, *(k for k in rules if k != RULE_LINE and k not in state.at_default)]
             return {names.get(k, k): rules[k] for k in shown}
         return {names.get(k, k): v for k, v in rules.items() if k not in state.at_default}
+
+    def _stored_batch(self, phases: list[dict], record: dict) -> None:
+        """Write the stored line `material_batch` of a record under what is presented.
+
+        A form of a game other than the study game states how much of the material comes at one
+        time on a line of its own, where the material does not come as single items. The line
+        is written in the first phase that says what is presented, or in the first phase.
+
+        Parameters:
+            phases: The phases of one form, changed in place.
+            record: The stored record of the form: a variation, or the task for a base form.
+        """
+        batch = record.get("material_batch")
+        if not batch or not phases:
+            return
+        index = next((i for i, phase in enumerate(phases) if "presented" in phase), 0)
+        phase = phases[index]
+        presented = phase.get("presented", {})
+        if "material_batch" in presented:
+            raise ValueError(f"{record.get('variant_id') or record['hedtsk_id']}: the material batch is said twice")
+        ordered = {k: v for k, v in presented.items() if k != "material"}
+        ordered["material_batch"] = batch
+        if "material" in presented:
+            ordered["material"] = presented["material"]
+        if "presented" in phase:
+            phase["presented"] = ordered
+        else:
+            # what is presented comes after the rules and the words that go with the rules
+            after = "words" if "words" in phase else "rules"
+            rebuilt = {}
+            for key, value in phase.items():
+                rebuilt[key] = value
+                if key == after:
+                    rebuilt["presented"] = ordered
+            phases[index] = rebuilt
 
     def _of_every_game(self, rules: dict) -> dict:
         """Return the stored answers to the rules of every game that are not at their default."""
@@ -493,18 +529,18 @@ class PhaseForm:
     def _responses(self, spec: dict, var: dict, state: _State) -> list | None:
         """Return the answer lines of one phase; None for "not written"; an empty list for none.
 
-        `answers` of the phase entry is "stored" (every stored line), "none", "not_written", a
+        `responses` of the phase entry is "stored" (every stored line), "none", "not_written", a
         list of places in the stored list, or a list of lines written as they are. Absent, the
         phase in which the game is played has every stored line and any other phase has none. A
-        stored line written in a test loses `when: answer_later`, which the phase says.
+        stored line written in a test loses `when: respond_later`, which the phase says.
         """
-        wanted = spec.get("answers")
+        wanted = spec.get("responses")
         if wanted == "not_written":
             return None
         if wanted is None:
             wanted = "stored" if spec["phase"] == PERFORM and not spec.get("learns") else "none"
         if wanted == "stored":
-            wanted = list(range(len(var["answers"])))
+            wanted = list(range(len(var["responses"])))
         elif wanted == "none":
             wanted = []
         out = []
@@ -512,9 +548,9 @@ class PhaseForm:
             if isinstance(index, dict):
                 out.append(dict(index))
                 continue
-            line = dict(var["answers"][index])
+            line = dict(var["responses"][index])
             state.placed[index] += 1
-            if spec["phase"] == TEST and line.get("when") == "answer_later":
+            if spec["phase"] == TEST and line.get("when") == "respond_later":
                 del line["when"]
                 state.when_said = True
             out.append(line)
@@ -572,6 +608,7 @@ class PhaseForm:
                     target["rules"]["judged_property"] = [self.judged[value]]
             else:
                 target["rules"][renamed.get(rule, rule)] = value
+        self._stored_batch(phases, task)
         base = {"does": test["procedure"], "compares": test["comparison"], "game": game, "phases": phases}
         base["motivators"] = task["motivators"]
         facets = {k: v for k, v in task["task_facets"].items() if v}

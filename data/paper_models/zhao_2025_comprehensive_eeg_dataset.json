@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Zhao, X., Zhou, J., Zhang, L., Zhuang, Y., Duan, H., Wei, S., Yao, S., Lu, X., Bi, Y., & Hu, L. (2025). A comprehensive EEG dataset of laser-evoked potentials for pain research. Scientific Data, 12, 1536.",
     "doi": "10.1038/s41597-025-05900-1",
@@ -432,24 +432,6 @@
           ],
           "reasoning": "One judgment is asked of every pulse."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Data collection design",
-              "quote": "In each trial, participants were instructed to focus on the laser stimuli, keep their eyes open, and looked at the fixation point displayed on the screen."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Data collection design",
-              "quote": "After each laser stimulation, participants had a few seconds to report their subjective pain intensity using the Numerical Rating Scale (NRS), either verbally or via a computer keypress."
-            }
-          ],
-          "reasoning": "The paper describes trials, one pulse and one rating each."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -464,9 +446,9 @@
           "reasoning": "Every pulse is rated, so every stimulus is a target stimulus."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "ordered_scale",
             "basis": "stated",
             "fit": "exact",
@@ -503,7 +485,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -882,6 +864,13 @@
           "reasoning": "The totals multiply the block numbers by the trials per block of Table 2."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Radiant heat pulses of 4 ms from an infrared Nd:YAP laser, focused to a spot about 7 mm across on the back of the hand, at one to fifteen intensities.",
       "combined_with": [
         {

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Hassall, C. D., Harley, J., Kolling, N., & Hunt, L. T. (2022). Temporal scaling of human scalp-recorded potentials. Proceedings of the National Academy of Sciences, 119(43), e2214638119.",
     "doi": "10.1073/pnas.2214638119",
@@ -249,19 +249,6 @@
           ],
           "reasoning": "The rule is the same in every block of this task. The target interval changes between blocks, which is a change of the reference under the same rule and is recorded as a manipulation. That blocks of this task alternate with blocks of the other task is said under the sessions."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Production and Perception Tasks",
-              "quote": "The experiment was blocked with 10 trials per block. There were 18 production blocks and 18 perception blocks, completed in random order."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -276,9 +263,9 @@
           "reasoning": "Every trial has the beep that calls for the response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "continuous",
             "basis": "inferred",
             "fit": "exact",
@@ -304,7 +291,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -662,6 +649,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "One 400-Hz beep of 50 ms on each trial, and five evenly spaced beeps before each block that mark the target interval.",
       "combined_with": [],
       "procedure": [
@@ -1024,19 +1018,6 @@
           ],
           "reasoning": "The rule is the same in every block of this task. The target interval changes between blocks, which is a change of the reference under the same rule and is recorded as a manipulation. That blocks of this task alternate with blocks of the other task is said under the sessions."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Production and Perception Tasks",
-              "quote": "The experiment was blocked with 10 trials per block. There were 18 production blocks and 18 perception blocks, completed in random order."
-            }
-          ],
-          "reasoning": ""
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1056,9 +1037,9 @@
           "reasoning": "Every interval is answered by its category. Intervals that match the target are only one in five, which is the setting target_probability."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1095,7 +1076,7 @@
             "reasoning": "Yes and no."
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1475,6 +1456,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two 400-Hz beeps of 50 ms on each trial that mark an empty interval, and five evenly spaced beeps before each block that mark the target interval.",
       "combined_with": [],
       "procedure": [

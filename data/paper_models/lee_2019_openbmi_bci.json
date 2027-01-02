@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Lee, M.-H., Kwon, O.-Y., Kim, Y.-J., Kim, H.-K., Lee, Y.-E., Williamson, J., Fazli, S., & Lee, S.-W. (2019). EEG dataset and OpenBMI toolbox for three BCI paradigms: an investigation into BCI illiteracy. GigaScience, 8(5), giz002.",
     "doi": "10.1093/gigascience/giz002",
@@ -143,27 +143,9 @@
             }
           ],
           "reasoning": "What is imagined is a movement of the hand."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, MI paradigm",
-              "quote": "For all blocks, the first 3 s of each trial began with a black fixation cross that appeared at the center of the monitor to prepare subjects for the MI task."
-            },
-            {
-              "source": "paper",
-              "where": "Experimental procedure, MI paradigm",
-              "quote": "After each task, the screen remained blank for 6 s (± 1.5 s)."
-            }
-          ],
-          "reasoning": "Each cued imagery period is one trial, from its fixation cross to the blank screen."
         }
       },
-      "answers": [
+      "responses": [
         {
           "own_state": {
             "value": "ordered_scale",
@@ -197,7 +179,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -514,6 +496,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A black fixation cross and an arrow pointing left or right on a monitor.",
       "combined_with": [
         {
@@ -885,24 +874,6 @@
           ],
           "reasoning": "The target character changes from one character of the sentence to the next, but the rule (count the flashes of the current target) stays the same throughout."
         },
-        "temporal_structure": {
-          "value": "rapid_stream",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
-            },
-            {
-              "source": "paper",
-              "where": "Experimental procedure, ERP paradigm",
-              "quote": "A maximum of five sequences (i.e., 60 flashes) was allotted without prolonged inter-sequence intervals for each target character."
-            }
-          ],
-          "reasoning": "Flashes follow every 215 ms (80 ms on, 135 ms off), 60 to a character, far faster than one response per item, which is rapid_stream. They come at changing groups of symbols across a fixed 6 by 6 grid; the value covers a stream at one place or several."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "inferred",
@@ -917,9 +888,9 @@
           "reasoning": "One sequence is 12 flashes, one per row and per column of the 6 by 6 grid, so the target is in 2 of the 12 (about 17%). With random-set presentation the flashed groups are not rows and columns; that each symbol still flashes twice per sequence is assumed from the sequence of 12 flashes."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -940,7 +911,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -1005,7 +976,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1375,6 +1346,24 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "rapid_series",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Experimental procedure, ERP paradigm",
+            "quote": "The stimulus-time interval was set to 80 ms, and the inter-stimulus interval (ISI) to 135 ms."
+          },
+          {
+            "source": "paper",
+            "where": "Experimental procedure, ERP paradigm",
+            "quote": "A maximum of five sequences (i.e., 60 flashes) was allotted without prolonged inter-sequence intervals for each target character."
+          }
+        ],
+        "reasoning": "Flashes follow every 215 ms (80 ms on, 135 ms off), 60 to a character, far faster than one response per item, which is rapid_series. They come at changing groups of symbols across a fixed 6 by 6 grid; the value covers a stream at one place or several."
+      },
       "material": "A 6 by 6 grid of the letters A to Z, the digits 1 to 9 and one more symbol on a monitor, flashed in random groups with a familiar face image, and a sentence to copy-spell.",
       "combined_with": [
         {
@@ -1794,24 +1783,6 @@
           ],
           "reasoning": "The rule is the same on every trial."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Experimental procedure, SSVEP paradigm",
-              "quote": "Each SSVEP stimulus was presented for 4 s with an ISI of 6 s. Each target frequency was presented 25 times."
-            },
-            {
-              "source": "paper",
-              "where": "Experimental procedure, SSVEP paradigm",
-              "quote": "Therefore, the corrected EEG data had 100 trials (4 classes × 25 trials) in the offline training phase and another 100 trials in the online test phase."
-            }
-          ],
-          "reasoning": "4 s of stimulation followed by 6 s without, 100 trials per run."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1826,9 +1797,9 @@
           "reasoning": "Each trial has a target; the four positions are equally frequent (25 each)."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1860,7 +1831,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1920,7 +1891,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2232,6 +2203,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Four patches flickering at 5.45, 6.67, 8.57 and 12 Hz at the bottom, right, left and top of a black screen, one highlighted in a different color as the target.",
       "combined_with": [
         {

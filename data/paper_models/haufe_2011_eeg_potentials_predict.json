@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Haufe, S., Treder, M. S., Gugler, M. F., Sagebaum, M., Curio, G., & Blankertz, B. (2011). EEG potentials predict upcoming emergency brakings during simulated driving. Journal of Neural Engineering, 8(5), 056001.",
     "doi": "10.1088/1741-2560/8/5/056001",
@@ -176,22 +176,9 @@
             }
           ],
           "reasoning": "The definition of moving_target names a lead vehicle kept at a fixed distance, which is this task. The sudden braking of the lead car is a change in the thing followed, not something that pushes the participant's own car off course, so disturbances was weighed and not chosen. The sharp curves and oncoming traffic make the drive demanding but are not a challenge that a value of the rule names."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.1 Experimental setup",
-              "quote": "Three blocks (45 min each) of driving were conducted"
-            }
-          ],
-          "reasoning": "Each 45-min drive runs without a break, and the car ahead brakes inside it at times the driver cannot foresee."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -345,11 +332,19 @@
           "reasoning": "A steering wheel with gas and brake pedals, which vehicle_controls covers, and three monitors; each value given means what the paper describes."
         },
         "trial_structure": {
-          "value": [],
-          "basis": "",
-          "fit": "",
-          "evidence": [],
-          "reasoning": ""
+          "value": [
+            "no_trial_boundaries"
+          ],
+          "basis": "inferred",
+          "fit": "exact",
+          "evidence": [
+            {
+              "source": "paper",
+              "where": "Methods, 1.1 Experimental setup",
+              "quote": "Three blocks (45 min each) of driving were conducted"
+            }
+          ],
+          "reasoning": "Each 45-min drive runs without a break, and the car ahead brakes inside it at times the driver cannot foresee."
         },
         "feedback": {
           "value": [
@@ -522,6 +517,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A simulated racing car (TORCS) on a road with sharp curves and dense oncoming traffic, a computer-driven lead car with brake lights, and a colored circle by the speedometer showing whether the lead car is within 20 m.",
       "combined_with": [
         {

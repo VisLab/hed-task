@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Wakeman, D. G., & Henson, R. N. (2015). A multi-subject, multi-modal human neuroimaging dataset. Scientific Data, 2, 150001.",
     "doi": "10.1038/sdata.2015.1",
@@ -254,19 +254,6 @@
           ],
           "reasoning": "The same judgment throughout. Which key means more symmetric is counterbalanced across participants, not changed within one."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "The start of a trial was indicated by the appearance of a fixation cross for a random duration between 400 and 600 ms"
-            }
-          ],
-          "reasoning": "Each trial is a cross, an image and a circle."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -281,9 +268,9 @@
           "reasoning": "Every image calls for the response."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -320,7 +307,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -627,6 +614,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Greyscale photographs of famous and nonfamous faces (300 per session, half each), and phase-scrambled versions cropped to a face-shaped mask, on a black background with a white fixation cross.",
       "combined_with": [
         {
@@ -1025,19 +1019,6 @@
           ],
           "reasoning": "The same three-way judgment is asked of every face."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, M/EEG acquisition",
-              "quote": "After the M/EEG acquisition, participants saw each of the 300 faces again"
-            }
-          ],
-          "reasoning": "Each face is shown and rated in turn."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1052,9 +1033,9 @@
           "reasoning": "Every face is rated."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1081,7 +1062,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1307,6 +1288,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The 150 famous and 150 nonfamous face photographs of the M/EEG session.",
       "combined_with": [
         {

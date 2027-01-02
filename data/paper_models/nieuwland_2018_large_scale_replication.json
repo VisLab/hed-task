@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Nieuwland, M. S., Politzer-Ahles, S., Heyselaar, E., Segaert, K., Darley, E., Kazanina, N., Von Grebmer Zu Wolfsthurn, S., Bartolozzi, F., Kogan, V., Ito, A., Mézière, D., Barr, D. J., Rousselet, G. A., Ferguson, H. J., Busch-Moreno, S., Fu, X., Tuomainen, J., Kulakova, E., Husband, E. M., Donaldson, D. I., Kohút, Z., Rueschemeyer, S.-A., & Huettig, F. (2018). Large-scale replication study reveals a limit on probabilistic prediction in language comprehension. eLife, 7, e33468.",
     "doi": "10.7554/eLife.33468",
@@ -233,29 +233,11 @@
             }
           ],
           "reasoning": "A yes/no question about the content of the sentence just read; the question does not ask whether the sentence was presented."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "Sentences were presented visually in the center of a computer display, one word at a time (200 ms duration, followed by a blank screen of 300 ms duration)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design and materials",
-              "quote": "One in four sentences was followed by a yes/no comprehension question, which yielded a mean response accuracy of 95%"
-            }
-          ],
-          "reasoning": "Each sentence is one trial, although its words follow one another at a steady two per second, and some sentences are followed by a question."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -282,7 +264,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -576,6 +558,13 @@
           "reasoning": "The share of sentences of one type (followed by a question) is set by the design."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "80 sentence contexts from DeLong, Urbach and Kutas (2005), adapted to British spelling, each continued by an indefinite article (a or an) and a noun that is either more or less expected (article and noun cloze 0 to 100%), the noun followed by at least one more word; split into two lists of 80 so that each noun and each context appears once per participant, with yes/no questions after one sentence in four.",
       "combined_with": [
         {
@@ -852,27 +841,9 @@
             }
           ],
           "reasoning": "The paper gives the instruction to read for comprehension once, in the procedure that covers the session, and says the control sentences were presented like those of the replication experiment; that the same reading instruction held is the coder's reading. No grammaticality judgment is mentioned."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "Participants read 80 relatively short sentences (average length eight words, range 5"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Procedure",
-              "quote": "All words were presented at the same rate as the replication experiment."
-            }
-          ],
-          "reasoning": "Each sentence is one trial, although its words follow one another at a steady two per second."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1106,6 +1077,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "80 short sentences (5 to 11 words, mean 8) containing the critical nouns of the replication experiment, each once, preceded by a phonologically correct or incorrect indefinite article and followed by at least one more word.",
       "combined_with": [
         {

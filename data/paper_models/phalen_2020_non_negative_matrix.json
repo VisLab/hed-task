@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Phalen, H., Coffman, B. A., Ghuman, A., Sejdić, E., & Salisbury, D. F. (2020). Non-Negative Matrix Factorization Reveals Resting-State Cortical Alpha Network Abnormalities in the First Episode Schizophrenia-Spectrum. Biological Psychiatry: Cognitive Neuroscience and Neuroimaging, 5(10), 961-970.",
     "doi": "10.1016/j.bpsc.2019.06.010",
@@ -118,27 +118,8 @@
         ],
         "reasoning": "The participant is instructed to rest with eyes open and keep the eyes on a central cross for five minutes, with nothing to respond to; an instructed rest is Hold state. Following the batch rule, an eyes-open rest block with a fixation point is the Rest task, not Fixate, and keeping the eyes on the cross is said in the procedure rather than coded as a second game."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods and Materials",
-              "quote": "Five minutes of eyes open resting MEG data were collected in a magnetically shielded room."
-            },
-            {
-              "source": "paper",
-              "where": "Methods and Materials",
-              "quote": "phase-locking between rest-state signals that lack event-initiated epochs."
-            }
-          ],
-          "reasoning": "The rest runs without a break, and nothing in it marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -370,6 +351,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None; a central fixation cross is in view throughout.",
       "combined_with": [
         {

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Habersetzer, T., Steuer, S., Radeloff, A., & Meyer, B. T. (2025). MEG-SCANS - A comprehensive magnetoencephalography speech dataset with Stories, Chirps and Noisy Sentences. Scientific Data, 12, 1938.",
     "doi": "10.1038/s41597-025-06397-4",
@@ -325,19 +325,6 @@
           ],
           "reasoning": "One instruction is given for the training list and the test list; only the speech level changes."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Study Design, task-olsa",
-              "quote": "The subjects were instructed to repeat the words they understood from each sentence."
-            }
-          ],
-          "reasoning": "Each sentence is followed by its own answer."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -352,9 +339,9 @@
           "reasoning": "Every sentence calls for an answer."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "free_response",
             "basis": "inferred",
             "fit": "exact",
@@ -375,7 +362,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -633,6 +620,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Spoken German sentences from the Oldenburger Matrix Sentence Test, two lists of 20, heard in noise.",
       "combined_with": [],
       "procedure": [
@@ -841,22 +835,9 @@
             }
           ],
           "reasoning": "The paper gives no instruction for these sentences beyond looking at the fixation cross. That the participants were to listen is taken from the wording of the abstract; the other value, none, would be right if nothing was said about the sound."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Study Design, task-olsa",
-              "quote": "Sentences during the following OLSA task were presented with an inter-stimulus interval (ISI) of at least 1 s, with an additional 200 ms jitter."
-            }
-          ],
-          "reasoning": "Each sentence is one item with its own onset and a gap after it, although the background noise runs on."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1116,6 +1097,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "120 spoken German sentences from the Oldenburger Matrix Sentence Test, one male speaker, in continuous noise made from the same speech material; the paper calls them meaningless sentences with a simple structure.",
       "combined_with": [],
       "procedure": [
@@ -1317,22 +1305,9 @@
             }
           ],
           "reasoning": "The paper gives no instruction for the sweeps beyond looking at the fixation cross. That the participants were to listen is taken from the wording of the abstract; the other value, none, would be right if nothing was said about them."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Study Design, task-audiobook",
-              "quote": "At the beginning of each audiobook block, prior to the audiobook playback, 60 short frequency sweeps (up-chirps from 0.1 Hz to 10 kHz)35,36 were presented with an ISI of at least 1.1 s, plus 200 ms jitter."
-            }
-          ],
-          "reasoning": "Each sweep is one item with its own onset, and a gap of at least 1.1 s follows it."
         }
       },
-      "answers": [],
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1553,6 +1528,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Short up-chirps: sounds whose frequency rises from 0.1 Hz to 10 kHz, at a comfortable listening level.",
       "combined_with": [],
       "procedure": [
@@ -1840,24 +1822,11 @@
             }
           ],
           "reasoning": "Three comprehension questions about the story follow each part. The paper does not say whether the questions were open or offered alternatives."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Study Design, task-audiobook",
-              "quote": "Each audiobook was divided into two parts for presentation."
-            }
-          ],
-          "reasoning": "Each part of the story is heard without a break, and nothing in it marks a trial; the questions come after it."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "assumed",
             "fit": "exact",
@@ -1878,7 +1847,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2127,6 +2096,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Two stories by Edgar Allan Poe in German, The Tell-Tale Heart and The Masque of the Red Death, each read by one male speaker and cut into two parts.",
       "combined_with": [],
       "procedure": [

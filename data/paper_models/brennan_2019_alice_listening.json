@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Brennan, J. R., & Hale, J. T. (2019). Hierarchical structure guides rapid linguistic predictions during naturalistic listening. PLoS ONE, 14(1), e0207741.",
     "doi": "10.1371/journal.pone.0207741",
@@ -147,22 +147,9 @@
             }
           ],
           "reasoning": "The rule note puts 'listen' under attend. The paper does not give the wording of the instruction given to participants."
-        },
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Introduction",
-              "quote": "asking participants to simply listen passively to a 12 minute audiobook story"
-            }
-          ],
-          "reasoning": "The story is one unbroken recording of 12 minutes, and nothing in it marks a trial; the questions come after it."
         }
       },
-      "answers": [
+      "responses": [
         {
           "content_presented": {
             "value": "categories",
@@ -201,7 +188,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -524,6 +511,19 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "continuous_episode",
+        "basis": "inferred",
+        "fit": "exact",
+        "evidence": [
+          {
+            "source": "paper",
+            "where": "Introduction",
+            "quote": "asking participants to simply listen passively to a 12 minute audiobook story"
+          }
+        ],
+        "reasoning": "The story is one unbroken recording of 12 minutes, and nothing in it marks a trial; the questions come after it."
+      },
       "material": "An audiobook reading of chapter one of Alice's Adventures in Wonderland by Kristen McQuillan from librivox.org (2,129 words in 84 sentences), slowed by 20% with pitch preserved and normalized to 70 dB SPL, and eight four-choice questions about events in the story.",
       "combined_with": [
         {
@@ -711,7 +711,7 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "answer",
+          "part": "response",
           "name": "label",
           "proposed": "comprehension_check",
           "description": "The list of answers says that questions about the content are asked, not what they are for. Here the comprehension questions are a screening check that excludes participants (at least 5 of 8 correct), not a measure analysed with the EEG.",

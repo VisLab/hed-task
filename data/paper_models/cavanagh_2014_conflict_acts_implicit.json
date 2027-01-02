@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Cavanagh, J. F., Masters, S. E., Bath, K., & Frank, M. J. (2014). Conflict acts as an implicit cost in reinforcement learning. Nature Communications, 5, 5394.",
     "doi": "10.1038/ncomms6394",
@@ -342,19 +342,6 @@
           ],
           "reasoning": "Nothing says the color mapping changed between blocks."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Results, Study I participants and task",
-              "quote": "The inter-trial interval consisted of a ﬁxation cross for 1,000 ms."
-            }
-          ],
-          "reasoning": "Single trials separated by a 1000 ms fixation cross."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -369,9 +356,9 @@
           "reasoning": "Every stimulus calls for one of the two responses."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -398,7 +385,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -808,6 +795,13 @@
           "reasoning": "Duration of this task as one run, not of the whole session, so it is coded as the length of a run; the paper gives it in the Study II context of drug administration."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Four shapes (A, B, C, D, randomly assigned) shown in yellow or blue on the left or right of the screen, with +1 or 0 points as feedback.",
       "combined_with": [
         {

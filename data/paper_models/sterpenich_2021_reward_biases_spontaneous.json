@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Sterpenich, V., van Schie, M. K. M., Catsiyannis, M., Ramyead, A., Perrig, S., Yang, H.-D., Van De Ville, D., & Schwartz, S. (2021). Reward biases spontaneous neural reactivation during sleep. Nature Communications, 12, 4162.",
     "doi": "10.1038/s41467-021-24357-5",
@@ -280,7 +280,7 @@
       },
       "rules": {
         "what_is_produced": {
-          "value": "one_answer",
+          "value": "one_response",
           "basis": "stated",
           "fit": "exact",
           "evidence": [
@@ -335,29 +335,11 @@
             }
           ],
           "reasoning": "One face among the 18 candidates, found by ruling faces out with clues that each describe a feature."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Face game",
-              "quote": "At the beginning of each block, a new clue was presented and participants had 40 s to explore the faces with the torch before they could click on one of the faces."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Face game",
-              "quote": "Participants had 15 s to do so before a feedback message was shown during 5 s"
-            }
-          ],
-          "reasoning": "Each 60-s block is one trial, with a new clue, a search and one choice of a face."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -389,7 +371,7 @@
             "reasoning": "The participant clicks on one of the 18 faces on the screen. The paper does not say whether the presenter's face, which is the right one, is a nineteenth that can be clicked."
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -716,6 +698,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Eighteen computer-generated faces (men and women, various ages and ethnic origins, some smiling, some with a tattoo or a scar) hidden in the top half of the screen, revealed by a torch the size of one face; written clues in a cartoon bubble from a female presenter shown at the lower left.",
       "combined_with": [
         {
@@ -1041,27 +1030,8 @@
         ],
         "reasoning": "The participant moves through a virtual space to reach a goal, the exit. It is not keep_control: there is no course to hold and no disturbance; the goal is a place."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Maze game",
-              "quote": "On each block, participants played during 55 s and then a feedback message was shown during 5 s"
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Maze game",
-              "quote": "On each block, participants were placed at the same starting point and one additional arrow guiding them towards the exit was made visible in the maze"
-            }
-          ],
-          "reasoning": "Each 60-s block is one trial, which starts from the same point in the maze and ends with a message; within it the steering runs without a break."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1347,6 +1317,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A homemade map in the Duke Nukem 3D engine (Eduke32 port, high-resolution textures), with an Exit sign, a hallway to the exit hidden by an optical illusion, and arrows added one per block.",
       "combined_with": [
         {
@@ -1728,24 +1705,11 @@
             }
           ],
           "reasoning": "The participant says where each face was, by dragging it to one of the 18 places."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Delayed memory tests",
-              "quote": "Participants were presented with a grid of 18 empty rectangles corresponding to the locations of the faces during the game. Each face was then shown at the bottom of the screen in a random order. Participants had to drag each face to the empty rectangle that they thought was its correct location."
-            }
-          ],
-          "reasoning": "Each face is one trial with its own place to find on the grid."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1772,7 +1736,7 @@
             "reasoning": "18 places, in 6 columns by 3 rows."
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1983,6 +1947,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The 18 faces of the face game and a 6-by-3 grid of empty rectangles at their original places.",
       "combined_with": [
         {
@@ -2205,27 +2176,8 @@
         ],
         "reasoning": "The participant moves through the maze to reach a goal, and the measure is how far along the path the participant got. study_then_be_tested was considered, because the layout was learned two days earlier, but none of its test forms is a way-finding test, and the catalog places way-finding memory tests (the probe of the virtual water maze) under find_way."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Delayed memory tests",
-              "quote": "Memory for the maze game was assessed by placing participants at one specific location in the maze and asking them to find the starting point that was used during the game session as rapidly as possible."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Delayed memory tests",
-              "quote": "Performance was measured as the shortest map distance from the participant ... current location after 30 s to the starting (here goal) point"
-            }
-          ],
-          "reasoning": "The search for the starting point is one trial, with a set place to start from and a measure taken after 30 s."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2428,6 +2380,13 @@
           "reasoning": "The time after which the distance to the goal is measured."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "The maze of the maze game, entered at a place other than the game's starting point.",
       "combined_with": [
         {
@@ -2619,22 +2578,8 @@
         ],
         "reasoning": "The only instruction is to try to fall asleep; nothing is presented and nothing is reported, and what happened (wake and sleep stages) is labelled afterwards by scorers from the record. The definition of Hold state puts sleep, a state that takes its own course, under Be observed, and the definition of nothing_asked says that being told to go to sleep does not make the task an instructed one. The session also holds wakefulness before sleep onset, but no instructed rest separate from the sleep instruction, so there is one entry."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Experimental design",
-              "quote": "All participants performed this session in one block except two participants, who needed a small break in the middle of the sleep session to readjust their position in the scanner."
-            }
-          ],
-          "reasoning": "The participant lies in the scanner and sleeps or tries to sleep, and nothing marks a trial."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -2836,6 +2781,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "None; the participant lies in the scanner with a button box for signalling discomfort.",
       "combined_with": [
         {

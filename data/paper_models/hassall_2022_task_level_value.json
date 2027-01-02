@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Hassall, C. D., Hunt, L. T., & Holroyd, C. B. (2022). Task-level value affects trial-level reward processing. NeuroImage, 260, 119456.",
     "doi": "10.1016/j.neuroimage.2022.119456",
@@ -200,29 +200,11 @@
             }
           ],
           "reasoning": "Wins are always the same amount and the probabilities are fixed, so the job is to learn which arm pays most often. The paper fits a temperature parameter it reads as exploration, but the values do not have to be tracked as they change, which is what explore_vs_exploit means."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, 1.2 Apparatus and procedure",
-              "quote": "Each trial began with the appearance of a white fixation cross presented against a black background (Fig. 1)."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, 1.2 Apparatus and procedure",
-              "quote": "Finally, another fixation cross appeared for 400–600 ms, followed by the feedback stimulus for 1000 ms."
-            }
-          ],
-          "reasoning": "Each pull of a slot machine is one trial, from its fixation cross to its feedback."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -259,7 +241,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -688,6 +670,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Six slot machines per casino, each a coloured shape (shapes reused across casinos in new colours), with two arms; two fruit images as win and loss feedback; all stimuli 2 degrees of visual angle on a black background.",
       "combined_with": [
         {

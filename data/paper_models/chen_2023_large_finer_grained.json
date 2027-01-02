@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Chen, J., Wang, X., Huang, C., Hu, X., Shen, X., & Zhang, D. (2023). A large finer-grained affective computing EEG dataset. Scientific Data, 10, 740.",
     "doi": "10.1038/s41597-023-02650-w",
@@ -235,24 +235,6 @@
           ],
           "reasoning": "The same 12 items are asked after every clip."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli and experiment procedure",
-              "quote": "Each trial began with subjects focusing on a fixation cross for 5 seconds, followed by watching a video clip."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli and experiment procedure",
-              "quote": "After each video clip, subjects were required to report their subjective experiences during the video-watching on 12 items, including anger, fear, disgust, sadness, amusement, inspiration, joy, and tenderness, as well as valence, arousal, liking and familiarity."
-            }
-          ],
-          "reasoning": "The paper describes trials: one clip, then the ratings."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -267,9 +249,9 @@
           "reasoning": "Every clip is rated, so every stimulus is a target stimulus."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "continuous",
             "basis": "stated",
             "fit": "exact",
@@ -295,7 +277,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -349,7 +331,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -628,6 +610,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "28 film clips with sound, 34 to 129 s long, taken from published emotional film databases: three each for anger, disgust, fear, sadness, amusement, inspiration, joy and tenderness, and four neutral.",
       "combined_with": [
         {
@@ -937,7 +926,7 @@
       },
       "rules": {
         "what_is_produced": {
-          "value": "one_answer",
+          "value": "one_response",
           "basis": "assumed",
           "fit": "exact",
           "evidence": [],
@@ -981,24 +970,11 @@
             }
           ],
           "reasoning": "Arithmetic problems: the result of operations the participant already knows."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Stimuli and experiment procedure",
-              "quote": "When answering the arithmetic problems, if subjects did not complete a problem in 4 seconds, it would be skipped, and the next problem would be presented."
-            }
-          ],
-          "reasoning": "Each arithmetic problem is one trial, which ends with the answer or after 4 s."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "assumed",
             "fit": "exact",
@@ -1019,7 +995,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1245,6 +1221,13 @@
           "reasoning": "20 problems between two blocks is stated; seven blocks give six intervals, so 120 problems in all, if a set was given between every pair of blocks."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Arithmetic problems of a form the paper does not describe, one at a time.",
       "combined_with": [
         {

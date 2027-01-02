@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Cavanagh, J. F., Wilson, J. K., Rieger, R. E., Gill, D., Broadway, J. M., Story Remer, J. H., Fratzke, V., Mayer, A. R., & Quinn, D. K. (2019). ERPs predict symptomatic distress and recovery in sub-acute mild traumatic brain injury. Neuropsychologia, 132, 107125.",
     "doi": "10.1016/j.neuropsychologia.2019.107125",
@@ -379,24 +379,6 @@
           ],
           "reasoning": "One instruction for the whole task; no change of rule is described."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.3 Auditory oddball task",
-              "quote": "Participants completed 260 trials (184 standard, 38 targets, 38 novel) with a rest break between blocks."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and methods, 2.3 Auditory oddball task",
-              "quote": "A random inter-trial-interval was selected from a uniform distribution of"
-            }
-          ],
-          "reasoning": "The paper describes trials, each a 200-ms sound followed by a random 1000-1500 ms interval."
-        },
         "target_stimulus_rate": {
           "value": "rare",
           "basis": "stated",
@@ -411,9 +393,9 @@
           "reasoning": "Targets were 15% of trials."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "number",
             "basis": "stated",
             "fit": "exact",
@@ -439,7 +421,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -770,6 +752,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "440-Hz standard tones, 660-Hz target tones and unique naturalistic novel sounds from the IADS set, 200 ms each, from stereo loudspeakers.",
       "combined_with": [
         {
@@ -1066,22 +1055,8 @@
         ],
         "reasoning": "A rest recording in an EEG session is instructed rest, which is Hold state. That an instruction was given, and whether eyes were open or closed, is not stated in the sources read."
       },
-      "rules": {
-        "temporal_structure": {
-          "value": "continuous",
-          "basis": "assumed",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "dataset_readme_on003522",
-              "where": "README.md, line 3",
-              "quote": "Rest data is also included."
-            }
-          ],
-          "reasoning": "A rest recording has nothing that marks a trial; the README gives no detail."
-        }
-      },
-      "answers": [],
+      "rules": {},
+      "responses": [],
       "motivators": {
         "incentive": {
           "value": [
@@ -1249,6 +1224,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "",
       "combined_with": [
         {

@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Miltner, W. H. R., Braun, C., Arnold, M., Witte, H., & Taub, E. (1999). Coherence of gamma-band EEG activity as a basis for associative learning. Nature, 397(6718), 434-436.",
     "doi": "10.1038/17126",
@@ -205,24 +205,6 @@
           ],
           "reasoning": "One judgment is asked of every pulse."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "inferred",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Methods, Training",
-              "quote": "The mean stimulation current of all trials for pain-threshold determination with an intensity rating of 5 was adopted as the pain threshold."
-            },
-            {
-              "source": "paper",
-              "where": "Methods, Training",
-              "quote": "Pain threshold was determined before the training phase by the method of limits using three pairs of ascending and descending series of stimulus intensities."
-            }
-          ],
-          "reasoning": "The paper speaks of trials; each pulse of 10 ms is a trial of a rising or falling series."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -237,9 +219,9 @@
           "reasoning": "Every pulse is judged, so every stimulus is a target stimulus."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "ordered_scale",
             "basis": "stated",
             "fit": "exact",
@@ -266,7 +248,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -535,6 +517,13 @@
           "reasoning": "The site is given only for the shock in conditioning. The paper does not say where the threshold stimuli were applied; the same finger is assumed."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Intracutaneous electrical pulses of 10 ms at a series of rising and falling currents, rated for pain on a 1-12 scale.",
       "combined_with": [
         {
@@ -717,27 +706,9 @@
             }
           ],
           "reasoning": "The paper says only that the subjects were informed about all aspects of the experiment; it does not say that they were told which colour goes with the shock. The default, not told, was taken."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Main text, paragraph 3 (design)",
-              "quote": "These trials were interspersed randomly with 60 trials in which a light of the alternate colour was presented for 3 s without noxious stimulation (CS-)."
-            },
-            {
-              "source": "paper",
-              "where": "Main text, paragraph 3 (design)",
-              "quote": "The intertrial interval was 4 s."
-            }
-          ],
-          "reasoning": "Each 3-s light is one trial, with 4 s before the next."
         }
       },
-      "answers": [
+      "responses": [
         {
           "opinion_of_item": {
             "value": "ordered_scale",
@@ -760,7 +731,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "inferred",
             "fit": "exact",
             "evidence": [
@@ -1163,6 +1134,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Room illumination in red or green for 3 s (one colour the CS+, the other the CS-), and a 10-ms painful intracutaneous electrical shock to the tip of the middle finger as the UCS.",
       "combined_with": [
         {

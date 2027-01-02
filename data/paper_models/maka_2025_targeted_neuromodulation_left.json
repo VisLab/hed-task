@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Mąka, S., Chrustowicz, M., & Okruszek, Ł. (2026). Targeted neuromodulation of the left dorsolateral prefrontal cortex alleviates altered affective response evaluation in lonely individuals. Biological Psychology, 203, 109175.",
     "doi": "10.1016/j.biopsycho.2025.109175",
@@ -215,27 +215,9 @@
             }
           ],
           "reasoning": "The method named is cognitive reappraisal: to think about the picture in a different way, for example that the people in a sinking ship reach the lifeboats."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "2.5. Emotion processing and regulation task",
-              "quote": "At the onset of each trial, participants were presented with a 1 s cue instructing them to either WATCH or REAPPRAISE the forthcoming stimulus."
-            },
-            {
-              "source": "paper",
-              "where": "2.5. Emotion processing and regulation task",
-              "quote": "Following the rating, a fixation cross was presented during the inter-trial interval, with its duration randomly sampled from a uniform distribution between 1 and 2 s."
-            }
-          ],
-          "reasoning": "Each picture is one trial, from its instruction word to its two ratings."
         }
       },
-      "answers": [
+      "responses": [
         {
           "own_state": {
             "value": "ordered_scale",
@@ -274,7 +256,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -339,7 +321,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -740,6 +722,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Negative and neutral photographs, social (people) and nonsocial, a different set of 120 in each session (40 negative social, 40 negative nonsocial, 20 neutral social, 20 neutral nonsocial), matched on luminance and contrast and validated on the ratings of the group's previous study, the pictures extending 11.74 degrees of visual angle from the center of the screen to their edges; the cue words WATCH and REAPPRAISE; two 9-point Self-Assessment Manikin scales; and a 2 mA tDCS current (or sham) through a five-electrode ring over the left or right dorsolateral prefrontal cortex before the task.",
       "combined_with": [
         {

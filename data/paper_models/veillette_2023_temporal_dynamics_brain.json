@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Veillette, J. P., Lopes, P., & Nusbaum, H. C. (2023). Temporal dynamics of brain activity predicting sense of agency over muscle movements. The Journal of Neuroscience, 43(46), 7842-7852.",
     "doi": "10.1523/JNEUROSCI.1116-23.2023",
@@ -229,24 +229,6 @@
           ],
           "reasoning": "The same response to the same signal is asked on all trials of the two blocks."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental design",
-              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental design",
-              "quote": "After the button was pressed, the trial ended."
-            }
-          ],
-          "reasoning": "Each trial is started by the participant and ends with the press."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -261,9 +243,9 @@
           "reasoning": "The signal comes on every trial."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -290,7 +272,7 @@
             "reasoning": "One button is named for the task, and the same button is pressed on every trial."
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -560,6 +542,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A visual signal to move, drawn in the task figure as the word Go! on a white screen after a black screen with a fixation cross.",
       "combined_with": [],
       "procedure": [
@@ -879,24 +868,6 @@
           ],
           "reasoning": "The same press and the same question on every trial; only the time of the stimulation changes."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental design",
-              "quote": "After initiating each trial, subjects waited for a visual indicator to cue their movements (Fig. 1b)."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental design",
-              "quote": "After each trial, subjects were asked to report whether they caused the movement (agency) or the EMS caused the movement (nonagency)."
-            }
-          ],
-          "reasoning": "Each trial has a signal, a movement and a question."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -916,9 +887,9 @@
           "reasoning": "The signal and the stimulation come on every trial."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "inferred",
             "fit": "exact",
@@ -950,7 +921,7 @@
             "reasoning": "The same single button as in the pretest block."
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -983,7 +954,7 @@
           "note": "The press at the signal; on most trials the stimulation makes the press before the participant does."
         },
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1010,7 +981,7 @@
             "reasoning": "The participant or the stimulation; yes or no in the task figure."
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1339,6 +1310,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "A visual signal to move, drawn in the task figure as the word Go! on a white screen; one two-phase pulse of electrical current to the forearm muscle that bends the ring finger; the question whether the participant caused the button press.",
       "combined_with": [],
       "procedure": [

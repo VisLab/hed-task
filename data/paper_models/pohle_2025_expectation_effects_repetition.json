@@ -1,5 +1,5 @@
 {
-  "template_version": "0.9",
+  "template_version": "0.10",
   "paper": {
     "citation": "Pohle, L.-M. G., Nickel, M. M., Nierula, B., Ploner, M., Horn, U., & Eippert, F. (2025). Expectation effects on repetition suppression in nociception. Journal of Neurophysiology, 134, 1244-1256.",
     "doi": "10.1152/jn.00359.2025",
@@ -241,19 +241,6 @@
           ],
           "reasoning": "The same rating is asked in both parts of the calibration."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Stimuli",
-              "quote": "After each trial (encompassing two stimuli), average ratings were acquired on a visual analogue scale (VAS) anchored at"
-            }
-          ],
-          "reasoning": "Each trial is one pair of stimuli followed by a rating."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -268,9 +255,9 @@
           "reasoning": "Every trial is rated."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "continuous",
             "basis": "inferred",
             "fit": "exact",
@@ -296,7 +283,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -610,6 +597,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Pairs of 125-ms CO2 laser heat pulses, 6 mm across, of one temperature per pair, on the back of the left hand.",
       "combined_with": [
         {
@@ -825,27 +819,9 @@
           "fit": "exact",
           "evidence": [],
           "reasoning": "The paper gives no instruction for the time during which the stimuli are delivered. That the first stimuli and the repetitions had to be rated apart supposes that the participant attended to them, but no such instruction is reported."
-        },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental Procedure",
-              "quote": "Each block consisted of 24 trials, and every trial started with the delivery of one laser stimulus, which was either repeated after 1 s (repetition trial) or was not repeated (omission trial)."
-            },
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental Procedure",
-              "quote": "Trials were separated by an interval chosen randomly from the range 8–12 s (uniform distribution) during which the laser beam was shifted to a new random position"
-            }
-          ],
-          "reasoning": "Each laser pulse, with its repetition or without one, is one trial, and 8 to 12 s separate it from the next."
         }
       },
-      "answers": [
+      "responses": [
         {
           "expectation": {
             "value": "continuous",
@@ -927,7 +903,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -981,7 +957,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_later",
+            "value": "respond_later",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -1358,6 +1334,13 @@
           "reasoning": ""
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Painful CO2 laser heat pulses of 125 ms, 6 mm across, of one temperature per participant, on the back of the left hand, one or two per trial.",
       "combined_with": [
         {
@@ -1631,9 +1614,9 @@
       ],
       "not_in_vocabulary": [
         {
-          "part": "answer",
+          "part": "response",
           "name": "when",
-          "proposed": "answer_beforehand",
+          "proposed": "respond_beforehand",
           "description": "The answer is asked before the material or the stretch of activity that the answer is about begins, such as an expectation of a coming block. An expectation rated once before a treatment or a prediction of one's own score before a test would also fall here. No candidate in data/vocabulary_candidates.json is the same idea.",
           "evidence": [
             {
@@ -1645,7 +1628,7 @@
           "reasoning": ""
         },
         {
-          "part": "answer",
+          "part": "response",
           "name": "label",
           "proposed": "sensation_caused",
           "description": "How strong or how unpleasant a sensation was that delivered stimuli caused, asked as an answer beyond the game's own: pain ratings after a block of painful stimuli, a loudness rating after a passive tone run. own_state is how the player is right now, whatever was delivered; opinion_of_item is an opinion with no correct answer. No candidate in data/vocabulary_candidates.json is the same idea.",
@@ -1683,7 +1666,7 @@
           "reasoning": ""
         }
       ],
-      "game_model_limits": "The model cannot say that the participant is told before each block how often repetitions will come, which is the manipulation of the study; it is only in the manipulations and as a proposed rule (advance_information). The rating of what is expected has no value for being asked before the block (proposed: answer_beforehand), and the pain ratings have only the nearest label, own_state (proposed: sensation_caused). The game type carries that nothing is asked during the trials, and not that the participant could come to expect the ratings.",
+      "game_model_limits": "The model cannot say that the participant is told before each block how often repetitions will come, which is the manipulation of the study; it is only in the manipulations and as a proposed rule (advance_information). The rating of what is expected has no value for being asked before the block (proposed: respond_beforehand), and the pain ratings have only the nearest label, own_state (proposed: sensation_caused). The game type carries that nothing is asked during the trials, and not that the participant could come to expect the ratings.",
       "notes": "Not stated in the paper: what the participants were told to do while the stimuli were delivered, whether they were told before the first block that the ratings would come, whether the rating of expectation came before or after the announcement of the block type, how the scales were shown and marked, and how the announcement was given. Fig. 1B shows a cross on a dark screen between the stimuli; the text does not mention it. The paper describes the beam as moved 1 cm distal in the calibration and 1 cm anterior in the main experiment. Participants wore protective goggles and could not see where the laser was aimed. The analyses of the main text use the first four of the eight blocks because the responses habituated. Timing: stimulus duration 125 ms; ISI 1 s between the first stimulus and the possible repetition; interval between trials 8-12 s, chosen at random."
     },
     {
@@ -1801,19 +1784,6 @@
           ],
           "reasoning": "The same question is asked after every trial of both blocks."
         },
-        "temporal_structure": {
-          "value": "discrete_trials",
-          "basis": "stated",
-          "fit": "exact",
-          "evidence": [
-            {
-              "source": "paper",
-              "where": "Materials and Methods, Experimental Procedure",
-              "quote": "After each trial and a pause of 1.5 s, participants had to indicate within a time-window of 2 s whether they perceived one stimulus or two stimuli."
-            }
-          ],
-          "reasoning": "Each trial has its own stimuli and its own answer."
-        },
         "target_stimulus_rate": {
           "value": "frequent",
           "basis": "inferred",
@@ -1828,9 +1798,9 @@
           "reasoning": "Every trial is answered by its category; the equal share of trials with one and with two stimuli is given under the settings."
         }
       },
-      "answers": [
+      "responses": [
         {
-          "game_answer": {
+          "game_response": {
             "value": "categories",
             "basis": "stated",
             "fit": "exact",
@@ -1857,7 +1827,7 @@
             "reasoning": ""
           },
           "when": {
-            "value": "answer_each_item",
+            "value": "respond_each_item",
             "basis": "stated",
             "fit": "exact",
             "evidence": [
@@ -2225,6 +2195,13 @@
           "reasoning": "Stated for the main task, whose trial structure the control task has."
         }
       ],
+      "material_batch": {
+        "value": "",
+        "basis": "",
+        "fit": "",
+        "evidence": [],
+        "reasoning": ""
+      },
       "material": "Painful CO2 laser heat pulses of 125 ms, 6 mm across, of one temperature per participant, on the back of the left hand, one or two per trial.",
       "combined_with": [
         {
